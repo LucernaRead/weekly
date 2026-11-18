@@ -25408,8 +25408,8 @@
       "lang": "en",
       "more": 2,
       "path": "covers/2026-w47/motion/en-2.webp",
-      "bytes": 3435120,
-      "sha256": "bbfc230a097f0afb23e7fda0fb841c0e8719c6d9addfadc98ef943bebb69046c",
+      "bytes": 3499046,
+      "sha256": "299d4398fc14f40f1896780cc83d77f23aba1559c44a46f7be9ea7b3d07f828a",
       "frames": 173,
       "durationMs": 14359
     },
@@ -25456,10 +25456,20 @@
     {
       "week": "2026-w47",
       "lang": "de",
+      "more": 0,
+      "path": "covers/2026-w47/motion/de-0.webp",
+      "bytes": 373410,
+      "sha256": "d7b13a13b2fc77343c710b075f576b610d16116d759efafb0926a99d8c19a228",
+      "frames": 27,
+      "durationMs": 2241
+    },
+    {
+      "week": "2026-w47",
+      "lang": "de",
       "more": 1,
       "path": "covers/2026-w47/motion/de-1.webp",
-      "bytes": 3957842,
-      "sha256": "e1cad083b11dd874841a6ce486e21820cf6007245129bac8871ff2ad52de3788",
+      "bytes": 3218560,
+      "sha256": "415fa6b1ce4b38b836ac95eb90bc59aa97cf8a87b8624ce50895bac12be9ba78",
       "frames": 166,
       "durationMs": 13778
     },
@@ -25478,10 +25488,20 @@
       "lang": "de",
       "more": 3,
       "path": "covers/2026-w47/motion/de-3.webp",
-      "bytes": 3797732,
-      "sha256": "f85fc16d53f602f61a353767ca6ec36cd38342b72b50bde29e74dd98343ef569",
+      "bytes": 2207138,
+      "sha256": "70781cda066479b2b5464830c6a3c0dcbfeb6e198c468096c1c3ffe2602fee7f",
       "frames": 151,
       "durationMs": 12533
+    },
+    {
+      "week": "2026-w47",
+      "lang": "de",
+      "more": 4,
+      "path": "covers/2026-w47/motion/de-4.webp",
+      "bytes": 1611938,
+      "sha256": "a3bfe0c6fe4428e9659191c709c68a4cf29a47e34b14e7d0fe53c96d6d813b33",
+      "frames": 55,
+      "durationMs": 4565
     },
     {
       "week": "2026-w47",
@@ -25558,8 +25578,8 @@
       "lang": "es",
       "more": 1,
       "path": "covers/2026-w47/motion/es-1.webp",
-      "bytes": 3952050,
-      "sha256": "2a294e13a0c3153b4bd901ed603d112b295fe8c4786aae9dfd9c3adae5cfee5c",
+      "bytes": 1724586,
+      "sha256": "c5d7576aae35c3a43f473c2b96e881acc4cc53042fe6eeb2eb0ea93af6c35174",
       "frames": 146,
       "durationMs": 12118
     },
@@ -25578,8 +25598,8 @@
       "lang": "es",
       "more": 3,
       "path": "covers/2026-w47/motion/es-3.webp",
-      "bytes": 4074564,
-      "sha256": "00ea8a62be51e7c67ffa008eec776674067264a6011b649b4e790ea9f27b544e",
+      "bytes": 2560166,
+      "sha256": "86810994ad27a6c10a0d32e58fbef9b7e9628e8e50132d77f2491ab06f7eb7b9",
       "frames": 101,
       "durationMs": 8383
     },
@@ -25588,8 +25608,8 @@
       "lang": "es",
       "more": 5,
       "path": "covers/2026-w47/motion/es-5.webp",
-      "bytes": 3082762,
-      "sha256": "1c9d09a3a79fc7c57184134a77252330bc82fd528f073aac415fc4d5a093f1d8",
+      "bytes": 3062540,
+      "sha256": "e96650a82951df38f09041c79382e1862f714767661aa990515b38b891858330",
       "frames": 155,
       "durationMs": 12865
     },
@@ -25602,6 +25622,16 @@
       "sha256": "a9824d237fcfd0dc35365e6212a63437de5a243c17a9e0c2153d0100a2b0589b",
       "frames": 113,
       "durationMs": 9379
+    },
+    {
+      "week": "2026-w47",
+      "lang": "it",
+      "more": 0,
+      "path": "covers/2026-w47/motion/it-0.webp",
+      "bytes": 2197458,
+      "sha256": "f6d1bc4a85e318fd9683498feb8c2bd65d40de54b50ed0b46d2238032091d88c",
+      "frames": 25,
+      "durationMs": 2075
     },
     {
       "week": "2026-w47",
@@ -25706,6 +25736,16 @@
     {
       "week": "2026-w47",
       "lang": "nl",
+      "more": 0,
+      "path": "covers/2026-w47/motion/nl-0.webp",
+      "bytes": 757014,
+      "sha256": "dc68aa3ef44121104cd16f3a4a87fbee339fc9772b8341f41986ef1480fd8a17",
+      "frames": 29,
+      "durationMs": 2407
+    },
+    {
+      "week": "2026-w47",
+      "lang": "nl",
       "more": 1,
       "path": "covers/2026-w47/motion/nl-1.webp",
       "bytes": 3891290,
@@ -25778,8 +25818,8 @@
       "lang": "ru",
       "more": 3,
       "path": "covers/2026-w47/motion/ru-3.webp",
-      "bytes": 3411338,
-      "sha256": "0ad0915db021c85aa7f6628a0daf200f36d4627c73853dc81fc52b2c3b5833c9",
+      "bytes": 2968324,
+      "sha256": "e844b45f0e00a544f1e699ac5ca68586b4956b5d7607e0e399f51fe8b75aec13",
       "frames": 91,
       "durationMs": 7553
     },
@@ -25798,8 +25838,8 @@
       "lang": "ja",
       "more": null,
       "path": "covers/2026-w47/motion/ja.webp",
-      "bytes": 3987604,
-      "sha256": "ff7de3be0db8019151f8a8d1bd2d0de4e633bda6ead2e36f07435aca6a28e3e4",
+      "bytes": 3605496,
+      "sha256": "2423994fe5699c8d2ff57bb9df04bdac1218ec40cd9de8a700813bf24bed62df",
       "frames": 149,
       "durationMs": 12367
     },
@@ -25848,8 +25888,8 @@
       "lang": "ko",
       "more": null,
       "path": "covers/2026-w47/motion/ko.webp",
-      "bytes": 4030262,
-      "sha256": "99a5894c8922bfe7247ac968269b26b150b076030b5e8a1a7380e90d6208673a",
+      "bytes": 2926416,
+      "sha256": "8cf90d64b6b6d1c8d8055705cf55e5b25877514a540ba4738f60e6afd16bf323",
       "frames": 157,
       "durationMs": 13031
     },
@@ -25938,8 +25978,8 @@
       "lang": "zh-cn",
       "more": 5,
       "path": "covers/2026-w47/motion/zh-cn-5.webp",
-      "bytes": 1173872,
-      "sha256": "7be3e539c8e2ac46703b3aecdaa173f15cf1a685506e685adb2ca673790cc951",
+      "bytes": 1204336,
+      "sha256": "c16b9c29d0f8b96d493d2083ef484ab34b3419243d2f52d86e43de18407a374c",
       "frames": 71,
       "durationMs": 5893
     },
