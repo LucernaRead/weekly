@@ -1,0 +1,228 @@
+# -*- coding: utf-8 -*-
+import sys, os
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from bslib4 import *
+
+OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "svg")
+os.makedirs(OUT, exist_ok=True)
+
+# ================= P3 · CULTURA (A2→B1) =================
+CURPAGE[0] = 3
+p = BSPage4()
+p.band("CULTURA　文化", "A Lucerna", "A2 → B1　O Advento começa: quatro velas até o Natal")
+
+f = Flow(p, [(COLX[0], CW), (COLX[1], CW)], 200, 1560, tag="P3-main")
+f.title("O Advento começa: quatro velas até o Natal", 32)
+f.byline("Da redação da A Lucerna　Nível de leitura: A2 → B1")
+f.para("No domingo, 29 de novembro, começa o Advento: as quatro semanas antes do Natal. É o tempo da espera e da preparação — nas igrejas, nas casas e nas ruas, as luzes de Natal começam a aparecer.")
+f.para("O símbolo do Advento é a coroa: um círculo de ramos verdes com quatro velas. A cada domingo, acende-se uma vela a mais — e a luz vai crescendo até o Natal. Três velas são roxas, a cor da espera; a terceira, acesa no dia 13, é rosa, a cor da alegria.")
+f.para("Os quatro domingos do Advento em 2026 são 29 de novembro e 6, 13 e 20 de dezembro. O Natal é na sexta, 25 de dezembro. E a tradição é antiga: a primeira coroa do Advento, com uma vela para cada dia, foi feita em 1839, na Alemanha, para as crianças contarem os dias.")
+f.para("E por que 29 de novembro? Porque o Advento começa sempre no quarto domingo antes do Natal. Em 2026, o Natal cai numa sexta — e o domingo mais perto de 30 de novembro é o dia 29. Sem pressa, uma vela de cada vez: o Natal chega com a luz.")
+f.gloss("o Advento アドベント · a vela ろうそく · a coroa リース · a espera 待つこと · a luz 光 · acender ともす。")
+f.head("UM CÍRCULO, QUATRO VELAS", 25)
+f.para("Uma coroa é um círculo — sem começo e sem fim. No Advento, o círculo é de ramos verdes, e a luz cresce a cada domingo: uma vela, depois duas, três, quatro. No Natal, a luz está completa.")
+f.end_report()
+
+# col 2: Honthorst Nativity (1393x1000 -> 340x244)
+zx = COLX[2]
+image(p, "natal.jpg", zx + 41, 200, 340, 244)
+caption(p, zx, 200 + 244, CW,
+        "«A Adoração do Menino», de Gerard van Honthorst (1619–20): o Menino Jesus no centro, cercado de luz — a imagem do Natal que o Advento espera.",
+        "Pintura: Gerard van Honthorst / Wikimedia Commons — Domínio público")
+
+# col 3: calendar box + e você + words box (sequential)
+ix = COLX[3]
+semana = ["Dom 29 — o 1º domingo do Advento.",
+          "Dom 6 — o 2º domingo do Advento.",
+          "Dom 13 — o 3º domingo: a vela rosa.",
+          "Dom 20 — o 4º domingo do Advento."]
+sy3 = 200
+sh = 62 + sum(len(wrap(t, "serif", False, 21.5, CW - 44)) * 30.5 + 12 for t in semana) + 58  # W47 fix1 (+26): keeps the last line inside the box.
+p.rect(ix, sy3, CW, sh, fill=BOX)
+yy3 = sy3 + 16
+p.text(ix + 22, yy3 + 26, "OS DOMINGOS DO ADVENTO", 24, "sans", True, OLIVE)
+yy3 += 52
+for t in semana:
+    yy3 = p.para(ix + 22, yy3 + 21, t, 21.5, "serif", False, INK, CW - 44, 1.42) + 12
+ey3 = sy3 + sh + 26
+etvous = "E você? Na sua casa, há uma tradição de Natal — uma vela, uma árvore, um presépio? Escreva duas frases em português e mande para a redação."
+eh = 62 + len(wrap(etvous, "serif", False, 21.5, CW - 44)) * 30.5 + 12 + len(wrap("あなたの家にはクリスマスの伝統がありますか。ろうそく、クリスマスツリー、馬小屋など。2 文書いて送ってください。", "sans", False, 20, CW - 44)) * 29 + 20
+p.rect(ix, ey3, CW, eh, fill="#f0eee5")
+yy3 = ey3 + 16
+p.text(ix + 22, yy3 + 26, "E VOCÊ?　自分のことを話そう", 24, "sans", True, OLIVE)
+yy3 += 52
+yy3 = p.para(ix + 22, yy3 + 21, etvous, 21.5, "serif", False, INK, CW - 44, 1.42) + 10
+p.para(ix + 22, yy3 + 20, "あなたの家にはクリスマスの伝統がありますか。ろうそく、クリスマスツリー、馬小屋など。2 文書いて送ってください。", 20, "sans", False, GREY, CW - 44, 1.42)
+ky3 = ey3 + eh + 26
+kb = "o Advento · a vela · a coroa · o Natal · «acender» — cinco palavras para a espera do Natal."
+kh = 62 + len(wrap(kb, "serif", False, 21.5, CW - 44)) * 30.5 + 16
+p.rect(ix, ky3, CW, kh, fill=BOX)
+yy3 = ky3 + 16
+p.text(ix + 22, yy3 + 26, "PALAVRAS DO NATAL", 22, "sans", True, OLIVE)
+yy3 += 52
+p.para(ix + 22, yy3 + 21, kb, 21.5, "serif", False, INK, CW - 44, 1.42)
+print("P3 col3 ends", ky3 + kh)
+
+# ---- P3 exercises ----
+ey = 1620
+p.hline(MX, RIGHT, ey - 12, OLIVE, 2)
+p.text(MX, ey + 28, "EXERCÍCIOS　3ページの練習", 28, "sans", True, OLIVE)
+p.text(RIGHT, ey + 28, "解答は8ページ　レベルは混ざっています。番号で答えを探そう", 20, "sans", False, GREY, anchor="end")
+e = Flow(p, [(COLX[i], CW) for i in range(4)], ey + 56, 2580, tag="P3-ex")
+e.head("A　COMPREENSÃO", 25)
+e.bridge("3ページの記事を読んで正しい答えを選ぼう。")
+e.ex("A2", "1つ選ぼう", "C", "アドベントは11月29日に始まります",
+     "O Advento começa... A. no dia 25 · B. na sexta, 27 · C. no domingo, 29 de novembro", size=20, gap=8)
+e.ex("A2", "1つ選ぼう", "B", "アドベントリースにはろうそくが4本あります",
+     "A coroa do Advento tem... A. duas velas · B. quatro velas · C. dez velas", size=20, gap=8)
+e.ex("A2", "1つ選ぼう", "A", "3本目のろうそくはピンクで、喜びを表します",
+     "A terceira vela é... A. rosa, a cor da alegria · B. roxa, a cor da espera · C. branca, a cor do Natal", size=20, gap=8)
+e.ex("A2", "1つ選ぼう", "B", "クリスマスは12月25日金曜日です",
+     "O Natal é... A. no domingo, 29 · B. na sexta, 25 de dezembro · C. no sábado, 20", size=20, gap=8)
+e.ex("B1", "1つ選ぼう", "A", "最初のアドベントリースは1839年にドイツで作られました",
+     "A primeira coroa do Advento foi feita... A. em 1839, na Alemanha · B. em 2010, no Brasil · C. em 1572, em Lisboa", size=20, gap=8)
+e.head("B　AS PALAVRAS DO TEXTO", 25)
+e.bridge("枠の中の言葉で埋めよう。")
+e.para("Advento · vela · coroa · espera · luz · acender", 20, "sans", True, OLIVE, 1.35, 6)
+e.ex("A2", "文を完成させよう", "Advento", "Advento = アドベント",
+     "No domingo, 29, começa o ___.", instr="補おう", size=20, gap=8)
+e.ex("A2", "文を完成させよう", "vela", "vela = ろうそく",
+     "A cada domingo, acende-se uma ___ a mais.", instr="補おう", size=20, gap=8)
+e.ex("A2", "文を完成させよう", "coroa", "coroa = リース",
+     "A ___ do Advento é um círculo de ramos verdes.", instr="補おう", size=20, gap=8)
+e.ex("A2", "文を完成させよう", "espera", "espera = 待つこと",
+     "O Advento é o tempo da ___ do Natal.", instr="補おう", size=20, gap=8)
+e.ex("A2", "文を完成させよう", "luz", "luz = 光",
+     "A ___ vai crescendo até o Natal.", instr="補おう", size=20, gap=8)
+e.ex("B1", "文を完成させよう", "acender", "acender = ともす",
+     "No domingo, vamos ___ a primeira vela.", instr="補おう", size=20, gap=8)
+e.head("C　O PRETÉRITO PERFEITO", 25)
+e.bridge("過去形（pretérito perfeito）で補おう。")
+e.ex("B1", "文を完成させよう", "começou", "começar、過去形、eleの形：começou",
+     "O Advento ___ (começar) no domingo, 29 de novembro.", instr="補おう", size=20, gap=8)
+e.ex("B1", "文を完成させよう", "foi", "ser、過去形、elaの形：foi",
+     "A primeira coroa ___ (ser) feita em 1839.", instr="補おう", size=20, gap=8)
+e.ex("B1", "文を完成させよう", "chegaram", "chegar、過去形、elasの形：chegaram",
+     "As luzes de Natal ___ (chegar) às ruas.", instr="補おう", size=20, gap=8)
+e.ex("B1", "文を完成させよう", "pintou", "pintar、過去形、eleの形：pintou",
+     "Honthorst ___ (pintar) a Adoração do Menino em 1619.", instr="補おう", size=20, gap=8)
+e.head("D　CONSTRUA AS FRASES", 25)
+e.bridge("言葉を正しい順番に並べよう。")
+e.ex("B1", "文を作ろう", "O Advento começa no domingo.", "主語 + 動詞 + 時間",
+     "o advento / começa / no domingo → ___", instr="文を作ろう", size=20, gap=8)
+e.ex("A2", "文を作ろう", "A coroa tem quatro velas.", "主語 + 動詞 + 目的語",
+     "a coroa / tem / quatro velas → ___", instr="文を作ろう", size=20, gap=8)
+e.ex("B1", "文を作ろう", "O Natal é na sexta, 25 de dezembro.", "主語 + 動詞 + 時間",
+     "o natal / é / na sexta, 25 de dezembro → ___", instr="文を作ろう", size=20, gap=8)
+e.end_report()
+p.foot(3)
+p.save(f"{OUT}/p3-cultura.svg")
+print("P3 saved, exercises so far:", len(REG))
+
+# ================= P4 · ESPORTE (B1) =================
+CURPAGE[0] = 4
+p = BSPage4()
+p.band("ESPORTE　スポーツ", "A Lucerna", "NÍVEL B1　A derrota para o Japão　日本に負けたあと")
+
+f = Flow(p, [(COLX[0], CW), (COLX[1], CW), (COLX[2], CW)], 200, 1080, tag="P4-main")
+f.title("O Brasil perdeu para o Japão: 3 a 2 em Singapura", 32)
+f.byline("Da redação da A Lucerna　Nível de leitura: B1")
+f.para("A pergunta da semana passada tem resposta: como foi a Seleção em Singapura? No sábado, 14, o Brasil perdeu para o Japão por 3 a 2, no Estádio Nacional de Singapura. O Japão abriu 2 a 0 em menos de 20 minutos, com Kubo e Nakamura.")
+f.para("Vini Jr. marcou duas vezes — dois chutes de fora da área — e empatou o jogo. Mas a derrota veio no fim: Sakamoto decidiu aos 46 do segundo tempo, depois de um lance reclamado pelo Brasil. O Japão venceu por 3 a 2.")
+f.para("O fim do jogo teve confusão: o técnico Carlo Ancelotti e o atacante Raphinha foram expulsos por reclamação. Na terça, 17, às 7h, a Seleção fecha o ano contra Singapura, no mesmo estádio. É o último jogo do Brasil em 2026.")
+f.para("E o Brasileirão volta depois da pausa: no sábado, 14, Mirassol e Atlético-MG empataram por 0 a 0, na abertura da rodada 35. No sábado, 21, às 16h30, Palmeiras × Flamengo: o jogo que pode decidir o título. E no mesmo dia, às 19h30, o Atlético-MG joga a final da Sul-Americana contra o Boca Juniors, em Barranquilla. A final da Copa do Brasil é no domingo, 6 de dezembro, no Mané Garrincha, em Brasília.")
+f.gloss("a derrota 敗北 · o empate 引き分け · decidir 決める · a confusão 混乱 · reclamar 抗議する · o título 優勝/タイトル。")
+f.end_report()
+
+# col 3: data box + e você (sequential)
+bx = COLX[3]
+p.rect(bx, 200, CW, 376, fill=BOX)
+p.text(bx + 22, 240, "OS NÚMEROS", 23, "sans", True, OLIVE)
+p.para(bx + 22, 282, "Japão 3 × 2 Brasil — sábado, 14, em Singapura; Vini Jr. marca duas vezes. Mirassol 0 × 0 Atlético-MG — a abertura da rodada 35. 13 — os dias da segunda, 23, até a final da Copa, no dia 6 de dezembro.", 21.5, "serif", False, INK, CW - 44, 1.42)
+ey3 = 602
+etvous = "E você? Depois do 3 a 2, o que a Seleção precisa melhorar? Escreva duas frases em português e mande para a redação."
+eh = 62 + len(wrap(etvous, "serif", False, 21.5, CW - 44)) * 30.5 + 12 + len(wrap("3対2のあと、代表チームは何を改善する必要がありますか。2 文書いて送ってください。", "sans", False, 20, CW - 44)) * 29 + 20
+p.rect(bx, ey3, CW, eh, fill="#f0eee5")
+yy3 = ey3 + 16
+p.text(bx + 22, yy3 + 26, "E VOCÊ?　自分のことを話そう", 24, "sans", True, OLIVE)
+yy3 += 52
+yy3 = p.para(bx + 22, yy3 + 21, etvous, 21.5, "serif", False, INK, CW - 44, 1.42) + 10
+p.para(bx + 22, yy3 + 20, "3対2のあと、代表チームは何を改善する必要がありますか。2 文書いて送ってください。", 20, "sans", False, GREY, CW - 44, 1.42)
+print("P4 col3 ends", ey3 + eh)
+
+# ---- fixture table (full width) ----
+ty = 1140
+p.text(MX, ty, "A SEMANA DO FUTEBOL　サッカーの1週間", 26, "sans", True, OLIVE)
+rows = [
+    ("Sáb 14.11", "Seleção", "Japão 3 × 2 Brasil — Vini Jr. marca duas vezes; Sakamoto decide no fim"),
+    ("Sáb 14.11", "Brasileirão", "Mirassol 0 × 0 Atlético-MG — a abertura da rodada 35"),
+    ("Ter 17.11", "Seleção", "Singapura × Brasil, às 7h — o último jogo do ano"),
+    ("Qua 18.11", "Brasileirão", "Cruzeiro × Palmeiras, às 20h30 — rodada 35; Flamengo × Athletico-PR, às 20h30"),
+    ("Qui 19.11", "Brasileirão", "Vasco × Internacional, às 19h30; São Paulo × Fluminense, às 21h30"),
+    ("Sáb 21.11", "Brasileirão", "Palmeiras × Flamengo, às 16h30 — o jogo do título"),
+    ("Sáb 21.11", "Sul-Americana", "Atlético-MG × Boca, às 19h30 — a final, em Barranquilla"),
+]
+yy = ty + 16
+for i, (d, t, m) in enumerate(rows):
+    p.rect(MX, yy, RIGHT - MX, 44, fill="#f4efe0" if i % 2 == 0 else "#efe8d2")
+    p.text(MX + 18, yy + 29, d, 20.5, "sans", True, OLIVE)
+    p.text(MX + 185, yy + 29, t, 20, "sans", False, GREY)
+    p.text(MX + 430, yy + 29, m, 21, "serif", False, INK)
+    yy += 44
+tnote = "Nota: esta edição fechou em 16 de novembro. Os jogos de 17 a 22 ainda não tinham acontecido — os resultados saem na próxima edição."
+p.para(MX, yy + 26, tnote, 20.5, "serif", False, INK, RIGHT - MX, 1.42)
+
+# ---- P4 exercises ----
+ey = 1580
+p.hline(MX, RIGHT, ey - 12, OLIVE, 2)
+p.text(MX, ey + 28, "EXERCÍCIOS　4ページの練習", 28, "sans", True, OLIVE)
+p.text(RIGHT, ey + 28, "解答は8ページ　レベルは混ざっています。番号で答えを探そう", 20, "sans", False, GREY, anchor="end")
+e = Flow(p, [(COLX[i], CW) for i in range(4)], ey + 56, 2580, tag="P4-ex")
+e.head("A　COMPREENSÃO", 25)
+e.bridge("4ページの記事を読んで正しい答えを選ぼう。")
+e.ex("B1", "1つ選ぼう", "B", "日本は開始20分もたたないうちに2対0とリードしました",
+     "O Japão abriu... A. 1 a 0 · B. 2 a 0 em menos de 20 minutos · C. 0 a 0", size=20, gap=8)
+e.ex("B1", "1つ選ぼう", "B", "ヴィニシウスが2ゴールを決めて同点にしました",
+     "Vini Jr. marcou... A. uma vez · B. duas vezes e empatou o jogo · C. três vezes", size=20, gap=8)
+e.ex("B1", "1つ選ぼう", "B", "坂本は後半46分に決勝ゴールを決めました",
+     "Sakamoto decidiu... A. no primeiro tempo · B. aos 46 do segundo tempo · C. nos pênaltis", size=20, gap=8)
+e.ex("B1", "1つ選ぼう", "B", "アンチェロッティとラフィーニャは抗議のため退場させられました",
+     "No fim do jogo... A. nada aconteceu · B. Ancelotti e Raphinha foram expulsos por reclamação · C. o Brasil venceu", size=20, gap=8)
+e.ex("B1", "1つ選ぼう", "A", "コパ・スダメリカーナ決勝：アトレチコ・ミネイロ×ボカ・ジュニオルス",
+     "A final da Sul-Americana é entre... A. Atlético-MG e Boca Juniors · B. Palmeiras e Flamengo · C. Grêmio e Vasco", size=20, gap=8)
+e.head("B　AS PALAVRAS", 25)
+e.match_set("B1", "語彙の組み合わせ",
+            ["a derrota", "o empate", "a confusão", "reclamar"],
+            ["o resultado de quem perde um jogo",
+             "protestar contra uma decisão",
+             "um jogo sem vencedor",
+             "a briga no fim do jogo"],
+            ["a", "c", "d", "b"],
+            ["derrota=負けた結果 a", "empate=勝者のいない試合 c", "confusão=試合終盤の混乱 d", "reclamar=判定に抗議する b"],
+            instr="ペアを作ろう")
+e.head("C　COMPARATIVOS", 25)
+e.bridge("かっこ内の正しい比較の形で埋めよう。")
+e.ex("B1", "文を完成させよう", "mais", "3 > 2：mais",
+     "Três gols são ___ do que dois gols. (mais / menos)", instr="補おう", size=20, gap=8)
+e.ex("B1", "文を完成させよう", "mais", "2 > 0：mais",
+     "Dois gols são ___ do que zero. (mais / menos)", instr="補おう", size=20, gap=8)
+e.ex("B1", "文を完成させよう", "mais", "7:00 < 7:15：mais cedo",
+     "7h é ___ cedo do que 7h15. (mais / menos)", instr="補おう", size=20, gap=8)
+e.ex("B1", "文を完成させよう", "menos", "13日<30日：menos",
+     "Treze dias são ___ do que um mês. (mais / menos)", instr="補おう", size=20, gap=8)
+e.head("D　O PRETÉRITO PERFEITO", 25)
+e.bridge("文を過去形（pretérito perfeito）で完成させよう。")
+e.ex("B1", "文を完成させよう", "perdeu", "perder、過去形、eleの形：perdeu",
+     "O Brasil ___ (perder) para o Japão por 3 a 2.", instr="補おう", size=20, gap=8)
+e.ex("B1", "文を完成させよう", "marcou", "marcar、過去形、eleの形：marcou",
+     "Vini Jr. ___ (marcar) duas vezes.", instr="補おう", size=20, gap=8)
+e.ex("B1", "文を完成させよう", "decidiu", "decidir、過去形、eleの形：decidiu",
+     "Sakamoto ___ (decidir) no fim do jogo.", instr="補おう", size=20, gap=8)
+e.ex("B1", "文を完成させよう", "empataram", "empatar、過去形、elesの形：empataram",
+     "Mirassol e Atlético-MG ___ (empatar) por 0 a 0.", instr="補おう", size=20, gap=8)
+e.ex("B1", "文を完成させよう", "foram", "ser 過去形、複数：foram",
+     "Ancelotti e Raphinha ___ (ser) expulsos.", instr="補おう", size=20, gap=8)
+e.end_report()
+p.foot(4)
+p.save(f"{OUT}/p4-esporte.svg")
+print("P4 saved, exercises so far:", len(REG))
