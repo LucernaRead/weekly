@@ -1,0 +1,223 @@
+# -*- coding: utf-8 -*-
+import sys, os
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from bslib4 import *
+
+OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "svg")
+os.makedirs(OUT, exist_ok=True)
+
+CURPAGE[0] = 8
+p = BSPage4()
+
+# ---- D5-de fix (W47 fix round 3): level chips for items that Flow.ex() never
+# draws one for — the cloze option lines (Q113-120), the dialogue
+# (Q145-149, one shared paragraph, no option lines) and writing (Q150).
+# Copied from fr core content8.py D5 helpers, with de's own sizes
+# (cloze option lines are 18.5 in de, not 19.5 as in fr).
+# Both helpers DRAW ONLY: they never touch REG, so numbering is unchanged.
+def badge_opt(flow, level, n, opts, size=18.5, lh=1.32, gap=2):
+    """One cloze option line with its own level chip: chip at the row
+    head, the option-line text shifted right by 72px.
+    Under the text-export stubs (no _fit/_ph: export_text.py) this only
+    records the option line, exactly as the old bf.para call did."""
+    body = f"{n}. {opts}"
+    if not hasattr(flow, "_fit"):
+        flow.p.para(flow.x, flow.y + size, body, size, "sans", False, INK, 422.5, lh)
+        return flow.y
+    w = flow.w - 72
+    lines = wrap(body, "sans", False, size, w)
+    h = size + len(lines) * size * lh
+    flow._fit(h + gap)
+    x, y = flow.x, flow.y
+    chip(flow.p, x, y, level)
+    flow.y = flow.p.para(x + 72, y + size, body, size, "sans", False, INK, w, lh) + gap
+    return flow.y
+
+def badge_strip(flow, items, size=19.5, gap=9):
+    """Row(s) of level chips, one per (level, n): chip + 'N.' per item,
+    packed 3 per row. For items that share one paragraph (dialogue).
+    Under the text-export stubs this draws nothing (chips carry no text
+    for the export; the numbers already sit in the dialogue paragraph)."""
+    if not hasattr(flow, "_fit"):
+        return flow.y
+    widths = [60 + 6 + text_w(f"{n}.", "sans", True, size) for _lv, n in items]
+    rows, cur, curw = [], [], 0.0
+    for it, w in zip(items, widths):
+        if cur and curw + 14 + w > flow.w:
+            rows.append(cur); cur, curw = [], 0.0
+        cur.append((it, w)); curw += (14 if cur else 0) + w
+    if cur:
+        rows.append(cur)
+    h = len(rows) * 30 + (len(rows) - 1) * 4
+    flow._fit(h + gap)
+    x0, y0 = flow.x, flow.y
+    for ri, row in enumerate(rows):
+        x = x0; y = y0 + ri * 34
+        for (lv, n), _w in row:
+            chip(flow.p, x, y, lv)
+            flow.p.text(x + 66, y + 22, f"{n}.", size, "sans", True, OLIVE)
+            x += _w + 14
+    flow.y = y0 + h + gap
+    return flow.y
+p.band("ÜBUNGEN & ANTWORTEN　練習與答案", "Die Lucerna", "SCHLUSSTEST　期末測驗　Alle Antworten unten auf dieser Seite 答案在本頁下方")
+
+bf = Flow(p, [(COLX[i], CW) for i in range(4)], 194, 1555, tag="P8-battery")
+
+# ---- A. cloze (register first for marker numbers) ----
+cloze_defs = [
+    ("A2", "A", "zündet…an（第三人稱單數）"),
+    ("A2", "A", "öffnet（第三人稱單數）"),
+    ("A2", "B", "backt（第三人稱單數）"),
+    ("A2", "A", "schreibt（第三人稱單數）"),
+    ("A2", "B", "schaut（第三人稱單數）"),
+    ("A2", "A", "kommt（第三人稱單數）"),
+    ("A2", "A", "trinkt（第三人稱單數）"),
+    ("A2", "B", "denkt … nach（第三人稱單數）"),
+]
+cnums = [reg_ex(lv, "完形填空", k, nt) for lv, k, nt in cloze_defs]
+bf.head("A　LÜCKENTEXT　完形填空", 24)
+bf.para(f"Lena freut sich auf die Adventswoche. Am Sonntag ({cnums[0]})___ sie die erste Kerze an. Am Dienstag ({cnums[1]})___ sich das erste Türchen. Am Mittwoch ({cnums[2]})___ sie Plätzchen und ({cnums[3]})___ ihren Wunschzettel. Am Donnerstag ({cnums[4]})___ sie Leverkusen in Zagreb im Fernsehen. Der Nikolaus ({cnums[5]})___ am 6. Dezember. Die Märkte sind am Sonntag geöffnet — Lena ({cnums[6]})___ einen Glühwein und ({cnums[7]})___ über den Haushalt nach. Am Freitag stimmt der Bundestag über den Haushalt ab.", 19.5)
+bf.bridge("選項：")
+for n, (lv, _k, _nt), opts in zip(cnums, cloze_defs, [
+    "A. zündet … an · B. zünden … an · C. zündete … an",
+    "A. öffnet · B. öffnen · C. öffnete",
+    "A. backen · B. backt · C. backte",
+    "A. schreibt · B. schreiben · C. schrieb",
+    "A. sehen · B. schaut · C. sah",
+    "A. kommt · B. kommen · C. kam",
+    "A. trinkt · B. trinken · C. trank",
+    "A. denken · B. denkt · C. dachte",
+]):
+    badge_opt(bf, lv, n, opts)
+
+# ---- B. general MC ----
+bf.head("B　WISSENSFRAGEN　問答", 24)
+bf.ex("B1", "選擇題", "B", "首個將臨期：11 月 29 日",
+      "Der erste Advent ist am... A. 22. November · B. 29. November · C. 6. Dezember", size=20.5, gap=3)
+bf.ex("A2", "選擇題", "B", "德國 3:1 勝塞爾維亞",
+      "Deutschland gewann in Belgrad gegen Serbien mit... A. 1:3 · B. 3:1 · C. 2:2", size=20.5, gap=3)
+bf.ex("B1", "選擇題", "B", "德勒斯登市集 11 月 25 日開市",
+      "Der Striezelmarkt in Dresden öffnet am... A. 16. November · B. 25. November · C. 27. November", size=20.5, gap=3)
+bf.ex("B1", "選擇題", "A", "開場白 17:30",
+      "Das Christkind spricht den Prolog um... A. 17.30 Uhr · B. 19.00 Uhr · C. 21.00 Uhr", size=20.5, gap=3)
+bf.ex("A2", "選擇題", "B", "預算表決 11 月 27 日",
+      "Der Bundestag stimmt über den Haushalt 2027 ab am... A. 17. November · B. 27. November · C. 29. November", size=20.5, gap=3)
+bf.ex("A2", "選擇題", "B", "家庭電稅 2.05 分",
+      "Die Stromsteuer für Haushalte beträgt... A. 0,1 Cent · B. 2,05 Cent · C. 5,4 Cent", size=20.5, gap=3)
+bf.ex("B1", "選擇題", "B", "聖尼古拉 12 月 5 日夜到 6 日",
+      "Der Nikolaus kommt... A. am 25. Dezember · B. in der Nacht vom 5. auf den 6. Dezember · C. am 1. Dezember", size=20.5, gap=3)
+bf.ex("A2", "選擇題", "B", "花環有四支蠟燭",
+      "Wie viele Kerzen hat ein Adventskranz? A. drei · B. vier · C. 24", size=20.5, gap=3)
+
+# ---- C. reading ----
+bf.head("C　LESEVERSTEHEN　閱讀理解", 24)
+bf.para("Familie Berger aus Stuttgart hat eine volle Adventswoche. Am Sonntag, dem 29. November, zündet die Familie die erste Kerze an. Am Dienstag, dem 1. Dezember, öffnet sie das erste Türchen. Am Dienstag, dem 24. November, schaut sie Leipzig gegen Lens im Fernsehen. Am Donnerstag trinkt Herr Berger einen Glühwein auf dem Weihnachtsmarkt. Am Freitag stimmt der Bundestag über den Haushalt ab. „Eine schöne, volle Woche“, sagt Frau Berger.", 19.5)
+bf.ex("B1", "選擇題", "A", "週日點第一支蠟燭",
+      "Was zündet die Familie am Sonntag an? A. die erste Kerze · B. den Adventskalender · C. einen Weihnachtsbaum", size=20.5, gap=3)
+bf.ex("A2", "選擇題", "B", "12 月 1 日開第一扇小門",
+      "Wann öffnet die Familie das erste Türchen? A. am 29. November · B. am 1. Dezember · C. am 6. Dezember", size=20.5, gap=3)
+bf.ex("A2", "選擇題", "B", "週二看萊比錫對朗斯",
+      "Was schaut die Familie am Dienstag? A. Arsenal gegen Dortmund · B. Leipzig gegen Lens · C. Bayern gegen Köln", size=20.5, gap=3)
+bf.ex("B1", "選擇題", "B", "週四在聖誕市集喝熱紅酒",
+      "Was macht Herr Berger am Donnerstag? A. Er backt Plätzchen. · B. Er trinkt einen Glühwein auf dem Weihnachtsmarkt. · C. Er schreibt einen Wunschzettel.", size=20.5, gap=3)
+
+# ---- D. sentence building ----
+bf.head("D　SÄTZE BAUEN　造句", 24)
+bf.ex("A2", "造句", "Der erste Advent ist am 29. November.", "主謂結構",
+      "der erste Advent / ist / am 29. November → ___", instr="造句", size=20.5, gap=3)
+bf.ex("A2", "造句", "Wir zünden am Sonntag die erste Kerze an.", "可分動詞 anzünden",
+      "wir / zünden / die erste Kerze / am Sonntag / an → ___", instr="造句", size=20.5, gap=3)
+bf.ex("B1", "造句", "Am 1. Dezember öffnet sich das erste Türchen.", "時間在先，動詞第二",
+      "am 1. Dezember / öffnet sich / das erste Türchen → ___", instr="造句", size=20.5, gap=3)
+bf.ex("B1", "造句", "Die Familie geht am Sonntag auf den Weihnachtsmarkt.", "S-V-O 語序",
+      "die Familie / geht / am Sonntag / auf den Weihnachtsmarkt → ___", instr="造句", size=20.5, gap=3)
+
+# ---- E. translation ----
+bf.head("E　ÜBERSETZEN　翻譯", 24)
+bf.ex("A2", "翻譯", "第一個將臨期主日是 11 月 29 日。", "Advent = 將臨期",
+      "Der erste Advent ist am 29. November. (譯成繁體中文)", instr="譯成繁體中文", size=20.5, gap=3)
+bf.ex("A2", "翻譯", "各地聖誕市集都已開市。", "überall = 到處",
+      "Die Märkte sind überall geöffnet. (譯成繁體中文)", instr="譯成繁體中文", size=20.5, gap=3)
+bf.ex("B1", "翻譯", "我點燃第一支蠟燭。", "anzünden = 點燃",
+      "Ich zünde die erste Kerze an. (譯成繁體中文)", instr="譯成繁體中文", size=20.5, gap=3)
+bf.ex("B1", "翻譯", "Am 1. Dezember öffne ich das erste Türchen.", "打開小門 = das Türchen öffnen",
+      "12 月 1 日我打開第一扇小門。(譯成德文。)", instr="譯成德文", size=20.5, gap=3)
+
+# ---- F. matching ----
+bf.head("F　WÖRTER PAAREN　詞彙配對", 24, gap=5)
+bf.match_set("B1", "配對",
+             ["der Adventskranz", "das Türchen", "der Stollen", "der Prolog"],
+             ["das Gedicht, mit dem das Christkind den Markt eröffnet",
+              "der Kranz mit vier Kerzen für die Adventssonntage",
+              "der berühmte Weihnachtskuchen aus Dresden",
+              "das kleine Fenster im Adventskalender, hinter dem eine Überraschung wartet"],
+             ["b", "d", "c", "a"],
+             ["Adventskranz=將臨期花環 b", "Türchen=小門 d", "Stollen=聖誕麵包 c", "Prolog=開場白 a"],
+             instr="配對", gap=0)
+
+# ---- G. dialogue ----
+ddefs = [
+    ("A2", "A", "öffne（第一人稱單數）"),
+    ("A2", "B", "machst（第二人稱單數）"),
+    ("A2", "A", "schaue（第一人稱單數）"),
+    ("B1", "A", "backe（第一人稱單數）"),
+    ("A2", "A", "gehe（第一人稱單數）"),
+]
+dnums = [reg_ex(lv, "對話補全", k, nt) for lv, k, nt in ddefs]
+bf.head("G　DIALOG　對話", 24, gap=5)
+badge_strip(bf, [(lv, n) for n, (lv, _k, _nt) in zip(dnums, ddefs)], gap=3)
+bf.para(f"— Hallo, Lena! Zündest du die erste Kerze an? — Ja, am Sonntag! Am 1. Dezember ({dnums[0]})___ ich das erste Türchen. — Und was ({dnums[1]})___ du am Dienstag, dem 24. November? — Ich ({dnums[2]})___ Leipzig gegen Lens im Fernsehen. — Und am Freitag? — Da ({dnums[3]})___ ich Plätzchen mit meiner Familie. — Und am Sonntag? — Da ({dnums[4]})___ ich auf den Weihnachtsmarkt und trinke einen Glühwein.", 19.5, gap=3)
+bf.bridge("選項：", gap=3)
+for n, opts in zip(dnums, [
+    "A. öffne · B. öffnest · C. öffnen",
+    "A. mache · B. machst · C. macht",
+    "A. schaue · B. schaust · C. schaut",
+    "A. backe · B. backst · C. backt",
+    "A. gehe · B. gehst · C. geht",
+]):
+    bf.para(f"{n}. {opts}", 18.5, "sans", False, INK, 1.32, 0)
+bf.end_report()
+
+# ---- P8 image: football 1905, col 3 below the battery ----
+wy = 1650
+iy8 = bf.y + 12
+ih8 = min(140, (wy - 14) - (iy8 + 72))
+print("P8 image height", ih8)
+image(p, "fussball1905.jpg", COLX[3], iy8, CW, ih8)
+cy8 = caption(p, COLX[3], iy8 + ih8, CW,
+              "Fußball 1905: Schweiz gegen Frankreich.",
+              "Foto: unbekannter Fotograf, 1905 — public domain")
+print("P8 battery ends col3", bf.y, "| image ends", cy8)
+
+# ---- writing strip ----
+p.hline(MX, RIGHT, wy - 14, OLIVE, 2)
+reg_ex("B1", "寫作", "開放任務 — 依寫作框中的要點進行", "按所列要點評分")
+wx, ww = span_x(0, 2)
+chip(p, wx, wy, "B1")
+p.text(wx + 72, wy + 26, "H　SCHREIBEN　寫作", 25, "sans", True, OLIVE)
+p.para(wx, wy + 62, "Schreiben Sie einen kurzen Text (80 bis 100 Wörter): «Meine Adventswoche». Erzählen Sie: Was zünden Sie an? Welche Spiele schauen Sie? Mit wem? Schreiben Sie auch einen Satz über den Haushalt oder die Stromsteuer! Die besten Texte drucken wir in VOL.6 (Seite 7, «Leserbriefe»).", 21.5, "serif", False, INK, ww, 1.45)
+p.para(wx, wy + 196, "用德文寫 80–100 詞：〈我的將臨期一週〉。寫清楚點什麼蠟燭、看哪幾場比賽、和誰一起，並寫一句關於預算或電力稅的話。", 20, "sans", False, GREY, ww, 1.4)
+mx2, mw2 = span_x(2, 2)
+p.rect(mx2, wy, mw2, 300, fill=BOX)
+p.text(mx2 + 22, wy + 38, "MUSTER　範文（87 詞）", 23, "sans", True, OLIVE)
+p.para(mx2 + 22, wy + 74, "In dieser Woche zünde ich die erste Kerze an. Am Sonntag, dem 29. November, ist der erste Advent. Am Dienstag, dem 1. Dezember, öffne ich das erste Türchen meines Adventskalenders. Am Dienstag, dem 24. November, schaue ich mit meiner Familie Leipzig gegen Lens im Fernsehen. Am Donnerstag trinke ich einen Glühwein auf dem Weihnachtsmarkt. Am Freitag stimmt der Bundestag über den Haushalt ab: 560,9 Milliarden Euro. Die Stromsteuer bleibt offen — das finde ich schade. Am Sonntag gehe ich wieder auf den Weihnachtsmarkt. Die Woche macht Spaß!", 21, "serif", False, INK, mw2 - 44, 1.42)
+
+# ---- keys ----
+ky = wy + 320
+p.hline(MX, RIGHT, ky - 12, OLIVE, 2)
+p.text(MX, ky + 26, "ANTWORTEN　全部答案與註解（第 1–8 頁）", 26, "sans", True, OLIVE)
+kf = Flow(p, [(COLX[i], CW) for i in range(4)], ky + 48, 2560, tag="P8-keys")
+from itertools import groupby
+for pg, grp in groupby(REG, key=lambda e: e["page"]):
+    kf.para(f"— 第 {pg} 頁 —", 16, "sans", True, OLIVE, 1.28, 3)
+    parts = []
+    for e in grp:
+        s = f"{e['n']}. {e['key']}"
+        if e["note"]:
+            s += f"（{e['note']}）"
+        parts.append(s)
+    kf.para(" · ".join(parts), 13.25, "sans", False, INK, 1.18, 4)
+kf.end_report()
+p.foot(8)
+p.save(f"{OUT}/p8-uebungen.svg")
+print("P8 saved, TOTAL exercises:", len(REG))
