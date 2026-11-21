@@ -25396,6 +25396,16 @@
     {
       "week": "2026-w47",
       "lang": "en",
+      "more": 0,
+      "path": "covers/2026-w47/motion/en-0.webp",
+      "bytes": 732756,
+      "sha256": "29f8c77392a91008ec2c8491a1e4572e98174e55ccadd9c197e78cce2e4b879d",
+      "frames": 32,
+      "durationMs": 2656
+    },
+    {
+      "week": "2026-w47",
+      "lang": "en",
       "more": 1,
       "path": "covers/2026-w47/motion/en-1.webp",
       "bytes": 3842972,
@@ -25606,6 +25616,16 @@
     {
       "week": "2026-w47",
       "lang": "es",
+      "more": 4,
+      "path": "covers/2026-w47/motion/es-4.webp",
+      "bytes": 817388,
+      "sha256": "2e78c784cfa675b7d6f20d77a86da01bfbd6fe6834ec66d0cc1318a2d1381b1e",
+      "frames": 49,
+      "durationMs": 4067
+    },
+    {
+      "week": "2026-w47",
+      "lang": "es",
       "more": 5,
       "path": "covers/2026-w47/motion/es-5.webp",
       "bytes": 3062540,
@@ -25686,10 +25706,20 @@
     {
       "week": "2026-w47",
       "lang": "pt",
+      "more": 0,
+      "path": "covers/2026-w47/motion/pt-0.webp",
+      "bytes": 2330390,
+      "sha256": "bdbbd61fc1b462560b76f992ecbd10de47184c0df358e7585731fc6e2238d2a6",
+      "frames": 37,
+      "durationMs": 3071
+    },
+    {
+      "week": "2026-w47",
+      "lang": "pt",
       "more": 1,
       "path": "covers/2026-w47/motion/pt-1.webp",
-      "bytes": 3859506,
-      "sha256": "dd9aac0babb5be63af03484071add3e5744c46901b34e8957fe444e1e8272987",
+      "bytes": 2583810,
+      "sha256": "abc411397ef34ddcd87c51bedc1c516b187e81aba5004d1bda4f66d3edeb5187",
       "frames": 134,
       "durationMs": 11122
     },
@@ -25776,6 +25806,16 @@
     {
       "week": "2026-w47",
       "lang": "nl",
+      "more": 4,
+      "path": "covers/2026-w47/motion/nl-4.webp",
+      "bytes": 985850,
+      "sha256": "58fe020d0f4351f40ec7affe77b9f9d1bccbdb08dabcab670bbd339f775dd7df",
+      "frames": 31,
+      "durationMs": 2573
+    },
+    {
+      "week": "2026-w47",
+      "lang": "nl",
       "more": 5,
       "path": "covers/2026-w47/motion/nl-5.webp",
       "bytes": 3991218,
@@ -25828,8 +25868,8 @@
       "lang": "ru",
       "more": 5,
       "path": "covers/2026-w47/motion/ru-5.webp",
-      "bytes": 3879166,
-      "sha256": "49b3ccd52b18f53154662b7ba43dfdab0f9e97c7c92b5296944ce7b2987051eb",
+      "bytes": 1836622,
+      "sha256": "ccdbe5f384bdfbf023939819b637ed14416c01c6b8b8ae00b0d4870f0f497c0e",
       "frames": 115,
       "durationMs": 9545
     },
@@ -25918,8 +25958,8 @@
       "lang": "ko",
       "more": 3,
       "path": "covers/2026-w47/motion/ko-3.webp",
-      "bytes": 4127590,
-      "sha256": "6eaeec4f5dc1aee6bce088498001cc2124c6bb9f2d365687dbaf6c60f00f9bde",
+      "bytes": 1783826,
+      "sha256": "e487b205b08024a9c908640f19a01effbb4b2efc3f32d7db771d9a4e11db4c7a",
       "frames": 79,
       "durationMs": 6557
     },
