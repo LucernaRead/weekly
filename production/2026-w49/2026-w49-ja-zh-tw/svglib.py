@@ -22,11 +22,11 @@ NEWS_DIR = "/home/hatch/.local/share/fonts"
 DEJAVU_DIR = "/usr/share/fonts/truetype/dejavu"
 NOTO_DIR = "/usr/share/fonts/truetype/noto"
 
-def _jp_index(path):
+def _tc_index(path):
     for i in range(12):
         try:
             f = ImageFont.truetype(path, 40, index=i)
-            if f.getname()[0].endswith("JP"):
+            if f.getname()[0].endswith("TC"):
                 return i
         except Exception:
             break
@@ -36,7 +36,7 @@ _SERIF = os.path.join(FONTS_DIR, "NotoSerifCJK-Regular.ttc")
 _SERIF_B = os.path.join(FONTS_DIR, "NotoSerifCJK-Bold.ttc")
 _SANS = os.path.join(FONTS_DIR, "NotoSansCJK-Regular.ttc")
 _SANS_B = os.path.join(FONTS_DIR, "NotoSansCJK-Bold.ttc")
-_IDX = {p: _jp_index(p) for p in (_SERIF, _SERIF_B, _SANS, _SANS_B)}
+_IDX = {p: _tc_index(p) for p in (_SERIF, _SERIF_B, _SANS, _SANS_B)}
 _NEWS = os.path.join(NEWS_DIR, "Newsreader-Regular.ttf")
 _NEWS_B = os.path.join(NEWS_DIR, "Newsreader-SemiBold.ttf")
 _NEWS_I = os.path.join(NEWS_DIR, "Newsreader-Italic.ttf")
@@ -87,8 +87,8 @@ _CMAP = {
 }
 _CYR = range(0x0400, 0x0530)  # Cyrillic + Cyrillic Supplement
 _FAMILY = {"news": "Newsreader", "news_i": "Newsreader",
-           "serif": "Noto Serif CJK JP",
-           "sans": "Noto Sans CJK JP", "sans_noto": "Noto Sans",
+           "serif": "Noto Serif CJK TC",
+           "sans": "Noto Sans CJK TC", "sans_noto": "Noto Sans",
            "sans_noto_i": "Noto Sans", "deja": "DejaVu Sans"}
 _PATH = {
     ("serif", False, "news"): _NEWS, ("serif", True, "news"): _NEWS_B,
