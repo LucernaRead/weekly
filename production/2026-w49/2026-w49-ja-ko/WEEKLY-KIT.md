@@ -32,14 +32,18 @@
 | footer49.py（teaser 框底 ≤2596，无页脚区侵入） | 0 intrusions；P7 col3_end 1798.7，teaser 框底 2582.7 |
 | gloss49.py（10 调用、30 headwords） | 0 missing |
 | residual49.py（残留语言扫描） | 0 hits（251 字残留集） |
-| web PDF 文字层（pdftotext 字节 print = web，> 0；web < 7MB） | print = web = 49472 字节；web 3,364,311 字节 < 7MB |
-| print PDF SHA-256 / 字节 | `7ccf30e64cabc21127eca0855c8364ff261484f6ef3a5bdb3ec921622192835d` / 21,043,161 |
-| web PDF SHA-256 / 字节 | `45f4c0e74b0dbd6976019a55e73d21d632b274187506a68a568cc0e85728cb76` / 3,364,311 |
+| web PDF 文字层（pdftotext 字节 print = web，> 0；web < 7MB） | print = web = 49472 字节；web 3,367,214 字节 < 7MB |
+| print PDF SHA-256 / 字节 | `94f89e10e3adf3064fbe6aefb62e425870262db9af85ce5c662b6704a8a25288` / 21,047,070 |
+| web PDF SHA-256 / 字节 | `dd270a6b08b3bf58079c8f1264865c65debc49530531320733f422ef5348fb36` / 3,367,214 |
+| print PDF 嵌入字体（pdffonts） | CJK KR 31 / JP 0 / SC 0 / TC 0（`NotoSans/SerifCJKkr-*`） |
+| web PDF 嵌入字体（pdffonts） | CJK KR 31 / JP 0 / SC 0 / TC 0（`LucernaNotoSans/SerifCJKKR-*`） |
 | text.md | `2026-w49-ja-ko.text.md`，53,936 字节、6063 行 |
 
 ## 4. 修复记录
 
 - 本版第一轮门禁即全过，无 P7 页脚缺陷（col3_end 1798.7），无修復。
+- **字体变体修正（2026-11-24，font-variant fixer）**：出货版误嵌日文 CJK 变体（pdffonts：JP 31、KR 0；读者语为韩语，按 SOP §1.1 讲解层须用读者语变体 KR）。仅改本版 `svglib.py` 5 行：L25 `_jp_index`→`_kr_index`、L29 `endswith("JP")`→`endswith("KR")`、L39 `_IDX` 调用、`_FAMILY` L90–91 `"Noto Serif/Sans CJK JP"`→`"Noto Serif/Sans CJK KR"`（模板：`2026-w49-zh-cn-ko/svglib.py`；ko-zh-tw 的 TC 修正同为 5 行先例）。`_IDX` 只改 PIL 度量，`_FAMILY` 硬编码字族名才决定 CairoSVG 渲染——只改前者仍会出 JP 字。全文、版式、几何零改动：8 个 SVG 与修前逐字节比对，仅各 1 行字族名不同；文字层 print = web = 49472 字节与修前逐字节一致，CJK 字符集一致（822 种）。
+- 修正后全门禁重跑（2026-11-24）：run.py TOTAL 150（A2 47 / B1 74 / B2 29；零 FLOW OVERFLOW / HEAD TOO WIDE）；freeze baseline 8/8 byte-identical（core 完整性未变）；freeze diff vs core 重跑（文本未变，diff 与修前一致）；p8 extract 150/150、compare CLEAN（keydiff [137, 138, 139, 140]）；occlusion_audit 阳性对照 6/6、0 flags；footer49：P7 col3_end 1798.7、teaser 框底 2582.7 ≤ 2596、0 侵入；gloss：10 调用 0 缺失；residual：文字层与修前一致、0 新增字形。print PDF `94f89e10…`（21,047,070 字节）、web PDF `dd270a6b…`（3,367,214 字节）；pdffonts 两版皆 KR 31 / JP 0 / SC 0 / TC 0。8 页渲染图目視：无 tofu、无缺字、无版式位移；逐像素比对修前卡片，差异 0.045–0.226%（仅 CJK 字形本身）。
 
 ## 5. 校对记录
 
