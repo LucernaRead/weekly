@@ -1,0 +1,276 @@
+# -*- coding: utf-8 -*-
+import sys, os
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from bslib4 import *
+
+OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "svg")
+os.makedirs(OUT, exist_ok=True)
+
+# ================= P1 · ПЕРВАЯ ПОЛОСА (A2) =================
+CURPAGE[0] = 1
+p = BSPage4()
+
+p.text(MX, 92, "VOL. 6　ШЕСТОЙ ВЫПУСК", 17, "sans", True, OLIVE, spacing=1.7)
+p.text(975, 92, "КАЖДУЮ НЕДЕЛЮ ПО-РУССКИ　TEXTOS RUSSOS　EXPLICAÇÕES EM PORTUGUÊS", 17, "sans", False, GREY, anchor="middle", spacing=1.7)
+p.text(RIGHT, 92, "НЕДЕЛЯ С 30 НОЯБРЯ ПО 6 ДЕКАБРЯ 2026 ГОДА", 17, "sans", False, GREY, anchor="end", spacing=1.7)
+p.text(975, 262, "Lucerna", 196, family="UnifrakturMaguntia", anchor="middle")
+p.text(975, 330, "РУССКАЯ ГАЗЕТА　VOL.6　ЗИМА　ФУТБОЛ　КИНО", 36, "serif", True, OLIVE, anchor="middle", spacing=6)
+p.text(975, 372, "ЕЖЕНЕДЕЛЬНАЯ  ГАЗЕТА  ДЛЯ  ИЗУЧАЮЩИХ  РУССКИЙ  ЯЗЫК  —  НАСТОЯЩАЯ  РОССИЯ,  ПО-РУССКИ", 16, "sans", False, GREY, anchor="middle")
+# Kicker kept double-spaced (W47 D2-kicker fix): Noto Sans CJK SC space is
+# only 3.58px at 16px and neighbouring glyphs overhang their advance.
+p.hline(MX, RIGHT, 420, OLIVE, 2)
+moth(p, 975, 420)
+
+p.rect(MX, 470, RIGHT - MX, 118, fill=CLOTH)
+p.text(MX + 30, 524, "ЗИМА В МОСКВЕ!", 46, "sans", True, ONCLOTH)
+p.text(MX + 30, 568, "1 декабря — старт: больше 500 площадок. А в футболе — итоги 15-го тура.", 25, "serif", False, "#cac8ba")
+p.text(RIGHT - 30, 524, "O inverno de Moscovo", 27, "sans", True, GOOSE, anchor="end")
+p.text(RIGHT - 30, 568, "Abertura a 1 de dezembro　ver página 2", 18, "sans", False, GOOSE, anchor="end")
+
+hy = 590
+p.text(MX, hy + 26, "ГЛАВНАЯ ТЕМА　TEMA PRINCIPAL", 17, "sans", True, OLIVE)
+hy = p.para(MX, hy + 92, "Зима пришла: 1 декабря — «Зима в Москве»", 53, "serif", True, INK, 1323, 1.06)
+p.text(MX, hy + 30, "Первый мороз — минус 5, а катки уже открыты", 25, "serif", False, GREY)
+hy += 46
+p.text(MX, hy + 28, "От редакции Lucerna　Уровень чтения: A2", 17, "sans", False, GREY)
+hy += 48
+f = Flow(p, [(COLX[0], CW), (COLX[1], CW), (COLX[2], CW)], hy, 1828, tag="P1-headline")
+f.para("1 декабря в Москве начинается зима: стартует третий сезон городского проекта «Зима в Москве» — больше 500 площадок: катки, лыжни, горки, павильоны и ярмарки. Тема сезона — «Тепло большого города».", size=24)
+f.para("А 17 ноября сборная России выиграла у Венесуэлы 2:0 — в Краснодаре, на «Ozon Арене». Миранчук забил два гола — на 59-й и 75-й минутах. Первый тайм — 0:0, зрителей было 31 701. Это была первая встреча сборных в истории и последний матч сборной в 2026 году: 7 побед в 10 матчах.", size=24)
+f.para("В чемпионате — итоги 15-го тура: «Рубин» обыграл «Зенит» 3:1, ЦСКА проиграл «Ахмату» 1:2, а «Динамо» — первое после 15 туров, 32 очка. Об этом — на странице 4.", size=24)
+f.para("А 28–30 ноября — 16-й тур. Центральный матч — ЦСКА — «Зенит» в субботу, 28 ноября. А 4–6 декабря — 17-й тур и дерби «Спартак» — «Динамо».", size=24)
+f.para("И ещё: 1 декабря — первый день зимы и Всероссийский день хоккея, а 5 декабря — День добровольца. Об этом — весь наш номер. Приятного чтения!", size=24)
+f.bridge("первый мороз primeira geada · ретро-форма camisola retro · в истории pela primeira vez na história.")
+f.box("НЕДЕЛЯ В ЦИФРАХ　NÚMEROS", [
+    ("2:0 — счёт матча Россия — Венесуэла: оба гола — Миранчук", "serif", False, INK, 20, 1.35),
+    ("59-я и 75-я — минуты, на которых забил капитан", "serif", False, INK, 20, 1.35),
+    ("7 — побед сборной в 10 матчах 2026 года", "serif", False, INK, 20, 1.35),
+    ("500 — площадок проекта «Зима в Москве»", "serif", False, INK, 20, 1.35),
+])
+f.head("СЕЙЧАС ВЫ　AGORA TU", 25)
+f.ex("A2", "Completar frases", "1", "O programa de inverno abre a 1 de dezembro",
+     "«Зима в Москве» стартует ___ декабря.", size=19.5, gap=6)
+f.ex("A2", "Completar frases", "2:0", "Rússia 2:0 Venezuela",
+     "Россия выиграла у Венесуэлы ___.", size=19.5, gap=6)
+f.ex("A2", "Completar frases", "500", "Mais de 500 recintos",
+     "В проекте «Зима в Москве» больше ___ площадок.", size=19.5, gap=6)
+f.ex("A2", "Completar frases", "28", "CSKA contra Zenit a 28 de novembro",
+     "Центральный матч 16-го тура — ЦСКА — «Зенит» ___ ноября.", size=19.5, gap=6)
+f.ex("A2", "Completar frases", "6", "O dérbi de 6 de dezembro",
+     "Дерби «Спартак» — «Динамо» будет ___ декабря.", size=19.5, gap=6)
+f.ex("B1", "Completar frases", "7", "A seleção ganhou 7 jogos em 10 em 2026",
+     "Сборная выиграла ___ матчей из 10 в 2026 году.", size=19.5, gap=6)
+f.end_report()
+
+gx, gw = COLX[3], CW
+gy = 588
+p.rect(gx, gy, gw, 700, fill=BOX)
+p.text(gx + 22, gy + 40, "О ЧЁМ ПИШУТ", 27, "sans", True, OLIVE)
+p.text(gx + 22, gy + 76, "СМИ　DIZEM OS MEDIA", 27, "sans", True, OLIVE)
+p.text(gx + 22, gy + 106, "Главные темы недели в российских СМИ", 19, "sans", False, GREY)
+topics = [
+    "«Зима в Москве»: 1 декабря",
+    "Сборная: 2:0 с Венесуэлой",
+    "15-й тур: «Рубин» — «Зенит» 3:1",
+    "GTA VI: вышла 19 ноября",
+    "Катки: ВДНХ, ГУМ и Парк Горького",
+]
+byy = gy + 150
+for i, t in enumerate(topics):
+    yy_t = p.para(gx + 22, byy + 22, f"{i+1}. {t}", 20, "serif", True, INK, gw - 44, 1.32)
+    byy = yy_t + 26
+p.text(gx + 22, gy + 636, "По российским СМИ, ноябрь 2026 г.", 18.5, "sans", False, GREY)
+p.text(gx + 22, gy + 664, "Segundo os media russos, novembro de 2026", 19, "sans", False, GREY)
+
+sy = 1296
+p.rect(gx, sy, gw, 330, fill="#f0eee5")
+p.text(gx + 22, sy + 40, "В ЭТОМ НОМЕРЕ　SUMÁRIO", 24, "sans", True, OLIVE)
+som = [
+    ("Стр. 2", "Катки Москвы", "A2"),
+    ("Стр. 3", "GTA VI и кино", "A2→B1"),
+    ("Стр. 4", "15-й тур: итоги + 16-й тур", "B1"),
+    ("Стр. 5", "GTA VI и «Алиса»", "B1"),
+    ("Стр. 6", "Хоккей и волонтёры", "B2"),
+    ("Стр. 7", "Фразы недели", "A2→B2"),
+    ("Стр. 8", "Тест и все ответы", "все"),
+]
+yy = sy + 82
+for pg, t, lv in som:
+    p.text(gx + 22, yy, pg, 21, "sans", True, OLIVE)
+    p.text(gx + 108, yy, t, 20, "serif", False, INK)
+    p.text(gx + gw - 22, yy, lv, 18, "sans", True, OLIVE, anchor="end")
+    yy += 37
+
+my = 1636
+p.text(gx, my + 24, "СЛОВО НЕДЕЛИ　A PALAVRA", 22, "sans", True, OLIVE)
+p.hline(gx, gx + gw, my + 38, OLIVE, 2)
+p.text(gx, my + 76, "«каток»", 21.5, "serif", False, INK, italic=True)
+wy = p.para(gx, my + 108, "каток — ледяная площадка, где катаются на коньках. «Пойдём на каток!»", 21.5, "serif", False, INK, gw, 1.4)
+p.para(gx, wy + 10, "каток = rinque.", 19, "sans", False, GREY, gw, 1.35)
+
+p.hline(MX, RIGHT, 1856, LINE, 1.2)  # W47 fix: was 1844 — the rule struck
+# through the descenders/CJK bottoms of the «СЛОВО НЕДЕЛИ» gloss line.
+iy = 1874
+ix, iw = span_x(0, 2)
+image(p, "redsquare_snow.jpg", ix, iy, iw, 320)
+caption(p, ix, iy + 320, iw,
+        "Храм Василия Блаженного в снегу: Москва, Васильевский спуск. Зима — в городе.",
+        "Фото: Retired electrician — CC0 (Wikimedia Commons)")
+f2 = Flow(p, [(COLX[2], CW)], 1874, 2300, tag="P1-snow")
+f2.head("ПЕРВЫЙ МОРОЗ?", 25)
+f2.para("Синоптики обещают: 30 ноября в Москве днём −5 градусов, ночью −8. 1–3 декабря — около −5 днём и −7…−9 ночью. Снег был 24–26 ноября.", 22.5)
+f2.para("Одевайтесь тепло: шапка, шарф и зимняя куртка. А на каток — коньки!", 22.5)
+f2.end_report()
+bx = COLX[3]
+p.rect(bx, 1874, CW, 430, fill=BOX)
+p.text(bx + 22, 1914, "КОРОТКО　EM RESUMO", 24, "sans", True, OLIVE)
+brefs = [
+    ("ПОНЕДЕЛЬНИК", "30 ноября — 16-й тур: «Факел» — «Спартак» в 19:30."),
+    ("ВТОРНИК", "1 декабря — старт «Зимы в Москве» и День хоккея."),
+    ("СУББОТА", "5 декабря — День добровольца. Помогите другим!"),
+]
+byy = 1944
+for h, b in brefs:
+    p.text(bx + 22, byy + 22, h, 20, "sans", True, OLIVE)
+    byy = p.para(bx + 22, byy + 50, b, 20, "serif", False, INK, CW - 44, 1.36) + 8
+
+qy = 2312
+p.hline(MX, RIGHT, qy, OLIVE, 2)
+p.text(MX, qy + 36, "БЛИЦ-ВИКТОРИНА　QUIZ RELÂMPAGO", 26, "sans", True, OLIVE)
+p.text(NOTE_RIGHT, qy + 36, "Lê a primeira página e escolhe a resposta certa　Respostas na página 8", 20, "sans", False, GREY, anchor="end")
+qf = Flow(p, [(COLX[i], CW) for i in range(4)], qy + 54, 2560, tag="P1-quiz")
+qf.ex("A2", "Escolha múltipla", "A", "O programa de inverno abre a 1 de dezembro",
+      "Когда стартует «Зима в Москве»? A. 1 декабря · B. 24 ноября · C. 17 ноября", size=21)
+qf.ex("A2", "Escolha múltipla", "B", "Miranchuk marcou dois golos",
+      "Кто забил оба гола в матче с Венесуэлой? A. Комличенко · B. Миранчук · C. Каримов", size=21)
+qf.ex("A2", "Escolha múltipla", "A", "Rússia 2:0 Venezuela",
+      "Какой счёт матча Россия — Венесуэла? A. 2:0 · B. 3:2 · C. 0:0", size=21)
+qf.ex("A2", "Escolha múltipla", "C", "O dérbi de 6 de dezembro",
+      "Когда дерби «Спартак» — «Динамо»? A. 4 декабря · B. 5 декабря · C. 6 декабря", size=21)
+qf.end_report()
+p.foot(1)
+p.save(f"{OUT}/p1-pervaya.svg")
+print("P1 saved, exercises so far:", len(REG))
+
+# ================= P2 · ЖИЗНЬ (A2) =================
+CURPAGE[0] = 2
+p = BSPage4()
+p.band("ЖИЗНЬ　VIDA", "Lucerna", "УРОВЕНЬ A2　Катки Москвы: куда пойти　Os rinques de Moscovo: para onde ir")
+
+f = Flow(p, [(COLX[0], CW), (COLX[1], CW), (COLX[2], CW)], 200, 1540, tag="P2-feature")
+f.title("Катки Москвы: куда пойти на коньках", 32)
+f.byline("От редакции Lucerna　Уровень чтения: A2")
+f.para("На этой неделе катки открываются один за другим. 24 ноября открылся самый большой каток Москвы — на ВДНХ: больше 20 000 квадратных метров, дорожки вокруг фонтанов. А 20 ноября открылись катки на Северном речном вокзале и в Сколкове.")
+f.para("27 ноября открываются катки в Коломенском, «Воронцово», «Саду Эрмитаж» и «Сокольниках». 29 ноября — ГУМ-каток на Красной площади: он работает до 28 февраля, с 9:00 до 23:30.")
+f.para("4 декабря, в пятницу, открывается каток в Парке Горького: больше 18 000 квадратных метров, дорожки — 2,3 километра. Вход — с 18:00, программа — с 19:00 до 22:00. А 5 декабря — кинокаток в «Москино»: кино под открытым небом.")
+f.para("1 декабря на Красной площади открывается ГУМ-ярмарка: домики, угощения и сувениры народных промыслов. Вход бесплатный, а работает ярмарка до 28 февраля.")
+f.gloss("каток rinque · коньки patins · ярмарка feira.")
+f.head("КАК ВЫБРАТЬ КАТОК?", 25)
+f.para("Хотите большой каток — идите на ВДНХ. Хотите каток в центре — ГУМ-каток на Красной площади. А в Парке Горького — каток с аудиоспектаклем. Коньки можно взять напрокат, а тёплую одежду — надеть дома.")
+f.para("А вы уже были на катке в этом году? Напишите два предложения по-русски: где вы катались и что вам понравилось.")
+f.gloss("напрокат para alugar · понравилось gostou.")
+f.end_report()
+
+ix = COLX[3]
+last = ["20 ноября — Речной вокзал, Сколково.",
+        "24 ноября — ВДНХ, самый большой.",
+        "27 ноября — Коломенское и другие.",
+        "29 ноября — ГУМ-каток.",
+        "4 декабря — Парк Горького.",
+        "5 декабря — кинокаток «Москино»."]
+sy3 = 200
+sh = 62 + sum(len(wrap(t, "serif", False, 21.5, CW - 44)) * 30.5 + 33 for t in last) + 32
+p.rect(ix, sy3, CW, sh, fill=BOX)
+yy3 = sy3 + 16
+p.text(ix + 22, yy3 + 26, "КАТКИ: ДАТЫ", 24, "sans", True, OLIVE)
+yy3 += 52
+for t in last:
+    yy3 = p.para(ix + 22, yy3 + 21, t, 21.5, "serif", False, INK, CW - 44, 1.42) + 12
+ey3 = sy3 + sh + 26
+etvous = "А вы? Вы уже катались на коньках в этом году? Напишите два предложения по-русски и пришлите в редакцию: лучшие мы напечатаем в VOL.7 (страница 7, «Письма читателей»)."
+eh = 62 + len(wrap(etvous, "serif", False, 21.5, CW - 44)) * 30.5 + 12 + len(wrap("E tu? Duas frases em russo: um rinque que visitaste e como foi.", "sans", False, 20, CW - 44)) * 29 + 20
+p.rect(ix, ey3, CW, eh, fill="#f0eee5")
+yy3 = ey3 + 16
+p.text(ix + 22, yy3 + 26, "А ВЫ?　E TU?", 24, "sans", True, OLIVE)
+yy3 += 52
+yy3 = p.para(ix + 22, yy3 + 21, etvous, 21.5, "serif", False, INK, CW - 44, 1.42) + 10
+p.para(ix + 22, yy3 + 20, "E tu? Duas frases em russo: um rinque que visitaste e como foi.", 20, "sans", False, GREY, CW - 44, 1.42)
+print("P2 col3 ends", ey3 + eh)
+
+siy = ey3 + eh + 24
+image(p, "rink_bolotnaya.jpg", ix, siy, CW, 240)
+cy2 = caption(p, ix, siy + 240, CW, "Павильон катка на Болотной площади в Москве, декабрь. Катки открываются один за другим.",
+              "Фото: Retired electrician — CC0 (Wikimedia Commons)")
+print("P2 winter ends", cy2)
+
+dy = 1566
+p.hline(MX, RIGHT, dy - 12, OLIVE, 2)
+p.text(MX, dy + 28, "СЛОВА НЕДЕЛИ　AS PALAVRAS DA SEMANA", 28, "sans", True, OLIVE)
+p.text(RIGHT, dy + 28, "Четыре слова о катке и зиме　Quatro palavras sobre o rinque e o inverno", 20, "sans", False, GREY, anchor="end")
+words = [
+    ("каток", "ледяная площадка", "rinque"),
+    ("коньки", "ботинки с лезвием", "patins"),
+    ("ярмарка", "праздничный рынок", "feira"),
+    ("снег", "белые хлопья зимой", "neve"),
+]
+for i, (t, lab, cn) in enumerate(words):
+    bx = COLX[i]
+    p.rect(bx, dy + 52, CW, 150, fill=BOX)
+    p.text(bx + 22, dy + 106, t, 34, "serif", True, OLIVE)
+    yy = p.para(bx + 22, dy + 140, lab, 20.5, "serif", False, INK, CW - 44, 1.32)
+    p.para(bx + 22, yy + 19, cn, 19, "sans", False, GREY, CW - 44, 1.3)
+p.para(MX, dy + 234, "Запомните: на катке нужны коньки, а на ярмарке — тёплая одежда и хорошее настроение.", 20.5, "serif", False, INK, RIGHT - MX, 1.42)
+
+ey = dy + 282
+p.hline(MX, RIGHT, ey - 12, OLIVE, 2)
+p.text(MX, ey + 28, "УПРАЖНЕНИЯ　EXERCÍCIOS DA PÁGINA 2", 28, "sans", True, OLIVE)
+p.text(NOTE_RIGHT, ey + 28, EX_NOTE, 20, "sans", False, GREY, anchor="end")
+e = Flow(p, [(COLX[i], CW) for i in range(4)], ey + 56, 2580, tag="P2-ex")
+e.head("A　ПОНИМАНИЕ", 25)
+e.bridge("Lê a página 2 e escolhe a resposta correta.")
+e.ex("A2", "Escolha múltipla", "B", "O maior rinque é o de VDNKh",
+     "Самый большой каток Москвы — это... A. ГУМ-каток · B. каток на ВДНХ · C. каток в Сколкове", size=19, gap=6)
+e.ex("A2", "Escolha múltipla", "C", "O rinque GUM abre a 29 de novembro",
+     "ГУМ-каток открывается... A. 24 ноября · B. 27 ноября · C. 29 ноября", size=19, gap=6)
+e.ex("A2", "Escolha múltipla", "A", "O rinque do parque Górki abre a 4 de dezembro",
+     "Каток в Парке Горького открывается... A. 4 декабря · B. 5 декабря · C. 1 декабря", size=19, gap=6)
+e.ex("A2", "Escolha múltipla", "A", "A feira GUM dura até 28 de fevereiro",
+     "ГУМ-ярмарка работает... A. до 28 февраля · B. до 31 декабря · C. до 1 декабря", size=19, gap=6)
+e.ex("A2", "Escolha múltipla", "B", "O rinque de cinema Moskino abre a 5 de dezembro",
+     "Кинокаток в «Москино» открывается... A. 4 декабря · B. 5 декабря · C. 29 ноября", size=19, gap=6)
+e.head("B　СЛОВА НЕДЕЛИ", 25)
+e.bridge("Completa com as palavras da página 2.")
+e.ex("A2", "Completar frases", "каток", "каток = rinque",
+     "Зимой мы идём на ___: кататься на коньках.", instr="Completar frases", size=19, gap=6)
+e.ex("A2", "Completar frases", "коньки", "коньки = patins",
+     "На катке нужны ___.", instr="Completar frases", size=19, gap=6)
+e.ex("A2", "Completar frases", "ярмарка", "ярмарка = feira",
+     "На Красной площади открывается ГУМ-___.", instr="Completar frases", size=19, gap=6)
+e.ex("B1", "Completar frases", "напрокат", "напрокат = para alugar",
+     "Коньки можно взять ___.", instr="Completar frases", size=19, gap=6)
+e.ex("B1", "Completar frases", "площадка", "площадка = recinto",
+     "Каток — это ледяная ___.", instr="Completar frases", size=19, gap=6)
+e.head("C　ЧИСЛА И ДАТЫ", 25)
+e.bridge("Números e datas das páginas 1–2.")
+e.ex("A2", "Completar frases", "20 000", "O rinque de VDNKh tem mais de 20.000 m²",
+     "Каток на ВДНХ — больше ___ квадратных метров.", instr="Completar frases", size=19, gap=6)
+e.ex("B1", "Completar frases", "2,3", "A pista de gelo do parque Górki tem 2,3 km",
+     "Дорожки катка в Парке Горького — ___ километра.", instr="Completar frases", size=19, gap=6)
+e.ex("A2", "Completar frases", "23:30", "O rinque GUM abre até às 23:30",
+     "ГУМ-каток работает каждый день до ___.", instr="Completar frases", size=19, gap=6)
+e.ex("B1", "Completar frases", "18:00", "Entrada a partir das 18:00",
+     "В Парк Горького вход с ___.", instr="Completar frases", size=19, gap=6)
+e.head("D　КАТКИ И ДАТЫ", 25)
+e.match_set("A2", "Associação de palavras",
+            ["24 ноября", "29 ноября", "4 декабря", "5 декабря"],
+            ["ГУМ-каток",
+             "кинокаток «Москино»",
+             "каток на ВДНХ",
+             "каток в Парке Горького"],
+            ["c", "a", "d", "b"],
+            ["VDNKh c", "rinque GUM a", "parque Górki d", "rinque de cinema Moskino b"],
+            instr="Liga as datas aos rinques")
+e.end_report()
+p.foot(2)
+p.save(f"{OUT}/p2-zhizn.svg")
+print("P2 saved, exercises so far:", len(REG))
