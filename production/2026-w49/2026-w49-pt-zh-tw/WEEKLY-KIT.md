@@ -44,11 +44,13 @@ adapted: VOL.6, 30 Nov–6 Dec 2026, new handlers for
 
 ## Deliverables
 
-- Print PDF: `A-Lucerna-VOL6.pdf`, 14,523,714 bytes, 8 pages,
-  sha256 `6b18eaa188da5e01738e2aa4c78e1f5f363d4289e2782c81fd838ff4fc4a9709`.
-- Web PDF: `2026-w49-pt-zh-tw.web.pdf`, 1,519,185 bytes, 8 pages,
+- Print PDF: `A-Lucerna-VOL6.pdf`, 14,531,350 bytes, 8 pages,
+  sha256 `39828a098520555c14c007b9f1ec3cf3fd3278b9f892e370241e48148742d569`.
+- Web PDF: `2026-w49-pt-zh-tw.web.pdf`, 1,520,746 bytes, 8 pages,
   43,768 text bytes, sha256
-  `ee04eb1165ec36969aef6d4425faff9eb2cd662a436aab9f36f0407c26db788f`.
+  `1cf4c40e07e5290c92c29d18483af878b1de2aefdbc8982319f472c79e8a4ad6`.
+  (Font-variant fix re-render 2026-11-24, see fix record below;
+  pre-fix print 14,523,714 B `6b18eaa1…`, web 1,519,185 B `ee04eb11…`.)
 - Text: `2026-w49-pt-zh-tw.text.md`, 36,287 bytes, 538 lines,
   sha256 `897a6cf3c5ad718bfb797b004cdf5d6baa224277d7d29c5e05268d1c66228bcf`.
 - Cards: `cards/` p1–p8 PNG, 1950×2700 (re-rendered from the zh-tw
@@ -61,29 +63,30 @@ adapted: VOL.6, 30 Nov–6 Dec 2026, new handlers for
 
 ## Gate records
 
-- `run.py` (re-run 2026-11-23, `run-zh-tw-fix.log`): exit 0, TOTAL 150,
+- `run.py` (re-run 2026-11-24, `run-fontfix.log`): exit 0, TOTAL 150,
   by level A2 48 / B1 71 / B2 31, by page 10/18/18/18/18/18/12/38,
   model words 90. **Zero FLOW OVERFLOW / HEAD TOO WIDE** (0 matches
   in the log). P7 col3 ends 1810.5 (see P7 note below).
-- `gates.py` (re-run 2026-11-23, `gates-zh-tw-fix.log`): **17/17
+- `gates.py` (re-run 2026-11-24, `gates-fontfix.log`): **17/17
   PASS**, FAILURES: none (P7-quote gate: all 8 quotes count 2×; gloss
   headwords survive in render: 0 missing; P1 masthead fits 1820:
   {330: 319.2, 372: 160.0}; same-baseline collisions 0; P1 top-strip
   PIL gap 474.1px; page-frame ink crossings 0, min margins L/R/T/B =
   [47.0, 47.5, 36.0, 33.0]).
-- `boxtitle_check.py`: **0 DEFECT, 0 OBSERVE** (30 titles, 344 body
+- `boxtitle_check.py` (re-run 2026-11-24, `boxtitle-fontfix.log`): **0 DEFECT, 0 OBSERVE** (30 titles, 344 body
   lines).
-- `occlusion_audit.py` (re-run 2026-11-23): selftest OK (6 planted
+- `occlusion_audit.py` (re-run 2026-11-24): selftest OK (6 planted
   classes fired, clean controls silent); **0 flags**.
-- `p8.py extract --total 150` (re-run): noted set = **150 of 150**.
-  `p8.py compare` vs core: **CLEAN**, missing=[] extra=0,
+- `p8.py extract --total 150` (re-run 2026-11-24, `p8-extract-fontfix.log`): noted set = **150 of 150**.
+  `p8.py compare` vs core (re-run 2026-11-24, `p8-compare-fontfix.log`): **CLEAN**, missing=[] extra=0,
   keydiff=[137, 138] (expected — the E translation answers).
-- `freeze.py baseline` (re-run 2026-11-23, `freeze-zh-tw-fix`):
+- `freeze.py baseline` (re-run 2026-11-24, `freeze-fontfix`):
   **8/8 SVGs byte-identical**; core integrity OK (shipped core SVGs
-  unchanged). SVG SHA-256 (first 16 hex): p1 `9719ae7884b9c064`,
-  p2 `baa67e7ea4b60175`, p3 `47ba6e8bc35d4756`, p4 `4adb971e25b45d08`,
-  p5 `021f655f6806e30b`, p6 `d6cd2b428d538fca`, p7 `72d93aca46ba496a`,
-  p8 `ed7d3431a2d4bebd`.
+  unchanged). SVG SHA-256 (first 16 hex): p1 `85c731c3798026ae`,
+  p2 `abdf2232aae495b9`, p3 `b42cae956c3b616e`, p4 `517457c1b3746bc7`,
+  p5 `5c3ca3fae46e30d1`, p6 `a25085e57d1cb664`, p7 `8a16aaaf14333f82`,
+  p8 `e6d35e190739ac14`. (All 8 changed vs the weekday-fix render —
+  the TC font-family strings + TC PIL measurement; text unchanged.)
 - `freeze.py diff` core vs edition: added CJK characters **976**
   (Traditional Chinese); added Latin strings 0.
 - PT-freeze source-level check (string-literal multiset diff core vs
@@ -102,7 +105,7 @@ adapted: VOL.6, 30 Nov–6 Dec 2026, new handlers for
   (3 entries, in furniture.py): band line `決賽週 · 11月28日解放者盃
   決賽 · 12月6日巴西盃決賽`, day-box pre-text, `150. ✓ … H 區
   （90 詞）` → `範文見本版 H 區（90 詞）`.
-- `check_final49.py` (2026-11-23, post-fix render): pages print=8
+- `check_final49.py` (re-run 2026-11-24 post-fontfix, `checkfinal-fontfix.log`): pages print=8
   web=8, words print=7024 web=7024, **multiset-diff 0**; P8
   answer-region min size **10.125pt** (611 spans, 852 words).
 - `pdftotext`: raw print/web 43,768 bytes each, **byte-identical**
@@ -122,8 +125,13 @@ adapted: VOL.6, 30 Nov–6 Dec 2026, new handlers for
   polling (pid 2207; memory gate passed at 2,852 MB, 1,410 MB at claim —
   other lines rendering concurrently); render.py rc 0 (print PDF
   14,523,714 bytes), webpdf.py rc 0; lock released immediately after
-  webpdf (rm owner.txt only). The hashes above are from this latest
-  render.
+  webpdf (rm owner.txt only). Re-rendered after the font-variant fix
+  (2026-11-24, see fix record below): lock claimed 12:51:49Z at once,
+  no wait (pid 31160; memory gate passed at 2,336 MB available);
+  render.py rc 0 (print PDF 14,531,350 bytes), webpdf.py rc 0
+  (`WROTE 2026-w49-pt-zh-tw.web.pdf: 1520746 bytes, 43768 text
+  bytes`); lock released 12:54:11Z after verifying owner.txt was our
+  own pid. The hashes above are from this latest render.
 - Visual inspection of all 8 cards (2026-11-23 ~21:05 UTC, renewal
   builder, `qc-zh-tw/` half-size renders + full-res P8 bottom crop):
   no overflow, no collision, no missing image, no tofu; P1 top strip
@@ -138,6 +146,12 @@ adapted: VOL.6, 30 Nov–6 Dec 2026, new handlers for
   "博卡青年奪得南美盃", E-você "博卡青年配得上冠軍嗎？", Frases
   "博卡青年 2 比 0 贏了，是冠軍。", Q139 stem and answers 47/48 all
   read with a single 青年; no reflow, no new overflow.
+  Re-inspected after the font-variant fix (2026-11-24 ~13:00 UTC):
+  all 8 cards re-viewed (2 contact sheets + full-res P1/P7 masthead
+  strips): no tofu, no missing glyphs, no overflow, no layout shift;
+  Traditional glyph shapes render crisply throughout （葡萄牙語週報、
+  決賽週、體育、文化、青年、深讀、語言、練習與答案）; the only
+  change vs the pre-fix cards is glyph shapes.
 
 ## P7 footer note
 
@@ -286,3 +300,62 @@ grep 0 is the wrap, not a miss). TO-FILL ×5 unchanged. No visual
 re-inspection of this edition's cards this round (change is 3 words on
 P3/P4; core P3/P4 cards visually checked, no overflow); focused
 re-proofread of all 11 editions pending (coordinator to dispatch).
+
+## Font-variant fix round (2026-11-24)
+
+Defect (coordinator-verified on the SHIPPED file with pdffonts,
+2026-11-24 — the shipped `issues/` PDF still carries the defect; the
+fixed PDFs below are in this production directory, awaiting
+re-insert): the shipped PDF embedded ONLY Simplified-Chinese
+CJK faces (`LucernaNotoSans/SerifCJKSC`, SC=22, TC=0). Reader language
+is Traditional Chinese (zh-tw); the explanation layer rendered
+Simplified glyph shapes for Traditional text. HARD defect — same class
+that failed ru-zh-tw and fr-zh-tw at proofread. Text codepoints were
+already correct Traditional (0 SC-only glyphs); only the embedded font
+variant was wrong.
+
+Fix (minimal, mirroring the CORRECT precedent
+`2026-w49-nl-zh-tw/svglib.py`): in THIS edition's own `svglib.py`
+only, 5 lines changed — L11 `def _sc_index(path):` →
+`def _tc_index(path):`; L15 `endswith("SC")` → `endswith("TC")`;
+L25 `_IDX = {p: _sc_index(p) ...}` → `_IDX = {p: _tc_index(p) ...}`;
+L76 `"serif": "Noto Serif CJK SC"` → `"Noto Serif CJK TC"`; L77
+`"sans": "Noto Sans CJK SC"` → `"Noto Sans CJK TC"`. After the fix
+this file is byte-identical to the nl-zh-tw precedent `svglib.py`
+(diff empty; the remaining "CJK SC" mentions are comments, identical
+in the precedent). TTC face index now 3 (TC) for all four faces
+(JP=0 / KR=1 / SC=2 / TC=3 / HK=4 per `tools/tables.json`). The
+W47-era `apply_variant.py` was NOT used (hardcoded to 2026-w47,
+rewrites more than variant lines). Nothing else in the edition source
+changed — no text, no layout, no other file.
+
+Re-verification (this round, logs in
+`hidden_files/w49/scratch-pt-zh-tw-fontfix/`):
+run.py TOTAL 150, 0 overflow (`run-fontfix.log`); gates.py 17/17 PASS,
+FAILURES: none (`gates-fontfix.log`); boxtitle 0 DEFECT 0 OBSERVE
+(30 titles, 344 body lines); occlusion selftest OK, 0 flags; p8
+extract 150/150, compare vs core CLEAN, keydiff=[137, 138]; freeze
+baseline 8/8 byte-identical, freeze diff added CJK 976 (unchanged),
+added Latin 0; SVG p1–p8 all changed (TC family strings + TC PIL
+measurement — first-16 hashes in Gate records above); cards p1–p8
+re-rendered.
+Render 2026-11-24 12:51–12:54 UTC (lock claimed 12:51:49Z at once,
+pid 31160; memory gate passed at 2,336 MB available; lock released
+12:54:11Z after verifying owner.txt was our own pid): print
+14,531,350 B, sha256
+`39828a098520555c14c007b9f1ec3cf3fd3278b9f892e370241e48148742d569`
+(pre-fix 14,523,714 B `6b18eaa1…`); web 1,520,746 B, sha256
+`1cf4c40e07e5290c92c29d18483af878b1de2aefdbc8982319f472c79e8a4ad6`
+(pre-fix 1,519,185 B `ee04eb11…`); pdftotext 43,768/43,768 bytes,
+diff 0; check_final49 pages 8/8, words 7024/7024, multiset-diff 0,
+P8 min 10.125pt; text.md unchanged, 36,287 B, sha256
+`897a6cf3c5ad718bfb797b004cdf5d6baa224277d7d29c5e05268d1c66228bcf`.
+Fix check in rendered output (both new PDFs, `pdffonts`):
+TC=22, SC=0, KR=0, JP=0 (print AND web — was SC=22, TC=0).
+Text layer: new print text byte-identical to pre-fix print text
+(`cmp` clean) and to new web text; simplified-only glyph scan of the
+new text layer = 0 hits. Visual: all 8 cards re-viewed + full-res
+P1/P7 masthead strips — no tofu, no missing glyphs, no overflow, no
+layout shift; the ONLY change vs pre-fix is glyph shapes. TO-FILL ×5
+unchanged. Files changed vs pre-fix (19): `svglib.py`, the 2 PDFs,
+8 SVGs, 8 cards — nothing else in the edition directory.
