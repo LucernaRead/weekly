@@ -1,0 +1,31 @@
+# FIX1-LOG — 2026-w50-fr-es
+
+- 日期：2026-12-01 08:18–08:21 UTC（接续员 closeout；前任源码改完、渲染与门禁由本轮重做并复核）。
+- 前任源码核验（`expl.py` 与 `expl.py.before-fix1` diff，恰好 3 行，别无他改）：
+  - `:134` `box_senat`: `El texto vuelve a la Asamblea.` → `El texto va a la comisión mixta.`
+  - `:298` `n_fill5f`: `Ir al cine` → `Ir al Futuroscope`
+  - `:317` `n_gp3`: `cuatro tiempos: choisir` → `cuatro infinitivos: choisir`
+- 绝不动项复核（均未动）：
+  - Q58 三处 Marseille 原样：题干 `content34.py:193`「Marseille a perdu contre ___ , le promu.」；讨论 `content34.py:161`「après sa victoire à Marseille」；答案 `58. Le Mans (Le Mans gana en Marsella)`（J11 Marseille 2–3 Le Mans，2026-11-22）。
+  - `expl.py:48` g6「une nouvelle lecture: el texto vuelve a la Asamblea」与 `:119` date_7「la Sécu vuelve a la Asamblea」为正确语境，未动。
+- 渲染（锁 `render.lock.d/owner.txt` = `fr-es-fix1-closeout-20261201-0513-7770`，等锁 48×10s 后取到；渲染前可用内存 1067MB，磁盘 53G 可用）：
+  - `run.py` RC=0，零 FLOW OVERFLOW / HEAD TOO WIDE / NOSPACE；TOTAL 150（按版 10/15/18/18/17/18/12/42；按级 A2 52 · B1 75 · B2 23）。
+  - `render.py` RC=0，8 张 cards + 印刷 PDF。
+  - `tools/webpdf.py` RC=0，50639 text bytes。
+  - 产物：印刷 PDF 11028105 字节 SHA-256 `4380af624c654da0f36e24045e04608ad1b392d455a7e8d469ab731fb891b76f`；网页 PDF 1129396 字节 SHA-256 `1dc2d0d005415eab6bd8e68dea20e5c10a70f7139a6a99729cf575e07c01c00b`（与前任 02:54 版比仅差 2 字节，系 webpdf 元数据，文字层逐字节一致，见门禁）。
+  - SVG 8/8 与前任 fix1 版字节相同（p1 `cf376f06…64fb`、p2 `1592eb13…ecf8ac`、p3 `d88b04f2…89e5`、p4 `2399ba2e…36c5e`、p5 `4b6131b0…54396`、p6 `78237ecf…2fcfa`、p7 `c239107c…38c59`、p8 `36045ad4…9263`）。
+- `.text.md` 重导：`export_fr_w50.py`（W50_BUILD_DIR=本版目录，header 与现文件一致）新导出 547 条目、150 题，与盘上文件逐字节相同（50361 字节，SHA-256 `137c0da8b09e145f9678c1d89b2ade6b02e8826b7edf9ed41313a6589845023a`），已安装。
+- 门禁（`run_gates_fix1.py`，RC=0，全绿）：
+  - freeze baseline 8/8；core 完整性 OK；freeze diff 新增 CJK 26 个（仅 U+3000）。
+  - p8 extract 121/150（parse: joined）；p8 compare CLEAN，missing=[] extra_count=0 keydiff=[150]。
+  - occlusion 0 flags（自检 6 类阳性对照全触发）。
+  - print/web 文字层逐字节一致，pdftotext 各 50639 字节，equal=True。
+  - P8 keys-zone 最小字号 11.25pt（≥9.75pt）。
+  - TO-FILL 0/0/0/0；VOL.8 16 处。
+  - fixcheck：三处新串 svg/print/web 各 1；三处旧串（`El texto vuelve a la Asamblea.` / `Ir al cine` / `cuatro tiempos`）svg/print/web 各 0。
+  - boxtitle：39 titles，282 body lines，0 DEFECT / 0 OBSERVE / 0 marginal。
+  - 栏头出框扫查 0 flags。
+  - 8 卡目检（cards/*.png，2026-12-01 08:21 UTC 逐版看）：零问题；卡面已见 P5 Q72「au Futuroscope」、P6「El texto va a la comisión mixta.」+ gloss「el texto vuelve a la Asamblea」、P7「cuatro infinitivos」、P4 Q58 Marseille 原样。
+- 备注：核心版 `core-fr/svg` 于 05:53 UTC 被他轮（fr-core-fix1b）重渲染过，故本次 freeze-diff p4 计数为 +55/-44（前任 02:59 为 +57/-44）；本版 SVG 字节未变，新增 CJK 仍为 U+3000 26 个，门禁结论不变。
+- 本轮未做：未 commit / push / insert.py / lint --write / 手改 index.json / 发 Discord。修完不等于定稿：须另派 round2 全量校对。
+- 工作记录：`hidden_files/w50/scratch-fr-es-fix1/`（run/render-py/webpdf-closeout.log、gates-fix1b.log、sweep-closeout.log、textmd-closeout.md、gates-es.json）。
