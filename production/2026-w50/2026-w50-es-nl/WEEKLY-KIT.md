@@ -1,0 +1,253 @@
+# WEEKLY-KIT — La Lucerna · VOL.7 · 西班牙语周报 × 荷兰语读者版（W50）
+
+刊期：2026-12-07（周一）至 2026-12-13（周日）。目标语：西班牙语（es）。
+读者语：荷兰语（nl）。本版由已定稿 es 核心（`production/2026-w50/core-es/`，
+round2 零问题定稿）扩散：目标语正文一字不动，只把讲解层重写为荷兰语。
+构建者自查本（builder self-check），不是最终定稿——最终定稿由独立校对员复核。
+
+## 1. 规格
+
+- 版式：8 版，4 栏，1950×2700 px/版；SOP §1.1（新闻纸 #fbfaf6、书绿 #37402f、
+  橄榄 #46581f、Newsreader / Noto Serif）。刊名 La Lucerna。VOL.7（台账
+  `production/volumes.json`：2026-W50=7）。
+- 构建：复制核心构建代码（`content12.py`、`content34.py`、`content56.py`、
+  `content7.py`、`content8.py`、`bslib4.py`、`svglib.py`、`run.py`、`render.py`），
+  用 `scratch-es-fanout-B/apply_fanout.py` ＋ `map_es.py`（讲解层映射表）逐条替换
+  讲解层；页脚、页码行、词注前缀、P8 分隔线、P7 金句页码注按荷兰语家具改写
+  （`La Lucerna　SPAANS WEEKBLAD VOL.7　TEKSTEN IN HET SPAANS　UITLEG IN HET NEDERLANDS`；
+  `Pagina {n} van {total}`；`Uitleg — `；`— Pagina {pg} —`）。
+- 练习：实测 150 题（统一编号 1–150，注册表生成答案）。按级别：A2 47 / B1 75 / B2 28。
+  按版：P1 10、P2 18、P3 18、P4 18、P5 18、P6 18、P7 12、P8 38。按题型（荷兰语）：
+  Zinnen aanvullen 47、Meerkeuze 51、Woorden combineren 12、Juist of onjuist 9、
+  Zinnen vormen 7、Zinnen omvormen 6、Gatentekst 13、Vertalen 4、Schrijven 1。
+  范文 99 词（实测 `len(MODELO.split()) == 99`，与核心一致）。
+- P8 答案最小字号：10.125 pt（PyMuPDF 实测 print PDF P8 全部 span 最小值；
+  SOP §1.1 下限 9.75 pt；低于 11.25 pt 目标，按 §1.1 步骤 4 放行并记录；与核心同值）。
+- 输出：print PDF `La-Lucerna-VOL7-es-nl.pdf`（CairoSVG 全量渲染，8 页）；
+  web PDF `La-Lucerna-VOL7-es-nl-web.pdf`（`tools/webpdf.py`，文字层 48,824 字节，
+  与 print PDF 文字层字节一致）；文本导出 `2026-w50-es-nl.text.md`（SVG 导出，
+  47,757 字节）；`ABSTRACT.txt`（荷兰语读者版摘要，见 §9）。（fix2+fix4 同步后实测值，见 §9。）
+
+## 2. 逐版内容（与核心一致，只列讲解层语言）
+
+内容、标题、题面、事实、图片、TO-FILL 槽位全部与核心相同（见核心 KIT §2–§6）。
+本版只改讲解层：各版栏目副标题、词注（`Uitleg — `）、练习题干说明、P7 语言专栏
+讲解、易错诊所说明、本周金句译文、读者园地说明、下期预告、P8 答案简析与
+「Antwoorden en uitleg」栏全部为荷兰语原生重写；西班牙语正文、标题、题干、
+选项、图表文字一字未动（freeze 差分见 §7）。
+
+## 3. 本周金句（P7，逐字摘自本期 P1–P6；荷兰语译文见 P7 印版）
+
+与核心 KIT §3 相同的 8 句（西班牙语原文逐字一致）；P7 每句附荷兰语译文与
+页码注（`Pagina {n}`）。程序核查：每句正文 1 次＋P7 1 次（核心已核查 8/8；
+本版 freeze 差分证明金句原文未动，见 §7）。
+
+## 4. 趋势 / 事实来源
+
+与核心 KIT §4 相同（目标语生态热度、趋势池、事实来源均属核心层，本版未改）。
+讲解层翻译不引入核心报以外的事实。
+
+## 5. 图片（只用明确 PD/CC0，逐张核许可）
+
+与核心 KIT §5 相同（图片、图说、出处均属核心层，本版未改；图说文字为西班牙语原文）。
+
+## 6. TO-FILL（待补填清单）与填数流程
+
+与核心 KIT §6 相同：印刷版 TO-FILL 字样共 **22 处**（SVG 文本实测；
+源码另有 3 处 `# TO-FILL:` 文件头注释，不印刷）：P1 结果框 7 处、P6 结果表 12 处、
+P4 赛果 3 处。本版原样保留，未预写、未改动。填数轮由协调员统一更新核心＋
+全部版本＋重校；填数时胜者须与 P6 正文一致（PP / Feijóo 为胜者，见核心 KIT §6）。
+
+## 7. 构建命令与门禁输出（2026-11-30）
+
+```sh
+cd /home/hatch/workspace/weekly-git/production/2026-w50/2026-w50-es-nl
+/home/hatch/workspace/weekly-git/tools/venv/bin/python run.py        # SVG 生成
+/home/hatch/workspace/weekly-git/tools/venv/bin/python render.py      # 锁下串行渲染
+cd /home/hatch/workspace/weekly-git
+tools/venv/bin/python tools/freeze.py diff --core-svg <scratch>/freeze-baseline-core/build-copy/svg --edition-svg production/2026-w50/2026-w50-es-nl/svg --json <scratch>/freeze4-nl.json
+tools/venv/bin/python tools/freeze.py diff --core-svg production/2026-w50/core-es/svg --edition-svg production/2026-w50/2026-w50-es-nl/svg --json <scratch>/freeze5-nl.json
+tools/venv/bin/python tools/p8.py extract --p8 production/2026-w50/2026-w50-es-nl/svg/p8-ejercicios.svg --total 150
+tools/venv/bin/python tools/p8.py compare --core-p8 <scratch>/freeze-baseline-core/build-copy/svg/p8-ejercicios.svg --edition-p8 production/2026-w50/2026-w50-es-nl/svg/p8-ejercicios.svg --total 150
+tools/venv/bin/python tools/occlusion_audit.py production/2026-w50/2026-w50-es-nl/svg --json <scratch>/occlusion-nl.json
+```
+
+- `run.py`：0 条 FLOW OVERFLOW / HEAD TOO WIDE；TOTAL 150；MODELO 99 词；ALL DONE。
+- `render.py`（合规 render_one.sh，noclobber 取锁，2026-11-30 16:44–16:45 UTC，
+  修正后 17:41–17:42 UTC 重渲染）：print PDF 2,095,961 字节；web PDF 401,060 字节，
+  文字层 47,555 字节。注：本版 15:11 的旧 PDF 由 15:48 前的 SVG 渲染，已过期；
+  16:44 取锁后从当前 SVG 重渲染，取锁等待 15 分钟（锁轮转 zh-tw-fix2 →
+  pt-fanout-C → de-fix2），未覆盖任何他人锁。17:41 的重渲染为 P7 栏头溢出修正
+  （见 §8）后的重渲染，取锁等待约 3 分钟。
+- `freeze.py diff`（对照已发核心 SVG，freeze5）：exit 0；新增 CJK 字符 8，
+  全部为全角空格 U+3000（家具分隔符）；新增 Latin 字符串 469（荷兰语讲解层，
+  核心对照差分必然新增，`--strict-latin` 不适用）；删除字符串均为中文讲解层
+  与版式重切分残片。长西班牙语删除串逐句核查：8 条 P8 答案切分残片对应的句子
+  均完整保留在本版 P8 文本中；P1–P7 无长西班牙语删除串。核心正文冻结。
+- `freeze.py diff`（对照 freeze baseline 复现核心，freeze4）：exit 0；结论相同。
+- `p8.py extract`：**150/150**，编号 1–150 连续无缺重。
+- `p8.py compare`（对照 freeze baseline 复现核心 P8）：**CLEAN**
+  （missing=[]、extra_count=0、uncertain=[]、keydiff=[137, 138]）。
+  keydiff 137/138 为翻译题：键本身即译文句子，荷兰语版写荷兰语句子，
+  属工具说明中「key diffs are informational」情形，非失败。
+- 注意：已发核心 `core-es/svg/p8-ejercicios.svg` 本身只含 38 条答案
+  （13:56 被单文件重跑覆盖，见 §8 注），故 `p8.py compare` 对照已发核心
+  P8 无法以 total=150 解析（PARSE_FAIL，lines-split-fail）。本版对照
+  freeze baseline 复现核心（150 条）与核心 print PDF（P8 含全部 8 个
+  PÁGINA 分隔与 150 条答案）均为 CLEAN；本版 P8 的 113–150 号键与已发核心
+  P8 的 1–38 号键逐一比对，除 137/138 翻译题外全部一致。
+- `occlusion_audit.py`：自检 OK（6 类 planted 全部触发，clean controls 静默）；
+  **0 flags**。
+- print/web PDF 文字层字节一致（47,555 字节）。
+- P8 答案最小字号 10.125 pt（PyMuPDF 实测 print PDF P8 全部 span 最小值）。
+- 文本导出：`extract_text2_fanout.py` 从当前 SVG 重导，与已交 `.text.md`
+  逐字节一致（47,514 字节，1,932 行）；TO-FILL 印刷 22 处。
+- 源码中文残留：nl 版 `content*.py`／`bslib4.py` 中汉字 0 个；
+  `.text.md` 中 CJK 字符仅全角空格 U+3000 与全角括号（），无中文讲解残留。
+- Q75 同步 B 组（2026-11-30 23:40–2026-12-01 00:00 UTC，`scratch-es-sync-B/render_syncB.log`；收尾核验 2026-12-01 02:13 UTC，`scratch-es-sync-B/gates.log`）：`content56.py` 第 89–90 行键 `jugando`→`jugar`、注改为 `dejar de + infinitief`，桥接句补「Let op: na dejar de volgt de infinitief.」；`run.py` rc=0、TOTAL 150、无 FLOW OVERFLOW / HEAD TOO WIDE；`render.py` rc=0（锁 token `[es-sync-B 2026-11-30T23:40Z pid 6372]`，已释放；渲染 2026-11-30 23:51 UTC）。
+- Q75 同步后独立重跑门禁（对照已修复核心 `core-es/svg`，fix3 后重渲染，P8 已恢复 150 条——上文 38 条截断 SVG 问题已随核心重渲染消除）：`freeze.py diff` rc=0，新增 CJK 字符 8（全角空格 U+3000）、新增 Latin 字符串 447（荷兰语讲解层）；`p8.py extract` 150/150；`p8.py compare` **CLEAN**（missing=[]、extra_count=0、uncertain=[]、keydiff=[137, 138]，翻译题，见上）；`occlusion_audit.py` 自检 OK、**0 flags**；`sweep_text_overflow.py` 0 flags；print/web 文字层 48,571 字节、逐字节一致；P8 最小字号 10.125 pt；registry TOTAL 150、编号 1–150 连续；`.text.md` 与重导逐字节一致（47,557 字节，1,933 行）、TO-FILL 22 处；五处 Q75 均印 `75. jugar — dejar de + infinitief`，`jugando` 0 命中。
+- freeze P8 串差分说明：与 fanout-B 的 freeze5 相比，P8 新增/删除串大面积变化，系核心 P8 SVG 在 fix3 后重渲染、答案串切分变化所致，非内容丢失——freeze 新增串中 P8 仅 Q75 一条，且 `p8.py compare` CLEAN 为权威结论。P1–P7 变化仅限 P5 桥接句。
+- `.text.md` 标题行修正（收尾核验发现）：`extract_text2_w50.py` 第 174 行把标题硬编码为 `# 2026-w50-es-es`，四版已交 `.text.md` 标题全错；修正副本 `scratch-es-sync-B/extract_text2_syncB.py`（按版目录名取 slug，共享脚本未动）重导后与已交文件仅差标题行，已替换，SHA 见 §9（尺寸不变）。与 fanout-B 重导本（`reexport-nl.text.md`）逐字符比对：空白归一后全等，内容无增删。
+- C-1 同步 B 组（2026-12-01 08:18–08:34 UTC，`scratch-es-c1-sync-B/render_c1syncB.log`）：核心 fix1——国王杯 1/16 决赛漏 12 月 15 日（四源一致 15–17 日窗口）；`content12.py:145` P1 与 `content34.py:126` P4 两处 `el 16 y el 17`→`del 15 al 17`，其余一字不动；`run.py` rc=0、TOTAL 150、无 FLOW OVERFLOW / HEAD TOO WIDE；`render.py` rc=0 + `webpdf.py` rc=0（锁 token `[es-c1-sync-B 2026-12-01T08:25Z pid 13133]`，08:26:34Z 取锁，渲染 08:29:38Z，已释放）；`dump_reg.py` rc=0、SVG 稳定、registry SHA 不变；`extract_text2_syncB.py` 重导 `.text.md`，标题行 `# 2026-w50-es-nl` 已核对，diff 仅两处 C-1 行。
+- C-1 同步后门禁（`scratch-es-c1-sync-B/gates-nl.log` + `gates-nl.json`，对照 fix1 后核心 `core-es/svg`）：`freeze.py diff` rc=0，新增 CJK 字符 8（全角空格 U+3000）、新增 Latin 字符串 447（荷兰语讲解层），freeze 无 C-1 相关串差分（与核心逐字一致）；`p8.py extract` 150/150；`p8.py compare` **CLEAN**（missing=[]、extra_count=0、uncertain=[]、keydiff=[137, 138]，翻译题）；`occlusion_audit.py` 自检 OK、**0 flags**；`sweep_text_overflow.py` 0 flags；print/web 文字层 48,569 字节、逐字节一致；P8 最小字号 10.125 pt；registry TOTAL 150、编号 1–150 连续；`.text.md` 与重导逐字节一致（47,555 字节，1,933 行）、TO-FILL 22 处；Q75 jugar 4 处（SVG）、`jugando` 0 命中；旧短语 `el 16 y el 17` 四层 0 命中；新短语 `del 15 al 17`：P4 连续命中，P1 因换行拆为 `del 15 al` + `17.`（与核心 fix1 本身一致；print 文字层 `del 15 al` 2 命中）；仅 P1/P4 SVG 变化，其余 6 页逐字节一致。
+- FIX1（2026-12-01 16:33–16:35 UTC，详见 `FIX1-LOG.md`）：round3 P1 两框题出框
+  D1/D2 修正——`content12.py:78` D1 去 `Om … te`（19pt 不变）、`:99` D2 去 `In ` +
+  降 1pt 至 23pt；西班牙语正文一字未动。前三轮取锁 20 分钟超时停手，第四轮锁空闲
+  立即取锁（token `[es-nl-fix1b 2026-12-01T16:33:52Z pid 9087]`，已释放）。
+  `run.py` rc=0（TOTAL 150，无 FLOW OVERFLOW / HEAD TOO WIDE）、`render.py` rc=0、
+  `webpdf.py` 显式 rc=0、`dump_reg.py` rc=0。仅 P1 SVG 变化。
+  `.text.md` 重导 diff 恰为 D1/D2 两行。门禁（对照 fix1 后核心）：
+  `freeze.py diff` rc=0（新增 CJK 8，全为 U+3000；新增 Latin 447）；
+  `p8.py extract` 150/150；`p8.py compare` **CLEAN**（keydiff=[137, 138]，翻译题）；
+  `occlusion_audit.py` 自检 OK、**0 flags**；`boxtitle_check.py` **0 DEFECT**
+  （1 OBSERVE 为 P2 栏头 inherited from core）；`spill_sweep.py` 1 SPILL 已裁图裁定
+  为误报（P1 `BREVES` 末行贴框底，核心原文同坐标，字形完整、无遮挡、无裁切）；
+  print/web 文字层 107,847 字节、逐字节一致；P8 最小字号 10.125 pt；
+  registry TOTAL 150、编号 1–150 连续；`pixel_check_fix1.py` D1/D2 两波段
+  x>1862 墨点 0 个、**PASS**，目检裁图两串均在框内。
+  注：`run_gates_fix1.sh` 原版 p8/freeze 三行旧位置参数被新版 argparse 拒绝、
+  两段 heredoc 喂错 stdin 致 python 挂起——均已按 `--help` 关键字参数与脚本文件
+  方式重跑（见 FIX1-LOG.md），脚本本身未改。
+
+## 8. 自校记录（构建者自查，SOP §8）
+
+- P1、P7、P8 逐页目检；其余各页由 SVG 文本扫查（`sweep_text_overflow.py`，
+  全部 32 张卡逐行测算字宽）＋卡片墨迹扫查（x>1890 的墨点，0 处）＋ occlusion
+  审计 0 flags 覆盖，无溢出、无重叠、无压页脚、无细线穿字。
+  P1–P8 版面结构与 pt 版逐版对应（同一核心、同一版式），荷兰语讲解层（栏目副标题、
+  词注、练习说明、P7 专栏与金句译文、P8 答案简析）排版正常，页脚家具
+  `SPAANS WEEKBLAD VOL.7` 与 `Pagina {n} van 8` 正确。
+- P7 栏头溢出修正（2026-11-30 17:30 左右，目检后补查发现）：SVG 文本扫查
+  （`sweep_text_overflow.py`，逐行测算字宽）＋卡片墨迹扫查（逐行找 x>1890 的墨点）
+  双重确认，本版 P7 有两处栏头单行文本超出右栏盒子右缘（1861）：
+  `ERRORES TÍPICOS　Veelgemaakte fouten` 右缘 1946（超 85px）、
+  `LA PALABRA　Het woord van de week` 右缘 1903（超 42px）——字形完整未被页缘裁切，
+  但明显伸出盒子之外。pt／ja 同位置 0 标记。修法：只改字号、不改措辞——
+  `content7.py` 两处 `p.text` 字号 23→18.5／20；重建后仅 P7 SVG 变化
+  （其余 7 张逐字节一致，`.text.md` 哈希不变），扫查 0 标记、occlusion 0 flags、
+  重渲染后卡片实测右缘 1852／1851（盒内），PDF 文字层 47,555 字节不变。
+  另：`occlusion_audit.py` 只查重叠、不查出框——此次漏检由此而起；扫查脚本已留
+  在工作目录（`sweep_text_overflow.py`），供后版复用。
+- 接手核查（2026-11-30 16:00 UTC 起）：上一任已完成 4 版构建、SVG 生成（15:48–15:50）、
+  .text.md 与 ABSTRACT（15:43–15:45）、freeze3／p8-extract（15:23–15:40）。接手后复用：
+  全部 4 版源码、SVG、.text.md、ABSTRACT、registry；重做／补做：freeze 差分对照当前
+  SVG 重跑（freeze4／freeze5）、p8 compare 改对照 baseline 复现核心（原 p8-compare-*.json
+  均为 PARSE_FAIL，原因见 §7 注）、occlusion 审计重跑、.text.md 重导核验、nl／ru／ja
+  三版 PDF 取锁重渲染（旧 PDF 由过期 SVG 渲染）、PDF 文字层与 P8 字号实测、8 版目检、
+  4 份 KIT。另发现核心侧文件不一致（已发核心 P8 SVG 与其 KIT §9 哈希不符，见下注），
+  属核心侧问题，本版未动核心。
+- FIX1 自校记录（2026-12-01 16:33–16:35 UTC，详见 `FIX1-LOG.md`）：D1/D2 两框题
+  改短后重渲染，P1 PNG 像素复核两波段 x>1862 墨点 0 个，目检 D1/D2 裁图两串均在框内、
+  右缘留白清晰；spill_sweep 唯一 SPILL 裁图裁定为误报（核心原文既有紧排版）。
+  其余门禁全绿（见 §7）。round4 独立校对另派。
+- 注（核心侧，报协调员）：已发核心 `core-es/svg/p8-ejercicios.svg`
+  （SHA-256 e59ba7846277186…，mtime 2026-11-30 13:56:18）只含 38 条答案
+  （编号 1–38，仅 PÁGINA 8 分隔），与核心 KIT §9 记录的 P8 哈希
+  e8c7d98ffd46b208… 不符；核心校对 round2 日志（13:50）与核心 print PDF
+  （13:23 渲染，P8 含 8 个 PÁGINA 分隔与 150 条答案）均为完整 150 条。
+  故该 SVG 文件在校对与 KIT 定稿后被单文件重跑覆盖，print／web PDF 未受影响。
+  freeze baseline 复现（重跑核心构建代码）P8 为 150 条，P1–P7 与已发核心
+  SVG 逐字节一致（8/8 中仅 P8 不同）。本版 P8（150 条）与复现核心一致，
+  不受该覆盖影响；修复该 SVG 属核心侧工作，未在本任务内处理。
+
+## 9. 最终文件（2026-12-05 fix2+fix4 同步重渲染后实测值，见新 §10）
+
+- `La-Lucerna-VOL7-es-nl.pdf`（print）：2,096,155 字节，
+  SHA-256 cfbe1ca33ed9ab851bc1c5866711c071a4178db81990073590f3d6f21f5ef9b4
+- `La-Lucerna-VOL7-es-nl-web.pdf`（web）：401,266 字节，
+  SHA-256 9caf44e8e4f82a686c65d8608f6ec2ae6df626e579ae608af9c344a160e8b442
+- `2026-w50-es-nl.text.md`：47,757 字节，
+  SHA-256 8d92969a3dc6581c1b44b968da995d7bd5c12251538a41057d6366c017d7b500
+- `ABSTRACT.txt`：一行，荷兰语读者版摘要，无 ASCII 双引号。
+  SHA-256 e0eb11f2a7f6a272527f56b4a20ddd57e5a3e0597fb4a937405750f3eea1c6c5
+- 8 张 `cards/*.png`（1950×2700）与 8 张 `svg/*.svg`（渲染中间件，可由构建代码
+  逐字节复现；SVG 哈希：P1 e066bab999de25f7、P2 27c81f43516cc2a2、
+  P3 c1cd1b3536b11035、P4 ccf70680480a8fbe、P5 c06268118847fe9b、
+  P6 e44c6c67ff30c62c、P7 355f1a40d99720c8、P8 48901a0d44bc3f25）。
+  （P7 哈希为栏头溢出修正后；修正前为 f8ee773cad519555。P5／P8 哈希为 Q75 同步后；
+  同步前 P5 为 9099d9686d9b66e2、P8 为 dab023535115924a。
+  P1／P4 哈希为 C-1 同步后；同步前 P1 为 b96ee3719f69eac3、P4 为 8c76a279be9b116c。
+  P1 哈希为 FIX1 后；FIX1 前 P1 为 384b37c877fab271，其余 7 张与 C-1 同步后一致。）
+- 本 KIT、`ABSTRACT.txt`、文本导出与构建源码均在
+  `production/2026-w50/2026-w50-es-nl/`；门禁日志在
+  `goals/lucernaread-social-media-operations/hidden_files/w50/scratch-es-fanout-B/`
+  （`freeze4-nl.json`、`freeze5-nl.json`、`p8-compare4-nl.json`、
+  `p8-extract-nl.json`、`occlusion-nl.json`、`occlusion-nl.log`、
+  `occlusion-nl-fix1.json`、`occlusion-nl-fix1.log`、`nl-render2.log`、
+  `nl-run-fix1.log`、`sweep_text_overflow.py`、`reexport-nl.text.md`）。
+  同步门禁日志在
+  `goals/lucernaread-social-media-operations/hidden_files/w50/scratch-es-sync-B/gates/`
+  （`freeze-sync-nl.json`、`p8-compare-sync-nl.json`、`occlusion-sync-nl.json`、`gates.log`）。
+  C-1 同步门禁日志在
+  `goals/lucernaread-social-media-operations/hidden_files/w50/scratch-es-c1-sync-B/`
+  （`render_c1syncB.log`、`gates-nl.log`、`gates-nl.json`、`freeze-diff-nl.json`、`sweep.log`）。
+
+## 10. fix2+fix4 同步（2026-12-05，核心 fix2/fix4 对齐，B 组）
+
+- 同步源：核心 fix2（2026-12-05 04:18 UTC，FIX2-LOG.md）+ fix4（2026-12-05 11:25 UTC，
+  FIX4-LOG.md）；核心 round6 定稿（print `f6e4bc8f…`、web `7701bdc6…`、text `5a24d699…`）。
+  本版此前未同步 fix2/fix4（改前源码 7 处旧串全在位；es-pt 本版 FIX2-LOG 是本版自己的
+  fix2——三处框题葡语译文出框修复，不是核心同步；es-nl 本版 FIX1-LOG 同理是本版自己的 fix1）。
+- 改动（只改核心层 6 行，其余内容与 22 处 TO-FILL 不动；核心文件未动）：
+  - D3（`content34.py:25`）：《Trinidad》导演归属错——`de Paz Vega` →
+    `de Laura Alvea y José F. Ortuño`（fix2）。
+  - BREVES（`content12.py:148`）：LA RAE 简讯——旧行
+    `El jueves 3 vota a su director: ¿renueva Muñoz Machado? (Página 3)` →
+    `El jueves 10, nuevo director. (Página 3)`（fix4 改写，fix2 缩短版已并入）。
+  - N1（`content12.py:186`）：P2 框题——`EL PUENTE, COMUNIDAD A COMUNIDAD` →
+    `EL PUENTE`（fix2）。读者语 gloss 保义缩短：`Wie is er vrij en waar` → `Wie is vrij en waar`（去填充词 `er`；原 gloss 下新框题 advance 398.6px、框内仅余 ~5.9px，CairoSVG 实渲约 +1.5% 必超；缩短后 advance 370.7px，余 ~33.8px）。
+  - D4-1（`content34.py:23`）：P3 RAE 段重写——12-01 撤选、12-03 首轮无人过半、
+    12-10 两人第二轮（fix4；逐字照搬核心）。
+  - D4-3 Q41（`content34.py:95–96`）：键 C→B；题干改为 12-10 两人对决
+    `El jueves 10, la dirección se decide entre...`；注释按读者语译为
+    「Op 10 december beslist de tweede ronde tussen Fernández-Ordóñez en Cebrián over de nieuwe directeur」（注的语言随讲解层语言，见 C 组 SYNC-LOG 规则）。
+  - P3 图注（`content34.py:34`）：`caption(..., CW, ...)` → `caption(..., CW - 8, ...)`
+    （fix2 第四项；任务书未单列、按核心现行源码照搬）。
+- 改后核验（源码 + SVG + `.text.md` + print/web 文字层）：7 处旧串 0 命中
+  （`de Paz Vega`、`¿renueva Muñoz Machado? (Página 3)`、`COMUNIDAD A COMUNIDAD`、
+  `renueva como director por un tercer mandato`、`Muñoz Machado necesita`、
+  `dos tercios`、`El jueves 3 vota a su director`）；6 处新串各 1 处
+  （`de Laura Alvea y`、`José F. Ortuño` 两半各 1 处——人名跨栏断开，两半顺序在位；
+  `El jueves 10, nuevo director. (Página 3)`、`no se presenta a la reelección`、
+  `segunda votación entre Inés`、`la dirección se decide entre`）；Q41 印 `41. B`；
+  Q75 仍印 `75. jugar`，`jugando` 0 命中；TO-FILL 22 处四处一致。
+  P3 图注首行右缘 1346.4pt（≤ 栏右缘 1396.5pt）；BREVES LA RAE 行
+  下缘 1708.9pt（＜ 框底 1717.5pt）。
+- 重渲染：2026-12-05（合规锁，见 `render-all-sync-b.log`；ja 另有单版次轮
+  `render-all-sync-b-ja.log`），`run.py` / `render.py` 均 rc=0，
+  0 条 FLOW OVERFLOW / HEAD TOO WIDE；TOTAL 150。
+- 门禁（`run_gates_sync_b.py`，日志 `hidden_files/w50/scratch-es-sync-b/`）：
+  `freeze.py diff` rc=0（对照 fix4 核心 SVG）；
+  `p8.py extract` 150/150；`p8.py compare` **CLEAN**（missing=[]、
+  keydiff=[137, 138]，翻译题注释按读者语重定向，预期差异）；
+  `occlusion_audit.py` 自检 OK、**0 flags**；`boxtitle_check.py` **0 DEFECT**；
+  `spill_sweep.py` **0 SPILL**；栏头出框扫查（`sweep_text_overflow_sync_b.py`）**0 flags**；
+  print/web 文字层 48824/48824 字节、逐页文字相同；
+  P8 答案最小字号 10.125 pt（≥ SOP §1.1 下限 9.75 pt）；
+  `.text.md` 47757 字节、1948 行。
+- 新产物 SHA/尺寸见 §9（print `cfbe1ca3…`、web `9caf44e8…`、
+  text.md `8d92969a…`）。SVG 哈希变化仅 P1、P2、P3、P8（预期）。
+- 未做：未跑 insert.py、未 commit、未 push、未发 Discord；未动核心与其它版；
+  freeze baseline 未重跑（属核心重渲染，超出同步范围；p8 compare 已对 fix4
+  实测核心 P8 做对照，extract 150/150）。
+- 后续：修完不等于定稿——本版待重校（协调员另派），一整轮零问题方可定稿。

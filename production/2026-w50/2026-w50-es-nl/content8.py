@@ -1,0 +1,145 @@
+# -*- coding: utf-8 -*-
+# W50 ES core (VOL.7) — P8: 38 exercises + registry-generated answers. Dash style, as W49.
+import sys, os
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from bslib4 import *
+
+OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "svg")
+os.makedirs(OUT, exist_ok=True)
+
+# ================= P8 · EJERCICIOS Y RESPUESTAS =================
+CURPAGE[0] = 8
+p = BSPage4()
+p.band("EJERCICIOS Y RESPUESTAS　Oefeningen en antwoorden", "La Lucerna", "Pagina 8　La gran prueba de la semana + todas las respuestas")
+
+f = Flow(p, [(COLX[i], CW) for i in range(4)], 180, 1252, tag="P8-ex")
+f.head("A　COMPLETA LA CRÓNICA", 22, OLIVE, 5)
+f.ex("B1", "Gatentekst", "A", "De kerstlichten schitteren",
+     "El lunes, las luces de Navidad ___ en Madrid. (A. brillan · B. duermen)", size=15.5, gap=1)
+f.ex("B1", "Gatentekst", "B", "Officiële telling: 4–7 december",
+     "El escrutinio general ___ del 4 al 7 de diciembre. (A. termina · B. es)", size=15.5, gap=1)
+f.ex("B1", "Gatentekst", "A", "De tweede ronde van de Copa begint op 1 december",
+     "La segunda ronda de la Copa ___ el 1 de diciembre. (A. empieza · B. termina)", size=15.5, gap=1)
+f.ex("B1", "Gatentekst", "B", "De Onbevlekte Ontvangenis is op dinsdag",
+     "La Inmaculada es el ___. (A. domingo · B. martes)", size=15.5, gap=1)
+f.ex("B1", "Gatentekst", "A", "De Champions League keert terug op 8 december",
+     "La Champions ___ el martes 8. (A. vuelve · B. duerme)", size=15.5, gap=1)
+f.ex("B1", "Gatentekst", "B", "De Dag van de Grondwet is op zondag 6 december",
+     "El Día de la Constitución es el ___. (A. lunes · B. domingo)", size=15.5, gap=1)
+f.ex("B1", "Gatentekst", "A", "De derde adventskaars wordt aangestoken op 13 december",
+     "La tercera vela se ___. (A. enciende · B. apaga)", size=15.5, gap=1)
+f.ex("B1", "Gatentekst", "A", "GTA VI kwam uit op 19 november",
+     "GTA VI ___ el 19 de noviembre. (A. salió · B. durmió)", size=15.5, gap=1)
+f.head("B　PREGUNTAS GENERALES", 22, OLIVE, 5)
+f.ex("A2", "Meerkeuze", "A", "Het nieuwe parlement wordt geïnstalleerd op 23 december",
+     "Las nuevas Cortes se constituyen el... A. 23 de diciembre · B. 6 de diciembre · C. 29 de noviembre", size=15.5, gap=1)
+f.ex("A2", "Meerkeuze", "B", "De Onbevlekte Ontvangenis is op dinsdag 8 december",
+     "La Inmaculada es el... A. viernes 4 · B. martes 8 · C. lunes 7", size=15.5, gap=1)
+f.ex("A2", "Meerkeuze", "A", "De tweede ronde van de Copa is van 1 tot 3 december",
+     "La segunda ronda de la Copa es del... A. 1 al 3 de diciembre · B. 4 al 7 de diciembre · C. 8 al 9 de diciembre", size=15.5, gap=1)
+f.ex("B1", "Meerkeuze", "C", "Barça speelt zaterdag om 18:30 uit bij Málaga",
+     "El Barça visita al Málaga el sábado a las... A. 14:00 · B. 21:00 · C. 18:30", size=15.5, gap=1)
+f.ex("B1", "Meerkeuze", "B", "El Gordo wordt getrokken op dinsdag 22 december",
+     "El Gordo se sortea el... A. domingo 13 · B. martes 22 · C. viernes 4", size=15.5, gap=1)
+f.ex("B1", "Meerkeuze", "C", "De absolute meerderheid is 176 zetels",
+     "La mayoría absoluta son... A. 350 escaños · B. 174 escaños · C. 176 escaños", size=15.5, gap=1)
+f.ex("B2", "Meerkeuze", "B", "Om 18:00 uur had al 68,2% van de kiezers gestemd",
+     "A las 18:00 ya había votado el... A. 53,2% · B. 68,2% · C. 38,2%", size=15.5, gap=1)
+f.ex("B1", "Meerkeuze", "C", "Het nieuwe woordenboek heeft 99.990 trefwoorden",
+     "El nuevo diccionario tiene... A. 2.870 artículos · B. 209.000 artículos · C. 99.990 artículos", size=15.5, gap=1)
+f.head("C　LEE Y RESPONDE", 22, OLIVE, 5)
+f.para("Lucía vive en Sevilla: el domingo 29 votó por la mañana y el martes 8 verá el Barça–Manchester City por la tele. Diego vive en Madrid: el lunes 7 hará puente, el viernes 11 verá el Elche–Sevilla y el domingo 13 encenderá la tercera vela. Los dos leen el resultado con su fecha.", 16.5, lh=1.3, split=False)
+f.ex("A2", "Meerkeuze", "A", "Lucía stemde op zondagochtend",
+     "¿Quién votó el domingo por la mañana? A. Lucía · B. Diego · C. los dos", size=15.5, gap=1)
+f.ex("A2", "Meerkeuze", "B", "Op maandag heeft Diego een brugdag",
+     "El lunes 7, Diego... A. vota · B. hace puente · C. duerme", size=15.5, gap=1)
+f.ex("A2", "Meerkeuze", "A", "Beiden lezen de uitslag met de datum erbij",
+     "Los dos leen el resultado... A. con su fecha · B. sin fecha · C. en inglés", size=15.5, gap=1)
+f.ex("A2", "Meerkeuze", "B", "De titel vat twee steden en een lang weekend samen",
+     "El mejor título es... A. «Una tormenta» · B. «Dos ciudades, un puente» · C. «El Clásico»", size=15.5, gap=1)
+f.head("D　CONSTRUYE FRASES", 22, OLIVE, 5)
+f.ex("A2", "Zinnen vormen", "El domingo votamos en España.", "Tijd eerst",
+     "el domingo / votamos / en España → ___", instr="Zinnen vormen", size=15.5, gap=1)
+f.ex("A2", "Zinnen vormen", "El lunes hacemos puente en Madrid.", "De tijd staat vooraan",
+     "el lunes / hacemos puente / en Madrid → ___", instr="Zinnen vormen", size=15.5, gap=1)
+f.ex("B1", "Zinnen vormen", "El viernes empieza la jornada 16.", "onderwerp + werkwoord + voorwerp",
+     "el viernes / empieza / la jornada 16 → ___", instr="Zinnen vormen", size=15.5, gap=1)
+f.ex("B1", "Zinnen vormen", "¿A qué hora empieza el escrutinio?", "Vraagwoord vooraan",
+     "¿ / a qué hora / empieza / el escrutinio / ? → ___", instr="Zinnen vormen", size=15.5, gap=1)
+f.head("E　TRADUCE", 22, OLIVE, 5)
+f.ex("A2", "Vertalen", "Dinsdag is het feest van de Onbevlekte Ontvangenis.", "Vergelijk met de originele tekst",
+     "El martes es la Inmaculada. → ___", instr="Vertalen", size=15.5, gap=1)
+f.ex("A2", "Vertalen", "Op maandag hebben we een brugdag in Madrid.", "Vergelijk met de originele tekst",
+     "El lunes hacemos puente en Madrid. → ___", instr="Vertalen", size=15.5, gap=1)
+f.ex("B1", "Vertalen", "El escrutinio general es del 4 al 7 de diciembre.", "escrutinio general = officiële telling",
+     "De officiële telling is van 4 tot 7 december. → ___", instr="Vertalen", size=15.5, gap=1)
+f.ex("B2", "Vertalen", "Cada escaño tiene que contar.", "tener que = moeten",
+     "Elke zetel moet meetellen. → ___", instr="Vertalen", size=15.5, gap=1)
+f.head("F　LAS PALABRAS DEL 29N", 22, OLIVE, 5)
+f.match_set("B2", "Woorden combineren",
+            ["el escrutinio", "el escaño", "la mayoría", "el pacto"],
+            ["un acuerdo entre partidos",
+             "el recuento de los votos",
+             "un asiento en el Congreso",
+             "más de la mitad de los votos"],
+            ["b", "c", "d", "a"],
+            ["escrutinio = telling b", "escaño = zetel c", "mayoría = meerderheid d", "pacto = pact a"],
+            instr="Combineer de woorden")
+f.head("G　DIÁLOGO EN EL MERCADO", 22, OLIVE, 5)
+f.ex("B1", "Gatentekst", "A", "un décimo = een lot",
+     "— Buenos días, quiero un ___ de El Gordo. (A. décimo · B. derbi)", size=15.5, gap=1)
+f.ex("B1", "Gatentekst", "A", "20 euro per lot",
+     "— ¿Cuánto ___? (A. cuesta · B. canta)", size=15.5, gap=1)
+f.ex("B1", "Gatentekst", "A", "de trekking is op 22 december",
+     "— El sorteo es el martes ___. (A. 22 · B. 13)", size=15.5, gap=1)
+f.ex("B1", "Gatentekst", "A", "¿dónde está el mercado? waar is de markt?",
+     "— ¿Dónde está el ___ de Navidad? (A. mercado · B. derbi)", size=15.5, gap=1)
+f.ex("B1", "Gatentekst", "A", "¿a qué hora cierra el mercado? hoe laat sluit de markt?",
+     "— ¿A qué hora ___ el mercado? (A. cierra · B. canta)", size=15.5, gap=1)
+f.head("H　ESCRIBE TÚ", 22, OLIVE, 5)
+f.bridge("Schrijfopdracht (geen eenduidig antwoord); de modeltekst (99 woorden) staat hieronder.")
+f.ex("B1", "Schrijven", "(Open vraag; modeltekst hieronder)", "Zie de modeltekst in deel H op deze pagina (99 woorden)",
+     "«Mi puente de diciembre» Escribe 80–100 palabras: tu lunes 7, tu martes 8 y tu domingo 13.", instr="Schrijven", size=15.5, gap=1)
+MODELO = ("Vivo en Madrid, y el lunes 7 hago puente: en mi comunidad es festivo. "
+          "El martes 8 es la Inmaculada, fiesta en toda España, y por la noche veo el Barça–Manchester City. "
+          "El viernes 11 empieza la jornada 16: el domingo 13, Real Madrid–Osasuna, a las 21:00. "
+          "Y el escrutinio general, del 4 al 7 de diciembre: leeré el resultado con su fecha, provincia a provincia. "
+          "El domingo 13 también enciendo la tercera vela de Adviento. "
+          "El martes 22, El Gordo: he comprado un décimo por veinte euros y lo guardo en el bolsillo para la suerte. "
+          "¡Qué semana!")
+f.para("Texto modelo: " + MODELO, 16, lh=1.3, split=False)
+f.end_report()
+print("P8-ex flow ended y=", f.y)
+
+# ---- P8 image: swan pen, in the free space of the last exercise column ----
+iy8 = f.y + 24
+ih8 = 130
+image(p, "swan_pen.jpg", COLX[3], iy8, CW, ih8)
+caption(p, COLX[3], iy8 + ih8, CW,
+        "La pluma del escritor: escribe tú. El texto modelo tiene 99 palabras.",
+        "Pluma de cisne — dominio público (Wikimedia Commons)")
+print("P8 image bottom approx", iy8 + ih8 + 90)
+
+# ================= RESPUESTAS =================
+p.hline(MX, RIGHT, 1264, OLIVE, 2)
+p.text(MX, 1302, "ANTWOORDEN　Alle antwoorden met toelichting — per pagina, zoek het nummer", 25, "sans", True, OLIVE)
+p.text(RIGHT, 1302, "Eén toelichting per vraag　✓ = de schrijfopdracht", 19.5, "sans", False, GREY, anchor="end")
+by_page = {}
+for e_ in REG:
+    by_page.setdefault(e_["page"], []).append(e_)
+af = Flow(p, [(COLX[i], CW) for i in range(4)], 1328, 2560, tag="P8-keys")
+for pg in sorted(by_page):
+    af.para(f"— Pagina {pg} —", 14, "sans", True, OLIVE, lh=1.16, gap=2, split=False)
+    for e_ in by_page[pg]:
+        txt = f"{e_['n']}. {e_['key']} — {e_['note']}"
+        if e_["type"] == "Schrijven":
+            txt = f"{e_['n']}. ✓ {e_['note']}"
+        af.para(txt, 13.5, lh=1.16, gap=0.5, split=False)
+af.end_report()
+p.foot(8)
+p.save(f"{OUT}/p8-ejercicios.svg")
+print("P8 saved, TOTAL exercises:", len(REG))
+from collections import Counter
+print("by level", dict(Counter(e["level"] for e in REG)))
+print("by page", dict(sorted(Counter(e["page"] for e in REG).items())))
+print("MODELO words:", len(MODELO.split()))
