@@ -40,11 +40,11 @@ b = Flow(p, [(COLX[1], CW)], 200, 1560, tag="P7-b1")
 b.head("B1　演唱會的話　Conciertos", 25)
 b.para("Los conciertos también tienen sus palabras: 壓軸, 開場, 完售, 最終回.", 22)
 b.expl("Cuatro palabras de concierto: 壓軸, 開場, 完售, 最終回.")
-b.para("壓軸 es el último cantante en el escenario; 開場 es el primero; 完售 significa que todas las entradas están vendidas; 最終回 es el último espectáculo de una gira. El concierto de Stray Kids en Taipei está agotado, y Rene Liu canta el final de 《飛行日》 el 5 de dic.", 22)
+b.para("壓軸 es el último cantante en el escenario; 開場 es el primero; 完售 significa que todas las entradas están vendidas; 最終回 es el último espectáculo de una gira. Las 100.000 entradas de los AAA para dos días están agotadas, y Rene Liu canta el final de 《飛行日》 el 5 de dic.", 22)
 b.ex("B1", "完成句子", "壓軸", "Crowd Lu cierra el 12 de dic.",
      "盧廣仲是12月12日的___。", instr="Completar", size=22, gap=10)
-b.ex("B1", "單選", "B", "Las entradas de Stray Kids en Taipei están todas agotadas.",
-     "Stray Kids台北場門票怎麼樣？", opts=["A. 還有很多票", "B. 全部賣完了", "C. 12月12日才開賣"], size=22, gap=10)
+b.ex("B1", "單選", "B", "Las entradas de los AAA para dos días están todas agotadas.",
+     "AAA兩天的門票怎麼樣？", opts=["A. 還有很多票", "B. 全部賣完了", "C. 還沒開始賣"], size=22, gap=10)
 b.ex("B1", "完成句子", "最終回", "Final 《飛行日》 de Rene Liu: Taipei Arena.",
      "劉若英《飛行日》巡演的___在台北小巨蛋。", instr="Completar", size=22, gap=10)
 b.ex("B1", "單選", "A", "El concierto de JANNABI en Taipei empieza a las 18:00.",

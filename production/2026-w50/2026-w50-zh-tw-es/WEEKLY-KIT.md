@@ -28,30 +28,33 @@
 - **Charts (same as core):** P4 timeline dots cx 779.75, 1371.5; P6 timeline dots cx 188.0, 385.25, 977.0, 1174.25, 1371.5 (`checks.py` PASS).
 - **Per-page minimum font (PyMuPDF, print and web PDFs identical):** P1 12.0 · P2 11.62 · P3 11.62 · P4 11.62 · P5 11.62 · P6 12.75 · P7 11.62 · P8 9.75. Overall minimum 9.75pt (P8 answer keys at 9.75pt, SOP §1.1 floor); 0 spans below 9.75pt on either PDF.
 
-## Delivered files (build-10 sync, 2026-12-05)
+## Delivered files (core build-12 sync, 2026-12-07 — supersedes the build-11 values below)
 
 | File | Bytes | SHA-256 |
 |---|---|---|
-| `Lucerna-VOL7-zh-tw-es.pdf` (print) | 9468412 | `d444d1a6b6029a7eaf23635d95fbec0ccf7a8cbb341504b87d33836a26b9ff60` |
-| `Lucerna-VOL7-zh-tw-es-web.pdf` (web, text layer) | 1811967 | `b69398c680e5d1f6bd551122ec2aa3078f3871737e09119d9afb4fae4cc7017a` |
-| `2026-w50-zh-tw-es.text.md` | 54370 | `362ac871c02ed537c7e699fd1e8d6f22cb9cd67b5b5f94c268bbdc06dcdd6e24` |
+| `Lucerna-VOL7-zh-tw-es.pdf` (print) | 9480063 | `1b7ca7e1501176b0085ed4e198ea53d67256e3c72a79575632094263d6b3b809` |
+| `Lucerna-VOL7-zh-tw-es-web.pdf` (web, text layer) | 1833126 | `1886a3a350e10c7fac8f6da593115d1af5d03973eed68eb1c3b856b5e574fa19` |
+| `2026-w50-zh-tw-es.text.md` | 55354 | `c172101c9be4e180c563bcba2fdafd178017d7adcca0d1641a38c3605d312a25` |
 
-- Rendered 2026-12-05 20:02:49Z–20:06:39Z (sync round es7; see §9). File timestamps (UTC): print 20:05, web 20:06, text 20:06. 8 pages, VOL.7.
-- Superseded 2026-12-01 values (2026-12-05 補記，舊版已取代，留此備查）：print 9467077 `b5a719b51e1cbc0a32b0cfd9e97911c6af5c3993f3b5923dd4f016fade0f6183`；web 1810609 `e1610985ec631889ebfd7d4bd2d3b932d4428c167df4abfcb8d2bf920648f525`；text 54159 `092642696ea62c76c4a19500147005b84c251093b32016a8b63f1a986e459bff`。
+- Rendered 2026-12-07 01:58–01:59 UTC (build-12 sync; see §11). 8 pages, VOL.7.
+- Superseded build-11 values: print 9473473 `9151a67d1ed432bc85426979cf7e7524e92f5a1bada1b512e2da00f2aab700d7`; web 1821748 `dad6f2cb9e19766f9b6c300f03acc322b468a43c252fb0c8797af707857107ef`; text 55241 `7a42e9233601c511cdfd5c9c162f6a8e3d7e0997e1b07bd6073bcd70a75c0185`.
+- Superseded build-10 values (2026-12-05)：print 9468412 `d444d1a6b6029a7eaf23635d95fbec0ccf7a8cbb341504b87d33836a26b9ff60`；web 1811967 `b69398c680e5d1f6bd551122ec2aa3078f3871737e09119d9afb4fae4cc7017a`；text 54370 `362ac871c02ed537c7e699fd1e8d6f22cb9cd67b5b5f94c268bbdc06dcdd6e24`。
 
 - 8 SVGs in `svg/`, 8 full-page PNGs in `cards/` (`p1-front.png` … `p8-test.png`, 1950×2700). Web PDF < 7 MB.
 - ABSTRACT.txt (reader-language abstract, single line): see file in this directory.
 
-## SVG sources (sha256, for freeze reproduction)
+## SVG sources (sha256, for freeze reproduction — build 12, 2026-12-07)
 
-- `p1-front.svg` `c19efecbfce798a7e4a6d38d47aa3ea5ba02e07319b9375e90058f10a68bfec4`
-- `p2-life.svg` `a7ace6248869f5be3b5dd975b68e73ba342954700aaa97c79d073a74f2025741` (2026-12-01 舊值 `cee0b2912f263042302efa9ae55ee0c9a0d84538ce4d379873ba2b60460e69a7`，2026-12-05 補記）
+- `p1-front.svg` `3f35f311fe5739399dfbc09dc3fe75c5bca85d0029757be1a2c5a8b5bbfefb61`
+- `p2-life.svg` `5cda8db5f53c1c2ed15d8759850e9bc003a913a5c6b0464288865b63b9a7cf27` (build-10 舊值 `a7ace6248869f5be3b5dd975b68e73ba342954700aaa97c79d073a74f2025741`，2026-12-06 補記）
 - `p3-culture.svg` `2884baca8d40055e5505a857dd710f6fa36b29f39e27fb6990c88cb153212353` (2026-12-01 舊值 `b4e567fe7c53ea46a705d448a9aa84ce139a4f3c9012e764a9430246950f483f`，2026-12-05 補記）
-- `p4-sport.svg` `7864a40396377f7b9c331fc7133af7b0ebe55ac0bb34a9cd0a6526af351959a1`
-- `p5-youth.svg` `48adb6d7b58c1d56bd9ce41a11f28aa4ce3f2a348e2be9aeb5fa8122f76ded15` (2026-12-01 舊值 `cda0dcbe943470791df768d071fb8ebf0e8c9f68180ce1218d740d78298f765b`，2026-12-05 補記）
-- `p6-deep.svg` `d691e37d343d79756248135a7cd29c1d04466f729bbfb1865d190912613b39a9`
-- `p7-lang.svg` `2169854d1fe639fe732eebbff3b6f21fcd7f800d15cb58310767270d820cda04`
-- `p8-test.svg` `8fb4254f50c5c9731194b6f67c6ee660c6cb73d21d17e36d46585eae0878447f` (2026-12-01 舊值 `000c91877c0389cd1e4cd0a2849dc65b020d97ef4cae9a6257563c1ec301d596`，2026-12-05 補記）
+- `p4-sport.svg` `fbef0724400250ab57b3d77476493bdf8b98e9ceaa3465703899507ba0617238` (build-10 舊值 `7864a40396377f7b9c331fc7133af7b0ebe55ac0bb34a9cd0a6526af351959a1`，2026-12-06 補記）
+- `p5-youth.svg` `b63faca5804ef716cd483ee4ac7676f4b4e60c9a0058eff3455f3786c4c54bf9` (build-10 舊值 `48adb6d7b58c1d56bd9ce41a11f28aa4ce3f2a348e2be9aeb5fa8122f76ded15`，2026-12-06 補記）
+- `p6-deep.svg` `8e8f336e0b83ba09364e937b23851a959eff7b0ad089fd9718ba07e545f96749`
+- `p7-lang.svg` `7227fd71a134084cef73b51bda30a623ae02f235fc438af3d5fb6a9ddbffcea9`
+- `p8-test.svg` `ba57d19e7038aaa29dadef16906f6b65c32337259282c531b0b6e4d52b241b47` (2026-12-01 舊值 `000c91877c0389cd1e4cd0a2849dc65b020d97ef4cae9a6257563c1ec301d596`，2026-12-05 補記）
+
+(Build-11 values (2026-12-06 sync): p1-front `a27e5edd357b…`, p2-life `ebb601deb910…`, p3-culture `41a7300043e1…`, p4-sport `ba55cda65c0a…`, p5-youth `891953ed5529…`, p6-deep `ce98e18d9f01…`, p7-lang `2f44ac3ec151…`, p8-test `dd0ed7cf9d10…`.)
 
 ## Gates (build-10 sync, es7, 2026-12-05; sync logs in `hidden_files/w50/scratch-zh-tw-sync-a/`)
 
@@ -104,6 +107,49 @@ Full record in scratch `fix-log.md` (2026-12-01). Summary:
 - **未動項（待 round 2 / 後續 fix）：**F2 — TO-FILL 三框待 2026-12-06 填數（P2 天氣、P4 賽果、P5 現場與得獎）；round1 §5 未核實項（去年菊展 45 萬人次、十萬份優惠、Stray Kids 香港票價、阿信 246 首/票價、TPBL 11/28 快照、LINE Pay/TPASS、Dcard 熱帖）。
 - **獨立校對 round 2 已完成並定稿**（`proofread-round2.md`，2026-12-05 20:19 UTC，結論：定稿（READY），本輪零問題；TO-FILL 三框仍空，待 12 月 6 日填數，填數後另走一輪確認）。（原句：獨立校對 round 2 尚未做。）本同步的自檢 + 門禁 + 目檢已完成，產品零問題。
 
+## §10 Core build-11 sync (2026-12-06)
+
+### Sync (core-zh-tw build 11 → zh-tw-es)
+
+- **同步員 / 時間：** zh-tw family sync，2026-12-06 UTC。同步記錄：`hidden_files/w50/scratch-zh-tw-sync-dec06/SYNC-LOG.md`（es 一節）。
+- **同步內容（27 處，`apply_sync.py` 全斷言通過）：**P2 天氣框填數（CWA 12月7–12日預報＋13日展望；框 396 → 466，標題去（待補），西語 gloss 重寫）；P4 賽果框填數（TPBL 12月2/4/5日賽果＋壁球決賽名單，11 項；框 300 → 896，「你呢？」框＋HBL 提醒下移，偏移 318 → 896，yy 行亦改——首輪 en 曾漏改該行，diff 審查時抓回）；P5 現場框填數（12月5日四場演出實況＋AAA 第一天得獎，5 項；框 396 → 731，標題去（待補），西語 gloss 重寫）；孤字修 `首度擴大為雙日` → `首度雙日`。12月6日晚間項（TPBL 兩場、壁球冠軍、阿信、AAA 第二天、CWA 17:00 更新）仍為待填行，待晚間填數＋同步。
+- **渲染（全綠，2026-12-06 10:13–10:14 UTC）：**取鎖即得；內存門等約 2 分鐘（free 589MB 峰值）；run.py TOTAL 150 rc=0；checks.py PASS；freeze 判定 PASS（新增 CJK 多重集 西:6/班:9/牙:9/語:9/《:1/》:1，允差 西班牙語 後 EMPTY；新增 Latin 534 = 西語講解層）；p8 150/150 CLEAN（keydiff=[]）；occlusion 0 flags；boxtitle 53 titles / 748 body lines / 0 DEFECT / 0 OBSERVE；spill_sweep **0 SPILL** / 164 OBSERVE；render.py + webpdf.py + export 皆 RC=0；pdf-checks OK（8 頁，逐頁最小字號 9.75pt，print/web 文字層多重集相同，pdftotext 119564 B = 119564 B）；SVG 核驗（vs 真實 build-10 基線 recon）：僅 p2/p4/p5 變，p1/p3/p6/p7/p8 字節相同。目檢 P2/P4/P5 卡片逐張通過（天氣／賽果／現場框已填、西語 gloss 在位、無溢出；「你呢？」框在賽果框之下）。
+- **三產物（取代 build-10 版）：**見上「Delivered files」表（build-11 同步版）。
+- **未動項（待 re-proofread / 後續 fix）：**round1 §5 未核實項（去年菊展 45 萬人次、十萬份優惠、Stray Kids 香港票價、阿信 246 首/票價、TPBL 11/28 快照、LINE Pay/TPASS、Dcard 熱帖）；12月6日晚間填數待晚間同步，填數後另走一輪確認。本同步的自檢 + 門禁 + 目檢已完成，產品零問題。
+
+
+## §11 Core build-12 sync (2026-12-07)
+
+Synced to core-zh-tw build 12 (filled 2026-12-07 00:41 UTC; core print
+9,685,731 B SHA `dcf10a21…932c5b`, web 2,034,907 B SHA `144bd1a2…87e494`).
+Dec 6 evening fills, verbatim from the core (source edits,
+`apply_sync12.py`, all counts asserted; log:
+`hidden_files/w50/scratch-zh-tw-sync12-dec06/SYNC-LOG.md`):
+
+- P2 weather box (440 → 480): CWA Dec 6 23:00 forecast — Dec 13 daytime, Taipei lows 19–20°C
+  (build 11's 17–20°C corrected); gloss rewritten.
+- P4 results box (870 → 932): TPBL Dec 6 scores (海神 109–107 夢想家, 攻城獅 87–78 特攻)
+  + Hong Kong squash champions (艾舒比妮 3–2, 阿薩爾 3–0 勝柯爾 — 高爾
+  corrected); 「你呢？」 box + HBL note shifted +62px (offsets 888 → 950).
+- P5 live box (705 unchanged): AAA Day 2 winners (TXT, CORTIS, NMIXX, 朴志訓, 邊佑錫,
+  金裕貞) + Ashin solo concert (33 songs, two encores); Stray Kids ticket
+  status corrected to 門票還在賣 (P1 title/paras, P5 file + numbers boxes,
+  fill-in + MCQ + cloze re-pointed to AAA, keys unchanged B).
+Gates (rendered 2026-12-07 01:58–01:59 UTC; logs in
+`hidden_files/w50/scratch-zh-tw-sync12-dec06/`): run.py TOTAL 150 RC=0;
+checks.py PASS; freeze diff --strict-cjk rc=1, adjudicated PASS (added CJK 8 {'西': 2, '班': 2, '牙': 2, '語': 2});
+p8 extract 150/150, compare CLEAN (keydiff=[]);
+occlusion 0 flags (selftest OK); boxtitle 53 titles /
+781 body lines / 0 DEFECT / 0 OBSERVE; spill 0 SPILL /
+164 OBSERVE; render.py + webpdf.py + export rc=0; PDF checks
+PASS (8 pages, min font 9.75pt both PDFs, pdftotext 120423 B =
+120423 B, text multiset identical). SVG check vs true
+pre-sync baseline (recon from pre-sync sources): changed p1-front, p2-life, p4-sport, p5-youth, p6-deep, p7-lang, p8-test;
+p3-culture byte-identical. p6-deep changes because
+the P6 「數字一覽」 box carries the Stray Kids ticket line (門票還在賣 wraps to
+2 lines there; identical wrap in core build-12). Memory gate: free column
+peaked 538MB during the wait; pipeline ran in ~1 min. This sync only —
+NOT final; independent re-proof is the coordinator's separate dispatch.
 ## Reproducible build
 
 Build code lives in `production/2026-w50/2026-w50-zh-tw-es/` (bslib4.py, svglib.py, run.py, render.py, content12/34/56/7/8.py, checks.py, export_zhtw_textmd.py, assets/). Run with the toolkit venv, holding the w50 render lock (owner.txt/noclobber protocol, 5s poll, 20min cap; release only after verifying the owner is yours):

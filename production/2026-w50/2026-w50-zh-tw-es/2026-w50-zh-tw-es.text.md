@@ -146,9 +146,9 @@ Stray Kids 12
 
 6
 
-點開唱，台灣只有這一場，門票已經全部賣完。德國聖
+點開唱，台灣只有這一場，門票還在賣。德國聖誕市集
 
-誕市集台北場開幕：
+台北場開幕：
 
 12
 
@@ -186,7 +186,7 @@ Christmasland dura hasta el 27 de dic., 45 días en total, con el tema «
 
 Stray Kids
 
-大巨蛋開唱，門票賣完了
+大巨蛋開唱，門票還在賣
 
 Stray Kids
 
@@ -222,7 +222,7 @@ VIP
 
 7,880
 
-元，門票已經全部賣完。台北市政府把
+元，門票還在賣。台北市政府把
 
 12
 
@@ -238,9 +238,9 @@ VIP
 
 10
 
-點列為重大活動，散場時捷運國
+點列為重大活動，散場時捷運國父紀念
 
-父紀念館站人會很多，要提早出門。
+館站人會很多，要提早出門。
 
 德國聖誕市集台北場
 
@@ -288,7 +288,7 @@ Notas
 
 ｜
 
-Stray Kids actúan en el Taipei Dome el 12 de dic., su único concierto en Taiwán, y las entradas están agotadas. La parada de Taipei del mercado
+Stray Kids actúan en el Taipei Dome el 12 de dic., su único concierto en Taiwán, y todavía quedan entradas. La parada de Taipei del mercado
 
 navideño alemán se celebra del 11 al 13 de dic. en el parque Yuanshan Expo, 84 puestos en total, hasta las 20:00 el domingo. La porcelana alemana
 
@@ -550,9 +550,9 @@ A2
 
 Completar
 
-Stray Kids
+AAA
 
-台北演唱會門票已經
+兩天的門票已經
 
 ___
 
@@ -803,13 +803,9 @@ calor de día, hasta 30 °C.
 
 9
 
-日、
+日鋒面通過，東北季風增強，
 
-10
-
-日的鋒面會不會報到，
-
-請見右邊的待補框。
+北部轉涼，請見右邊的天氣框。
 
 Notas
 
@@ -823,9 +819,11 @@ cerca de lo normal. De día, 27–31 °C; por la
 
 mañana y la noche, 17–21 °C: más de 10 °C de
 
-diferencia. Un frente podría acercarse el 9 y 10
+diferencia. El 9 de dic. pasa un frente, el
 
-de dic. y aumentar la probabilidad de lluvia.
+monzón del noreste se refuerza, el norte se
+
+enfría y aumenta la probabilidad de lluvia.
 
 12
 
@@ -1475,19 +1473,9 @@ Hace frío — ¿cómo te abrigas? ¿Probarás
 
 las nuevas normas? ¡Escríbenos!
 
-本週天氣（待補）
+本週天氣
 
 Tiempo
-
-氣象署一週預報目前只到
-
-12
-
-月
-
-6
-
-日。
 
 12
 
@@ -1495,11 +1483,23 @@ Tiempo
 
 7
 
-日到
+日、
 
-13
+8
 
-日的實際天氣，還有
+日還是暖熱，台北白天
+
+30°C
+
+左右；
+
+12
+
+月
+
+8
+
+日鋒面接近，
 
 12
 
@@ -1507,23 +1507,65 @@ Tiempo
 
 9
 
-日、
+日鋒面通過，東北季風增強，北部轉
+
+涼。
+
+12
+
+月
 
 10
 
-日鋒面會不會報到，截稿後
+日到
 
-補。
+12
 
-TO-FILL: el pronóstico semanal de la
+日台北白天
 
-Administración Central de Meteorología
+21
 
-solo cubre hasta el 6 de dic. Completar el
+到
 
-tiempo real del 7 al 13 de dic. y si llega el
+23°C
 
-frente del 9 y 10 de dic.
+，早晚
+
+19
+
+到
+
+20°C
+
+，北部、東半
+
+部有短暫雨。
+
+13
+
+日季風減弱、氣溫回
+
+升，台北
+
+19
+
+到
+
+25°C
+
+，多雲短暫雨。
+
+El 7 y 8 de dic. sigue el calor, en Taipei
+
+hasta 32 °C. El 9 de dic. pasa un frente;
+
+el monzón enfría el norte a 21–23 °C del
+
+10 al 12 de dic., con lluvias breves. El 13
+
+de dic. el monzón afloja, en Taipei 19–25
+
+°C, lluvias breves.
 
 繁體中文週報
 
@@ -2495,7 +2537,7 @@ TPBL
 
 日），請見
 
-右邊的待補框。
+右邊的賽果框。
 
 12
 
@@ -2563,9 +2605,9 @@ primeros; los Kings 3–2, segundos.
 
 日在西貢舉行。壁球是香港主場賽
 
-事，遊艇展在西貢一帶。兩場活動的賽
+事，遊艇展在西貢一帶。壁球決賽的情
 
-果和現場情況，請見右邊的待補框。
+況，請見右邊的賽果框。
 
 Notas
 
@@ -3193,7 +3235,7 @@ Partidos
 
 2
 
-本週賽果（待補）
+本週賽果
 
 Resultados
 
@@ -3203,7 +3245,15 @@ Resultados
 
 2
 
-日、
+日：國王
+
+104
+
+比
+
+99
+
+戰神
 
 12
 
@@ -3211,7 +3261,15 @@ Resultados
 
 4
 
-日、
+日：國王
+
+98
+
+比
+
+79
+
+特攻
 
 12
 
@@ -3219,7 +3277,47 @@ Resultados
 
 5
 
-日、
+日：海神
+
+143
+
+比
+
+102
+
+雲豹
+
+半場
+
+84
+
+分、全場
+
+143
+
+分，破聯盟紀錄
+
+12
+
+月
+
+5
+
+日：攻城獅加時
+
+96
+
+比
+
+92
+
+勝戰神
+
+攻城獅隊史例行賽第
+
+100
+
+勝
 
 12
 
@@ -3227,17 +3325,75 @@ Resultados
 
 6
 
-日六場比賽的賽果，還有香港壁球公
+日：海神
 
-開賽的賽果，截稿後補。
+109
 
-TO-FILL: resultados de los seis partidos
+比
 
-(2, 4, 5 y 6 de dic.) y del Abierto de
+107
 
-Squash de Hong Kong — completar tras
+夢想家
 
-los partidos.
+蘇文儒
+
+0.2
+
+秒準絕殺，海神
+
+4
+
+連勝
+
+12
+
+月
+
+6
+
+日：攻城獅
+
+87
+
+比
+
+78
+
+特攻
+
+陳力生
+
+20
+
+分，攻城獅主場二連勝
+
+女單冠軍：艾舒比妮
+
+3
+
+比
+
+2
+
+勝艾哈瑪美
+
+男單冠軍：阿薩爾
+
+3
+
+比
+
+0
+
+勝柯爾
+
+Los Aquas ganaron 109–107 con una
+
+canasta sobre la bocina a 0,2 segundos
+
+del final; los Lioneers 87–78. Squash:
+
+Asal y ElSherbini.
 
 你呢？
 
@@ -3364,7 +3520,7 @@ VIP
 
 元，門票
 
-已經全部賣完。台北市政府把
+還在賣。台北市政府把
 
 12
 
@@ -3372,9 +3528,7 @@ VIP
 
 12
 
-日
-
-下午
+日下午
 
 2
 
@@ -3382,11 +3536,9 @@ VIP
 
 10
 
-點列為重大活動，散
+點列為重大活動，散場時捷
 
-場時捷運國父紀念館站人多，要提早出
-
-門。
+運國父紀念館站人多，要提早出門。
 
 同一個巡演的香港站
 
@@ -3398,7 +3550,7 @@ VIP
 
 日在啟德體
 
-育園，現場情況請見右邊的待補框。第
+育園，現場情況請見右邊的現場框。第
 
 一次在台北大巨蛋開專場，對歌迷來
 
@@ -3410,9 +3562,9 @@ Notas
 
 Stray Kids actúan en el Taipei Dome el
 
-12 de dic., su único concierto en Taiwán, y las
+12 de dic., su único concierto en Taiwán, y
 
-entradas están agotadas. Los precios van de
+todavía quedan entradas. Los precios van de
 
 2.880 a 6.880 NT$, y la estación de metro Sun
 
@@ -3508,7 +3660,7 @@ RubberBand
 
 位香港兒童合唱團一起演出。
 
-四場演出的現場情況，請見右邊的待補
+四場演出的現場情況，請見右邊的現場
 
 框。想去的人，要先查票價和交通：
 
@@ -3604,13 +3756,13 @@ AAA
 
 日（週日）在高雄國家體育場連
 
-續兩天舉行，首度擴大為雙日，兩天一
-
-共
+續兩天舉行，首度雙日，兩天一共
 
 10
 
-萬張門票售罄。
+萬
+
+張門票售罄。
 
 12
 
@@ -3626,9 +3778,9 @@ TWICE
 
 ZEROBASEONE
 
-成韓彬主持，
+成韓彬主持，台灣代
 
-台灣代表告五人登台；
+表告五人登台；
 
 12
 
@@ -3640,19 +3792,19 @@ ZEROBASEONE
 
 IVE
 
-張
+張員瑛和
 
-員瑛和池昌旭主持，子瑜改以歌手身分
+池昌旭主持，子瑜改以歌手身分演出。
 
-演出。得獎名單請見右邊的待補框。阿
+得獎名單請見右邊的現場框。阿信第一
 
-信第一次個人演唱會《
+次個人演唱會《
 
 ASHIN LIVE
 
-阿
+阿信．創
 
-信．創作現場｜不見不散》
+作現場｜不見不散》
 
 12
 
@@ -3660,15 +3812,15 @@ ASHIN LIVE
 
 6
 
-日
+日（週日）
 
-（週日）晚上
+晚上
 
 7
 
-點在台北小巨蛋，阿信出道
+點在台北小巨蛋，阿信出道至今創
 
-至今創作超過
+作超過
 
 246
 
@@ -3680,9 +3832,7 @@ ASHIN LIVE
 
 4,500
 
-元。現場情況請見右邊的待補
-
-框。
+元。現場情況請見右邊的現場框。
 
 Notas
 
@@ -4112,7 +4262,7 @@ VIP 7,880
 
 元
 
-門票：已經全部賣完
+門票：還在賣
 
 交通：捷運國父紀念館站，散場人多
 
@@ -4198,43 +4348,113 @@ RubberBand
 
 舞台
 
-現場與得獎（待補）
+現場與得獎
 
 En vivo
 
-12
+劉若英：小巨蛋
 
-月
+3
 
-5
+小時、
 
-日四場演出的現場情況、阿信
+27
 
-12
+首歌；
 
-月
+4
+
+年
+
+53
+
+城
+
+112
+
+場巡演落幕。
+
+JANNABI
+
+唱了《淚橋》。
+
+Stray Kids
+
+香港
+
+30
+
+首歌，安可兩次，
+
+8
+
+人全員。
+
+RubberBand
+
+：西九
+
+3
+
+小時、
+
+29
+
+首歌，
+
+安可兩次，
 
 6
 
-日個人演唱會的現場情況，還有
+號唱了《夢之延續》。
 
 AAA
 
-得獎名單，演出和典禮結束後
+第一天大賞：
 
-補。
+ATEEZ
 
-TO-FILL: reportajes en vivo de los
+、
 
-cuatro espectáculos del 5 de dic., del
+RIIZE
 
-concierto en solitario de Ashin el 6 de
+、
 
-dic. y de los ganadores de los AAA —
+ITZY
 
-completar tras los espectáculos y la
+；影帝金宣虎、影后高允真。告
 
-ceremonia.
+五人得獎，高允真一人拿三獎。第二
+
+天：
+
+TXT
+
+、
+
+CORTIS
+
+、
+
+NMIXX
+
+。
+
+第二天演員大賞：朴志訓、邊佑錫、
+
+金裕貞；阿信
+
+33
+
+首歌，安可兩次。
+
+5 de dic.: Rene Liu, 27 canciones;
+
+JANNABI; Stray Kids, 30; RubberBand,
+
+29. AAA: ATEEZ, RIIZE, ITZY, TXT,
+
+CORTIS, NMIXX. Ashin: 33.
 
 繁體中文週報
 
@@ -4841,7 +5061,9 @@ En cifras
 
 Stray Kids
 
-：台北唯一一場，門票賣完
+：台北唯一一場，門票還在
+
+賣
 
 德國市集：台北場
 
@@ -5182,15 +5404,15 @@ todas las entradas están vendidas;
 
 最終回
 
-es el último espectáculo de una gira. El
+es el último espectáculo de una gira. Las
 
-concierto de Stray Kids en Taipei está
+100.000 entradas de los AAA para dos
 
-agotado, y Rene Liu canta el final de
+días están agotadas, y Rene Liu canta el
 
-《飛
+final de
 
-行日》
+《飛行日》
 
 el 5 de dic.
 
@@ -5218,9 +5440,9 @@ B1
 
 106.
 
-Stray Kids
+AAA
 
-台北場門票怎麼樣？
+兩天的門票怎麼樣？
 
 A.
 
@@ -5230,13 +5452,9 @@ B.
 
 全部賣完了
 
-C. 12
+C.
 
-月
-
-12
-
-日才開賣
+還沒開始賣
 
 B1
 
@@ -5779,9 +5997,9 @@ A2
 
 114.
 
-Stray Kids
+AAA
 
-台北演唱會門票已經賣完了。
+兩天的門票已經賣完了。
 
 (A.
 
@@ -6617,7 +6835,9 @@ Todas las notas en español
 
 賣完
 
-— Las entradas de Stray Kids en Taipei están todas agotadas.
+— Las entradas de los AAA para dos días ya están todas
+
+agotadas.
 
 9.
 
@@ -6971,7 +7191,7 @@ de RubberBand.
 
 — Crowd Lu cierra el 12 de dic.
 
-106. B — Las entradas de Stray Kids en Taipei están todas agotadas.
+106. B — Las entradas de los AAA para dos días están todas agotadas.
 
 107.
 
@@ -7005,7 +7225,9 @@ de Rene Liu: Taipei Arena.
 
 113. A — 12 de dic.: GENBLUE abren, Crowd Lu cierra.
 
-114. B — Las entradas de Stray Kids en Taipei están todas agotadas.
+114. B — Las entradas de los AAA para dos días ya están todas
+
+agotadas.
 
 115. B — El domingo hasta las 20:00, no las 21:00.
 
