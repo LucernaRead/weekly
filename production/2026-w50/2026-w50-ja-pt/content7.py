@@ -30,9 +30,8 @@ a.end_report()
 # ---- B1 column ----
 b = Flow(p, [(COLX[1], CW)], 200, 1560, tag="P7-b1")
 b.head("B1　流行語と新語", 24)
-b.para("流行語と新語は、ちがいます。『流行語』は、多くの人が使うようになったことばです。『新語』は、新しくできたことばです。12月1日に、両方が発表されます。", 21.5)
-b.para("流行語大賞は、世相の話題で選びます。三省堂の『今年の新語』は、辞書に載せる価値で選びます。『ノミネート』は、候補に選ばれることです。30語がノミネートされました。ベスト10は、___ です。", 21.5)
-b.bridge("流行語 palavra da moda　新語 palavra nova　ノミネート nomeado")
+b.para("流行語と新語は、ちがいます。『流行語』は、多くの人が使うようになったことばです。『新語』は、新しくできたことばです。12月1日に、両方が発表されました。", 21.5)
+b.para("流行語大賞は、世相の話題で選びます。三省堂の『今年の新語』は、辞書に載せる価値で選びます。ベスト10は、ギュられる、ドパる、フレネミー、マイクロアグレッション、重だるい、フィジカルAI、予後、トクリュウ、お盆玉、宮都です。", 21.5)
 b.ex("B1", "escolha múltipla", "C", "Uma palavra da moda = uma palavra nova que muitos usam",
      "『流行語』とは？ A. 古いことば　B. 外国のことば　C. 多くの人が使う新しいことば", instr="escolha múltipla", size=20.5, gap=10)
 b.ex("B1", "completar", "辞書", "A Sanseido escolhe pelo valor de dicionário",
@@ -114,7 +113,7 @@ fy = max(1712, col3_end + 44)
 p.hline(MX, RIGHT, fy - 14, OLIVE, 2)
 p.text(MX, fy + 24, "今週のフレーズ　Frases da semana (textuais, deste número)", 27, "sans", True, OLIVE)
 quotes = [
-    ("「流行語の大賞は、1日（火よう日）に発表されます。」", "O grande prêmio das palavras da moda é anunciado na terça-feira, 1 de dezembro.", "p. 1"),
+    ("「流行語の大賞は、1日（火よう日）に発表されました。」", "O grande prêmio das palavras da moda foi anunciado na terça-feira, 1 de dezembro.", "p. 1"),
     ("「冬のボーナスは、12月10日に支給されます。」", "O bônus de inverno é pago a 10 de dezembro.", "p. 2"),
     ("「FNS歌謡祭は、9日（水よう日）です。」", "O FNS Kayōsai é na quarta-feira, 9 de dezembro.", "p. 3"),
     ("「GPファイナルは、10日（木よう日）に開幕します。」", "A final do GP abre na quinta-feira, 10 de dezembro.", "p. 4"),
