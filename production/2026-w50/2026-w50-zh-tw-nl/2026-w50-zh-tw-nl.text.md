@@ -154,9 +154,9 @@ Stray Kids 12
 
 6
 
-點開唱，台灣只有這一場，門票已經全部賣完。德國聖
+點開唱，台灣只有這一場，門票還在賣。德國聖誕市集
 
-誕市集台北場開幕：
+台北場開幕：
 
 12
 
@@ -202,7 +202,7 @@ tot 27 december, 45 dagen in totaal, thema
 
 Stray Kids
 
-大巨蛋開唱，門票賣完了
+大巨蛋開唱，門票還在賣
 
 Stray Kids
 
@@ -238,7 +238,7 @@ VIP
 
 7,880
 
-元，門票已經全部賣完。台北市政府把
+元，門票還在賣。台北市政府把
 
 12
 
@@ -254,9 +254,9 @@ VIP
 
 10
 
-點列為重大活動，散場時捷運國
+點列為重大活動，散場時捷運國父紀念
 
-父紀念館站人會很多，要提早出門。
+館站人會很多，要提早出門。
 
 德國聖誕市集台北場
 
@@ -304,7 +304,7 @@ Notities
 
 ｜
 
-Stray Kids treden op 12 december op in de Taipei Dome: het enige concert in Taiwan, de kaartjes zijn uitverkocht. De Duitse kerstmarkt in Taipei
+Stray Kids treden op 12 december op in de Taipei Dome: het enige concert in Taiwan, er zijn nog kaartjes te koop. De Duitse kerstmarkt in Taipei
 
 is van 11 tot 13 december in het Yuanshan Expo Park: 84 kramen in totaal, zondag tot 20.00 uur. Het Duitse porselein MEISSEN exposeert voor het eerst
 
@@ -566,9 +566,9 @@ A2
 
 Invullen
 
-Stray Kids
+AAA
 
-台北演唱會門票已經
+兩天的門票已經
 
 ___
 
@@ -1525,7 +1525,7 @@ Weather
 
 30°C
 
-以上；
+左右；
 
 12
 
@@ -1533,7 +1533,7 @@ Weather
 
 8
 
-日晚上鋒面接近，
+日鋒面接近，
 
 12
 
@@ -1541,9 +1541,9 @@ Weather
 
 9
 
-日鋒面通過，東北季風增強，北
+日鋒面通過，東北季風增強，北部轉
 
-部轉涼。
+涼。
 
 12
 
@@ -1565,31 +1565,43 @@ Weather
 
 ，早晚
 
-17
+19
 
 到
 
 20°C
 
-，北部、東
+，北部、東半
 
-半部有短暫雨。
+部有短暫雨。
 
 13
 
-日降雨機率提高。
+日季風減弱、氣溫回
+
+升，台北
+
+19
+
+到
+
+25°C
+
+，多雲短暫雨。
 
 Op 7 en 8 december nog warm, in Taipei
 
-boven 30 °C. Op 9 december trekt een
+tot 32 °C. Op 9 december trekt een front
 
-front door; de moesson koelt het
+door; de moesson koelt het noorden op
 
-noorden op 10–12 december af tot
+10–12 december af tot 21–23 °C, met
 
-21–23 °C, met korte buien. Op 13
+korte buien. Op 13 december neemt de
 
-december neemt de kans op regen toe.
+moesson af, in Taipei 19–25 °C, korte
+
+buien.
 
 繁體中文週報
 
@@ -3389,7 +3401,25 @@ Results
 
 6
 
-日：海神對夢想家，今晚開打
+日：海神
+
+109
+
+比
+
+107
+
+夢想家
+
+蘇文儒
+
+0.2
+
+秒準絕殺，海神
+
+4
+
+連勝
 
 12
 
@@ -3397,35 +3427,49 @@ Results
 
 6
 
-日：攻城獅對特攻，今晚開打
+日：攻城獅
 
-壁球決賽今晚
+87
 
-5
+比
 
-點
+78
 
-30
+特攻
 
-分開打
+陳力生
 
-女單：艾舒比妮對艾哈瑪美
+20
 
-男單：阿薩爾對高爾
+分，攻城獅主場二連勝
 
-國王
+女單冠軍：艾舒比妮
 
-won twee keer;
+3
 
-海神
+比
 
-vestigde met
+2
 
-143–102 een competitierecord. De
+勝艾哈瑪美
 
-wedstrijden van 6 december en de
+男單冠軍：阿薩爾
 
-squashfinales zijn vanavond.
+3
+
+比
+
+0
+
+勝柯爾
+
+De Aquas wonnen met 109–107 na een
+
+buzzer-beater 0,2 seconde voor tijd; de
+
+Lioneers 87–78. Squash: Asal en
+
+ElSherbini.
 
 En jij?
 
@@ -3548,7 +3592,7 @@ VIP
 
 元，門票
 
-已經全部賣完。台北市政府把
+還在賣。台北市政府把
 
 12
 
@@ -3556,9 +3600,7 @@ VIP
 
 12
 
-日
-
-下午
+日下午
 
 2
 
@@ -3566,11 +3608,9 @@ VIP
 
 10
 
-點列為重大活動，散
+點列為重大活動，散場時捷
 
-場時捷運國父紀念館站人多，要提早出
-
-門。
+運國父紀念館站人多，要提早出門。
 
 同一個巡演的香港站
 
@@ -3596,7 +3636,7 @@ Stray Kids treden op 12 december
 
 op in de Taipei Dome: het enige concert in
 
-Taiwan, de kaartjes zijn uitverkocht. Prijzen
+Taiwan, er zijn nog kaartjes te koop. Prijzen
 
 van 2.880 tot 6.880 dollar; bij het uitgaan is
 
@@ -4310,7 +4350,7 @@ VIP 7,880
 
 元
 
-門票：已經全部賣完
+門票：還在賣
 
 交通：捷運國父紀念館站，散場人多
 
@@ -4392,7 +4432,7 @@ Live en prijzen
 
 Live reports
 
-劉若英：小巨蛋唱了
+劉若英：小巨蛋
 
 3
 
@@ -4412,21 +4452,19 @@ Live reports
 
 112
 
-場巡演畫下句點。
+場巡演落幕。
 
 JANNABI
 
-北流最終站唱了《淚橋》。
+唱了《淚橋》。
 
 Stray Kids
 
-香港站唱了
+香港
 
 30
 
-首歌，安可
-
-兩次，
+首歌，安可兩次，
 
 8
 
@@ -4452,7 +4490,7 @@ RubberBand
 
 AAA
 
-大賞：
+第一天大賞：
 
 ATEEZ
 
@@ -4464,31 +4502,47 @@ RIIZE
 
 ITZY
 
-；影帝金宣虎、影后高允真
+；影帝金宣虎、影后高允真。告
 
-告五人得獎，高允真一人拿三獎；
+五人得獎，高允真一人拿三獎。第二
 
-AAA
+天：
 
-第二天得獎待續，阿信今晚台北
+TXT
 
-小巨蛋開唱。
+、
+
+CORTIS
+
+、
+
+NMIXX
+
+。
+
+第二天演員大賞：朴志訓、邊佑錫、
+
+金裕貞；阿信
+
+33
+
+首歌，安可兩次。
 
 5 dec.:
 
 劉若英
 
-27 nummers;
+27 nummers; JANNABI;
 
-JANNABI-finale; Stray Kids 30;
+Stray Kids 30; RubberBand 29. AAA:
 
-RubberBand 29. AAA: ATEEZ, RIIZE,
+ATEEZ, RIIZE, ITZY, TXT, CORTIS,
 
-ITZY.
+NMIXX.
 
 阿信
 
-+ AAA dag 2 vanavond.
+: 33.
 
 繁體中文週報
 
@@ -5083,7 +5137,9 @@ By the numbers
 
 Stray Kids
 
-：台北唯一一場，門票賣完
+：台北唯一一場，門票還在
+
+賣
 
 德國市集：台北場
 
@@ -5426,15 +5482,15 @@ is het
 
 laatste concert van een tournee. De
 
-kaartjes voor Stray Kids in Taipei zijn
+100.000 kaartjes voor twee dagen AAA
 
-uitverkocht;
+zijn uitverkocht;
 
 劉若英
 
-zingt de laatste stop
+zingt de laatste
 
-van
+stop van
 
 《飛行日》
 
@@ -5464,9 +5520,9 @@ B1
 
 106.
 
-Stray Kids
+AAA
 
-台北場門票怎麼樣？
+兩天的門票怎麼樣？
 
 A.
 
@@ -5476,13 +5532,9 @@ B.
 
 全部賣完了
 
-C. 12
+C.
 
-月
-
-12
-
-日才開賣
+還沒開始賣
 
 B1
 
@@ -6043,9 +6095,9 @@ A2
 
 114.
 
-Stray Kids
+AAA
 
-台北演唱會門票已經賣完了。
+兩天的門票已經賣完了。
 
 (A.
 
@@ -6897,7 +6949,9 @@ is de afsluiter van 12 december.
 
 賣完
 
-— Kaartjes Stray Kids Taipei zijn al uitverkocht.
+— De kaartjes voor twee dagen AAA zijn al allemaal
+
+uitverkocht.
 
 9.
 
@@ -7441,7 +7495,7 @@ gaan dan in.
 
 is de afsluiter van 12 december.
 
-106. B — Kaartjes Stray Kids Taipei zijn al uitverkocht.
+106. B — De kaartjes voor twee dagen AAA zijn allemaal uitverkocht.
 
 107.
 
@@ -7499,7 +7553,7 @@ sluit
 
 af.
 
-114. B — Kaartjes Stray Kids Taipei zijn al uitverkocht.
+114. B — De kaartjes voor twee dagen AAA zijn al allemaal uitverkocht.
 
 115. B — Duitse kerstmarkt: zondag tot 20.00 uur, niet 21.00 uur.
 

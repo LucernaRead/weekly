@@ -17,8 +17,8 @@ f = Flow(p, [(COLX[i], CW) for i in range(4)], 200, 1050, tag="P8-ex")
 f.head("A　Waar of niet waar　True or false", 21, OLIVE, 5)
 f.ex("A2", "完形單選", "A", "Op 12 december openen de GENBLUE 幻藍小熊; 盧廣仲 sluit af.",
      "耶誕城演唱會12月12日由盧廣仲開場。(A. 錯 · B. 對)", size=13.8, gap=0)
-f.ex("A2", "完形單選", "B", "Kaartjes Stray Kids Taipei zijn al uitverkocht.",
-     "Stray Kids台北演唱會門票已經賣完了。(A. 錯 · B. 對)", size=13.8, gap=0)
+f.ex("A2", "完形單選", "B", "De kaartjes voor twee dagen AAA zijn al allemaal uitverkocht.",
+     "AAA兩天的門票已經賣完了。(A. 錯 · B. 對)", size=13.8, gap=0)
 f.ex("B1", "完形單選", "B", "Duitse kerstmarkt: zondag tot 20.00 uur, niet 21.00 uur.",
      "德國聖誕市集台北場星期日到晚上9點。(A. 對 · B. 錯)", size=13.8, gap=0)
 f.ex("B1", "完形單選", "A", "大雪 is de 21e van de vierentwintig zonnetermen.",
