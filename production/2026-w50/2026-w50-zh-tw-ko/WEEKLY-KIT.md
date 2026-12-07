@@ -50,27 +50,101 @@ Round 1 `checks.py` passed unmodified. Korean glosses are Hangul, outside the CJ
 - **Charts (same as core):** P4 timeline dots cx 779.75, 1371.5; P6 timeline dots cx 188.0, 385.25, 977.0, 1174.25, 1371.5 (`checks.py` PASS).
 - **Per-page minimum font (PyMuPDF, print and web PDFs identical):** P1 12.0 · P2 11.62 · P3 11.62 · P4 11.62 · P5 11.62 · P6 12.75 · P7 11.62 · P8 9.75. Overall minimum 9.75pt (P8 answer keys at 9.75pt, SOP §1.1 floor); 0 spans below 9.75pt on either PDF.
 
-## Delivered files (fix1 re-render, 2026-12-05 23:37Z; supersedes round 3, 22:30:37Z)
+## Delivered files (core build-12 sync, 2026-12-07 — supersedes the build-11 values below)
 
 | File | Bytes | SHA-256 |
 |---|---|---|
-| `Lucerna-VOL7-zh-tw-ko.pdf` (print) | 10,556,691 | `0398ad526f47d0ed66fa9f7a9171f39537818684e409abaa98686f0d863f4840` |
-| `Lucerna-VOL7-zh-tw-ko-web.pdf` (web, text layer) | 1,991,901 | `92dece0af5c974e33cf70d7cdec58bdcba63d345465f8c8d603cd599f2439f5e` |
-| `2026-w50-zh-tw-ko.text.md` | 60,434 | `cf6dcf79da7f08c3f5d9fe763b3dca9bf2fd31f15e14db06873de315498b0a93` |
+| `Lucerna-VOL7-zh-tw-ko.pdf` (print) | 10570797 | `edb3fb7892dff6237c3bdc7570dd56f6a2e35a13cae0eba52870aa69af5fa4f0` |
+| `Lucerna-VOL7-zh-tw-ko-web.pdf` (web, text layer) | 2018186 | `451d7c7d3e8bf1820726b3fa9e92de17b17ced47842c5423e898d5c732c69e20` |
+| `2026-w50-zh-tw-ko.text.md` | 61616 | `3df8fb28a4298573f227bc477728d09c42ef848e7698ff2e0abddd9bc198fa06` |
+
+Rendered 2026-12-07 04:04–04:13 UTC (build-12 sync; see "Core build-12 sync" below).
+Build-11 (superseded): print 10563945 `9fcfd8509a2471c9b22dece6c4c15a1ed7ebe34e0557dad697fec9cdec1bfbd9`;
+web 2005375 `14af4da66c35c5988d39b551f09058a95a95ae8e5740d5eca4ccf3a4a6635f40`;
+text.md 61559 `d81d8ad8ad84a7e2cee53b76c742a1bbdb67921b28ee0c4aa23d5a188b6530d2`.
 
 - 8 SVGs in `svg/`, 8 full-page PNGs in `cards/` (`p1-front.png` … `p8-test.png`, 1950×2700). Web PDF < 7 MB.
 - ABSTRACT.txt (reader-language abstract, single line): see file in this directory.
 
-## SVG sources (sha256, for freeze reproduction — this run, 2026-12-05)
+## Core build-11 sync (2026-12-06)
 
-- `p1-front.svg` `eab8e998d952310f7b5a78f3ec22c6189fb78f91ffc12254892f202e43f07c6f`
-- `p2-life.svg` `f3b8f9513d071f43d310c6fd3b6010bc51117d2e4e9b364b249af102370aa0b3`
+Synced to core-zh-tw build 11 (filled 2026-12-06 08:57 UTC; core print
+9,679,312 B SHA `73b69c5f…160946f`, web 2,023,427 B SHA `303485af…55f4415c`).
+Three TO-FILL boxes filled verbatim from the core (27 source edits,
+`apply_sync.py`, all counts asserted; log:
+`hidden_files/w50/scratch-zh-tw-sync-dec06/SYNC-LOG.md`):
+
+- P2 weather box (370 → 466): CWA Dec 7–12 forecast + Dec 13 outlook; box
+  title drops （待補）; Korean gloss rewritten.
+- P4 results box (300 → 870): TPBL Dec 2/4/5 results + squash finalists
+  (11 items); 「你呢？」 box + HBL note shifted +570px (offsets 318 → 870 —
+  the yy line too; the first en run missed it and was caught in diff review).
+  Dec 6 games + squash finals stay as pending lines for the evening sync.
+- P5 live box (350 → 731): Dec 5 concert-night live reports + AAA Day 1
+  (5 items); orphan fix 首度擴大為雙日 → 首度雙日. Ashin Dec 6 + AAA Day 2
+  stay as pending lines for the evening sync.
+
+Gates (rendered 2026-12-06 12:21–12:28 UTC; logs in
+`hidden_files/w50/scratch-zh-tw-sync-dec06/`): lock acquired 12:21:38
+instantly; memory gate waited to 12:27:09 (spike to 619MB); run.py TOTAL 150
+RC=0; checks.py PASS; freeze diff --strict-cjk rc=1, adjudicated PASS (added
+CJK set EMPTY after 韓國語 allowance — the added characters are Hangul
+syllables of the Korean reader layer, e.g. 다 236, 이 231, 일 207, 은 144;
+latin_added_total 67); p8 extract 150/150, compare CLEAN (keydiff=[]);
+occlusion 0 flags (selftest OK); boxtitle 63 titles / 1526 body lines /
+0 DEFECT / 0 OBSERVE; spill 0 SPILL / 214 OBSERVE; render.py + webpdf.py +
+export rc=0; PDF checks PASS (8 pages, min font 9.75pt both PDFs, pdftotext
+102951 B = 102951 B, text multiset identical); SVG check vs true pre-sync
+baseline: only p2/p4/p5 changed, p1/p3/p6/p7/p8 byte-identical. Visual QA:
+P2/P4/P5 cards read at full resolution — weather/results/live boxes filled
+with Korean glosses, no overflow or clipping; 「你呢？」 box correctly below
+the results box.
+
+
+## Core build-12 sync (2026-12-07)
+
+Synced to core-zh-tw build 12 (filled 2026-12-07 00:41 UTC; core print
+9,685,731 B SHA `dcf10a21…932c5b`, web 2,034,907 B SHA `144bd1a2…87e494`).
+Dec 6 evening fills, verbatim from the core (source edits,
+`apply_sync12.py`, all counts asserted; log:
+`hidden_files/w50/scratch-zh-tw-sync12-dec06/SYNC-LOG.md`):
+
+- P2 weather box (440 → 480): CWA Dec 6 23:00 forecast — Dec 13 daytime, Taipei lows 19–20°C
+  (build 11's 17–20°C corrected); gloss rewritten.
+- P4 results box (870 → 932): TPBL Dec 6 scores (海神 109–107 夢想家, 攻城獅 87–78 特攻)
+  + Hong Kong squash champions (艾舒比妮 3–2, 阿薩爾 3–0 勝柯爾 — 高爾
+  corrected); 「你呢？」 box + HBL note shifted +62px (offsets 888 → 950).
+- P5 live box (705 unchanged): AAA Day 2 winners (TXT, CORTIS, NMIXX, 朴志訓, 邊佑錫,
+  金裕貞) + Ashin solo concert (33 songs, two encores); Stray Kids ticket
+  status corrected to 門票還在賣 (P1 title/paras, P5 file + numbers boxes,
+  fill-in + MCQ + cloze re-pointed to AAA, keys unchanged B).
+Gates (rendered 2026-12-07 04:04–04:13 UTC; logs in
+`hidden_files/w50/scratch-zh-tw-sync12-dec06/`): run.py TOTAL 150 RC=0;
+checks.py PASS; freeze diff --strict-cjk rc=1, adjudicated PASS (added CJK 354 {'타': 4, '이': 16, '완': 1, '과': 3, '홍': 1, '콩': 1, '한': 6, '국': 3, '어': 5, '설': 2});
+p8 extract 150/150, compare CLEAN (keydiff=[]);
+occlusion 0 flags (selftest OK); boxtitle 63 titles /
+1548 body lines / 0 DEFECT / 0 OBSERVE; spill 0 SPILL /
+215 OBSERVE; render.py + webpdf.py + export rc=0; PDF checks
+PASS (8 pages, min font 9.75pt both PDFs, pdftotext 103071 B =
+103071 B, text multiset identical). SVG check vs true
+pre-sync baseline (recon from pre-sync sources): changed p1-front, p2-life, p4-sport, p5-youth, p6-deep, p7-lang, p8-test;
+p3-culture byte-identical. p6-deep changes because
+the P6 「數字一覽」 box carries the Stray Kids ticket line (門票還在賣 wraps to
+2 lines there; identical wrap in core build-12). Memory gate: free column
+peaked 567MB during the wait; pipeline ran in ~1 min. This sync only —
+NOT final; independent re-proof is the coordinator's separate dispatch.
+## SVG sources (sha256, for freeze reproduction — build 12, 2026-12-07)
+
+- `p1-front.svg` `c253faf9fe37d404b6471da94c6923796fadf5a3c8e2e4f8f540e37faa91f949`
+- `p2-life.svg` `0dd040aa78a4bf822de0ab1d8872dbd8c20d316260ef38612172eb67263d619c` (build-12 sync)
 - `p3-culture.svg` `5515bc0f105ad07cebba5334e75c84add61650ef0142e81d05b3e51a59b20236`
-- `p4-sport.svg` `921a579da3fc9f37b53d7aac02cef3774336fd91e2aa138401dfa081d692bf46`
-- `p5-youth.svg` `e73d10596db6314c2f9f1ee86070e2f4b5ee85eed66d775398830300e7a73095`
-- `p6-deep.svg` `15ca6ddd3928447763abbfaeb0822398464ff172647c6f0a784acd167ca6cc7b`
-- `p7-lang.svg` `3a87eff5b7a565a07382e8450795ff98261483eddaec12de892a074850415a45`
-- `p8-test.svg` `88e543831c215f6e39a4c0a7b791b56bcc94fd799315f73f4178ab8cbb2c8c18`
+- `p4-sport.svg` `501e7416eb31c17e5559d7e91a2f035383584a1f83eaf2e10ef5e6137431ddb5` (build-12 sync)
+- `p5-youth.svg` `1055beae3580209de9b00c4ce28f12139e6b9d0c1e6cfef9785f56fc56d00d7f` (build-12 sync)
+- `p6-deep.svg` `51b3937e53931533059b8805d21c325bfe8ddefb93e3542d53dcb199ddc67783`
+- `p7-lang.svg` `15b870eb64c6dac902be4c8dac5313497feba55adf9ea2ad1937980d14345549`
+- `p8-test.svg` `35a1629f1d5a7bcf0b33e625f57049b69f16191f655b7f5df1db0253223607fe`
+
+(Build-11 values (2026-12-06 sync): p1-front `a27e5edd357b…`, p2-life `ebb601deb910…`, p3-culture `41a7300043e1…`, p4-sport `ba55cda65c0a…`, p5-youth `891953ed5529…`, p6-deep `ce98e18d9f01…`, p7-lang `2f44ac3ec151…`, p8-test `dd0ed7cf9d10…`.)
 
 ## Gates (post-render, this run; logs in `hidden_files/w50/scratch-zh-tw-fanout-d/`)
 
