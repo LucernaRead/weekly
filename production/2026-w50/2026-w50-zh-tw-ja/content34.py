@@ -2,8 +2,9 @@
 # W50 zh-tw core, VOL.7: P3 culture, P4 sport.
 # P3: Hong Kong WinterFest + Shilin chrysanthemum show (closes Dec 13)
 #     + Dec 11 films + Avatar collector's edition (Dec 8, not Dec 19).
-# P4: TPBL Dec 12-13 games + last-week six results TO-FILL + Hong Kong squash
-#     + yacht show + basketball words.
+# P4: TPBL Dec 12-13 games + last-week six results (Dec 2/4/5 filled 2026-12-06;
+#     Dec 6 games + squash champions filled 2026-12-07 build 12, evening follow-up)
+#     + Hong Kong squash + yacht show + basketball words.
 import sys, os
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from bslib4 import *
@@ -139,10 +140,10 @@ f = Flow(p, [(COLX[i], CW) for i in range(3)], 208, 1020, tag="P4-main")
 f.title("TPBL本週四場，週末每天兩場", 32)
 f.byline("編集部　出典：TPBL日程、2026–27シーズン。")
 f.para("TPBL本週四場比賽：12月12日（週六）兩場，下午2點半新北中信特攻對桃園台啤永豐雲豹，下午5點福爾摩沙夢想家對新北國王；12月13日（週日）兩場，下午2點半特攻對高雄全家海神，下午5點夢想家對台北台新戰神。週末每天兩場，球迷可以看個夠。")
-f.para("開季排名到11月28日：海神4勝2敗第1，國王3勝2敗第2。上週六場比賽的賽果（12月2日、4日、5日、6日），請見右邊的待補框。12月12日到13日四場比賽的對戰組合，請見右邊的賽程小表。")
+f.para("開季排名到11月28日：海神4勝2敗第1，國王3勝2敗第2。上週六場比賽的賽果（12月2日、4日、5日、6日），請見右邊的賽果框。12月12日到13日四場比賽的對戰組合，請見右邊的賽程小表。")
 f.gloss("今週のTPBLは4試合。12月12日は2試合（特攻対レオパーズ、ドリーマーズ対キングス）、12月13日は2試合（特攻対アクアス、ドリーマーズ対マーズ）。開幕からの順位はアクアスが4勝2敗で1位、キングスが3勝2敗で2位。")
 f.title("香港壁球公開賽收尾，遊艇展在西貢", 32)
-f.para("香港壁球公開賽11月30日到12月6日舉行，本週收尾。香港國際遊艇展12月3日到6日在西貢舉行。壁球是香港主場賽事，遊艇展在西貢一帶。兩場活動的賽果和現場情況，請見右邊的待補框。")
+f.para("香港壁球公開賽11月30日到12月6日舉行，本週收尾。香港國際遊艇展12月3日到6日在西貢舉行。壁球是香港主場賽事，遊艇展在西貢一帶。壁球決賽的情況，請見右邊的賽果框。")
 f.gloss("香港スカッシュオープンは11月30日から12月6日まで、今週で終わる。香港国際ボートショーは12月3日から6日まで西貢で開かれる。")
 f.title("籃球詞卡　Basketball words", 32)
 f.para("主場：在自己的場地打球，叫主場；客場：去別人的場地打球，叫客場。例行賽：每一隊都要打36場的常規賽，叫例行賽。勝敗：贏了叫勝，輸了叫敗——海神4勝2敗，就是贏4場、輸2場。")
@@ -234,17 +235,31 @@ for t in [
     "開季排名：海神4勝2敗第1，國王3勝2敗第2",
 ]:
     yy = p.para(rx + 22, yy + 24, t, 22.5, "serif", False, INK, CW - 44, 1.32) + 8
-p.rect(rx, by + 558, CW, 300, fill=BOX)
+p.rect(rx, by + 558, CW, 932, fill=BOX)
 yy = by + 558 + 18
-p.text(rx + 22, yy + 26, "本週賽果（待補）　今週の結果", 25, "sans", True, OLIVE); yy += 56
-yy = p.para(rx + 22, yy + 24, "12月2日、12月4日、12月5日、12月6日六場比賽的賽果，還有香港壁球公開賽的賽果，截稿後補。", 22.5, "serif", False, INK, CW - 44, 1.36) + 4
-p.para(rx + 22, yy + 21, "TO-FILL: results of the six games (Dec 2, Dec 4, Dec 5, Dec 6) and the Hong Kong Squash Open — fill in after the games.", 20, "sans", False, GREY, CW - 44, 1.3)
-p.rect(rx, by + 558 + 318, CW, 250, fill=BOX)
-yy = by + 558 + 318 + 18
+p.text(rx + 22, yy + 26, "本週賽果　今週の結果", 25, "sans", True, OLIVE); yy += 56
+for t in [
+    "12月2日：國王104比99戰神",
+    "12月4日：國王98比79特攻",
+    "12月5日：海神143比102雲豹",
+    "半場84分、全場143分，破聯盟紀錄",
+    "12月5日：攻城獅加時96比92勝戰神",
+    "攻城獅隊史例行賽第100勝",
+    "12月6日：海神109比107夢想家",
+    "蘇文儒0.2秒準絕殺，海神4連勝",
+    "12月6日：攻城獅87比78特攻",
+    "陳力生20分，攻城獅主場二連勝",
+    "女單冠軍：艾舒比妮3比2勝艾哈瑪美",
+    "男單冠軍：阿薩爾3比0勝柯爾",
+]:
+    yy = p.para(rx + 22, yy + 24, t, 22.5, "serif", False, INK, CW - 44, 1.32) + 8
+yy = p.para(rx + 22, yy + 21, "アクアズが109–107で勝利、ブザービーターは0.2秒。ライオニアーズは87–78。スカッシュはアサルとエルシェルビニ。", 20, "sans", False, GREY, CW - 44, 1.3)
+p.rect(rx, by + 558 + 950, CW, 250, fill=BOX)
+yy = by + 558 + 950 + 18
 p.text(rx + 22, yy + 26, "你呢？　あなたは？", 25, "sans", True, OLIVE); yy += 54
 yy = p.para(rx + 22, yy + 24, "本週四場比賽，你最想看哪一場？你支持哪一隊？", 22.5, "serif", False, INK, CW - 44, 1.36) + 4
 p.para(rx + 22, yy + 21, "今週の4試合、どれが一番見たい？どのチームを応援する？", 20, "sans", False, GREY, CW - 44, 1.3)
-p.para(rx, by + 558 + 318 + 250 + 18 + 20, "HBL提醒：男子組複賽12月14日到20日在新竹，女子組預賽第二階段12月19日到27日也在新竹，本週還沒開打，下週見。", 20, "serif", False, GREY, CW, 1.3)
+p.para(rx, by + 558 + 950 + 250 + 18 + 20, "HBL提醒：男子組複賽12月14日到20日在新竹，女子組預賽第二階段12月19日到27日也在新竹，本週還沒開打，下週見。", 20, "serif", False, GREY, CW, 1.3)
 p.foot(4)
 p.save(f"{OUT}/p4-sport.svg")
 print("P4 saved, exercises so far:", len(REG))

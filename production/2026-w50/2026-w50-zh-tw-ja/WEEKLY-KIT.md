@@ -27,6 +27,46 @@ Core build 10 differs from the pre-fix core the sources were built from in exact
 3. Golden Horse 63 《雙囍》 (fix5, build 10): competition awards 4 → 3, tied-most with 《功夫》. Target-language spots take the core wording verbatim (para, Q38 stem, match option, film file); keys re-derived (Q29 B→A, Q38 "4"→"3", Q119 C→A); reader-language notes/gloss freshly translated in the edition's existing phrasing — gloss, Q29/Q38/Q119 notes: 「《雙囍》が3冠で《功夫》と並び最多。」; match answer: 「雙囍 — 金馬奨63で3冠、《功夫》と並び最多。」
 4. TO-FILL boxes (P2 weather, P4 results, P5 live reports) are the core's existing fill-in placeholders, kept verbatim; filling is the 2026-12-06 round, not this build.
 
+## Core build-11 sync (2026-12-06)
+
+Core build 11 fills the three TO-FILL boxes (P2 weather, P4 results, P5 live reports) with the Dec 2–5 content; the edition syncs all three boxes verbatim from core, with the reader-language glosses freshly translated in the edition's existing phrasing and the box heights recomputed (P2 440, P4 870, P5 731 — the P2/P5 Japanese glosses reworded to fit 4 lines each). Core's own pending lines for the Dec 6 evening items are carried over verbatim (12月6日 games / squash final / AAA Day 2 / 阿信今晚); they stay open for the evening fill + sync. Titles drop `（待補）`; pointer paras updated (`天氣框` / `賽果框` / `現場框`); P5 orphan fix `首度擴大為雙日` → `首度雙日` carried over. No other page or file touched; p1/p3/p6/p7/p8 SVGs byte-identical to build 10 (verified vs true pre-sync baseline).
+
+- **Freeze `--strict-cjk` adjudication (ja-specific criterion — the generic "added CJK set empty" rule is only valid for Latin-script editions):** added CJK 4,344 = 3,133 kana + 1,003 kanji + 201 punctuation + 7 fullwidth symbols (～ ＝ ＋); top added chars are kana particles (は 257, の 187, ー 170, で 126, ス 101, ト 89) — unambiguously Japanese. SIMP_ONLY hits (curated list): 万今会国学来 — all six are standard Japanese kanji already in the build-10 layer; the sync adds none (delta = none; the only list-hit in the 4 new strings is 今, already in the layer). The 3 new kanji in the 4 new strings (更 点 録) are standard Japanese. No Simplified Chinese string leaked; all 4 new strings contain kana. latin_added_total 35. PASS. Gate log: `hidden_files/w50/scratch-zh-tw-sync-dec06/gates-ja.log`.
+
+
+## Core build-12 sync (2026-12-07)
+
+Synced to core-zh-tw build 12 (filled 2026-12-07 00:41 UTC; core print
+9,685,731 B SHA `dcf10a21…932c5b`, web 2,034,907 B SHA `144bd1a2…87e494`).
+Dec 6 evening fills, verbatim from the core (source edits,
+`apply_sync12.py`, all counts asserted; log:
+`hidden_files/w50/scratch-zh-tw-sync12-dec06/SYNC-LOG.md`):
+
+- P2 weather box (440 → 480): CWA Dec 6 23:00 forecast — Dec 13 daytime, Taipei lows 19–20°C
+  (build 11's 17–20°C corrected); gloss rewritten.
+- P4 results box (870 → 932): TPBL Dec 6 scores (海神 109–107 夢想家, 攻城獅 87–78 特攻)
+  + Hong Kong squash champions (艾舒比妮 3–2, 阿薩爾 3–0 勝柯爾 — 高爾
+  corrected); 「你呢？」 box + HBL note shifted +62px (offsets 888 → 950).
+- P5 live box (705 unchanged): AAA Day 2 winners (TXT, CORTIS, NMIXX, 朴志訓, 邊佑錫,
+  金裕貞) + Ashin solo concert (33 songs, two encores); Stray Kids ticket
+  status corrected to 門票還在賣 (P1 title/paras, P5 file + numbers boxes,
+  fill-in + MCQ + cloze re-pointed to AAA, keys unchanged B).
+- Freeze adjudication is ja-specific (generic adjudicator N/A for Japanese, as in sync #1): added CJK total 4362 = kana 3157 + kanji 990 + punct 208 + other 7 (fullwidth ～ ＝ ＋ only); top chars are kana particles (は 257, の 181, ー 174, で 128, ス 101); SIMP_ONLY hits 万今会国学来 — same six as build 11, all already in the pre-sync layer, delta none; fresh kanji in the 7 new strings not in pre-sync/core: 販 (in 販売中, standard Japanese); P5 gloss is a name/number list with no kana by nature, no SIMP_ONLY chars, all its kanji already in the layer. First driver run failed at the generic adjudication (expected); resumed via ja-continue12.sh after a runtime restart killed an earlier continue attempt mid-memory-wait (stale lock released — my own token, holder dead — then relaunched; lock re-acquired 03:46:19, memory gate cleared at 514MB 03:55:51).
+Gates (rendered 2026-12-07 03:56–03:59 UTC; logs in
+`hidden_files/w50/scratch-zh-tw-sync12-dec06/`): run.py TOTAL 150 RC=0;
+checks.py PASS; freeze diff --strict-cjk rc=1, adjudicated PASS (added CJK total 4362 = kana 3157 + kanji 990 + punct 208 + other 7 (fullwidth 〜 ＝ ＋ only); SIMP_ONLY delta none (see ja-adjudicate12.log));
+p8 extract 150/150, compare CLEAN (keydiff=[]);
+occlusion 0 flags (selftest OK); boxtitle 31 titles /
+1045 body lines / 0 DEFECT / 0 OBSERVE; spill 0 SPILL /
+156 OBSERVE; render.py + webpdf.py + export rc=0; PDF checks
+PASS (8 pages, min font 9.75pt both PDFs, pdftotext 95533 B =
+95533 B, text multiset identical). SVG check vs true
+pre-sync baseline (recon from pre-sync sources): changed p1-front, p2-life, p4-sport, p5-youth, p6-deep, p7-lang, p8-test;
+p3-culture byte-identical. p6-deep changes because
+the P6 「數字一覽」 box carries the Stray Kids ticket line (門票還在賣 wraps to
+2 lines there; identical wrap in core build-12). Memory gate: free column
+peaked 619MB during the wait; pipeline ran in ~1 min. This sync only —
+NOT final; independent re-proof is the coordinator's separate dispatch.
 ## Fit fixes after the first render (this run, 2026-12-05)
 
 The fanout-C Japanese sources fit the P8 keys and all heads out of the box (0 HEAD/FLOW overflow in round 6; heads max 409.5px at 25pt vs the 422.5px budget; note totals 2,788 chars vs the it edition's post-fix 6,462). Three gate failures remained after round 6, all in the Japanese gloss layer, fixed by one script (`fix_ja_fit1.py`, 3 replacements, counts asserted, residual sweep clean):
@@ -58,20 +98,32 @@ Round 1 failed `checks.py` with `SIMP_ONLY_HITS ['国', '学']`. Both are standa
 | `Lucerna-VOL7-zh-tw-ja-web.pdf` (web, text layer) | 2,254,990 | `e59d62056354e908391a872f8948fa98856e55f038470ad1d096b8ab583d713b` |
 | `2026-w50-zh-tw-ja.text.md` | 57,935 | `b383a3badf0bb9bdbcba9dd542c5608f2cf17de87d1da3bf0774b4227dee7ed6` |
 
+### Core build-12 sync (2026-12-07)
+
+| File | Bytes | SHA-256 |
+|---|---|---|
+| `Lucerna-VOL7-zh-tw-ja.pdf` (print) | 13424112 | `5feee1d1f078bd4c675a9e62f5d434f68e5cb6d33957109413f176e64308bc16` |
+| `Lucerna-VOL7-zh-tw-ja-web.pdf` (web, text layer) | 2286755 | `c8aaeefc95cd63406a731ec91e2dd67b0e1240b84c30fad0f5b3302b6ee9fa97` |
+| `2026-w50-zh-tw-ja.text.md` | 59143 | `12f59c6b40a66b74bf7bbc2c2f7961424c5c14694316386333fa2e733b81ef16` |
+
+- Rendered 2026-12-07 03:56–03:59 UTC (build-12 sync). Previous (build-11 sync): print 13418411 `1c00f91b058be69023edaa04b9acf5971a8e61f23c3ce5f73988aadfaac6c4b2`; web 2272310 `786f44a239e1c70789423504d6af0bacb853557cbc6c4bd6e14a75d2bfabf7ab`; text 58975 `d416f37986471e13239db142d769fccf5b696340ee2ac6ace3ef81601d39f3e4`.
+
 - 8 SVGs in `svg/`, 8 full-page PNGs in `cards/` (`p1-front.png` … `p8-test.png`, 1950×2700). Web PDF < 7 MB.
 - Print PDF is 13.4 MB (vs the it edition's 9.48 MB) because the Japanese notes/glosses embed many kanji glyphs in the font subset. Web PDF 2.25 MB < 7 MB. No commit in this task, so no size action is needed here.
 - ABSTRACT.txt (reader-language abstract, single line): see file in this directory.
 
-## SVG sources (sha256, for freeze reproduction — this run, 2026-12-05)
+## SVG sources (sha256, for freeze reproduction — build 12, 2026-12-07)
 
-- `p1-front.svg` `e8743f7d56a2347c3d2f907e531f68bc56538bdc2f73db06fda798b8224f2e75`
-- `p2-life.svg` `079bb6199d07b5e903199aa8f0c836590cfee563ca4bcf93c7d6ff2088071e9b`
+- `p1-front.svg` `2cb4244ad195f6fa5f4b511d1cc829df8537e510213084f12d9aed52e9cad571`
+- `p2-life.svg` `6b823f78c0ddd3a62a85656698928634b025325e35142559bdb09e5d4b8fd2da`
 - `p3-culture.svg` `2354d86de4dcf11de1f6bae6a4cf8f7c591782e99e4ef5f6dcc3a43a66ebe692`
-- `p4-sport.svg` `2623f42439c60521e044676d9451a8c8813cc848b1b7a7bac4aae52ce6e7a983`
-- `p5-youth.svg` `0b2c87119991d73c3b577dbe61a345d1deae07b9b4aaec888595f5112f41e262`
-- `p6-deep.svg` `1951f70499285caf078681e5bca8486b7edd669a03030b71aaae5f87e78bdf73`
-- `p7-lang.svg` `3dd45ecabab06aa407fb721618e92bc620f96c88d996cfa186819a46187b4f9c`
-- `p8-test.svg` `70e6eac7c4b1881d03ed8b53b455c77a438de05957598289df0f2f89c4f07efd`
+- `p4-sport.svg` `1d38bf98e8213b207264cf61e94a2300df9bac6e0ec78762b6cf3185b852fea7`
+- `p5-youth.svg` `a504ce79094415fa7957d13fe1e6360ff8a9d16de22f2137e3235b03a0712eef`
+- `p6-deep.svg` `9f8951b609b9fa71029bb7d139df70afec8061f91b48edb420cb91ab67f83563`
+- `p7-lang.svg` `e8f201894b0cefc267c889db5cd7435310bea28c3e24956110abee41da5a1f49`
+- `p8-test.svg` `af28608566fc9aad8bf251c7aaa72719cfc256e429facf3306897ee3fb2fc3b1`
+
+(Build-11 values (2026-12-06 sync): p1-front `a27e5edd357b…`, p2-life `ebb601deb910…`, p3-culture `41a7300043e1…`, p4-sport `ba55cda65c0a…`, p5-youth `891953ed5529…`, p6-deep `ce98e18d9f01…`, p7-lang `2f44ac3ec151…`, p8-test `dd0ed7cf9d10…`.)
 
 ## Gates (post-render, this run; logs in `hidden_files/w50/scratch-zh-tw-fanout-d/`)
 
