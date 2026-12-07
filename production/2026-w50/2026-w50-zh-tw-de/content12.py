@@ -4,7 +4,8 @@
 # W49 promises honoured: Dec 5 concert-night live reports (P5, filled 2026-12-06),
 # German market Taipei opening (P1/P2), Christmasland star concert (P1 lead),
 # readers' letters + best P8 writing (P7 disclosure, rolls to VOL.8).
-# TO-FILL slots, filled 2026-12-06 (build 11, never invented): Dec 7-13 weather
+# TO-FILL slots, filled 2026-12-06 (build 11) + refined 2026-12-07 (build 12):
+# Dec 7-13 weather (Dec 13 daytime + Taipei lows from CWA Dec 6 23:00 forecast)
 # (P2, CWA forecast; Dec 13 daytime still to refine), TPBL Dec 2/4/5 results
 # (P4; Dec 6 games + squash finals pending, evening follow-up), Dec 5
 # concert-night live reports + AAA Day 1 winners (P5; Ashin Dec 6 + AAA Day 2
@@ -42,12 +43,12 @@ f.title("耶誕城演唱會，兩晚都不一樣", 32)
 f.byline("Redaktionsbericht — Quelle: Pressemitteilung des Tourismusbüros New Taipei, 25. Nov.")
 f.para("2026新北歡樂耶誕城「萌幻巨星耶誕演唱會」12月12日（週六）、13日（週日）晚上6點到10點，在新北市民廣場舉行，兩天一共19組歌手。12日由GENBLUE幻藍小熊開場，盧廣仲壓軸；13日由小男孩樂團開場，玖壹壹壓軸。盧廣仲和玖壹壹壓軸登場，兩晚的曲風都不一樣。")
 f.para("12日還有耶誕城第一次「虛實共演」：虛擬歌手和真人歌手同台演出。新北歡樂耶誕城從11月13日展到12月27日，一共45天，今年的主題是「萌幻旅行」，和卡娜赫拉的小動物聯名。演唱會免費入場，現場人多，要早一點去。")
-f.para("除了耶誕城，台北大巨蛋同一晚也有大秀：Stray Kids 12月12日晚上6點開唱，台灣只有這一場，門票已經全部賣完。德國聖誕市集台北場開幕：12月11日到13日在圓山花博公園。詳見第5、6版。")
+f.para("除了耶誕城，台北大巨蛋同一晚也有大秀：Stray Kids 12月12日晚上6點開唱，台灣只有這一場，門票還在賣。德國聖誕市集台北場開幕：12月11日到13日在圓山花博公園。詳見第5、6版。")
 f.gloss("Das Star-Konzert von New Taipei Christmasland läuft zwei Abende, am 12. und 13. Dez., mit 19 Acts im Wechsel; Crowd Lu und Nine One One sind die Schlussacts. Am 12. Dez. gibt es außerdem die erste Virtual-Live-Show: virtuelle und echte Sänger auf einer Bühne. Christmasland läuft bis 27. Dez., insgesamt 45 Tage, unter dem Motto „萌幻旅行“.")
-f.title("Stray Kids大巨蛋開唱，門票賣完了", 32)
-f.para("Stray Kids世界巡演〈RUN IT TAIPEI〉12月12日（週六）晚上6點在台北大巨蛋開唱，台灣只有這一場，票價2,880元到6,880元，VIP套票7,880元，門票已經全部賣完。台北市政府把12月12日下午2點到晚上10點列為重大活動，散場時捷運國父紀念館站人會很多，要提早出門。")
+f.title("Stray Kids大巨蛋開唱，門票還在賣", 32)
+f.para("Stray Kids世界巡演〈RUN IT TAIPEI〉12月12日（週六）晚上6點在台北大巨蛋開唱，台灣只有這一場，票價2,880元到6,880元，VIP套票7,880元，門票還在賣。台北市政府把12月12日下午2點到晚上10點列為重大活動，散場時捷運國父紀念館站人會很多，要提早出門。")
 f.para("德國聖誕市集台北場12月11日（週五）到13日（週日）在圓山花博公園長廊廣場，上午11點到晚上9點，星期日到晚上8點，一共84攤，是三場裡最多的。德國瓷器品牌MEISSEN和木製裝飾品牌Wendt & Kühn第一次來台灣參展，現場有德國師傅示範瓷偶彩繪。")
-f.gloss("Stray Kids spielen am 12. Dez. im Taipei Dome, ihrer einzigen Show in Taiwan, und die Karten sind ausverkauft. Der Taipeier Stopp des deutschen Weihnachtsmarkts läuft vom 11. bis 13. Dez. im Yuanshan Expo Park, insgesamt 84 Stände, sonntags bis 20:00 Uhr. Der deutsche Porzellanhersteller MEISSEN stellt zum ersten Mal in Taiwan aus.")
+f.gloss("Stray Kids spielen am 12. Dez. im Taipei Dome, ihrer einzigen Show in Taiwan, und Karten sind noch zu haben. Der Taipeier Stopp des deutschen Weihnachtsmarkts läuft vom 11. bis 13. Dez. im Yuanshan Expo Park, insgesamt 84 Stände, sonntags bis 20:00 Uhr. Der deutsche Porzellanhersteller MEISSEN stellt zum ersten Mal in Taiwan aus.")
 f.end_report()
 
 rx = COLX[3]
@@ -100,8 +101,8 @@ q.ex("A2", "完成句子", "幻藍小熊", "GENBLUE eröffnen am 12. Dez.",
 "12月12日由GENBLUE___開場。", instr="Lückentext", size=22.5, gap=8)
 q.ex("A2", "完成句子", "壓軸", "Crowd Lu ist der Schlussact am 12. Dez.",
 "盧廣仲是12月12日的___。", instr="Lückentext", size=22.5, gap=8)
-q.ex("A2", "完成句子", "賣完", "Die Karten für Stray Kids in Taipei sind alle ausverkauft.",
-"Stray Kids台北演唱會門票已經___。", instr="Lückentext", size=22.5, gap=8)
+q.ex("A2", "完成句子", "賣完", "Die AAA-Karten für zwei Tage sind bereits alle ausverkauft.",
+"AAA兩天的門票已經___。", instr="Lückentext", size=22.5, gap=8)
 q.ex("A2", "完成句子", "圓山花博", "Weihnachtsmarkt Taipei: Yuanshan Expo Park.",
 "德國市集台北場在___公園。", instr="Lückentext", size=22.5, gap=8)
 q.ex("A2", "完成句子", "45", "Christmasland: 13. Nov.–27. Dez., 45 Tage.",
@@ -203,11 +204,11 @@ p.text(rx + 22, yy + 26, "你呢？　Und du?", 25, "sans", True, OLIVE); yy += 
 yy = p.para(rx + 22, yy + 24, "天氣變冷了，你怎麼保暖？零股新制上路，你會想試試看嗎？寫信告訴我們，來信請見第7版讀者園地。", 22.5, "serif", False, INK, CW - 44, 1.36) + 4
 p.para(rx + 22, yy + 21, "Kalt — wie hältst du dich warm? Neue Regeln — probierst du sie? Schreib uns!", 20, "sans", False, GREY, CW - 44, 1.3)
 by3 = by + 558 + 250 + 18
-p.rect(rx, by3, CW, 492, fill=BOX)
+p.rect(rx, by3, CW, 532, fill=BOX)
 yy = by3 + 18
 p.text(rx + 22, yy + 26, "本週天氣　Wetter", 25, "sans", True, OLIVE); yy += 56
-yy = p.para(rx + 22, yy + 24, "12月7日、8日還是暖熱，台北白天30°C以上；12月8日晚上鋒面接近，12月9日鋒面通過，東北季風增強，北部轉涼。12月10日到12日台北白天21到23°C，早晚17到20°C，北部、東半部有短暫雨。13日降雨機率提高。", 22.5, "serif", False, INK, CW - 44, 1.36) + 4
-p.para(rx + 22, yy + 21, "Am 7. und 8. Dez. noch warm, in Taipei über 30 °C. Am 9. Dez. zieht eine Front durch; der Monsun kühlt den Norden am 10.–12. Dez. auf 21–23 °C ab, mit kurzen Regenschauern. Am 13. Dez. steigt die Regenwahrscheinlichkeit.", 20, "sans", False, GREY, CW - 44, 1.3)
+yy = p.para(rx + 22, yy + 24, "12月7日、8日還是暖熱，台北白天30°C左右；12月8日鋒面接近，12月9日鋒面通過，東北季風增強，北部轉涼。12月10日到12日台北白天21到23°C，早晚19到20°C，北部、東半部有短暫雨。13日季風減弱、氣溫回升，台北19到25°C，多雲短暫雨。", 22.5, "serif", False, INK, CW - 44, 1.36) + 4
+p.para(rx + 22, yy + 21, "Am 7. und 8. Dez. noch warm, in Taipei bis 32 °C. Am 9. Dez. zieht eine Front durch; der Monsun kühlt den Norden am 10.–12. Dez. auf 21–23 °C ab, mit kurzen Regenschauern. Am 13. Dez. schwächt sich der Monsun ab, in Taipei 19–25 °C, kurze Schauer.", 20, "sans", False, GREY, CW - 44, 1.3)
 p.foot(2)
 p.save(f"{OUT}/p2-life.svg")
 print("P2 saved, exercises so far:", len(REG))

@@ -28,15 +28,18 @@
 - **Charts (same as core):** P4 timeline dots cx 779.75, 1371.5; P6 timeline dots cx 188.0, 385.25, 977.0, 1174.25, 1371.5 (`checks.py` PASS).
 - **Per-page minimum font (PyMuPDF, print and web PDFs identical):** P1 12.0 · P2 11.62 · P3 11.62 · P4 11.62 · P5 11.62 · P6 12.75 · P7 11.62 · P8 9.75. Overall minimum 9.75pt (P8 answer keys at 9.75pt, SOP §1.1 floor); 0 spans below 9.75pt on either PDF.
 
-## Delivered files (core build-11 sync, 2026-12-06 — supersedes the Dec 1 values below)
+## Delivered files (core build-12 sync, 2026-12-07 — supersedes the build-11 values below)
 
 | File | Bytes | SHA-256 |
 |---|---|---|
-| `Lucerna-VOL7-zh-tw-de.pdf` (print) | 9476465 | `eef302a60a0780ab8f2a49e8874fe8802edafe7e1d88266479f9ecb37c569060` |
-| `Lucerna-VOL7-zh-tw-de-web.pdf` (web, text layer) | 1824376 | `ace6365dce2b138b6d3e4eca2cc6c0ec1af224a15af74c51ac5aa8669313c00c` |
-| `2026-w50-zh-tw-de.text.md` | 54707 | `695c2edde90cfe0b977bc56b2e185100fc21510e758904797fbd6e845896d9e3` |
+| `Lucerna-VOL7-zh-tw-de.pdf` (print) | 9483040 | `ff5dc59e87f1d362b1d0d4c41131cbc27016e82258033070ca79a0e0e1a3e156` |
+| `Lucerna-VOL7-zh-tw-de-web.pdf` (web, text layer) | 1835609 | `ec26c6b940181f476804d3a85b4b531fb9d13de8b5972305b19470f9cfb37fd5` |
+| `2026-w50-zh-tw-de.text.md` | 54930 | `7ddfcd60f120d2ea61b365a92a07c31cadb0adeec9114fdfaabaccb4e8f9de2b` |
 
-Rendered 2026-12-06 10:08–10:10 UTC (build-11 sync; see "Core build-11 sync" below).
+Rendered 2026-12-07 01:48–01:49 UTC (build-12 sync; see "Core build-12 sync" below).
+Build-11 (superseded): print 9476465 `eef302a60a0780ab8f2a49e8874fe8802edafe7e1d88266479f9ecb37c569060`;
+web 1824376 `ace6365dce2b138b6d3e4eca2cc6c0ec1af224a15af74c51ac5aa8669313c00c`;
+text.md 54707 `695c2edde90cfe0b977bc56b2e185100fc21510e758904797fbd6e845896d9e3`.
 Note: the on-disk build-10 products (sync-A, 2026-12-05) were never entered in
 this KIT — print SHA `860cf9674c202ba1712531761529f046ab576d76ba91bbeb293d71b779766cde`,
 web SHA `cf08013db6977f098166834355631e97a0c368c39412f19f8730ee3685a50488`,
@@ -87,16 +90,53 @@ sync-A and are not touched here; Observation 1 (P7 金句末條德譯壓縮,
 non-blocking) is left for round 2/fix; known spill 2 (P2/P5 TO-FILL boxes)
 should now clear since the boxes hold filled content at proper heights.
 
-## SVG sources (sha256, for freeze reproduction — build 11, 2026-12-06)
+## Core build-12 sync (2026-12-07)
 
-- `p1-front.svg` `a27e5edd357b42416ef84c3ae8b87b1652941743301b59bbcdfa7df54a4599e8`
-- `p2-life.svg` `ebb601deb910a549f60ffb55f21ae43f3cdb61382ca103e50e645d4f5e86766e`
-- `p3-culture.svg` `5e20c8b696dd0af3fe800a73be47c4c58ccfca40423d9de02b3a7463d8337913`
-- `p4-sport.svg` `ba55cda65c0a42d18a1cc1708350175d348b2d32c4c032fc37344fef840301d1`
-- `p5-youth.svg` `891953ed5529b74c7d1f1170a8200d1b90c7a5999136ff8387be6489a8e45dde`
-- `p6-deep.svg` `ce98e18d9f017803b7a4604921127934447cc29e3cf09333318eb5a4ea0a7f97`
-- `p7-lang.svg` `2f44ac3ec151da229fbd86c66d9fc5aa1c9749656e2d2177b7b7b974bb794d6c`
-- `p8-test.svg` `ec14aa211461fee7813fa8bd98ada0496f6d64b6888574c2b6b0c3571daa01d8`
+Synced to core-zh-tw build 12 (filled 2026-12-07 00:41 UTC; core print
+9,685,731 B SHA `dcf10a21…932c5b`, web 2,034,907 B SHA `144bd1a2…87e494`).
+Dec 6 evening fills, verbatim from the core (source edits,
+`apply_sync12.py`, all counts asserted; log:
+`hidden_files/w50/scratch-zh-tw-sync12-dec06/SYNC-LOG.md`):
+
+- P2 weather box (492 → 532): CWA Dec 6 23:00 forecast — Dec 13 daytime, Taipei lows 19–20°C
+  (build 11's 17–20°C corrected); gloss rewritten.
+- P4 results box (896 → 958): TPBL Dec 6 scores (海神 109–107 夢想家, 攻城獅 87–78 特攻)
+  + Hong Kong squash champions (艾舒比妮 3–2, 阿薩爾 3–0 勝柯爾 — 高爾
+  corrected); 「你呢？」 box + HBL note shifted +62px (offsets 914 → 976).
+- P5 live box (757 → 731): AAA Day 2 winners (TXT, CORTIS, NMIXX, 朴志訓, 邊佑錫,
+  金裕貞) + Ashin solo concert (33 songs, two encores); Stray Kids ticket
+  status corrected to 門票還在賣 (P1 title/paras, P5 file + numbers boxes,
+  fill-in + MCQ + cloze re-pointed to AAA, keys unchanged B).
+- Edition-only fix (round-2 observation 1, this sync): the P7 last golden sentence gloss now covers the full sentence (「先選一件，其他的留到下次」 → "Wähle zuerst eine Sache aus, und lass den Rest für das nächste Mal.", still 1 line at 602px); the P6 "看活動三問" gloss now covers the full sentence too ("…; den Rest siehst du in der Übertragung oder lässt ihn für das nächste Mal.", 4→6 lines, no overflow — gates green). Round-1 light-show 18:00 verified intact in sources (6點/18:00, 0× 19:00/7點 in that context).
+Gates (rendered 2026-12-07 01:48–01:49 UTC; logs in
+`hidden_files/w50/scratch-zh-tw-sync12-dec06/`): run.py TOTAL 150 RC=0;
+checks.py PASS; freeze diff --strict-cjk rc=1, adjudicated PASS (added CJK
+2 {'語': 2});
+p8 extract 150/150, compare CLEAN (keydiff=[]);
+occlusion 0 flags (selftest OK); boxtitle 53 titles /
+797 body lines / 0 DEFECT / 0 OBSERVE; spill 0 SPILL /
+170 OBSERVE; render.py + webpdf.py + export rc=0; PDF checks
+PASS (8 pages, min font 9.75pt both PDFs, pdftotext 117869 B =
+117869 B, text multiset identical). SVG check vs true
+pre-sync baseline (recon from pre-sync sources): changed p1-front, p2-life, p4-sport, p5-youth, p6-deep, p7-lang, p8-test;
+p3-culture byte-identical. p6-deep changes because
+the P6 「數字一覽」 box carries the Stray Kids ticket line (門票還在賣 wraps to
+2 lines there; identical wrap in core build-12). Memory gate: free column
+peaked 509MB during the wait; pipeline ran in ~1 min. This sync only —
+NOT final; independent re-proof is the coordinator's separate dispatch.
+
+## SVG sources (sha256, for freeze reproduction — build 12, 2026-12-07)
+
+- `p1-front.svg` `9887503bb29803e2b02e90f7f5b0b6e6ed12c0e1eabb202d8d8530990028b6f1`
+- `p2-life.svg` `1fa3a92862c9b718e1ca1c732a4514a28479ae1f2eea2c70d5863a730dba53b9`
+- `p3-culture.svg` `41a7300043e19c67361ba206af46038cdb716a14e6ac5355f5a0753c581345e2`
+- `p4-sport.svg` `f0c40cc57b76264156dea2707bbaffb760fb77b556e7964bdbe722c110011cbf`
+- `p5-youth.svg` `b6a4cea4a6cfccced47edb54f94e884e05fcf8997ea8eb8a7f18a8844feb269f`
+- `p6-deep.svg` `c62455208c6ed72b3a4cee4fc050aec6bf7ba1a22c1f384330dafcbaf0799278`
+- `p7-lang.svg` `de2854bbdc0ae4d4f821c368b8564d7b6baa23a6813eb0a9286508c3472d56b0`
+- `p8-test.svg` `e68b2857b487be5e479fa53789c6180b3310214e2a919130e03e912e6bba6150`
+
+(Build-11 values (2026-12-06 sync): p1-front `a27e5edd357b…`, p2-life `ebb601deb910…`, p3-culture `41a7300043e1…`, p4-sport `ba55cda65c0a…`, p5-youth `891953ed5529…`, p6-deep `ce98e18d9f01…`, p7-lang `2f44ac3ec151…`, p8-test `dd0ed7cf9d10…`.)
 
 (Build-10 values for p2/p4/p5 (sync-A, never entered in this KIT until now):
 p2 `bc090f05a95f1fdaab4db628e08f20fdc16616737938d65b3b7f7104f779d4be`,

@@ -3,8 +3,8 @@
 # P3: Hong Kong WinterFest + Shilin chrysanthemum show (closes Dec 13)
 #     + Dec 11 films + Avatar collector's edition (Dec 8, not Dec 19).
 # P4: TPBL Dec 12-13 games + last-week six results (Dec 2/4/5 filled 2026-12-06;
-#     Dec 6 games pending, evening follow-up) + Hong Kong squash
-#     + yacht show + basketball words.
+#     Dec 6 games + squash champions filled 2026-12-07 build 12, evening follow-up)
+#     + Hong Kong squash + yacht show + basketball words.
 import sys, os
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from bslib4 import *
@@ -235,7 +235,7 @@ for t in [
     "開季排名：海神4勝2敗第1，國王3勝2敗第2",
 ]:
     yy = p.para(rx + 22, yy + 24, t, 22.5, "serif", False, INK, CW - 44, 1.32) + 8
-p.rect(rx, by + 558, CW, 896, fill=BOX)
+p.rect(rx, by + 558, CW, 958, fill=BOX)
 yy = by + 558 + 18
 p.text(rx + 22, yy + 26, "本週賽果　Ergebnisse", 25, "sans", True, OLIVE); yy += 56
 for t in [
@@ -245,20 +245,21 @@ for t in [
     "半場84分、全場143分，破聯盟紀錄",
     "12月5日：攻城獅加時96比92勝戰神",
     "攻城獅隊史例行賽第100勝",
-    "12月6日：海神對夢想家，今晚開打",
-    "12月6日：攻城獅對特攻，今晚開打",
-    "壁球決賽今晚5點30分開打",
-    "女單：艾舒比妮對艾哈瑪美",
-    "男單：阿薩爾對高爾",
+    "12月6日：海神109比107夢想家",
+    "蘇文儒0.2秒準絕殺，海神4連勝",
+    "12月6日：攻城獅87比78特攻",
+    "陳力生20分，攻城獅主場二連勝",
+    "女單冠軍：艾舒比妮3比2勝艾哈瑪美",
+    "男單冠軍：阿薩爾3比0勝柯爾",
 ]:
     yy = p.para(rx + 22, yy + 24, t, 22.5, "serif", False, INK, CW - 44, 1.32) + 8
-yy = p.para(rx + 22, yy + 21, "Die Kings gewannen zweimal; die Aquas stellten mit 143–102 einen Ligarekord auf. Die Spiele vom 6. Dez. und die Squash-Finals sind heute Abend.", 20, "sans", False, GREY, CW - 44, 1.3)
-p.rect(rx, by + 558 + 914, CW, 250, fill=BOX)
-yy = by + 558 + 914 + 18
+yy = p.para(rx + 22, yy + 21, "Die Aquas gewannen 109–107 mit einem Buzzer-Beater 0,2 Sekunden vor Schluss; die Lioneers 87–78. Squash: Asal und ElSherbini.", 20, "sans", False, GREY, CW - 44, 1.3)
+p.rect(rx, by + 558 + 976, CW, 250, fill=BOX)
+yy = by + 558 + 976 + 18
 p.text(rx + 22, yy + 26, "你呢？　Und du?", 25, "sans", True, OLIVE); yy += 54
 yy = p.para(rx + 22, yy + 24, "本週四場比賽，你最想看哪一場？你支持哪一隊？", 22.5, "serif", False, INK, CW - 44, 1.36) + 4
 p.para(rx + 22, yy + 21, "Vier Spiele diese Woche — welches willst du am liebsten sehen? Für welches Team bist du?", 20, "sans", False, GREY, CW - 44, 1.3)
-p.para(rx, by + 558 + 914 + 250 + 18 + 20, "HBL提醒：男子組複賽12月14日到20日在新竹，女子組預賽第二階段12月19日到27日也在新竹，本週還沒開打，下週見。", 20, "serif", False, GREY, CW, 1.3)
+p.para(rx, by + 558 + 976 + 250 + 18 + 20, "HBL提醒：男子組複賽12月14日到20日在新竹，女子組預賽第二階段12月19日到27日也在新竹，本週還沒開打，下週見。", 20, "serif", False, GREY, CW, 1.3)
 p.foot(4)
 p.save(f"{OUT}/p4-sport.svg")
 print("P4 saved, exercises so far:", len(REG))

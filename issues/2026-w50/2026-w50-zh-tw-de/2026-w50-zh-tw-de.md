@@ -17,8 +17,8 @@ nativeLabel: "Deutsch"
 exercises: 150
 pages: 8
 pdf: 2026-w50-zh-tw-de.pdf
-pdfBytes: 1824376
-pdfSha256: ace6365dce2b138b6d3e4eca2cc6c0ec1af224a15af74c51ac5aa8669313c00c
+pdfBytes: 1835609
+pdfSha256: ec26c6b940181f476804d3a85b4b531fb9d13de8b5972305b19470f9cfb37fd5
 discordThread: "1562312921759875144"
 draft: false
 ---

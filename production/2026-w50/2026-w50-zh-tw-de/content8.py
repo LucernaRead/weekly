@@ -17,8 +17,8 @@ f = Flow(p, [(COLX[i], CW) for i in range(4)], 200, 1050, tag="P8-ex")
 f.head("A　判斷對錯　Richtig oder falsch", 21, OLIVE, 5)
 f.ex("A2", "完形單選", "A", "12. Dez.: GENBLUE eröffnen, Crowd Lu schließt.",
      "耶誕城演唱會12月12日由盧廣仲開場。(A. 錯 · B. 對)", size=13.8, gap=0)
-f.ex("A2", "完形單選", "B", "Die Karten für Stray Kids in Taipei sind alle ausverkauft.",
-     "Stray Kids台北演唱會門票已經賣完了。(A. 錯 · B. 對)", size=13.8, gap=0)
+f.ex("A2", "完形單選", "B", "Die AAA-Karten für zwei Tage sind bereits alle ausverkauft.",
+     "AAA兩天的門票已經賣完了。(A. 錯 · B. 對)", size=13.8, gap=0)
 f.ex("B1", "完形單選", "B", "Sonntags bis 20:00 Uhr, nicht 21:00 Uhr.",
      "德國聖誕市集台北場星期日到晚上9點。(A. 對 · B. 錯)", size=13.8, gap=0)
 f.ex("B1", "完形單選", "A", "„Großer Schnee“ ist der 21. der 24 Jahreszeiten.",
