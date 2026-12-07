@@ -12,9 +12,9 @@ p = BSPage4()
 p.band("청년　Jovens", "Lucerna", "레벨 B1　AAA와 12월 컴백　AAA e os regressos de dezembro")
 
 f = Flow(p, [(COLX[0], CW), (COLX[1], CW), (COLX[2], CW)], 200, 1560, tag="P5-feature")
-f.title("AAA 2026 — 인기상은 정해졌어요, 본상은 아직이에요", 37)
+f.title("AAA 2026 — 인기상과 본상이 정해졌어요", 37)
 f.byline("Lucerna 편집부　읽기 레벨: B1")
-f.para("아시아 아티스트 어워즈, AAA가 12월 5일 토요일과 6일 일요일에 대만 가오슝 국가체육장에서 열렸어요. 이틀 동안 약 10만 석이 이미 매진됐어요. Disney+에서 독점 생중계했어요. 사회는 12월 5일에 쯔위와 성한빈이, 12월 6일에 장원영과 지창욱이 봤어요. 장원영은 여섯 번째로 사회를 봤어요. 인기상 수상자는 11월 5일에 정해졌어요.", w=414)
+f.para("아시아 아티스트 어워즈, AAA가 12월 5일 토요일과 6일 일요일에 대만 가오슝 국가체육장에서 열렸어요. 이틀 동안 약 10만 석이 이미 매진됐어요. 사회는 12월 5일에 쯔위와 성한빈이, 12월 6일에 장원영과 지창욱이 봤어요. 장원영은 여섯 번째로 사회를 봤어요. 인기상 수상자는 11월 5일에 정해졌어요.", w=414)
 f.box("인기상 — 11월 5일에 정해졌어요", [
     ("남자 그룹 — 스트레이 키즈", "serif", False, INK, 20.5, 1.4),
     ("여자 그룹 — NMIXX", "serif", False, INK, 20.5, 1.4),
@@ -23,12 +23,12 @@ f.box("인기상 — 11월 5일에 정해졌어요", [
     ("남자 배우 — 변우석", "serif", False, INK, 20.5, 1.4),
     ("여자 배우 — 김혜윤", "serif", False, INK, 20.5, 1.4),
 ])
-f.box("본상", [
-    ("대상 등 본상 수상자는 아직 발표되지 않았어요. 인쇄 시점에 채워요.", "serif", False, INK, 20.5, 1.4),
+f.box("본상 — 12월 5~6일 (1·2일 차)", [
+    ("대상: 앨범 ATEEZ · 무대 RIIZE · 뮤직 아이콘 ITZY · 배우 김선호 · 여배우 고윤정. 2일 차 대상: 가수 TXT · 노래·뮤직 프론티어 CORTIS · 퍼포먼스 NMIXX · 배우 박지훈 · 여배우 김유정 · 남배우 변우석.", "serif", False, INK, 20.5, 1.4),
 ])
 f.gloss("수상하다 = ganhar um prémio · 사회를 보다 = apresentar · 매진 = esgotado.")
 f.head("12월 첫 주, 새 노래가 쏟아져요", 25)
-f.para("12월에도 컴백이 이어져요. EXO의 카이와 세훈이 만든 새 유닛 EXO-KASE의 첫 미니앨범 'Waking Up The City'는 12월 1일 화요일 오후 6시에 발매돼요. 노래가 7곡 들어 있어요. 같은 날 에이핑크와 휘인, HUI의 크리스마스 프로젝트 'Christmas Recipe'와 AKMU의 크리스마스 싱글 'The Guest'도 나와요. 12월 2일에는 IVE의 'Renegade'와 ONF의 스페셜 앨범 'White'가 나와요. 12월 3일에는 코드 쿤스트의 6집 'Prankstar'가, 12월 4일에는 마크의 정규 2집 'WINDMILL'이 나와요. 마크 앨범에는 노래가 12곡 들어 있어요.")
+f.para("12월에도 컴백이 이어져요. EXO의 새 유닛 EXO-KASE의 첫 미니앨범 'Waking Up The City'는 12월 1일 화요일 오후 6시에 발매됐어요. 노래가 7곡 들어 있어요. 같은 날 에이핑크와 휘인, HUI의 'Christmas Recipe'와 AKMU의 크리스마스 싱글 'The Guest'도 나왔어요. 12월 2일에는 IVE의 'Renegade'와 ONF의 스페셜 앨범 'White'가 나왔어요. 12월 3일에는 코드 쿤스트의 6집 'Prankstar'가, 12월 4일에는 마크의 정규 2집 'WINDMILL'이 나왔어요. 마크 앨범에는 노래가 12곡 들어 있어요.")
 f.gloss("컴백하다 = regressar (comeback) · 발매하다 = lançar · 유닛 = unit.")
 f.head("NMIXX, 일본에서 데뷔해요", 25)
 f.para("NMIXX가 12월 9일 수요일에 일본에서 데뷔해요. 베스트 앨범 'N=MIXX'가 나와요. 일본어 버전 6곡과 오리지널 6곡, 모두 12곡이에요. 11월 7일과 8일에는 도쿄 요요기에서 쇼케이스가 먼저 열렸어요. 12월 12일 토요일과 13일 일요일에는 나고야에서 쇼케이스가 열려요.")
@@ -91,7 +91,7 @@ e.ex("B1", "Escolha múltipla", "A", "Os AAA realizam-se em Kaohsiung",
 e.ex("B1", "Escolha múltipla", "A", "Popularidade, grupo masculino: Stray Kids",
      "인기상 남자 그룹 수상자는 누구예요? A. 스트레이 키즈 · B. NMIXX · C. 임영웅", size=20, gap=7)
 e.ex("B1", "Escolha múltipla", "A", "O álbum dos EXO-KASE sai a 1 de dezembro",
-     "EXO-KASE의 앨범은 언제 나와요? A. 12월 1일 · B. 12월 4일 · C. 12월 9일", size=20, gap=7)
+     "EXO-KASE의 앨범은 언제 나왔어요? A. 12월 1일 · B. 12월 4일 · C. 12월 9일", size=20, gap=7)
 e.ex("B1", "Escolha múltipla", "B", "O álbum de estúdio de Mark chama-se «WINDMILL»",
      "마크의 정규 앨범 이름은 뭐예요? A. Waking Up The City · B. WINDMILL · C. Renegade", size=20, gap=7)
 e.ex("B1", "Escolha múltipla", "B", "As NMIXX estreiam no Japão a 9 de dezembro",
@@ -101,11 +101,11 @@ e.glossline("빈칸에 알맞은 말을 넣으세요.")
 e.ex("B1", "Completar", "가오슝", "Os AAA realizam-se em Kaohsiung",
      "AAA는 대만 ___에서 열렸어요.", instr="Completar", size=20, gap=7)
 e.ex("B1", "Completar", "6", "Jang Won-young apresenta os AAA pela sexta vez",
-     "장원영은 ___번째로 AAA 사회를 봐요.", instr="Completar", size=20, gap=7)
+     "장원영은 ___번째로 AAA 사회를 봤어요.", instr="Completar", size=20, gap=7)
 e.ex("B1", "Completar", "7", "O álbum dos EXO-KASE tem 7 faixas",
      "EXO-KASE의 앨범에는 노래가 ___곡 들어 있어요.", instr="Completar", size=20, gap=7)
 e.ex("B1", "Completar", "3", "O 6.º álbum de Code Kunst sai a 3 de dezembro",
-     "코드 쿤스트의 6집은 12월 ___일에 나와요.", instr="Completar", size=20, gap=7)
+     "코드 쿤스트의 6집은 12월 ___일에 나왔어요.", instr="Completar", size=20, gap=7)
 e.ex("B1", "Completar", "2", "Inscrições do público SBS Gayo Daejeon: 2 de dezembro",
      "SBS 가요대전 방청 신청은 12월 ___일에 마감됐어요.", instr="Completar", size=20, gap=7)
 e.head("C　숫자와 날짜", 25)
@@ -124,8 +124,8 @@ e.ex("B1", "Formar frases", "AAA는 가오슝에서 열렸어요.", "Ordem: suje
      "AAA는 / 가오슝에서 / 열렸어요 → ___", instr="Formar frases", size=20, gap=7)
 e.ex("B1", "Formar frases", "우리는 AAA를 봐요.", "Ordem sujeito + objeto + verbo",
      "우리는 / AAA를 / 봐요 → ___", instr="Formar frases", size=20, gap=7)
-e.ex("B1", "Formar frases", "EXO-KASE의 앨범은 12월 1일에 나와요.", "O álbum sai a 1 de dezembro",
-     "EXO-KASE의 앨범은 / 12월 1일에 / 나와요 → ___", instr="Formar frases", size=20, gap=7)
+e.ex("B1", "Formar frases", "EXO-KASE의 앨범은 12월 1일에 나왔어요.", "O álbum sai a 1 de dezembro",
+     "EXO-KASE의 앨범은 / 12월 1일에 / 나왔어요 → ___", instr="Formar frases", size=20, gap=7)
 e.ex("B1", "Formar frases", "NMIXX는 일본에서 데뷔해요.", "As NMIXX estreiam no Japão",
      "NMIXX는 / 일본에서 / 데뷔해요 → ___", instr="Formar frases", size=20, gap=7)
 e.end_report()
@@ -147,13 +147,13 @@ f.para("하지만 방심하면 안 돼요. 북극 해빙이 줄고 유라시아 
 f.para("대설 안전안내문자는 11월 23일부터 전국 227개 시·군·구로 확대됐어요. 시간당 5cm 이상 눈이 오면 교통 위험을 알려 줘요.")
 f.gloss("전망 = previsão · 정점 = pico · 확률 = probabilidade · 방심하다 = baixar a guarda.")
 f.head("수능 뒤의 시간표", 25)
-f.para("시험이 끝났다고 끝난 것이 아니에요. 한능검 이의신청 심의 결과는 12월 7일 월요일 오후 4시에 나와요. 수능 성적과 한능검 결과는 12월 11일 금요일에 나와요. 한능검 결과는 오전 10시에 발표돼요. 수시 최초 합격자 발표는 12월 18일 이전에 나와요. 정시 원서접수는 내년 1월 4일부터 7일까지예요. 원서접수 마감은 내년 1월 7일이에요. 2027년부터 9급 공무원 한국사 과목은 한능검 3급 이상으로 대체돼요.", w=400)  # W50-KO fix (en fix4 precedent): one fewer line (-38px); text unchanged
+f.para("시험이 끝났다고 끝난 것이 아니에요. 한능검 이의신청 심의 결과는 12월 7일 월요일 오후 4시에 나와요. 수능 성적과 한능검 결과는 12월 11일 금요일에 나와요. 한능검 결과는 오전 10시에 발표돼요. 수시 최초 합격자 발표는 12월 18일까지 나와요. 정시 원서접수는 내년 1월 4일부터 7일까지예요. 원서접수 마감은 내년 1월 7일이에요. 2027년부터 9급 공무원 한국사 과목은 한능검 3급 이상으로 대체돼요.", w=400)  # W50-KO fix (en fix4 precedent): one fewer line (-38px); text unchanged
 f.gloss("심의 = apreciação · 마감 = prazo final · 대체 = substituição.", gap=0)  # W50-KO fix (en precedent): gap 0 keeps this gloss in col 1; text unchanged
 f.box("수능 뒤의 날짜　Depois do CSAT", [
     ("12월 7일 16:00 — 한능검 심의 결과 (예정)", "serif", False, INK, 20, 1.35),
     ("12월 11일 10:00 — 한능검 결과 발표", "serif", False, INK, 20, 1.35),
     ("12월 11일 — 수능 성적 발표", "serif", False, INK, 20, 1.35),
-    ("12월 18일 이전 — 수시 최초 합격자 발표", "serif", False, INK, 20, 1.35),
+    ("12월 18일까지 — 수시 최초 합격자 발표", "serif", False, INK, 20, 1.35),
     ("내년 1월 4~7일 — 정시 원서접수", "serif", False, INK, 20, 1.35),
 ])
 f.head("김장 적기가 늦어지는 이유", 25)
@@ -229,8 +229,8 @@ e.ex("B2", "Escolha múltipla", "B", "Os resultados saem a 11 de dezembro",
      "수능 성적은 언제 나와요? A. 12월 7일 · B. 12월 11일 · C. 12월 1일", size=20, gap=7)
 e.ex("B2", "Escolha múltipla", "A", "Recurso de história coreana: 7 de dezembro, 16:00",
      "한능검 심의 결과는 언제 나와요? A. 12월 7일 오후 4시 · B. 12월 11일 오전 10시 · C. 12월 1일", size=20, gap=7)
-e.ex("B2", "Escolha múltipla", "A", "Primeiros admitidos 수시: antes de 18 de dezembro",
-     "수시 최초 합격자 발표는 언제 나와요? A. 12월 18일 이전 · B. 12월 1일 · C. 내년 1월 4일", size=20, gap=7)
+e.ex("B2", "Escolha múltipla", "A", "Primeiros admitidos 수시: até 18 de dezembro",
+     "수시 최초 합격자 발표는 언제 나와요? A. 12월 18일 까지 · B. 12월 1일 · C. 내년 1월 4일", size=20, gap=7)
 e.ex("B2", "Escolha múltipla", "B", "Inscrições 정시 de 4 a 7 de janeiro de 2027",
      "정시 원서접수는 언제예요? A. 12월 11일 · B. 내년 1월 4~7일 · C. 12월 18일", size=20, gap=7)
 e.ex("B2", "Escolha múltipla", "A", "A partir de 2027: história coreana = nível 3+",
