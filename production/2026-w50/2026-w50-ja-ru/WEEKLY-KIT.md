@@ -23,25 +23,29 @@
 
 ## 3. 门禁（全部重跑，全部达标）
 
+**fill-sync（2026-12-06）core-ja 填数同步后全量重渲染 + 全部机械门禁重跑，ALL PASS（日志 `scratch-ja-sync-dec06/render-ru.log`、`gates-ru.log`）；下表产物 SHA 已更新为 fill-sync 新值，门禁指标更新见各行。**
+
+**M1-fix（2026-12-06）12月1日発表/M-1準決勝の未来形→過去形（core-ja 修 + 全版同步，含 trend box :76 `31組が挑んだ`、P1 练习题干 Q1/Q3/Q7 及 P7 フレーズ #1 引句 + 各版母语 gloss/注记时制同步；答案键不变）后全量重渲染 + 全部机械门禁重跑，ALL PASS（日志 `scratch-ja-m1-fix-dec06/render-ru.log`、`gates-ru.log`）；下表产物 SHA 已更新为 M1-fix 新值。**
+
 | 指标 | 结果 |
 |---|---|
 | run.py TOTAL 150（A2 48 / B1 75 / B2 27；页 10/18/18/18/18/18/12/38；范文 175 字） | TOTAL 150，零 FLOW OVERFLOW / HEAD TOO WIDE / BOX TITLE TOO WIDE |
 | freeze repro（clean dir 重跑 run.py，8 SVG sha256） | 8/8 匹配 |
-| freeze diff vs core（CJK added / removed） | added CJK 17 字（U+3000、語、ま/す、ノミネート headword，皆可解释，见 §5） |
+| freeze diff vs core（CJK added / removed） | added CJK 18 字（U+3000 ×10、語 ×1、ま ×1、す ×1、ノ/ミ/ネ/ー/ト ×1，皆可解释，见 §5；填数后 17→18，多 1 个 U+3000）；CJK 总量 core 13313 → edition 10845；Latin added 47 |
 | p8.py extract 150/150 | 150/150 |
 | p8.py compare vs core | CLEAN，keydiff [137, 138, 139, 140]（E 节翻译题，预期；与 es 一致） |
 | 单选键分布（51 三选 + 13 二选） | 单选 64：A 24 / B 23 / C 17 |
 | occlusion_audit.py（阳性对照先过；--core 比对） | 0 flags；core 0 flags；NEW vs core 0 |
-| boxtitle_check.py | 0 defects（55 titles，668 body lines，0 marginal） |
-| spill_sweep.py | 0 spills（36 boxes，195 candidates） |
-| web PDF 文字层（pdftotext 字节 print = web，> 0；web < 7MB） | pdftotext print = web = 57,078 B；web PDF 2,412,416 B < 7MB |
-| print/web 文字逐位比对（PyMuPDF 位置排序） | 8/8 页，posdiff 0，msdiff 0（P1 257、P2 299、P3 255、P4 265、P5 269、P6 255、P7 336、P8 1648 spans） |
-| P8 答案区最小字号 | 9.98pt（median 9.98，897 spans） |
+| boxtitle_check.py | 0 defects（55 titles，674 body lines，0 marginal；fill-sync 重跑） |
+| spill_sweep.py | 0 spills（36 boxes，190 candidates；fill-sync 重跑） |
+| web PDF 文字层（pdftotext 字节 print = web，> 0；web < 7MB） | pdftotext print = web = 57,785 B；web PDF 2,478,964 B < 7MB（fill-sync 重测；三模式 default/-layout/-raw：57785 / 107929 / 56770；旧值 57,078 B / 2,412,416 B） |
+| print/web 文字逐位比对（PyMuPDF 位置排序） | 8/8 页 multiset equal（每页字符数 print=web，总 27279） |
+| P8 答案区最小字号 | 9.975 pt（1434 spans，0 个低于 9.75 pt；fill-sync 重测。旧 9.98 pt / 897 spans 为答案区口径） |
 | P8 level-chip 计数 vs core | A2 9 / B1 24 / B2 2，与 core 一致 |
 | §1.1 SVG 审计 | off-palette 0，gold False，stroked_rects 0，VOL.7 ×10（core 10），paper 8，footer_dot 0 |
-| print PDF SHA-256 / 字节 | `4c2748af27a78db367974964a7967d6287dfd69f061a35b393f67a9ec6cc64e0` / 19,506,985 B（渲染 2026-12-05 14:02 UTC） |
-| web PDF SHA-256 / 字节 | `7de9af99e8592b1cb78a49153dd3fc2ad970f7ff31c3480f755e5285574c9141` / 2,412,416 B（14:03 UTC） |
-| text.md | `e579a4a59d7c436d2027ddd493db3d1667a7ccc1c204c4585cb6cd5804d2b06e` / 61,595 B、6246 行 |
+| print PDF SHA-256 / 字节 | `f167dd55430921c16121a5e9e62588766298755323dc91c193ba56ae5fdd7240` / 19,523,380 B（M1-fix 重渲染，2026-12-06；旧 `57014af4…` / 19,910,256 B） |
+| web PDF SHA-256 / 字节 | `9c84329a843eeddbd10f83b11aff9282bf831f54acff6cce6e2b2fc4b233a780` / 2,455,564 B（M1-fix 重渲染；旧 `778f9b5e…` / 2,478,964 B） |
+| text.md | `51408f65c85a595384b6a911292cb256fb559b98d4caa41670801d1af9e4765e` / 62,299 B、6241 行（M1-fix 重导出；旧 `55908895…` / 62,258 B、6242 行） |
 | ABSTRACT.txt | 329 字节，SHA-256 `abc7112b4841777a05a35238e687aa82b1facc73c3f4a4e1650065cd40afc02c` |
 
 ## 4. 修复记录
@@ -55,7 +59,10 @@
 - 自校（2026-12-05）：构建期门禁见 §3；8 卡目检（P1–P8，渲染后卡片）全部通过——P2 宝くじ词条单行入框、P7 预告框与页脚净空 39.9px（修复后重验）、P8 答案 1–150 行距均匀无塌行；页脚 `Страница n из 8` 各页在位；图片与图注对应（P1 歌川广重、P3 东京塔、P5 岚山、P8 红叶）。观察（非缺陷）：P3 `あなたは？` 框底距练习分隔线仅 1.6px（俄文提示折 4 行），目检确认未重叠、无溢出，spill 0。
 - freeze diff 裁定：新增 CJK 17 字皆可解释——U+3000 为页脚/刊头全角分隔符与日文栏目名残留；語 ×1（P1 `流行語`，俄文注中引用的日文词）；ま/す ×1（P7 `ます` 形引用）；ノ/ミ/ネ/ー/ト ×1（P8 答案 104 注保留日文 headword `ノミネート =…`，与 W49 ja-pt/nl/ru 出版版做法一致）。无新增中文讲解残留（verify-only 0 问题）。
 - 渲染锁：`render.lock.d` 协议取锁（noclobber，5 秒轮询，40 分钟上限；TMPDIR 设在 workspace scratch，未用 /tmp）。首轮渲染 13:11–13:12 UTC；修复后重渲染 13:30–13:31 UTC（同锁持有）；P7 修复后 ru 单独重渲染 14:02–14:03 UTC（取锁 14:00 许，内存 882MB，`wait-and-render-ru-only.sh`），锁 14:03:51 释放（owner 校验后）。`gates_post_ja.py` 13/13 ALL PASS。
+- **fill-sync（2026-12-06，core-ja 填数同步：流行語大賞/三省堂新語/M-1 準決勝/J1 第18節/FNS 第1夜）**：仅 5 个 content 文件同步（`sync_ja.py` 分级 fan-out，`backups/ru/` 留底，diff 见 `scratch-ja-sync-dec06/diffs/ru.diff`）；本版无版别修复被覆写（diff 为纯填数 8 处；§4 门禁修复已写回 translations.json，fan-out 直接复现）。P7 预告框与页脚净空复验：run.py `P7 teaser ends 2584.1`，与修复后值一致、页脚净空仍为 39.9px（§4 P7 修复在位）。首轮 ru 驱动 15:11:18Z 启动后等内存约 40 分钟（free 132–313MB），运行时重启将其杀掉（未取锁、未渲染、无残留；ru 产物仍为填数前旧值，已核验）；重起 15:56:00Z，再等约 19 分钟，取锁 16:15:01Z、释放 16:16:04Z，取锁时 free 539MB。全量重渲染 + 全部机械门禁重跑，全绿：freeze baseline 8/8、freeze diff 对填数后核心 CJK 18（17→18）/ Latin 47、p8 extract 150/150、p8 compare vs 核心 CLEAN（keydiff [137–140] 预期；自比对 []）、occlusion 0 flags、boxtitle 0 DEFECT（55 titles / 674 body lines）、spill 0 SPILL（36 boxes / 190 OBSERVE）、sweep 0 flags、wrap-check R4 0 remaining（28/28；MCQ 注册表 0+0 为俄文题型名未入注册表解析，沿用 ko/nl 例）、verify_fanout problems=0、pdftotext 三模式 print=web 逐字节一致（57785 / 107929 / 56770）、P8 最小字号 9.975 pt（1434 spans）；fill 十串五层验证全在位，TO-FILL 仅剩 2 处（Slot 6 冬奖平均额、M-1 敗者復活）。三产物新 SHA 见 §3。修完 ≠ 定稿，须另起一整轮全量校对。详见 `scratch-ja-sync-dec06/SYNC-LOG.md`。
 - 修完 ≠ 定稿，round1 另派。
+
+- **M1-fix（2026-12-06，见 `scratch-ja-m1-fix-dec06/M1-FIX-LOG.md`）**：core-ja 修 12 处 + trend box :76（`31組が挑む`→`31組が挑んだ`）后同步本版：日文 13 处逐字同步 + 母语层时制同步（P7 フレーズ #1 gloss、P1 练习 Q1/Q3/Q7 注记，仅时制动词有变化者改；无时制片段/中文层不动）；答案键不变；12月10日/12月14日未来形、content56.py:96（98 馆）等均不动。全量重渲染（取锁 19:24:40Z、释放 19:26:31Z）+ 全部机械门禁重跑，全绿：freeze 8/8、freeze diff vs core CJK U+3000×10/語×1/ま×1/す×1/P8 カタカナ断片（ト/ー/ノ/ミ/ネ×1）、Latin 47、p8 extract 150/150、p8 compare vs core CLEAN keydiff [137–140]（E 节预期）、自比对 []、occlusion 0 flags、boxtitle 0 DEFECT（55 titles/674 body lines）、spill 0 SPILL（36 boxes/191 OBSERVE）、sweep 0 flags、verify_fanout problems=0、verify-fill problems=0、pdftotext 三模式 print=web（57827/107960/56811）；三产物新 SHA 见 §3。修完 ≠ 定稿，须另起一整轮全量校对。
 
 ## 6. 复现构建
 
