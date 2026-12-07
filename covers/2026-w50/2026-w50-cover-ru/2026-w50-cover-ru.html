@@ -1,0 +1,376 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light dark" />
+    <title>Lucerna · Еженедельник</title>
+    <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,600;6..72,700;6..72,800&amp;display=swap" rel="stylesheet" />
+    <style>
+      .lucerna-cover { --lc-bg: #fbfaf6; --lc-ink: #302c28; --lc-body: #3a3631; --lc-muted: #6f675d;
+        --lc-line: #d8d2c4; --lc-olive: #46581f; --lc-plate: #efebe1;
+        background: var(--lc-bg); color: var(--lc-body); padding: 8px 24px 28px;
+        font: 16px/1.55 "Newsreader", Georgia, "Noto Serif SC", "Songti SC", serif; }
+      @media (prefers-color-scheme: dark) {
+        .lucerna-cover { --lc-bg: #16180f; --lc-ink: #ece4cd; --lc-body: #cfc9b6; --lc-muted: #9a957f;
+          --lc-line: #3d3f2c; --lc-olive: #a9bf7d; --lc-plate: #26291a; }
+      }
+      .lucerna-cover * { box-sizing: border-box; }
+      .lucerna-cover .lc-wordmark-block { text-align: center; padding: 18px 0 20px; border-bottom: 2px solid var(--lc-ink); }
+      .lucerna-cover .lc-wordmark { margin: 0; color: var(--lc-ink); font-size: clamp(44px, 7vw, 80px); font-weight: 800; line-height: 1; }
+      .lucerna-cover .lc-wm-small { display: block; margin-top: 10px; font-size: 14px; font-weight: 600;
+        letter-spacing: .34em; text-transform: uppercase; color: var(--lc-olive); }
+      .lucerna-cover .lc-hero { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 28px 32px; padding-top: 24px; }
+      .lucerna-cover .lc-story { min-width: 0; }
+      .lucerna-cover .lc-media { margin: 0 0 12px; }
+      .lucerna-cover .lc-plate { display: flex; align-items: center; justify-content: center; aspect-ratio: 3 / 2;
+        background: var(--lc-plate); border: 1px solid var(--lc-line); }
+      .lucerna-cover .lc-mast { font-style: italic; font-size: 22px; color: var(--lc-ink); }
+      .lucerna-cover figcaption { margin-top: 6px; font-size: 12px; color: var(--lc-muted); }
+      .lucerna-cover h3 { margin: 0 0 8px; color: var(--lc-ink); font-size: 22px; line-height: 1.2; }
+      .lucerna-cover p { margin: 0 0 8px; }
+      .lucerna-cover .lc-teaser { color: var(--lc-muted); font-size: 14.5px; }
+      .lucerna-cover .lc-more { margin: 12px 0 0; padding: 10px 0 0; list-style: none; border-top: 1px solid var(--lc-line); }
+      .lucerna-cover .lc-more li + li { margin-top: 10px; }
+      .lucerna-cover .lc-more h4 { margin: 0 0 2px; color: var(--lc-ink); font-size: 16px; line-height: 1.3; }
+      .lucerna-cover .lc-more p { margin: 0; color: var(--lc-muted); font-size: 14px; }
+      .lucerna-cover .lc-word { margin-top: 12px; padding-top: 8px; border-top: 1px solid var(--lc-line); }
+      .lucerna-cover .lc-term { margin: 0; color: var(--lc-ink); font-size: 20px; font-style: italic; font-weight: 700; }
+      .lucerna-cover .lc-gloss { margin: 0; color: var(--lc-muted); font-size: 14px; }
+      .lucerna-cover .lc-pages { margin: 10px 0 0; padding-left: 1.6em; font-size: 14px; color: var(--lc-muted); }
+    </style>
+  </head>
+  <body data-story-langs="en de fr es it pt nl ru ja ko zh-cn zh-tw">
+    <div class="lucerna-cover">
+      <div class="lc-wordmark-block">
+        <h1 class="lc-wordmark">Lucerna<span class="lc-wm-small">Еженедельник</span></h1>
+      </div>
+      <div class="lc-hero">
+      <article class="lc-story">
+        <figure class="lc-media" data-image-slot data-alt="Серебряный трофей «Спортсмен года» в виде старой телекамеры на тёмном фоне.">
+          <div class="lc-plate"><span class="lc-mast" lang="en">The Lucerna</span></div>
+          <figcaption>Трофей «Спортсмен года».</figcaption>
+        </figure>
+        <h3 lang="en">Sunday Night, Britain Votes</h3>
+        <p class="lc-excerpt" lang="en">On Sunday, December 13, at 5:45 p.m., Britain votes for its Sports Personality of the Year. The show is live from Salford, on BBC One and iPlayer.</p>
+        <p class="lc-teaser">В воскресенье вечером Британия выбирает спортсмена года — в прямом эфире из Солфорда.</p>
+        <ul class="lc-more">
+          <li data-page="2"><h4 lang="en">More Trains, More Seats — and Post It by Friday</h4><p>С воскресенья, 13 декабря, поездов и мест становится больше; посылки вторым классом надо отправить до пятницы, 18 декабря.</p></li>
+          <li data-page="3"><h4 lang="en">The Race for Christmas Number One</h4><p>Гонка за рождественское первое место открыта; победителя объявят в Рождество, 25 декабря, на BBC Radio 1.</p></li>
+          <li data-page="4"><h4 lang="en">France 40, South Africa 34 — and the Big Games</h4><p>В воскресенье, 29 ноября, Франция обыграла ЮАР 40:34 в первом финале Чемпионата наций в Туикнеме.</p></li>
+          <li data-page="5"><h4 lang="en">Ally Pally Lights Up — and Two Dances to the Final</h4><p>В пятницу, 11 декабря, в Александра-Паласе стартует чемпионат мира по дартсу; полуфинал Strictly — в субботу, 12 декабря.</p></li>
+          <li data-page="6"><h4 lang="en">The Winter Bills — and the Reading Plan</h4><p>С 1 января 2027 года средний счёт за энергию вырастет на 26 %, с 1723 до 2166 фунтов в год.</p></li>
+          <li data-page="7"><h4 lang="en">Words of the week</h4><p>Слова недели: vote, chart — и как их употреблять.</p></li>
+        </ul>
+        <div class="lc-word" data-page="1"><p class="lc-term" lang="en">vote</p><p class="lc-gloss">голосовать, выбирать; голос — один выбор, а избиратель — тот, кто голосует.</p></div>
+        <ol class="lc-pages" start="2">
+          <li lang="en">Life</li>
+          <li lang="en">Culture</li>
+          <li lang="en">Sport</li>
+          <li lang="en">Youth</li>
+          <li lang="en">Deep Read</li>
+          <li lang="en">Language in Hand</li>
+          <li lang="en">Exercises</li>
+        </ol>
+      </article>
+      <article class="lc-story">
+        <figure class="lc-media" data-image-slot data-alt="Людная рождественская ярмарка в Нюрнберге XIX века: лавки, церковная башня и люди в старинной одежде.">
+          <div class="lc-plate"><span class="lc-mast" lang="de">Die Lucerna</span></div>
+          <figcaption>Рождественская ярмарка в Нюрнберге.</figcaption>
+        </figure>
+        <h3 lang="de">Drei Kerzen, drei Lichterfeste</h3>
+        <p class="lc-excerpt" lang="de">Am Sonntag, dem 13. Dezember, ist der dritte Advent. Drei Kerzen brennen auf dem Adventskranz — und in ganz Deutschland finden an diesem Sonntag hunderte Advents- und Weihnachtsmärkte statt.</p>
+        <p class="lc-teaser">Три свечи, три праздника света: Адвент, Люсия и конец Хануки, в одно воскресенье.</p>
+        <ul class="lc-more">
+          <li data-page="2"><h4 lang="de">Das Deutschlandticket wird teurer — und die Fristen laufen</h4><p>С 1 января 2027 года Deutschlandticket стоит 66,80 евро в месяц; отменить нужно до четверга, 10 декабря.</p></li>
+          <li data-page="3"><h4 lang="de">Drei Lichterfeste — Advent, Chanukka, Lucia</h4><p>В воскресенье, 13 декабря, третье воскресенье Адвента: Ханука заканчивается в субботу, 12 декабря, а Люсия — тоже в воскресенье.</p></li>
+          <li data-page="4"><h4 lang="de">Hoffenheim gegen Bayern — und die Handball-EM geht weiter</h4><p>В воскресенье, 13 декабря, «Хоффенхайм» играет с «Баварией» в 17:30; Германия играет со Словакией на чемпионате Европы по гандболу.</p></li>
+          <li data-page="5"><h4 lang="de">Warten auf Wrapped — und Gerüchte aus dem Dschungel</h4><p>Spotify Wrapped ждут около среды, 2 декабря; RTL анонсирует 20-й сезон «Джанглкемпа» на январь 2027 года.</p></li>
+          <li data-page="6"><h4 lang="de">Der Haushalt 2027: 555,94 Milliarden — und die Stromsteuer?</h4><p>В пятницу, 27 ноября, Бундестаг принял бюджет на 2027 год: 555,94 миллиарда евро; налог на электричество упадёт до 0,1 цента в 2027 году.</p></li>
+          <li data-page="7"><h4 lang="de">Sätze der Woche &amp; Fehlerklinik</h4><p>Предложения недели и клиника ошибок.</p></li>
+        </ul>
+        <div class="lc-word" data-page="1"><p class="lc-term" lang="de">Adventskranz</p><p class="lc-gloss">Венок с четырьмя свечами: каждое воскресенье перед Рождеством зажигают на одну свечу больше.</p></div>
+        <ol class="lc-pages" start="2">
+          <li lang="de">Leben</li>
+          <li lang="de">Kultur</li>
+          <li lang="de">Sport</li>
+          <li lang="de">Jugend</li>
+          <li lang="de">Vertiefung</li>
+          <li lang="de">Sprache</li>
+          <li lang="de">Übungen</li>
+        </ol>
+      </article>
+      <article class="lc-story">
+        <figure class="lc-media" data-image-slot data-alt="Сборная Франции по регби 1920 года в светлых футболках и шортах, в три ряда на командном фото.">
+          <div class="lc-plate"><span class="lc-mast" lang="fr">Le Lucerna</span></div>
+          <figcaption>Сборная Франции по регби, 1920 год.</figcaption>
+        </figure>
+        <h3 lang="fr">À treize contre quinze, les Bleus arrachent le titre</h3>
+        <p class="lc-excerpt" lang="fr">Dimanche 29 novembre, à Twickenham, le XV de France a gagné le premier Championnat des nations : 40-34 contre l'Afrique du Sud.</p>
+        <p class="lc-teaser">Тринадцать против пятнадцати: Франция вырывает титул чемпиона мира после сирены в Туикнеме.</p>
+        <ul class="lc-more">
+          <li data-page="2"><h4 lang="fr">Décembre : le Smic, les trains, Noël</h4><p>1 декабря минимальная зарплата выросла на 1,6 % — до 1501,94 евро чистыми; на Рождество забастовки железнодорожников нет.</p></li>
+          <li data-page="3"><h4 lang="fr">Lyon s'illumine : la Fête des Lumières</h4><p>В субботу, 5 декабря, в 19:00 Лион засияет: Фестиваль огней открывается с 27 работами и продлится до вторника, 8 декабря.</p></li>
+          <li data-page="4"><h4 lang="fr">40-34 : les Bleus champions, la Ligue 1 enchaîne</h4><p>В воскресенье, 29 ноября, Франция обыграла ЮАР 40:34 в Туикнеме и выиграла первый Чемпионат наций.</p></li>
+          <li data-page="5"><h4 lang="fr">Samedi 5 décembre : Star Academy, comédie musicale et écrans</h4><p>В субботу, 5 декабря, в 21:10 — прайм Star Academy на TF1, посвящённый мюзиклу, с гостями Сопрано и Анжель.</p></li>
+          <li data-page="6"><h4 lang="fr">Après l'échec de la CMP : deux budgets, une date butoir</h4><p>26 ноября смешанная комиссия не смогла договориться; бюджет возвращается в Национальное собрание в понедельник, 7 декабря.</p></li>
+          <li data-page="7"><h4 lang="fr">Les phrases de la semaine</h4><p>Фразы недели.</p></li>
+        </ul>
+        <div class="lc-word" data-page="1"><p class="lc-term" lang="fr">essai</p><p class="lc-gloss">пять очков в регби: попытка, принёсшая титул, после сирены.</p></div>
+        <ol class="lc-pages" start="2">
+          <li lang="fr">Vie quotidienne</li>
+          <li lang="fr">Culture</li>
+          <li lang="fr">Sport</li>
+          <li lang="fr">Jeunesse &amp; Musique</li>
+          <li lang="fr">Politique</li>
+          <li lang="fr">Langue en main</li>
+          <li lang="fr">Exercices</li>
+        </ol>
+      </article>
+      <article class="lc-story">
+        <figure class="lc-media" data-image-slot data-alt="Серая машина для подсчёта голосов на колёсах, с маленьким зелёным дисплеем и лотком для бумаги сверху.">
+          <div class="lc-plate"><span class="lc-mast" lang="es">La Lucerna</span></div>
+          <figcaption>Машина, которая считает голоса.</figcaption>
+        </figure>
+        <h3 lang="es">El resultado oficial del 29-N</h3>
+        <p class="lc-excerpt" lang="es">El domingo 29 de noviembre, España votó en elecciones generales anticipadas, de 9:00 a 20:00 en la Península — en Canarias, los colegios cerraron a las 19:00.</p>
+        <p class="lc-teaser">Испания голосовала 29 ноября; официальный подсчёт идёт с 4 по 7 декабря.</p>
+        <ul class="lc-more">
+          <li data-page="2"><h4 lang="es">El puente divide España en dos</h4><p>В воскресенье, 6 декабря, — День конституции; понедельник, 7 декабря, — выходной в девяти регионах и Мелилье.</p></li>
+          <li data-page="3"><h4 lang="es">La tercera vela y el belén: el Adviento, semana a semana</h4><p>Адвент начался в воскресенье, 29 ноября; третью свечу зажигают в воскресенье, 13 декабря.</p></li>
+          <li data-page="4"><h4 lang="es">La jornada 16: el Barça visita Málaga y el Madrid recibe a Osasuna</h4><p>16-й тур идёт с пятницы, 11 декабря, по понедельник, 14 декабря; «Барса» играет в гостях у «Малаги» в субботу, 12 декабря.</p></li>
+          <li data-page="5"><h4 lang="es">GTA VI no se apaga: tres semanas después, sigue mandando</h4><p>GTA VI вышла 19 ноября; три недели спустя она всё ещё среди самых просматриваемых хештегов испанского TikTok.</p></li>
+          <li data-page="6"><h4 lang="es">Cómo se lee un escrutinio: del 29-N al 23 de diciembre</h4><p>Как читать подсчёт голосов: от голосования 29 ноября до 23 декабря.</p></li>
+          <li data-page="7"><h4 lang="es">Frases de la semana</h4><p>Фразы недели.</p></li>
+        </ul>
+        <div class="lc-word" data-page="1"><p class="lc-term" lang="es">el escrutinio</p><p class="lc-gloss">официальный подсчёт: провинциальные комиссии пересчитывают каждый голос, включая голоса из-за рубежа.</p></div>
+        <ol class="lc-pages" start="2">
+          <li lang="es">Vida</li>
+          <li lang="es">Cultura</li>
+          <li lang="es">Deporte</li>
+          <li lang="es">Juventud</li>
+          <li lang="es">A fondo</li>
+          <li lang="es">Lengua</li>
+          <li lang="es">Ejercicios</li>
+        </ol>
+      </article>
+      <article class="lc-story">
+        <figure class="lc-media" data-image-slot data-alt="Старый итальянский стадион с овальной беговой дорожкой вокруг поля, вид сверху на чёрно-белом аэрофотоснимке.">
+          <div class="lc-plate"><span class="lc-mast" lang="it">La Lucerna</span></div>
+          <figcaption>Старый итальянский стадион, вид сверху.</figcaption>
+        </figure>
+        <h3 lang="it">Domenica a Belfast: l'Italia scopre il girone</h3>
+        <p class="lc-excerpt" lang="it">Domenica 6 dicembre, alle 18, a Belfast, l'Italia scopre le avversarie: è il sorteggio delle qualificazioni a Euro 2028.</p>
+        <p class="lc-teaser">В воскресенье в Белфасте Италия узнает свою группу на Евро-2028.</p>
+        <ul class="lc-more">
+          <li data-page="2"><h4 lang="it">Il ponte dell'Immacolata: quattro giorni di festa</h4><p>Во вторник, 8 декабря, — Непорочное зачатие; с выходным понедельником, 7 декабря, получается четыре дня отдыха.</p></li>
+          <li data-page="3"><h4 lang="it">Otello alla Scala: la Prima del 7 dicembre</h4><p>В понедельник, 7 декабря, в 18:00 «Ла Скала» открывает сезон «Отелло» Верди.</p></li>
+          <li data-page="4"><h4 lang="it">La 13ª giornata: la Lazio in vetta</h4><p>13-й тур: «Лацио» обыграл «Торино» 2:1 и остался лидером с 35 очками.</p></li>
+          <li data-page="5"><h4 lang="it">Sarà Sanremo: sei voci, un posto</h4><p>В пятницу, 11 декабря, в 21:30 на Rai 1 «Sarà Sanremo» выберет 24-го чемпиона.</p></li>
+          <li data-page="6"><h4 lang="it">La manovra: la settimana dei voti veri</h4><p>На этой неделе голосуют за закон о бюджете; рост +0,8 %, дефицит 3,4 % в 2027 году.</p></li>
+          <li data-page="7"><h4 lang="it">Frasi della settimana</h4><p>Фразы недели.</p></li>
+        </ul>
+        <div class="lc-word" data-page="1"><p class="lc-term" lang="it">il sorteggio</p><p class="lc-gloss">жеребьёвка: она решает, кто с кем играет.</p></div>
+        <ol class="lc-pages" start="2">
+          <li lang="it">Vita</li>
+          <li lang="it">Cultura</li>
+          <li lang="it">Sport</li>
+          <li lang="it">Giovani</li>
+          <li lang="it">Approfondimento</li>
+          <li lang="it">Lingua</li>
+          <li lang="it">Valutazione</li>
+        </ol>
+      </article>
+      <article class="lc-story">
+        <figure class="lc-media" data-image-slot data-alt="Стадион «Мане Гарринча» в Бразилиа — большая круглая арена с белыми колоннами, вид с воздуха в солнечный день.">
+          <div class="lc-plate"><span class="lc-mast" lang="pt">A Lucerna</span></div>
+          <figcaption>Стадион «Мане Гарринча» в Бразилиа.</figcaption>
+        </figure>
+        <h3 lang="pt">Grêmio × Palmeiras: a final em jogo único</h3>
+        <p class="lc-excerpt" lang="pt">No domingo, 6 de dezembro, às 16h, Grêmio e Palmeiras decidem a Copa do Brasil no Mané Garrincha, em Brasília.</p>
+        <p class="lc-teaser">В воскресенье «Гремио» и «Палмейрас» решают судьбу Кубка Бразилии в одном матче в Бразилиа.</p>
+        <ul class="lc-more">
+          <li data-page="2"><h4 lang="pt">A segunda parcela do 13º: o dinheiro de dezembro</h4><p>Вторая часть 13-й зарплаты придёт в пятницу, 18 декабря.</p></li>
+          <li data-page="3"><h4 lang="pt">A árvore do Ibirapuera acendeu</h4><p>В субботу, 5 декабря, в 19:00 зажглась ёлка в Ибирапуэре: 57 метров и больше 200 000 светодиодов.</p></li>
+          <li data-page="4"><h4 lang="pt">Quarta, 2: dez jogos, uma taça e duas vagas no Z-4</h4><p>В среду, 2 декабря, в 21:30 десять матчей одновременно решают судьбу Бразилейрао; «Фламенго» получает кубок.</p></li>
+          <li data-page="5"><h4 lang="pt">Fuvest: a segunda fase é no domingo e na segunda</h4><p>В воскресенье, 6 декабря, и в понедельник, 7 декабря, — второй этап Фувест.</p></li>
+          <li data-page="6"><h4 lang="pt">O mínimo de 2027: de R$ 1.621 a R$ 1.741</h4><p>Минимальную зарплату на 2027 год прогнозируют в 1741 реал с 1 января 2027 года вместо 1621 реала.</p></li>
+          <li data-page="7"><h4 lang="pt">Frases da semana</h4><p>Фразы недели.</p></li>
+        </ul>
+        <div class="lc-word" data-page="1"><p class="lc-term" lang="pt">jogo único</p><p class="lc-gloss">один матч решает судьбу титула: кто победит, поднимет кубок.</p></div>
+        <ol class="lc-pages" start="2">
+          <li lang="pt">Vida</li>
+          <li lang="pt">Cultura</li>
+          <li lang="pt">Esporte</li>
+          <li lang="pt">Jovens</li>
+          <li lang="pt">Aprofundamento</li>
+          <li lang="pt">Língua</li>
+          <li lang="pt">Avaliação</li>
+        </ol>
+      </article>
+      <article class="lc-story">
+        <figure class="lc-media" data-image-slot data-alt="Открытые карманные часы с золотой цепочкой на сложенной светло-голубой и розовой шёлковой ткани.">
+          <div class="lc-plate"><span class="lc-mast" lang="nl">De Lucerna</span></div>
+          <figcaption>Карманные часы на шёлковой ткани.</figcaption>
+        </figure>
+        <h3 lang="nl">Maandag hoor je de top 10!</h3>
+        <p class="lc-excerpt" lang="nl">Op maandag 7 december om 17:00 uur hoor je de top 10 van de Top 2000 op NPO Radio 2. Stemmen kan tot 16:00 uur — dan sluit de stemming.</p>
+        <p class="lc-teaser">В понедельник в 17:00 на NPO Radio 2 объявят десятку лучших Top 2000.</p>
+        <ul class="lc-more">
+          <li data-page="2"><h4 lang="nl">Van Sinterklaas naar Kerstmis: de kerstmarkten zijn open</h4><p>От Синтерклааса до Рождества рождественские ярмарки открыты.</p></li>
+          <li data-page="3"><h4 lang="nl">Licht in de donkerste maand</h4><p>В пятницу, 11 декабря, в 19:50 — «Гауда при свечах»; в субботу, 12 декабря, — Диккенсовский фестиваль в Девентере.</p></li>
+          <li data-page="4"><h4 lang="nl">Een Europese week en speelronde 16</h4><p>В среду, 9 декабря, в 21:00 ПСВ играет с «Атлетико»; 16-й тур.</p></li>
+          <li data-page="5"><h4 lang="nl">Stemmen, zingen, overleven</h4><p>В пятницу, 4 декабря, — фестиваль «Песня года» 3voor12 в Утрехте; голосование за Top 2000 закрывается в понедельник, 7 декабря, в 16:00.</p></li>
+          <li data-page="6"><h4 lang="nl">Kan het Belastingplan door de Eerste Kamer?</h4><p>В понедельник, 7 декабря, и во вторник, 8 декабря, Сенат обсуждает налоговый план на 2027 год; голосование — во вторник, 15 декабря.</p></li>
+          <li data-page="7"><h4 lang="nl">Zinnen van de week</h4><p>Фразы недели.</p></li>
+        </ul>
+        <div class="lc-word" data-page="1"><p class="lc-term" lang="nl">de top 10</p><p class="lc-gloss">десять лучших песен всех времён.</p></div>
+        <ol class="lc-pages" start="2">
+          <li lang="nl">Leven</li>
+          <li lang="nl">Cultuur</li>
+          <li lang="nl">Sport</li>
+          <li lang="nl">Jongeren</li>
+          <li lang="nl">Verdieping</li>
+          <li lang="nl">Taal</li>
+          <li lang="nl">Toets</li>
+        </ol>
+      </article>
+      <article class="lc-story">
+        <figure class="lc-media" data-image-slot data-alt="Храм Василия Блаженного в Москве в снегу: его цветные луковичные купола над белой площадью и заснеженной дорогой.">
+          <div class="lc-plate"><span class="lc-mast" lang="ru">Lucerna</span></div>
+          <figcaption>Храм Василия Блаженного в снегу, Москва.</figcaption>
+        </figure>
+        <h3 lang="ru">«Зенит» лидирует, а в воскресенье — дерби</h3>
+        <p class="lc-excerpt" lang="ru">16-й тур играли 28–30 ноября. «Зенит» разгромил ЦСКА 4:1 в Москве: дубль Максима Глушенкова. «Зенит» — первый после 16 туров, 34 очка.</p>
+        <p class="lc-teaser">«Зенит» лидирует после 16 туров, а в воскресенье — дерби «Спартак» — «Динамо».</p>
+        <ul class="lc-more">
+          <li data-page="2"><h4 lang="ru">Катки и ярмарки: куда пойти 7–13 декабря</h4><p>На этой неделе катки работают каждый день: 17 катков в парках Москвы, а каток в Парке Горького открывается в пятницу, 4 декабря.</p></li>
+          <li data-page="3"><h4 lang="ru">«Ёлки 13» и «Декабрьские вечера»</h4><p>В четверг, 10 декабря, в кино выходят «Ёлки 13», а на льду в тот же день стартует «Щелкунчик».</p></li>
+          <li data-page="4"><h4 lang="ru">16-й тур: итоги + финал Гран-при</h4><p>16-й тур, 28–30 ноября: «Зенит» разгромил ЦСКА 4:1 и лидирует с 34 очками; финал Гран-при — 10–13 декабря в Чунцине.</p></li>
+          <li data-page="5"><h4 lang="ru">GTA VI, ИИ-агенты и новогодние песни</h4><p>GTA VI вышла 19 ноября; почти через три недели о ней всё ещё говорят, а GigaChat 4 показали 26 ноября.</p></li>
+          <li data-page="6"><h4 lang="ru">ИИ-агенты и добрые дела</h4><p>В ноябре в России появились ИИ-агенты: GigaChat 4 сам планирует работу, а Пин Яндекса записывает разговоры.</p></li>
+          <li data-page="7"><h4 lang="ru">Фразы недели</h4><p>Фразы недели.</p></li>
+        </ul>
+        <div class="lc-word" data-page="1"><p class="lc-term" lang="ru">дерби</p><p class="lc-gloss">матч между командами одного города.</p></div>
+        <ol class="lc-pages" start="2">
+          <li lang="ru">Жизнь</li>
+          <li lang="ru">Культура</li>
+          <li lang="ru">Спорт</li>
+          <li lang="ru">Молодёжь</li>
+          <li lang="ru">Большой разбор</li>
+          <li lang="ru">Язык</li>
+          <li lang="ru">Тест</li>
+        </ol>
+      </article>
+      <article class="lc-story">
+        <figure class="lc-media" data-image-slot data-alt="Открытая страница старого японского словаря: плотные столбцы японских слов мелким шрифтом.">
+          <div class="lc-plate"><span class="lc-mast" lang="ja">Lucerna</span></div>
+          <figcaption>Открытый японский словарь.</figcaption>
+        </figure>
+        <h3 lang="ja">2026年のことば、大賞は『___』</h3>
+        <p class="lc-excerpt" lang="ja">流行語の大賞は、1日（火よう日）に発表されます。『2026 T&amp;D保険グループ新語・流行語大賞』です。トップテンと大賞は、12月1日（火よう日）午後2時に、東京會舘で発表されます。</p>
+        <p class="lc-teaser">Слово года 2026 объявят 1 декабря — и слово года по версии словаря тоже.</p>
+        <ul class="lc-more">
+          <li data-page="2"><h4 lang="ja">12月10日、ボーナスの日</h4><p>В четверг, 10 декабря, выплачивают зимнюю премию; госслужащие получают 2,375 месячных оклада.</p></li>
+          <li data-page="3"><h4 lang="ja">歌の祭典、12月9日</h4><p>В среду, 9 декабря, FNS Song Festival идёт в прямом эфире; осенние клёны Киото в пике около 14 декабря.</p></li>
+          <li data-page="4"><h4 lang="ja">GPファイナル、日本女子3人</h4><p>Финал Гран-при открывается в четверг, 10 декабря, в Чунцине; выступают три японки.</p></li>
+          <li data-page="5"><h4 lang="ja">M-1、準決勝は3日</h4><p>Полуфинал M-1 — в четверг, 3 декабря, в NEW PIER HALL в Токио.</p></li>
+          <li data-page="6"><h4 lang="ja">ボーナスとGP、数字を読む</h4><p>Читаем цифры: премия и Гран-при, и почему J-лига меняет сезон.</p></li>
+          <li data-page="7"><h4 lang="ja">今週のフレーズ</h4><p>Фразы недели.</p></li>
+        </ul>
+        <div class="lc-word" data-page="1"><p class="lc-term" lang="ja">流行語</p><p class="lc-gloss">модное слово: слово, которое в этом году употребляют все.</p></div>
+        <ol class="lc-pages" start="2">
+          <li lang="ja">生活</li>
+          <li lang="ja">文化</li>
+          <li lang="ja">スポーツ</li>
+          <li lang="ja">若者・エンタメ</li>
+          <li lang="ja">深読み</li>
+          <li lang="ja">ことば</li>
+          <li lang="ja">テストと答え</li>
+        </ol>
+      </article>
+      <article class="lc-story">
+        <figure class="lc-media" data-image-slot data-alt="Студенты сидят за длинными деревянными столами в библиотеке, читают книги и работают на ноутбуках под тёплыми лампами.">
+          <div class="lc-plate"><span class="lc-mast" lang="ko">Lucerna</span></div>
+          <figcaption>Студенты занимаются в библиотеке.</figcaption>
+        </figure>
+        <h3 lang="ko">12월 11일 금요일, 네 가지 소식이 한 번에</h3>
+        <p class="lc-excerpt" lang="ko">12월 11일 금요일은 바쁜 날이에요. 아침에는 수험생이 성적표를 받아요. 오전 10시에는 한능검 결과도 나와요. 저녁에는 서울윈터페스티벌이 열려요. 원주 오크밸리 스키장도 이날 문을 열 예정이에요. 네 가지 소식이 한 번에 와요.</p>
+        <p class="lc-teaser">Пятница, 11 декабря: утром — результаты экзаменов, вечером — зимний фестиваль.</p>
+        <ul class="lc-more">
+          <li data-page="2"><h4 lang="ko">이번 주말, 강릉과 광주가 김장을 해요</h4><p>В эти выходные — время кимчхи: Каннын в субботу, 12 декабря, а Кванджу — в воскресенье, 13 декабря.</p></li>
+          <li data-page="3"><h4 lang="ko">서울의 겨울이 켜져요 — 빛 축제 걷기 코스</h4><p>Зимний фестиваль в Сеуле идёт с 11 декабря по 31 января; тема — «Фантазия Сеул».</p></li>
+          <li data-page="4"><h4 lang="ko">축구, 마지막까지 — 최종전 결과와 승강전</h4><p>Заключительный тур K-лиги 1 прошёл 5–6 декабря; «Сеул» уже оформил седьмой титул.</p></li>
+          <li data-page="5"><h4 lang="ko">AAA 2026 — 인기상은 정해졌어요, 본상은 아직이에요</h4><p>AAA 2026 прошли 5–6 декабря в Гаосюне; награды за популярность определили 5 ноября.</p></li>
+          <li data-page="6"><h4 lang="ko">포근한 겨울, 왜 갑자기 추워져요?</h4><p>Прогноз погоды от 23 ноября: Эль-Ниньо достигнет пика в декабре, так что зима может остаться тёплой.</p></li>
+          <li data-page="7"><h4 lang="ko">실수 병원</h4><p>Клиника ошибок.</p></li>
+        </ul>
+        <div class="lc-word" data-page="1"><p class="lc-term" lang="ko">성적표</p><p class="lc-gloss">табель успеваемости: бумага с результатами экзамена.</p></div>
+        <ol class="lc-pages" start="2">
+          <li lang="ko">생활</li>
+          <li lang="ko">문화</li>
+          <li lang="ko">스포츠</li>
+          <li lang="ko">청년</li>
+          <li lang="ko">깊이 읽기</li>
+          <li lang="ko">말 공부</li>
+          <li lang="ko">시험과 답</li>
+        </ol>
+      </article>
+      <article class="lc-story">
+        <figure class="lc-media" data-image-slot data-alt="Двое мужчин и лошадь тянут ледовый плуг по замёрзшему озеру, за ними сосны, около 1910 года.">
+          <div class="lc-plate"><span class="lc-mast" lang="zh-cn">Lucerna</span></div>
+          <figcaption>Заготовка льда, около 1910 года.</figcaption>
+        </figure>
+        <h3 lang="zh-cn">大雪到了，采冰开始了</h3>
+        <p class="lc-excerpt" lang="zh-cn">大雪是二十四节气里第21个，冬天的第3个。12月7日星期一，大雪到了。这一天，第7届哈尔滨采冰节在松花江边启幕：非遗展演、「头冰出水」，再现千年采冰习俗。雪，从江里来。</p>
+        <p class="lc-teaser">В понедельник приходит Большой снег, а на реке Сунхуа начинается заготовка льда.</p>
+        <ul class="lc-more">
+          <li data-page="2"><h4 lang="zh-cn">流感换了主角，冬天怎么过？</h4><p>С ноября по март — сезон гриппа; в этом году одновременно активны три штамма гриппа.</p></li>
+          <li data-page="3"><h4 lang="zh-cn">大圣上映了：真假美猴王来了</h4><p>В субботу, 5 декабря, мультфильм «Царь обезьян: настоящий и ложный» выходит по всему Китаю.</p></li>
+          <li data-page="4"><h4 lang="zh-cn">CBA一周三赛：辽宁连打两个客场</h4><p>Сезон CBA 2026/27 идёт с 16 октября по 7 апреля 2027 года; повышение и вылет в классе возвращаются спустя 20 лет.</p></li>
+          <li data-page="5"><h4 lang="zh-cn">12月12日：一天三件事</h4><p>В субботу, 12 декабря: утром — CET-4, днём — CET-6, вечером — кино и покупки.</p></li>
+          <li data-page="6"><h4 lang="zh-cn">先暖后冷，怎么同时成立？</h4><p>С 30 ноября по 9 декабря: температура на 2–5 градусов выше нормы; затем придёт похолодание.</p></li>
+          <li data-page="7"><h4 lang="zh-cn">易错诊所</h4><p>Клиника ошибок.</p></li>
+        </ul>
+        <div class="lc-word" data-page="1"><p class="lc-term" lang="zh-cn">大雪</p><p class="lc-gloss">Большой снег, 21-й солнечный термин: третий термин зимы.</p></div>
+        <ol class="lc-pages" start="2">
+          <li lang="zh-cn">生活</li>
+          <li lang="zh-cn">文化</li>
+          <li lang="zh-cn">体育</li>
+          <li lang="zh-cn">青年</li>
+          <li lang="zh-cn">深读</li>
+          <li lang="zh-cn">词语</li>
+          <li lang="zh-cn">测验与答案</li>
+        </ol>
+      </article>
+      <article class="lc-story">
+        <figure class="lc-media" data-image-slot data-alt="Большой детский хор в белых одеждах поёт на ступенях Белого дома на зажжении рождественской ёлки, 1923 год.">
+          <div class="lc-plate"><span class="lc-mast" lang="zh-tw">Lucerna</span></div>
+          <figcaption>Детский хор, Рождество 1923 года.</figcaption>
+        </figure>
+        <h3 lang="zh-tw">耶誕城演唱會週末登場</h3>
+        <p class="lc-excerpt" lang="zh-tw">2026新北歡樂耶誕城「萌幻巨星耶誕演唱會」12月12日（週六）、13日（週日）晚上6點到10點，在新北市民廣場舉行，兩天一共19組歌手。</p>
+        <p class="lc-teaser">В эти выходные концерт Рождественского города занимает Гражданскую площадь Нового Тайбэя.</p>
+        <ul class="lc-more">
+          <li data-page="2"><h4 lang="zh-tw">大雪報到，冬天可能是暖冬</h4><p>В понедельник, 7 декабря, приходит Большой снег; эта зима может быть тёплой.</p></li>
+          <li data-page="3"><h4 lang="zh-tw">香港冬日巡禮，三區小鎮</h4><p>У зимнего фестиваля в Гонконге три городка: Сентрал, Цимшацуй и Козуэй-Бей.</p></li>
+          <li data-page="4"><h4 lang="zh-tw">TPBL本週四場，週末每天兩場</h4><p>Четыре матча TPBL на этой неделе, по два в каждый выходной день.</p></li>
+          <li data-page="5"><h4 lang="zh-tw">Stray Kids大巨蛋演唱會，12月12日開唱</h4><p>В субботу, 12 декабря, в 18:00 Stray Kids играют в «Тайбэй Доум»; билеты распроданы.</p></li>
+          <li data-page="6"><h4 lang="zh-tw">12月12日星期六，本週最忙的一天</h4><p>Суббота, 12 декабря, — самый насыщенный день недели: концерт Рождественского города и Stray Kids в один вечер.</p></li>
+          <li data-page="7"><h4 lang="zh-tw">易錯診所</h4><p>Клиника ошибок.</p></li>
+        </ul>
+        <div class="lc-word" data-page="1"><p class="lc-term" lang="zh-tw">耶誕城</p><p class="lc-gloss">Рождественский город: рождественский городок Нового Тайбэя, с концертом и огнями.</p></div>
+        <ol class="lc-pages" start="2">
+          <li lang="zh-tw">生活</li>
+          <li lang="zh-tw">文化</li>
+          <li lang="zh-tw">體育</li>
+          <li lang="zh-tw">青年</li>
+          <li lang="zh-tw">深讀</li>
+          <li lang="zh-tw">語言</li>
+          <li lang="zh-tw">測驗與答案</li>
+        </ol>
+      </article>
+      </div>
+    </div>
+  </body>
+</html>

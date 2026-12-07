@@ -1,0 +1,376 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light dark" />
+    <title>Lucerna · 週刊</title>
+    <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,600;6..72,700;6..72,800&amp;display=swap" rel="stylesheet" />
+    <style>
+      .lucerna-cover { --lc-bg: #fbfaf6; --lc-ink: #302c28; --lc-body: #3a3631; --lc-muted: #6f675d;
+        --lc-line: #d8d2c4; --lc-olive: #46581f; --lc-plate: #efebe1;
+        background: var(--lc-bg); color: var(--lc-body); padding: 8px 24px 28px;
+        font: 16px/1.55 "Newsreader", Georgia, "Noto Serif SC", "Songti SC", serif; }
+      @media (prefers-color-scheme: dark) {
+        .lucerna-cover { --lc-bg: #16180f; --lc-ink: #ece4cd; --lc-body: #cfc9b6; --lc-muted: #9a957f;
+          --lc-line: #3d3f2c; --lc-olive: #a9bf7d; --lc-plate: #26291a; }
+      }
+      .lucerna-cover * { box-sizing: border-box; }
+      .lucerna-cover .lc-wordmark-block { text-align: center; padding: 18px 0 20px; border-bottom: 2px solid var(--lc-ink); }
+      .lucerna-cover .lc-wordmark { margin: 0; color: var(--lc-ink); font-size: clamp(44px, 7vw, 80px); font-weight: 800; line-height: 1; }
+      .lucerna-cover .lc-wm-small { display: block; margin-top: 10px; font-size: 14px; font-weight: 600;
+        letter-spacing: .34em; text-transform: uppercase; color: var(--lc-olive); }
+      .lucerna-cover .lc-hero { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 28px 32px; padding-top: 24px; }
+      .lucerna-cover .lc-story { min-width: 0; }
+      .lucerna-cover .lc-media { margin: 0 0 12px; }
+      .lucerna-cover .lc-plate { display: flex; align-items: center; justify-content: center; aspect-ratio: 3 / 2;
+        background: var(--lc-plate); border: 1px solid var(--lc-line); }
+      .lucerna-cover .lc-mast { font-style: italic; font-size: 22px; color: var(--lc-ink); }
+      .lucerna-cover figcaption { margin-top: 6px; font-size: 12px; color: var(--lc-muted); }
+      .lucerna-cover h3 { margin: 0 0 8px; color: var(--lc-ink); font-size: 22px; line-height: 1.2; }
+      .lucerna-cover p { margin: 0 0 8px; }
+      .lucerna-cover .lc-teaser { color: var(--lc-muted); font-size: 14.5px; }
+      .lucerna-cover .lc-more { margin: 12px 0 0; padding: 10px 0 0; list-style: none; border-top: 1px solid var(--lc-line); }
+      .lucerna-cover .lc-more li + li { margin-top: 10px; }
+      .lucerna-cover .lc-more h4 { margin: 0 0 2px; color: var(--lc-ink); font-size: 16px; line-height: 1.3; }
+      .lucerna-cover .lc-more p { margin: 0; color: var(--lc-muted); font-size: 14px; }
+      .lucerna-cover .lc-word { margin-top: 12px; padding-top: 8px; border-top: 1px solid var(--lc-line); }
+      .lucerna-cover .lc-term { margin: 0; color: var(--lc-ink); font-size: 20px; font-style: italic; font-weight: 700; }
+      .lucerna-cover .lc-gloss { margin: 0; color: var(--lc-muted); font-size: 14px; }
+      .lucerna-cover .lc-pages { margin: 10px 0 0; padding-left: 1.6em; font-size: 14px; color: var(--lc-muted); }
+    </style>
+  </head>
+  <body data-story-langs="en de fr es it pt nl ru ja ko zh-cn zh-tw">
+    <div class="lucerna-cover">
+      <div class="lc-wordmark-block">
+        <h1 class="lc-wordmark">Lucerna<span class="lc-wm-small">週刊</span></h1>
+      </div>
+      <div class="lc-hero">
+      <article class="lc-story">
+        <figure class="lc-media" data-image-slot data-alt="銀色の古いテレビカメラの形をした「スポーツパーソナリティ・オブ・ザ・イヤー」のトロフィーが、暗い背景に写っています。">
+          <div class="lc-plate"><span class="lc-mast" lang="en">The Lucerna</span></div>
+          <figcaption>スポーツパーソナリティ賞のトロフィー。</figcaption>
+        </figure>
+        <h3 lang="en">Sunday Night, Britain Votes</h3>
+        <p class="lc-excerpt" lang="en">On Sunday, December 13, at 5:45 p.m., Britain votes for its Sports Personality of the Year. The show is live from Salford, on BBC One and iPlayer.</p>
+        <p class="lc-teaser">日曜日の夜、イギリスが今年のスポーツパーソナリティを決めます。ソルフォードから生中継です。</p>
+        <ul class="lc-more">
+          <li data-page="2"><h4 lang="en">More Trains, More Seats — and Post It by Friday</h4><p>12月13日（日よう日）から、列車と座席が増えます。セカンドクラスの荷物は12月18日（金よう日）までに出します。</p></li>
+          <li data-page="3"><h4 lang="en">The Race for Christmas Number One</h4><p>クリスマス・ナンバーワンのレースが始まりました。勝者は12月25日（金よう日）、BBCラジオ1で発表されます。</p></li>
+          <li data-page="4"><h4 lang="en">France 40, South Africa 34 — and the Big Games</h4><p>11月29日、フランスが南アフリカを40-34で破り、第1回ネーションズ・チャンピオンシップの決勝に勝ちました。</p></li>
+          <li data-page="5"><h4 lang="en">Ally Pally Lights Up — and Two Dances to the Final</h4><p>12月11日、アレクサンドラ・パレスで世界ダーツ選手権が始まります。ストリクトリーの準決勝は12月12日です。</p></li>
+          <li data-page="6"><h4 lang="en">The Winter Bills — and the Reading Plan</h4><p>2027年1月1日から、ふつうの家庭のエネルギー代が26%上がり、年1,723ポンドから2,166ポンドになります。</p></li>
+          <li data-page="7"><h4 lang="en">Words of the week</h4><p>今週のことば：vote と chart、その使い方です。</p></li>
+        </ul>
+        <div class="lc-word" data-page="1"><p class="lc-term" lang="en">vote</p><p class="lc-gloss">投票して選ぶこと。a vote は1票、a voter は投票する人です。</p></div>
+        <ol class="lc-pages" start="2">
+          <li lang="en">Life</li>
+          <li lang="en">Culture</li>
+          <li lang="en">Sport</li>
+          <li lang="en">Youth</li>
+          <li lang="en">Deep Read</li>
+          <li lang="en">Language in Hand</li>
+          <li lang="en">Exercises</li>
+        </ol>
+      </article>
+      <article class="lc-story">
+        <figure class="lc-media" data-image-slot data-alt="19世紀のニュルンベルクのクリスマスマーケット。屋台や教会の塔、昔の服を着た人々が描かれています。">
+          <div class="lc-plate"><span class="lc-mast" lang="de">Die Lucerna</span></div>
+          <figcaption>ニュルンベルクのクリスマスマーケット。</figcaption>
+        </figure>
+        <h3 lang="de">Drei Kerzen, drei Lichterfeste</h3>
+        <p class="lc-excerpt" lang="de">Am Sonntag, dem 13. Dezember, ist der dritte Advent. Drei Kerzen brennen auf dem Adventskranz — und in ganz Deutschland finden an diesem Sonntag hunderte Advents- und Weihnachtsmärkte statt.</p>
+        <p class="lc-teaser">3本のろうそく、3つの光の祭り。第3アドベント、ルシア祭、ハヌカの終わりが1つの日曜日に集まります。</p>
+        <ul class="lc-more">
+          <li data-page="2"><h4 lang="de">Das Deutschlandticket wird teurer — und die Fristen laufen</h4><p>2027年1月1日から、ドイツチケットは月66.80ユーロになります。解約は12月10日（木よう日）までです。</p></li>
+          <li data-page="3"><h4 lang="de">Drei Lichterfeste — Advent, Chanukka, Lucia</h4><p>12月13日（日よう日）は第3アドベントです。ハヌカは12月12日（土よう日）に終わり、ルシア祭も日曜日です。</p></li>
+          <li data-page="4"><h4 lang="de">Hoffenheim gegen Bayern — und die Handball-EM geht weiter</h4><p>12月13日、ホッフェンハイムは17時30分にバイエルンと対戦。ドイツはハンドボール欧州選手権でスロバキアと対戦。</p></li>
+          <li data-page="5"><h4 lang="de">Warten auf Wrapped — und Gerüchte aus dem Dschungel</h4><p>スポティファイ・ラップドは12月2日ごろ。RTLは2027年1月のジャングルキャンプ第20シーズンを発表しました。</p></li>
+          <li data-page="6"><h4 lang="de">Der Haushalt 2027: 555,94 Milliarden — und die Stromsteuer?</h4><p>11月27日、連邦議会は2027年度予算5559億ユーロを可決しました。電気税は0.1セントに下がります。</p></li>
+          <li data-page="7"><h4 lang="de">Sätze der Woche &amp; Fehlerklinik</h4><p>今週の文とまちがいクリニック。</p></li>
+        </ul>
+        <div class="lc-word" data-page="1"><p class="lc-term" lang="de">Adventskranz</p><p class="lc-gloss">4本のろうそくのリース。クリスマス前の日よう日ごとに、ろうそくが1本ずつ増えていきます。</p></div>
+        <ol class="lc-pages" start="2">
+          <li lang="de">Leben</li>
+          <li lang="de">Kultur</li>
+          <li lang="de">Sport</li>
+          <li lang="de">Jugend</li>
+          <li lang="de">Vertiefung</li>
+          <li lang="de">Sprache</li>
+          <li lang="de">Übungen</li>
+        </ol>
+      </article>
+      <article class="lc-story">
+        <figure class="lc-media" data-image-slot data-alt="1920年のフランス・ラグビー代表チーム。明るいシャツと短パンで、3列に並んで集合写真を撮っています。">
+          <div class="lc-plate"><span class="lc-mast" lang="fr">Le Lucerna</span></div>
+          <figcaption>1920年のフランス・ラグビー代表チーム、集合写真。</figcaption>
+        </figure>
+        <h3 lang="fr">À treize contre quinze, les Bleus arrachent le titre</h3>
+        <p class="lc-excerpt" lang="fr">Dimanche 29 novembre, à Twickenham, le XV de France a gagné le premier Championnat des nations : 40-34 contre l'Afrique du Sud.</p>
+        <p class="lc-teaser">13人対15人。フランスがサイレンの後に世界タイトルをもぎ取りました。トゥイッケナムでのことです。</p>
+        <ul class="lc-more">
+          <li data-page="2"><h4 lang="fr">Décembre : le Smic, les trains, Noël</h4><p>12月1日、最低賃金が1.6%上がり、手取り月1,501.94ユーロに。クリスマスの鉄道ストライキはありません。</p></li>
+          <li data-page="3"><h4 lang="fr">Lyon s'illumine : la Fête des Lumières</h4><p>12月5日（土よう日）19時、リヨンが光ります。光の祭典が27作品で開幕し、12月8日（火よう日）まで続きます。</p></li>
+          <li data-page="4"><h4 lang="fr">40-34 : les Bleus champions, la Ligue 1 enchaîne</h4><p>11月29日、フランスが南アフリカを40-34で破り、第1回ネーションズ・チャンピオンシップに勝ちました。</p></li>
+          <li data-page="5"><h4 lang="fr">Samedi 5 décembre : Star Academy, comédie musicale et écrans</h4><p>12月5日21時10分、TF1のスターアカデミーのプライム。ミュージカルがテーマで、ソプラノとアンジェルがゲストです。</p></li>
+          <li data-page="6"><h4 lang="fr">Après l'échec de la CMP : deux budgets, une date butoir</h4><p>11月26日（木よう日）、両院合同委員会は合意できませんでした。予算は12月7日（月よう日）に国民議会へ戻ります。</p></li>
+          <li data-page="7"><h4 lang="fr">Les phrases de la semaine</h4><p>今週のフレーズ。</p></li>
+        </ul>
+        <div class="lc-word" data-page="1"><p class="lc-term" lang="fr">essai</p><p class="lc-gloss">ラグビーの5点。サイレンの後に決まった、優勝を決めたトライです。</p></div>
+        <ol class="lc-pages" start="2">
+          <li lang="fr">Vie quotidienne</li>
+          <li lang="fr">Culture</li>
+          <li lang="fr">Sport</li>
+          <li lang="fr">Jeunesse &amp; Musique</li>
+          <li lang="fr">Politique</li>
+          <li lang="fr">Langue en main</li>
+          <li lang="fr">Exercices</li>
+        </ol>
+      </article>
+      <article class="lc-story">
+        <figure class="lc-media" data-image-slot data-alt="小さな緑色のディスプレイと上部の紙送り口がついた、車輪付きの灰色の開票機。">
+          <div class="lc-plate"><span class="lc-mast" lang="es">La Lucerna</span></div>
+          <figcaption>票を数える機械。</figcaption>
+        </figure>
+        <h3 lang="es">El resultado oficial del 29-N</h3>
+        <p class="lc-excerpt" lang="es">El domingo 29 de noviembre, España votó en elecciones generales anticipadas, de 9:00 a 20:00 en la Península — en Canarias, los colegios cerraron a las 19:00.</p>
+        <p class="lc-teaser">スペインは11月29日に投票しました。公式の開票は12月4日から7日までです。</p>
+        <ul class="lc-more">
+          <li data-page="2"><h4 lang="es">El puente divide España en dos</h4><p>12月6日（日よう日）は憲法記念日。12月7日（月よう日）は9つの州とメリリャで祝日です。</p></li>
+          <li data-page="3"><h4 lang="es">La tercera vela y el belén: el Adviento, semana a semana</h4><p>アドベントは11月29日（日よう日）に始まりました。3本目のろうそくは12月13日（日よう日）にともります。</p></li>
+          <li data-page="4"><h4 lang="es">La jornada 16: el Barça visita Málaga y el Madrid recibe a Osasuna</h4><p>第16節は12月11日（金よう日）から14日（月よう日）まで。バルサは12月12日（土よう日）にマラガへ行きます。</p></li>
+          <li data-page="5"><h4 lang="es">GTA VI no se apaga: tres semanas después, sigue mandando</h4><p>GTA VIは11月19日に発売されました。3週間たった今も、スペインのTikTokでよく見られるハッシュタグです。</p></li>
+          <li data-page="6"><h4 lang="es">Cómo se lee un escrutinio: del 29-N al 23 de diciembre</h4><p>開票の読み方。11月29日の投票から12月23日まで。</p></li>
+          <li data-page="7"><h4 lang="es">Frases de la semana</h4><p>今週のフレーズ。</p></li>
+        </ul>
+        <div class="lc-word" data-page="1"><p class="lc-term" lang="es">el escrutinio</p><p class="lc-gloss">公式の開票。県の選挙管理委員会が、海外からの票も含めて、すべての票を数え直します。</p></div>
+        <ol class="lc-pages" start="2">
+          <li lang="es">Vida</li>
+          <li lang="es">Cultura</li>
+          <li lang="es">Deporte</li>
+          <li lang="es">Juventud</li>
+          <li lang="es">A fondo</li>
+          <li lang="es">Lengua</li>
+          <li lang="es">Ejercicios</li>
+        </ol>
+      </article>
+      <article class="lc-story">
+        <figure class="lc-media" data-image-slot data-alt="ピッチのまわりに楕円のトラックがある、古いイタリアのスタジアム。白黒の空中写真で上から見ています。">
+          <div class="lc-plate"><span class="lc-mast" lang="it">La Lucerna</span></div>
+          <figcaption>上から見た、古いイタリアのスタジアム。</figcaption>
+        </figure>
+        <h3 lang="it">Domenica a Belfast: l'Italia scopre il girone</h3>
+        <p class="lc-excerpt" lang="it">Domenica 6 dicembre, alle 18, a Belfast, l'Italia scopre le avversarie: è il sorteggio delle qualificazioni a Euro 2028.</p>
+        <p class="lc-teaser">日曜日、ベルファストで、イタリアはユーロ2028のグループを知ります。</p>
+        <ul class="lc-more">
+          <li data-page="2"><h4 lang="it">Il ponte dell'Immacolata: quattro giorni di festa</h4><p>12月8日（火よう日）は無原罪の御宿りの祝日。12月7日（月よう日）も休みで、4連休になります。</p></li>
+          <li data-page="3"><h4 lang="it">Otello alla Scala: la Prima del 7 dicembre</h4><p>12月7日（月よう日）18時、スカラ座がヴェルディの「オテロ」でシーズンを開きます。</p></li>
+          <li data-page="4"><h4 lang="it">La 13ª giornata: la Lazio in vetta</h4><p>第13節、ラツィオはトリノに2-1で勝ち、35ポイントで首位を守りました。</p></li>
+          <li data-page="5"><h4 lang="it">Sarà Sanremo: sei voci, un posto</h4><p>12月11日（金よう日）21時30分、ライ1の「サラ・サンレモ」で第24回チャンピオンが選ばれます。</p></li>
+          <li data-page="6"><h4 lang="it">La manovra: la settimana dei voti veri</h4><p>今週、予算法案が採決されます。2027年の成長率は+0.8%、赤字は3.4%です。</p></li>
+          <li data-page="7"><h4 lang="it">Frasi della settimana</h4><p>今週のフレーズ。</p></li>
+        </ul>
+        <div class="lc-word" data-page="1"><p class="lc-term" lang="it">il sorteggio</p><p class="lc-gloss">抽選のこと。誰が誰と対戦するかを決めます。</p></div>
+        <ol class="lc-pages" start="2">
+          <li lang="it">Vita</li>
+          <li lang="it">Cultura</li>
+          <li lang="it">Sport</li>
+          <li lang="it">Giovani</li>
+          <li lang="it">Approfondimento</li>
+          <li lang="it">Lingua</li>
+          <li lang="it">Valutazione</li>
+        </ol>
+      </article>
+      <article class="lc-story">
+        <figure class="lc-media" data-image-slot data-alt="ブラジリアのマネ・ガリンシャ・スタジアム。白い柱の大きな円形アリーナを、晴れた日に空から見ています。">
+          <div class="lc-plate"><span class="lc-mast" lang="pt">A Lucerna</span></div>
+          <figcaption>ブラジリアのマネ・ガリンシャ・スタジアム。</figcaption>
+        </figure>
+        <h3 lang="pt">Grêmio × Palmeiras: a final em jogo único</h3>
+        <p class="lc-excerpt" lang="pt">No domingo, 6 de dezembro, às 16h, Grêmio e Palmeiras decidem a Copa do Brasil no Mané Garrincha, em Brasília.</p>
+        <p class="lc-teaser">日曜日、グレミオとパルメイラスがブラジリアで1試合だけの決勝でブラジル杯を決めます。</p>
+        <ul class="lc-more">
+          <li data-page="2"><h4 lang="pt">A segunda parcela do 13º: o dinheiro de dezembro</h4><p>13か月目の給料の2回目は、12月18日（金よう日）に届きます。</p></li>
+          <li data-page="3"><h4 lang="pt">A árvore do Ibirapuera acendeu</h4><p>12月5日（土よう日）19時、イビラプエラのツリーが点灯しました。高さ57メートル、20万個以上のLEDです。</p></li>
+          <li data-page="4"><h4 lang="pt">Quarta, 2: dez jogos, uma taça e duas vagas no Z-4</h4><p>12月2日（水よう日）21時30分、10試合が同時にブラジレイロンを決めます。フラメンゴがトロフィーを受け取ります。</p></li>
+          <li data-page="5"><h4 lang="pt">Fuvest: a segunda fase é no domingo e na segunda</h4><p>12月6日（日よう日）と7日（月よう日）は、フベストの第2段階です。</p></li>
+          <li data-page="6"><h4 lang="pt">O mínimo de 2027: de R$ 1.621 a R$ 1.741</h4><p>2027年の最低賃金は、2027年1月1日から1,741レアルと予想されています。今は1,621レアルです。</p></li>
+          <li data-page="7"><h4 lang="pt">Frases da semana</h4><p>今週のフレーズ。</p></li>
+        </ul>
+        <div class="lc-word" data-page="1"><p class="lc-term" lang="pt">jogo único</p><p class="lc-gloss">1試合だけで優勝が決まります。勝ったチームがトロフィーを掲げます。</p></div>
+        <ol class="lc-pages" start="2">
+          <li lang="pt">Vida</li>
+          <li lang="pt">Cultura</li>
+          <li lang="pt">Esporte</li>
+          <li lang="pt">Jovens</li>
+          <li lang="pt">Aprofundamento</li>
+          <li lang="pt">Língua</li>
+          <li lang="pt">Avaliação</li>
+        </ol>
+      </article>
+      <article class="lc-story">
+        <figure class="lc-media" data-image-slot data-alt="金の鎖がついた開いた懐中時計が、水色とピンクの折りたたんだシルクの布の上に置かれています。">
+          <div class="lc-plate"><span class="lc-mast" lang="nl">De Lucerna</span></div>
+          <figcaption>シルクの布の上の懐中時計。</figcaption>
+        </figure>
+        <h3 lang="nl">Maandag hoor je de top 10!</h3>
+        <p class="lc-excerpt" lang="nl">Op maandag 7 december om 17:00 uur hoor je de top 10 van de Top 2000 op NPO Radio 2. Stemmen kan tot 16:00 uur — dan sluit de stemming.</p>
+        <p class="lc-teaser">月曜日17時、NPOラジオ2でトップ2000のトップ10が発表されます。</p>
+        <ul class="lc-more">
+          <li data-page="2"><h4 lang="nl">Van Sinterklaas naar Kerstmis: de kerstmarkten zijn open</h4><p>シンタクラースからクリスマスまで、クリスマスマーケットが開いています。</p></li>
+          <li data-page="3"><h4 lang="nl">Licht in de donkerste maand</h4><p>12月11日19時50分、ゴーダ・バイ・カースリヒト。12月12日はデベンテルのディケンズ・フェスティンです。</p></li>
+          <li data-page="4"><h4 lang="nl">Een Europese week en speelronde 16</h4><p>12月9日（水よう日）21時、PSVはアトレティコと対戦します。第16節です。</p></li>
+          <li data-page="5"><h4 lang="nl">Stemmen, zingen, overleven</h4><p>12月4日、ユトレヒトで3voor12のフェスティバル。トップ2000の投票は12月7日16時に締め切られます。</p></li>
+          <li data-page="6"><h4 lang="nl">Kan het Belastingplan door de Eerste Kamer?</h4><p>12月7日（月よう日）と8日（火よう日）、上院が2027年の税制計画を審議します。採決は12月15日（火よう日）です。</p></li>
+          <li data-page="7"><h4 lang="nl">Zinnen van de week</h4><p>今週のフレーズ。</p></li>
+        </ul>
+        <div class="lc-word" data-page="1"><p class="lc-term" lang="nl">de top 10</p><p class="lc-gloss">史上最高の10曲。</p></div>
+        <ol class="lc-pages" start="2">
+          <li lang="nl">Leven</li>
+          <li lang="nl">Cultuur</li>
+          <li lang="nl">Sport</li>
+          <li lang="nl">Jongeren</li>
+          <li lang="nl">Verdieping</li>
+          <li lang="nl">Taal</li>
+          <li lang="nl">Toets</li>
+        </ol>
+      </article>
+      <article class="lc-story">
+        <figure class="lc-media" data-image-slot data-alt="雪のモスクワの聖ワシリイ大聖堂。色とりどりの玉ねぎ型ドームが、白い広場と雪の道の上にそびえています。">
+          <div class="lc-plate"><span class="lc-mast" lang="ru">Lucerna</span></div>
+          <figcaption>雪の中の聖ワシリイ大聖堂、モスクワ。</figcaption>
+        </figure>
+        <h3 lang="ru">«Зенит» лидирует, а в воскресенье — дерби</h3>
+        <p class="lc-excerpt" lang="ru">16-й тур играли 28–30 ноября. «Зенит» разгромил ЦСКА 4:1 в Москве: дубль Максима Глушенкова. «Зенит» — первый после 16 туров, 34 очка.</p>
+        <p class="lc-teaser">ゼニトは16節を終えて首位。日曜日はスパルタク対ディナモのダービーです。</p>
+        <ul class="lc-more">
+          <li data-page="2"><h4 lang="ru">Катки и ярмарки: куда пойти 7–13 декабря</h4><p>今週、スケートリンクは毎日開いています。モスクワの公園に17か所。ゴーリキー公園のリンクは12月4日に開きます。</p></li>
+          <li data-page="3"><h4 lang="ru">«Ёлки 13» и «Декабрьские вечера»</h4><p>12月10日（木よう日）、映画「ヨルキ13」が公開され、同じ日に氷上の「くるみ割り人形」も始まります。</p></li>
+          <li data-page="4"><h4 lang="ru">16-й тур: итоги + финал Гран-при</h4><p>第16節、11月28日から30日。ゼニトはCSKAに4-1で勝ち、首位。グランプリファイナルは12月10日から13日。</p></li>
+          <li data-page="5"><h4 lang="ru">GTA VI, ИИ-агенты и новогодние песни</h4><p>GTA VIは11月19日に発売されました。3週間たった今も話題です。ギガチャット4は11月26日に発表されました。</p></li>
+          <li data-page="6"><h4 lang="ru">ИИ-агенты и добрые дела</h4><p>11月、ロシアにAIエージェントがやって来ました。ギガチャット4は自分で仕事を計画します。</p></li>
+          <li data-page="7"><h4 lang="ru">Фразы недели</h4><p>今週のフレーズ。</p></li>
+        </ul>
+        <div class="lc-word" data-page="1"><p class="lc-term" lang="ru">дерби</p><p class="lc-gloss">同じ都市の2チームの試合。</p></div>
+        <ol class="lc-pages" start="2">
+          <li lang="ru">Жизнь</li>
+          <li lang="ru">Культура</li>
+          <li lang="ru">Спорт</li>
+          <li lang="ru">Молодёжь</li>
+          <li lang="ru">Большой разбор</li>
+          <li lang="ru">Язык</li>
+          <li lang="ru">Тест</li>
+        </ol>
+      </article>
+      <article class="lc-story">
+        <figure class="lc-media" data-image-slot data-alt="古い日本語の辞書の開かれたページ。日本語のことばが小さな文字でぎっしり並んでいます。">
+          <div class="lc-plate"><span class="lc-mast" lang="ja">Lucerna</span></div>
+          <figcaption>開かれた日本語の辞書。</figcaption>
+        </figure>
+        <h3 lang="ja">2026年のことば、大賞は『___』</h3>
+        <p class="lc-excerpt" lang="ja">流行語の大賞は、1日（火よう日）に発表されます。『2026 T&amp;D保険グループ新語・流行語大賞』です。トップテンと大賞は、12月1日（火よう日）午後2時に、東京會舘で発表されます。</p>
+        <p class="lc-teaser">2026年の流行語大賞は12月1日に発表されます。辞書の「今年の新語」も同じ日です。</p>
+        <ul class="lc-more">
+          <li data-page="2"><h4 lang="ja">12月10日、ボーナスの日</h4><p>12月10日（木よう日）、冬のボーナスが支給されます。国家公務員は2.375か月分です。</p></li>
+          <li data-page="3"><h4 lang="ja">歌の祭典、12月9日</h4><p>12月9日（水よう日）、FNS歌謡祭が生放送です。京都の紅葉の見頃は12月14日ごろです。</p></li>
+          <li data-page="4"><h4 lang="ja">GPファイナル、日本女子3人</h4><p>GPファイナルは12月10日（木よう日）、重慶で開幕します。日本女子は3人が出ます。</p></li>
+          <li data-page="5"><h4 lang="ja">M-1、準決勝は3日</h4><p>M-1の準決勝は12月3日（木よう日）、東京のNEW PIER HALLです。</p></li>
+          <li data-page="6"><h4 lang="ja">ボーナスとGP、数字を読む</h4><p>数字を読む。ボーナスとGP、そしてJリーグがシーズンを変える理由。</p></li>
+          <li data-page="7"><h4 lang="ja">今週のフレーズ</h4><p>今週のフレーズ。</p></li>
+        </ul>
+        <div class="lc-word" data-page="1"><p class="lc-term" lang="ja">流行語</p><p class="lc-gloss">今年みんなが使っていることば。</p></div>
+        <ol class="lc-pages" start="2">
+          <li lang="ja">生活</li>
+          <li lang="ja">文化</li>
+          <li lang="ja">スポーツ</li>
+          <li lang="ja">若者・エンタメ</li>
+          <li lang="ja">深読み</li>
+          <li lang="ja">ことば</li>
+          <li lang="ja">テストと答え</li>
+        </ol>
+      </article>
+      <article class="lc-story">
+        <figure class="lc-media" data-image-slot data-alt="図書館の長い木の机に学生たちが座り、温かいランプの下で本を読んだりノートパソコンで勉強したりしています。">
+          <div class="lc-plate"><span class="lc-mast" lang="ko">Lucerna</span></div>
+          <figcaption>図書館で勉強する学生たち。</figcaption>
+        </figure>
+        <h3 lang="ko">12월 11일 금요일, 네 가지 소식이 한 번에</h3>
+        <p class="lc-excerpt" lang="ko">12월 11일 금요일은 바쁜 날이에요. 아침에는 수험생이 성적표를 받아요. 오전 10시에는 한능검 결과도 나와요. 저녁에는 서울윈터페스티벌이 열려요. 원주 오크밸리 스키장도 이날 문을 열 예정이에요. 네 가지 소식이 한 번에 와요.</p>
+        <p class="lc-teaser">12月11日（金よう日）。朝は試験の結果、夜はウィンターフェスティバルです。</p>
+        <ul class="lc-more">
+          <li data-page="2"><h4 lang="ko">이번 주말, 강릉과 광주가 김장을 해요</h4><p>今週末はキムジャンの時です。江陵は12月12日（土よう日）、光州は12月13日（日よう日）です。</p></li>
+          <li data-page="3"><h4 lang="ko">서울의 겨울이 켜져요 — 빛 축제 걷기 코스</h4><p>ソウルウィンターフェスティバルは12月11日から1月31日まで。テーマは「ファンタジア・ソウル」です。</p></li>
+          <li data-page="4"><h4 lang="ko">축구, 마지막까지 — 최종전 결과와 승강전</h4><p>Kリーグ1の最終節は12月5日と6日でした。FCソウルはすでに7回目の優勝を決めています。</p></li>
+          <li data-page="5"><h4 lang="ko">AAA 2026 — 인기상은 정해졌어요, 본상은 아직이에요</h4><p>AAA 2026は12月5日と6日、高雄で開かれました。人気賞は11月5日に決まりました。</p></li>
+          <li data-page="6"><h4 lang="ko">포근한 겨울, 왜 갑자기 추워져요?</h4><p>11月23日の気象見通し。エルニーニョは12月にピークを迎えるので、冬は暖かいままかもしれません。</p></li>
+          <li data-page="7"><h4 lang="ko">실수 병원</h4><p>まちがいクリニック。</p></li>
+        </ul>
+        <div class="lc-word" data-page="1"><p class="lc-term" lang="ko">성적표</p><p class="lc-gloss">成績表。試験の結果が書かれた紙です。</p></div>
+        <ol class="lc-pages" start="2">
+          <li lang="ko">생활</li>
+          <li lang="ko">문화</li>
+          <li lang="ko">스포츠</li>
+          <li lang="ko">청년</li>
+          <li lang="ko">깊이 읽기</li>
+          <li lang="ko">말 공부</li>
+          <li lang="ko">시험과 답</li>
+        </ol>
+      </article>
+      <article class="lc-story">
+        <figure class="lc-media" data-image-slot data-alt="1910年ごろ、凍った湖で2人の男と馬が氷を切るすきを引いています。後ろには松の木があります。">
+          <div class="lc-plate"><span class="lc-mast" lang="zh-cn">Lucerna</span></div>
+          <figcaption>1910年ごろ、凍った湖で氷を切る人々。</figcaption>
+        </figure>
+        <h3 lang="zh-cn">大雪到了，采冰开始了</h3>
+        <p class="lc-excerpt" lang="zh-cn">大雪是二十四节气里第21个，冬天的第3个。12月7日星期一，大雪到了。这一天，第7届哈尔滨采冰节在松花江边启幕：非遗展演、「头冰出水」，再现千年采冰习俗。雪，从江里来。</p>
+        <p class="lc-teaser">月曜日、大雪がやって来ます。松花江では氷の収穫が始まります。</p>
+        <ul class="lc-more">
+          <li data-page="2"><h4 lang="zh-cn">流感换了主角，冬天怎么过？</h4><p>11月から3月はインフルエンザの季節です。今年は3種類の株が同時に流行しています。</p></li>
+          <li data-page="3"><h4 lang="zh-cn">大圣上映了：真假美猴王来了</h4><p>12月5日（土よう日）、アニメ映画「西遊記之真假美猴王」が全国で公開されます。</p></li>
+          <li data-page="4"><h4 lang="zh-cn">CBA一周三赛：辽宁连打两个客场</h4><p>2026-27シーズンのCBAは10月16日から2027年4月7日まで。昇降格が20年ぶりに復活します。</p></li>
+          <li data-page="5"><h4 lang="zh-cn">12月12日：一天三件事</h4><p>12月12日（土よう日）。午前はCET-4、午後はCET-6、夜は映画と買い物です。</p></li>
+          <li data-page="6"><h4 lang="zh-cn">先暖后冷，怎么同时成立？</h4><p>11月30日から12月9日まで、気温は平年より2度から5度高め。その後、寒気がやって来ます。</p></li>
+          <li data-page="7"><h4 lang="zh-cn">易错诊所</h4><p>まちがいクリニック。</p></li>
+        </ul>
+        <div class="lc-word" data-page="1"><p class="lc-term" lang="zh-cn">大雪</p><p class="lc-gloss">大雪、二十四節気の第21番目。冬の3番目です。</p></div>
+        <ol class="lc-pages" start="2">
+          <li lang="zh-cn">生活</li>
+          <li lang="zh-cn">文化</li>
+          <li lang="zh-cn">体育</li>
+          <li lang="zh-cn">青年</li>
+          <li lang="zh-cn">深读</li>
+          <li lang="zh-cn">词语</li>
+          <li lang="zh-cn">测验与答案</li>
+        </ol>
+      </article>
+      <article class="lc-story">
+        <figure class="lc-media" data-image-slot data-alt="1923年、ホワイトハウスの階段で、白いローブの大きな児童合唱団がクリスマスツリーの点灯式で歌っています。">
+          <div class="lc-plate"><span class="lc-mast" lang="zh-tw">Lucerna</span></div>
+          <figcaption>1923年、クリスマスツリーの点灯式で歌う児童合唱団。</figcaption>
+        </figure>
+        <h3 lang="zh-tw">耶誕城演唱會週末登場</h3>
+        <p class="lc-excerpt" lang="zh-tw">2026新北歡樂耶誕城「萌幻巨星耶誕演唱會」12月12日（週六）、13日（週日）晚上6點到10點，在新北市民廣場舉行，兩天一共19組歌手。</p>
+        <p class="lc-teaser">今週末、クリスマスシティのコンサートが新北市市民広場を占めます。</p>
+        <ul class="lc-more">
+          <li data-page="2"><h4 lang="zh-tw">大雪報到，冬天可能是暖冬</h4><p>12月7日（月よう日）、大雪がやって来ます。この冬は暖冬かもしれません。</p></li>
+          <li data-page="3"><h4 lang="zh-tw">香港冬日巡禮，三區小鎮</h4><p>香港冬日巡禮には3つのエリアがあります。中環、尖沙咀、銅鑼湾です。</p></li>
+          <li data-page="4"><h4 lang="zh-tw">TPBL本週四場，週末每天兩場</h4><p>今週はTPBLが4試合。週末は1日2試合です。</p></li>
+          <li data-page="5"><h4 lang="zh-tw">Stray Kids大巨蛋演唱會，12月12日開唱</h4><p>12月12日（土よう日）18時、Stray Kidsが台北ドームで歌います。チケットは完売です。</p></li>
+          <li data-page="6"><h4 lang="zh-tw">12月12日星期六，本週最忙的一天</h4><p>12月12日（土よう日）は今週いちばん忙しい日です。クリスマスシティのコンサートとStray Kidsが同じ夜にあります。</p></li>
+          <li data-page="7"><h4 lang="zh-tw">易錯診所</h4><p>まちがいクリニック。</p></li>
+        </ul>
+        <div class="lc-word" data-page="1"><p class="lc-term" lang="zh-tw">耶誕城</p><p class="lc-gloss">クリスマスシティ。新北市のクリスマスの街。コンサートとイルミネーションがあります。</p></div>
+        <ol class="lc-pages" start="2">
+          <li lang="zh-tw">生活</li>
+          <li lang="zh-tw">文化</li>
+          <li lang="zh-tw">體育</li>
+          <li lang="zh-tw">青年</li>
+          <li lang="zh-tw">深讀</li>
+          <li lang="zh-tw">語言</li>
+          <li lang="zh-tw">測驗與答案</li>
+        </ol>
+      </article>
+      </div>
+    </div>
+  </body>
+</html>

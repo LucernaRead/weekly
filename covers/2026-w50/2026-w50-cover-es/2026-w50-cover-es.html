@@ -1,0 +1,376 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light dark" />
+    <title>La Lucerna · Semanario</title>
+    <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,600;6..72,700;6..72,800&amp;display=swap" rel="stylesheet" />
+    <style>
+      .lucerna-cover { --lc-bg: #fbfaf6; --lc-ink: #302c28; --lc-body: #3a3631; --lc-muted: #6f675d;
+        --lc-line: #d8d2c4; --lc-olive: #46581f; --lc-plate: #efebe1;
+        background: var(--lc-bg); color: var(--lc-body); padding: 8px 24px 28px;
+        font: 16px/1.55 "Newsreader", Georgia, "Noto Serif SC", "Songti SC", serif; }
+      @media (prefers-color-scheme: dark) {
+        .lucerna-cover { --lc-bg: #16180f; --lc-ink: #ece4cd; --lc-body: #cfc9b6; --lc-muted: #9a957f;
+          --lc-line: #3d3f2c; --lc-olive: #a9bf7d; --lc-plate: #26291a; }
+      }
+      .lucerna-cover * { box-sizing: border-box; }
+      .lucerna-cover .lc-wordmark-block { text-align: center; padding: 18px 0 20px; border-bottom: 2px solid var(--lc-ink); }
+      .lucerna-cover .lc-wordmark { margin: 0; color: var(--lc-ink); font-size: clamp(44px, 7vw, 80px); font-weight: 800; line-height: 1; }
+      .lucerna-cover .lc-wm-small { display: block; margin-top: 10px; font-size: 14px; font-weight: 600;
+        letter-spacing: .34em; text-transform: uppercase; color: var(--lc-olive); }
+      .lucerna-cover .lc-hero { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 28px 32px; padding-top: 24px; }
+      .lucerna-cover .lc-story { min-width: 0; }
+      .lucerna-cover .lc-media { margin: 0 0 12px; }
+      .lucerna-cover .lc-plate { display: flex; align-items: center; justify-content: center; aspect-ratio: 3 / 2;
+        background: var(--lc-plate); border: 1px solid var(--lc-line); }
+      .lucerna-cover .lc-mast { font-style: italic; font-size: 22px; color: var(--lc-ink); }
+      .lucerna-cover figcaption { margin-top: 6px; font-size: 12px; color: var(--lc-muted); }
+      .lucerna-cover h3 { margin: 0 0 8px; color: var(--lc-ink); font-size: 22px; line-height: 1.2; }
+      .lucerna-cover p { margin: 0 0 8px; }
+      .lucerna-cover .lc-teaser { color: var(--lc-muted); font-size: 14.5px; }
+      .lucerna-cover .lc-more { margin: 12px 0 0; padding: 10px 0 0; list-style: none; border-top: 1px solid var(--lc-line); }
+      .lucerna-cover .lc-more li + li { margin-top: 10px; }
+      .lucerna-cover .lc-more h4 { margin: 0 0 2px; color: var(--lc-ink); font-size: 16px; line-height: 1.3; }
+      .lucerna-cover .lc-more p { margin: 0; color: var(--lc-muted); font-size: 14px; }
+      .lucerna-cover .lc-word { margin-top: 12px; padding-top: 8px; border-top: 1px solid var(--lc-line); }
+      .lucerna-cover .lc-term { margin: 0; color: var(--lc-ink); font-size: 20px; font-style: italic; font-weight: 700; }
+      .lucerna-cover .lc-gloss { margin: 0; color: var(--lc-muted); font-size: 14px; }
+      .lucerna-cover .lc-pages { margin: 10px 0 0; padding-left: 1.6em; font-size: 14px; color: var(--lc-muted); }
+    </style>
+  </head>
+  <body data-story-langs="en de fr es it pt nl ru ja ko zh-cn zh-tw">
+    <div class="lucerna-cover">
+      <div class="lc-wordmark-block">
+        <h1 class="lc-wordmark">La Lucerna<span class="lc-wm-small">Semanario</span></h1>
+      </div>
+      <div class="lc-hero">
+      <article class="lc-story">
+        <figure class="lc-media" data-image-slot data-alt="El trofeo plateado a la personalidad deportiva del año, con forma de cámara de televisión antigua, sobre un fondo oscuro.">
+          <div class="lc-plate"><span class="lc-mast" lang="en">The Lucerna</span></div>
+          <figcaption>El trofeo a la personalidad deportiva.</figcaption>
+        </figure>
+        <h3 lang="en">Sunday Night, Britain Votes</h3>
+        <p class="lc-excerpt" lang="en">On Sunday, December 13, at 5:45 p.m., Britain votes for its Sports Personality of the Year. The show is live from Salford, on BBC One and iPlayer.</p>
+        <p class="lc-teaser">El domingo por la noche, Gran Bretaña vota a su personalidad deportiva del año, en directo.</p>
+        <ul class="lc-more">
+          <li data-page="2"><h4 lang="en">More Trains, More Seats — and Post It by Friday</h4><p>Desde el domingo 13 hay más trenes y asientos; los paquetes de segunda clase deben enviarse antes del viernes 18 de diciembre.</p></li>
+          <li data-page="3"><h4 lang="en">The Race for Christmas Number One</h4><p>La carrera por el número uno navideño está abierta; el ganador se anuncia el día de Navidad, 25 de diciembre, en BBC Radio 1.</p></li>
+          <li data-page="4"><h4 lang="en">France 40, South Africa 34 — and the Big Games</h4><p>El domingo 29 de noviembre, Francia ganó a Sudáfrica por 40-34 en la primera final del Campeonato de Naciones, en Twickenham.</p></li>
+          <li data-page="5"><h4 lang="en">Ally Pally Lights Up — and Two Dances to the Final</h4><p>El viernes 11 de diciembre empieza el Mundial de dardos en el Alexandra Palace; la semifinal de Strictly es el sábado 12 de diciembre.</p></li>
+          <li data-page="6"><h4 lang="en">The Winter Bills — and the Reading Plan</h4><p>Desde el 1 de enero de 2027, la factura energética típica sube un 26 %, de 1.723 a 2.166 libras al año.</p></li>
+          <li data-page="7"><h4 lang="en">Words of the week</h4><p>Las palabras de la semana: vote, chart, y cómo usarlas.</p></li>
+        </ul>
+        <div class="lc-word" data-page="1"><p class="lc-term" lang="en">vote</p><p class="lc-gloss">elegir votando; un voto es una elección, y un votante es la persona que vota.</p></div>
+        <ol class="lc-pages" start="2">
+          <li lang="en">Life</li>
+          <li lang="en">Culture</li>
+          <li lang="en">Sport</li>
+          <li lang="en">Youth</li>
+          <li lang="en">Deep Read</li>
+          <li lang="en">Language in Hand</li>
+          <li lang="en">Exercises</li>
+        </ol>
+      </article>
+      <article class="lc-story">
+        <figure class="lc-media" data-image-slot data-alt="Un concurrido mercado navideño en Núremberg en el siglo XIX, con puestos, una torre de iglesia y gente con ropa de época.">
+          <div class="lc-plate"><span class="lc-mast" lang="de">Die Lucerna</span></div>
+          <figcaption>Un mercado navideño en Núremberg.</figcaption>
+        </figure>
+        <h3 lang="de">Drei Kerzen, drei Lichterfeste</h3>
+        <p class="lc-excerpt" lang="de">Am Sonntag, dem 13. Dezember, ist der dritte Advent. Drei Kerzen brennen auf dem Adventskranz — und in ganz Deutschland finden an diesem Sonntag hunderte Advents- und Weihnachtsmärkte statt.</p>
+        <p class="lc-teaser">Tres velas, tres fiestas de la luz: tercer Adviento, Lucía y fin de Janucá, todo en un domingo.</p>
+        <ul class="lc-more">
+          <li data-page="2"><h4 lang="de">Das Deutschlandticket wird teurer — und die Fristen laufen</h4><p>Desde el 1 de enero de 2027, el Deutschlandticket cuesta 66,80 euros al mes; hay que cancelarlo antes del jueves 10 de diciembre.</p></li>
+          <li data-page="3"><h4 lang="de">Drei Lichterfeste — Advent, Chanukka, Lucia</h4><p>El domingo 13 de diciembre, el tercer Adviento: Janucá termina el sábado 12 de diciembre, y Lucía también es domingo.</p></li>
+          <li data-page="4"><h4 lang="de">Hoffenheim gegen Bayern — und die Handball-EM geht weiter</h4><p>El domingo 13, el Hoffenheim juega contra el Bayern a las 17:30; Alemania juega contra Eslovaquia en la Eurocopa de balonmano.</p></li>
+          <li data-page="5"><h4 lang="de">Warten auf Wrapped — und Gerüchte aus dem Dschungel</h4><p>Spotify Wrapped se espera alrededor del miércoles 2 de diciembre; RTL anuncia la 20.ª temporada del Dschungelcamp para enero de 2027.</p></li>
+          <li data-page="6"><h4 lang="de">Der Haushalt 2027: 555,94 Milliarden — und die Stromsteuer?</h4><p>El viernes 27, el Bundestag aprobó el presupuesto de 2027: 555.940 millones de euros; el impuesto eléctrico baja a 0,1 céntimos.</p></li>
+          <li data-page="7"><h4 lang="de">Sätze der Woche &amp; Fehlerklinik</h4><p>Las frases de la semana y la clínica de errores.</p></li>
+        </ul>
+        <div class="lc-word" data-page="1"><p class="lc-term" lang="de">Adventskranz</p><p class="lc-gloss">Una corona con cuatro velas: cada domingo antes de Navidad se enciende una vela más.</p></div>
+        <ol class="lc-pages" start="2">
+          <li lang="de">Leben</li>
+          <li lang="de">Kultur</li>
+          <li lang="de">Sport</li>
+          <li lang="de">Jugend</li>
+          <li lang="de">Vertiefung</li>
+          <li lang="de">Sprache</li>
+          <li lang="de">Übungen</li>
+        </ol>
+      </article>
+      <article class="lc-story">
+        <figure class="lc-media" data-image-slot data-alt="La selección francesa de rugby de 1920, con camisetas claras y pantalones cortos, posando en tres filas para la foto de equipo.">
+          <div class="lc-plate"><span class="lc-mast" lang="fr">Le Lucerna</span></div>
+          <figcaption>La selección francesa de rugby en 1920.</figcaption>
+        </figure>
+        <h3 lang="fr">À treize contre quinze, les Bleus arrachent le titre</h3>
+        <p class="lc-excerpt" lang="fr">Dimanche 29 novembre, à Twickenham, le XV de France a gagné le premier Championnat des nations : 40-34 contre l'Afrique du Sud.</p>
+        <p class="lc-teaser">Trece contra quince: Francia arrebata el título mundial después de la sirena, en Twickenham.</p>
+        <ul class="lc-more">
+          <li data-page="2"><h4 lang="fr">Décembre : le Smic, les trains, Noël</h4><p>El martes 1 de diciembre, el Smic subió un 1,6 %, a 1.501,94 euros netos al mes; no hay huelga nacional de trenes anunciada para Navidad.</p></li>
+          <li data-page="3"><h4 lang="fr">Lyon s'illumine : la Fête des Lumières</h4><p>El sábado 5 de diciembre, a las 19:00, Lyon se ilumina: la Fiesta de las Luces abre con 27 obras, hasta el martes 8 de diciembre.</p></li>
+          <li data-page="4"><h4 lang="fr">40-34 : les Bleus champions, la Ligue 1 enchaîne</h4><p>El domingo 29 de noviembre, Francia ganó a Sudáfrica por 40-34 en Twickenham y ganó el primer Campeonato de Naciones.</p></li>
+          <li data-page="5"><h4 lang="fr">Samedi 5 décembre : Star Academy, comédie musicale et écrans</h4><p>El sábado 5 de diciembre, a las 21:10, la gala de Star Academy en TF1, bajo el signo del musical, con Soprano y Angèle como invitados.</p></li>
+          <li data-page="6"><h4 lang="fr">Après l'échec de la CMP : deux budgets, une date butoir</h4><p>El jueves 26 de noviembre, la comisión mixta fracasó; el presupuesto vuelve a la Asamblea el lunes 7 de diciembre.</p></li>
+          <li data-page="7"><h4 lang="fr">Les phrases de la semaine</h4><p>Las frases de la semana.</p></li>
+        </ul>
+        <div class="lc-word" data-page="1"><p class="lc-term" lang="fr">essai</p><p class="lc-gloss">cinco puntos en rugby: el ensayo que dio el título, marcado después de la sirena.</p></div>
+        <ol class="lc-pages" start="2">
+          <li lang="fr">Vie quotidienne</li>
+          <li lang="fr">Culture</li>
+          <li lang="fr">Sport</li>
+          <li lang="fr">Jeunesse &amp; Musique</li>
+          <li lang="fr">Politique</li>
+          <li lang="fr">Langue en main</li>
+          <li lang="fr">Exercices</li>
+        </ol>
+      </article>
+      <article class="lc-story">
+        <figure class="lc-media" data-image-slot data-alt="Una máquina gris de recuento de votos con ruedas, con una pequeña pantalla verde y una ranura de papel arriba.">
+          <div class="lc-plate"><span class="lc-mast" lang="es">La Lucerna</span></div>
+          <figcaption>Una máquina que cuenta los votos.</figcaption>
+        </figure>
+        <h3 lang="es">El resultado oficial del 29-N</h3>
+        <p class="lc-excerpt" lang="es">El domingo 29 de noviembre, España votó en elecciones generales anticipadas, de 9:00 a 20:00 en la Península — en Canarias, los colegios cerraron a las 19:00.</p>
+        <p class="lc-teaser">España votó el 29 de noviembre; el escrutinio oficial va del 4 al 7 de diciembre.</p>
+        <ul class="lc-more">
+          <li data-page="2"><h4 lang="es">El puente divide España en dos</h4><p>El domingo 6 de diciembre es el Día de la Constitución; el lunes 7 es festivo en nueve comunidades y Melilla.</p></li>
+          <li data-page="3"><h4 lang="es">La tercera vela y el belén: el Adviento, semana a semana</h4><p>El Adviento empezó el domingo 29 de noviembre; la tercera vela se enciende el domingo 13 de diciembre.</p></li>
+          <li data-page="4"><h4 lang="es">La jornada 16: el Barça visita Málaga y el Madrid recibe a Osasuna</h4><p>La jornada 16 se juega del viernes 11 al lunes 14 de diciembre; el Barça visita al Málaga el sábado 12.</p></li>
+          <li data-page="5"><h4 lang="es">GTA VI no se apaga: tres semanas después, sigue mandando</h4><p>GTA VI salió el 19 de noviembre; tres semanas después, sigue entre los hashtags más vistos en el TikTok español.</p></li>
+          <li data-page="6"><h4 lang="es">Cómo se lee un escrutinio: del 29-N al 23 de diciembre</h4><p>Cómo se lee un escrutinio: del voto del 29-N al 23 de diciembre.</p></li>
+          <li data-page="7"><h4 lang="es">Frases de la semana</h4><p>Las frases de la semana.</p></li>
+        </ul>
+        <div class="lc-word" data-page="1"><p class="lc-term" lang="es">el escrutinio</p><p class="lc-gloss">el recuento oficial: las juntas provinciales cuentan de nuevo todos los votos, también el voto exterior.</p></div>
+        <ol class="lc-pages" start="2">
+          <li lang="es">Vida</li>
+          <li lang="es">Cultura</li>
+          <li lang="es">Deporte</li>
+          <li lang="es">Juventud</li>
+          <li lang="es">A fondo</li>
+          <li lang="es">Lengua</li>
+          <li lang="es">Ejercicios</li>
+        </ol>
+      </article>
+      <article class="lc-story">
+        <figure class="lc-media" data-image-slot data-alt="Un viejo estadio italiano con una pista ovalada alrededor del campo, visto desde arriba en una foto aérea en blanco y negro.">
+          <div class="lc-plate"><span class="lc-mast" lang="it">La Lucerna</span></div>
+          <figcaption>Un viejo estadio italiano.</figcaption>
+        </figure>
+        <h3 lang="it">Domenica a Belfast: l'Italia scopre il girone</h3>
+        <p class="lc-excerpt" lang="it">Domenica 6 dicembre, alle 18, a Belfast, l'Italia scopre le avversarie: è il sorteggio delle qualificazioni a Euro 2028.</p>
+        <p class="lc-teaser">El domingo, en Belfast, Italia conoce su grupo para la Eurocopa 2028.</p>
+        <ul class="lc-more">
+          <li data-page="2"><h4 lang="it">Il ponte dell'Immacolata: quattro giorni di festa</h4><p>El martes 8 de diciembre es la Inmaculada; con el lunes 7 libre, son cuatro días de fiesta.</p></li>
+          <li data-page="3"><h4 lang="it">Otello alla Scala: la Prima del 7 dicembre</h4><p>El lunes 7 de diciembre, a las 18:00, La Scala abre la temporada con el Otello de Verdi.</p></li>
+          <li data-page="4"><h4 lang="it">La 13ª giornata: la Lazio in vetta</h4><p>Jornada 13: el Lazio gana al Torino por 2-1 y sigue líder con 35 puntos.</p></li>
+          <li data-page="5"><h4 lang="it">Sarà Sanremo: sei voci, un posto</h4><p>El viernes 11 de diciembre, a las 21:30 en Rai 1, Sarà Sanremo elige al 24.º Campione.</p></li>
+          <li data-page="6"><h4 lang="it">La manovra: la settimana dei voti veri</h4><p>La ley de presupuestos se vota esta semana; crecimiento del +0,8 % y déficit del 3,4 % en 2027.</p></li>
+          <li data-page="7"><h4 lang="it">Frasi della settimana</h4><p>Las frases de la semana.</p></li>
+        </ul>
+        <div class="lc-word" data-page="1"><p class="lc-term" lang="it">il sorteggio</p><p class="lc-gloss">el sorteo: decide quién juega contra quién.</p></div>
+        <ol class="lc-pages" start="2">
+          <li lang="it">Vita</li>
+          <li lang="it">Cultura</li>
+          <li lang="it">Sport</li>
+          <li lang="it">Giovani</li>
+          <li lang="it">Approfondimento</li>
+          <li lang="it">Lingua</li>
+          <li lang="it">Valutazione</li>
+        </ol>
+      </article>
+      <article class="lc-story">
+        <figure class="lc-media" data-image-slot data-alt="El estadio Mané Garrincha, en Brasilia, una gran arena redonda con columnas blancas, visto desde el aire en un día soleado.">
+          <div class="lc-plate"><span class="lc-mast" lang="pt">A Lucerna</span></div>
+          <figcaption>El estadio Mané Garrincha, en Brasilia.</figcaption>
+        </figure>
+        <h3 lang="pt">Grêmio × Palmeiras: a final em jogo único</h3>
+        <p class="lc-excerpt" lang="pt">No domingo, 6 de dezembro, às 16h, Grêmio e Palmeiras decidem a Copa do Brasil no Mané Garrincha, em Brasília.</p>
+        <p class="lc-teaser">El domingo, Grêmio y Palmeiras deciden la Copa de Brasil en un solo partido, en Brasilia.</p>
+        <ul class="lc-more">
+          <li data-page="2"><h4 lang="pt">A segunda parcela do 13º: o dinheiro de dezembro</h4><p>La segunda cuota del decimotercer sueldo llega el viernes 18 de diciembre.</p></li>
+          <li data-page="3"><h4 lang="pt">A árvore do Ibirapuera acendeu</h4><p>El sábado 5 de diciembre, a las 19:00, se encendió el árbol de Ibirapuera: 57 metros y más de 200.000 LED.</p></li>
+          <li data-page="4"><h4 lang="pt">Quarta, 2: dez jogos, uma taça e duas vagas no Z-4</h4><p>El miércoles 2 de diciembre, a las 21:30, diez partidos a la vez deciden el Brasileirão; el Flamengo recibe el trofeo.</p></li>
+          <li data-page="5"><h4 lang="pt">Fuvest: a segunda fase é no domingo e na segunda</h4><p>El domingo 6 y el lunes 7 de diciembre, la segunda fase de la Fuvest.</p></li>
+          <li data-page="6"><h4 lang="pt">O mínimo de 2027: de R$ 1.621 a R$ 1.741</h4><p>El salario mínimo de 2027 se prevé en R$1.741 desde el 1 de enero de 2027, frente a R$1.621.</p></li>
+          <li data-page="7"><h4 lang="pt">Frases da semana</h4><p>Las frases de la semana.</p></li>
+        </ul>
+        <div class="lc-word" data-page="1"><p class="lc-term" lang="pt">jogo único</p><p class="lc-gloss">un solo partido decide el título: quien gana levanta el trofeo.</p></div>
+        <ol class="lc-pages" start="2">
+          <li lang="pt">Vida</li>
+          <li lang="pt">Cultura</li>
+          <li lang="pt">Esporte</li>
+          <li lang="pt">Jovens</li>
+          <li lang="pt">Aprofundamento</li>
+          <li lang="pt">Língua</li>
+          <li lang="pt">Avaliação</li>
+        </ol>
+      </article>
+      <article class="lc-story">
+        <figure class="lc-media" data-image-slot data-alt="Un reloj de bolsillo abierto con cadena de oro, sobre tela de seda azul claro y rosa doblada.">
+          <div class="lc-plate"><span class="lc-mast" lang="nl">De Lucerna</span></div>
+          <figcaption>Un reloj de bolsillo sobre una tela de seda.</figcaption>
+        </figure>
+        <h3 lang="nl">Maandag hoor je de top 10!</h3>
+        <p class="lc-excerpt" lang="nl">Op maandag 7 december om 17:00 uur hoor je de top 10 van de Top 2000 op NPO Radio 2. Stemmen kan tot 16:00 uur — dan sluit de stemming.</p>
+        <p class="lc-teaser">El lunes a las 17:00, se anuncia el top 10 del Top 2000 en NPO Radio 2.</p>
+        <ul class="lc-more">
+          <li data-page="2"><h4 lang="nl">Van Sinterklaas naar Kerstmis: de kerstmarkten zijn open</h4><p>Desde San Nicolás hasta Navidad, los mercados navideños están abiertos.</p></li>
+          <li data-page="3"><h4 lang="nl">Licht in de donkerste maand</h4><p>El viernes 11 de diciembre, a las 19:50, Gouda bij Kaarslicht; el sábado 12 de diciembre, el Dickens Festijn en Deventer.</p></li>
+          <li data-page="4"><h4 lang="nl">Een Europese week en speelronde 16</h4><p>El miércoles 9 de diciembre, a las 21:00, el PSV juega contra el Atlético; jornada 16.</p></li>
+          <li data-page="5"><h4 lang="nl">Stemmen, zingen, overleven</h4><p>El viernes 4 de diciembre, el festival 3voor12 Song van het Jaar en Utrecht; la votación del Top 2000 cierra el lunes 7 a las 16:00.</p></li>
+          <li data-page="6"><h4 lang="nl">Kan het Belastingplan door de Eerste Kamer?</h4><p>El lunes 7 y el martes 8 de diciembre, la Cámara Alta debate el plan fiscal de 2027; la votación es el martes 15 de diciembre.</p></li>
+          <li data-page="7"><h4 lang="nl">Zinnen van de week</h4><p>Las frases de la semana.</p></li>
+        </ul>
+        <div class="lc-word" data-page="1"><p class="lc-term" lang="nl">de top 10</p><p class="lc-gloss">las diez mejores canciones de todos los tiempos.</p></div>
+        <ol class="lc-pages" start="2">
+          <li lang="nl">Leven</li>
+          <li lang="nl">Cultuur</li>
+          <li lang="nl">Sport</li>
+          <li lang="nl">Jongeren</li>
+          <li lang="nl">Verdieping</li>
+          <li lang="nl">Taal</li>
+          <li lang="nl">Toets</li>
+        </ol>
+      </article>
+      <article class="lc-story">
+        <figure class="lc-media" data-image-slot data-alt="La catedral de San Basilio en Moscú bajo la nieve, sus coloridas cúpulas bulbosas sobre una plaza blanca y una calle nevada.">
+          <div class="lc-plate"><span class="lc-mast" lang="ru">Lucerna</span></div>
+          <figcaption>La catedral de San Basilio en la nieve.</figcaption>
+        </figure>
+        <h3 lang="ru">«Зенит» лидирует, а в воскресенье — дерби</h3>
+        <p class="lc-excerpt" lang="ru">16-й тур играли 28–30 ноября. «Зенит» разгромил ЦСКА 4:1 в Москве: дубль Максима Глушенкова. «Зенит» — первый после 16 туров, 34 очка.</p>
+        <p class="lc-teaser">El Zenit lidera tras 16 jornadas, y el domingo llega el derbi Spartak–Dynamo.</p>
+        <ul class="lc-more">
+          <li data-page="2"><h4 lang="ru">Катки и ярмарки: куда пойти 7–13 декабря</h4><p>Esta semana las pistas de hielo abren todos los días; 17 pistas en los parques de Moscú, y la del parque Gorki abre el viernes 4 de diciembre.</p></li>
+          <li data-page="3"><h4 lang="ru">«Ёлки 13» и «Декабрьские вечера»</h4><p>El jueves 10 de diciembre, Yolki 13 se estrena en los cines, y El cascanueces sobre hielo empieza el mismo día.</p></li>
+          <li data-page="4"><h4 lang="ru">16-й тур: итоги + финал Гран-при</h4><p>Jornada 16, 28-30 de noviembre: el Zenit ganó al CSKA por 4-1 y lidera con 34 puntos; la final del Gran Premio es del 10 al 13 de diciembre.</p></li>
+          <li data-page="5"><h4 lang="ru">GTA VI, ИИ-агенты и новогодние песни</h4><p>GTA VI salió el 19 de noviembre; tres semanas después se sigue hablando de él, y GigaChat 4 se presentó el 26 de noviembre.</p></li>
+          <li data-page="6"><h4 lang="ru">ИИ-агенты и добрые дела</h4><p>En noviembre, los agentes de IA llegaron a Rusia: GigaChat 4 planifica el trabajo solo, y el Pin de Yandex graba conversaciones.</p></li>
+          <li data-page="7"><h4 lang="ru">Фразы недели</h4><p>Las frases de la semana.</p></li>
+        </ul>
+        <div class="lc-word" data-page="1"><p class="lc-term" lang="ru">дерби</p><p class="lc-gloss">un partido entre dos equipos de la misma ciudad.</p></div>
+        <ol class="lc-pages" start="2">
+          <li lang="ru">Жизнь</li>
+          <li lang="ru">Культура</li>
+          <li lang="ru">Спорт</li>
+          <li lang="ru">Молодёжь</li>
+          <li lang="ru">Большой разбор</li>
+          <li lang="ru">Язык</li>
+          <li lang="ru">Тест</li>
+        </ol>
+      </article>
+      <article class="lc-story">
+        <figure class="lc-media" data-image-slot data-alt="Una página abierta de un viejo diccionario japonés, con densas columnas de palabras japonesas en letra pequeña.">
+          <div class="lc-plate"><span class="lc-mast" lang="ja">Lucerna</span></div>
+          <figcaption>Un diccionario japonés abierto.</figcaption>
+        </figure>
+        <h3 lang="ja">2026年のことば、大賞は『___』</h3>
+        <p class="lc-excerpt" lang="ja">流行語の大賞は、1日（火よう日）に発表されます。『2026 T&amp;D保険グループ新語・流行語大賞』です。トップテンと大賞は、12月1日（火よう日）午後2時に、東京會舘で発表されます。</p>
+        <p class="lc-teaser">La palabra de moda de 2026 se anuncia el 1 de diciembre, y también la palabra del año.</p>
+        <ul class="lc-more">
+          <li data-page="2"><h4 lang="ja">12月10日、ボーナスの日</h4><p>El jueves 10 de diciembre se paga la paga extra de invierno; los funcionarios reciben 2,375 meses.</p></li>
+          <li data-page="3"><h4 lang="ja">歌の祭典、12月9日</h4><p>El miércoles 9 de diciembre, el FNS Song Festival se emite en directo; el follaje otoñal de Kioto está en su mejor momento el 14.</p></li>
+          <li data-page="4"><h4 lang="ja">GPファイナル、日本女子3人</h4><p>La final del Gran Premio se abre el jueves 10 de diciembre en Chongqing; compiten tres japonesas.</p></li>
+          <li data-page="5"><h4 lang="ja">M-1、準決勝は3日</h4><p>La semifinal del M-1 es el jueves 3 de diciembre, en el NEW PIER HALL de Tokio.</p></li>
+          <li data-page="6"><h4 lang="ja">ボーナスとGP、数字を読む</h4><p>Leer los números: la paga extra y el Gran Premio, y por qué la J-League cambia de temporada.</p></li>
+          <li data-page="7"><h4 lang="ja">今週のフレーズ</h4><p>Las frases de la semana.</p></li>
+        </ul>
+        <div class="lc-word" data-page="1"><p class="lc-term" lang="ja">流行語</p><p class="lc-gloss">una palabra de moda: una palabra que todo el mundo usa este año.</p></div>
+        <ol class="lc-pages" start="2">
+          <li lang="ja">生活</li>
+          <li lang="ja">文化</li>
+          <li lang="ja">スポーツ</li>
+          <li lang="ja">若者・エンタメ</li>
+          <li lang="ja">深読み</li>
+          <li lang="ja">ことば</li>
+          <li lang="ja">テストと答え</li>
+        </ol>
+      </article>
+      <article class="lc-story">
+        <figure class="lc-media" data-image-slot data-alt="Estudiantes sentados en largas mesas de madera en una biblioteca, leyendo libros y trabajando con portátiles bajo lámparas cálidas.">
+          <div class="lc-plate"><span class="lc-mast" lang="ko">Lucerna</span></div>
+          <figcaption>Estudiantes estudiando en una biblioteca.</figcaption>
+        </figure>
+        <h3 lang="ko">12월 11일 금요일, 네 가지 소식이 한 번에</h3>
+        <p class="lc-excerpt" lang="ko">12월 11일 금요일은 바쁜 날이에요. 아침에는 수험생이 성적표를 받아요. 오전 10시에는 한능검 결과도 나와요. 저녁에는 서울윈터페스티벌이 열려요. 원주 오크밸리 스키장도 이날 문을 열 예정이에요. 네 가지 소식이 한 번에 와요.</p>
+        <p class="lc-teaser">Viernes 11 de diciembre: exámenes por la mañana, festival de invierno por la noche.</p>
+        <ul class="lc-more">
+          <li data-page="2"><h4 lang="ko">이번 주말, 강릉과 광주가 김장을 해요</h4><p>Este fin de semana toca hacer kimchi: Gangneung el sábado 12 de diciembre y Gwangju el domingo 13 de diciembre.</p></li>
+          <li data-page="3"><h4 lang="ko">서울의 겨울이 켜져요 — 빛 축제 걷기 코스</h4><p>El Festival de Invierno de Seúl va del 11 de diciembre al 31 de enero; el tema es Fantasia Seoul.</p></li>
+          <li data-page="4"><h4 lang="ko">축구, 마지막까지 — 최종전 결과와 승강전</h4><p>La última jornada de la K League 1 fue el 5 y 6 de diciembre; el FC Seúl ya aseguró su séptimo título.</p></li>
+          <li data-page="5"><h4 lang="ko">AAA 2026 — 인기상은 정해졌어요, 본상은 아직이에요</h4><p>Los AAA 2026 fueron el 5 y 6 de diciembre en Kaohsiung; los premios de popularidad se decidieron el 5 de noviembre.</p></li>
+          <li data-page="6"><h4 lang="ko">포근한 겨울, 왜 갑자기 추워져요?</h4><p>El pronóstico del 23 de noviembre: El Niño llega a su máximo en diciembre, así que el invierno puede seguir siendo cálido.</p></li>
+          <li data-page="7"><h4 lang="ko">실수 병원</h4><p>La clínica de errores.</p></li>
+        </ul>
+        <div class="lc-word" data-page="1"><p class="lc-term" lang="ko">성적표</p><p class="lc-gloss">el boletín de notas: el papel con los resultados del examen.</p></div>
+        <ol class="lc-pages" start="2">
+          <li lang="ko">생활</li>
+          <li lang="ko">문화</li>
+          <li lang="ko">스포츠</li>
+          <li lang="ko">청년</li>
+          <li lang="ko">깊이 읽기</li>
+          <li lang="ko">말 공부</li>
+          <li lang="ko">시험과 답</li>
+        </ol>
+      </article>
+      <article class="lc-story">
+        <figure class="lc-media" data-image-slot data-alt="Dos hombres y un caballo tirando de un arado de hielo por un lago helado, con pinos detrás, hacia 1910.">
+          <div class="lc-plate"><span class="lc-mast" lang="zh-cn">Lucerna</span></div>
+          <figcaption>Cortando hielo en un lago helado, hacia 1910.</figcaption>
+        </figure>
+        <h3 lang="zh-cn">大雪到了，采冰开始了</h3>
+        <p class="lc-excerpt" lang="zh-cn">大雪是二十四节气里第21个，冬天的第3个。12月7日星期一，大雪到了。这一天，第7届哈尔滨采冰节在松花江边启幕：非遗展演、「头冰出水」，再现千年采冰习俗。雪，从江里来。</p>
+        <p class="lc-teaser">El lunes llega la Gran Nieve, y la cosecha de hielo empieza en el río Songhua.</p>
+        <ul class="lc-more">
+          <li data-page="2"><h4 lang="zh-cn">流感换了主角，冬天怎么过？</h4><p>De noviembre a marzo es temporada de gripe; este año tres cepas de gripe circulan a la vez.</p></li>
+          <li data-page="3"><h4 lang="zh-cn">大圣上映了：真假美猴王来了</h4><p>El sábado 5 de diciembre, la película de animación El Rey Mono: el verdadero y el falso se estrena en toda China.</p></li>
+          <li data-page="4"><h4 lang="zh-cn">CBA一周三赛：辽宁连打两个客场</h4><p>La temporada 2026-27 de la CBA va del 16 de octubre al 7 de abril de 2027; el ascenso y el descenso vuelven después de 20 años.</p></li>
+          <li data-page="5"><h4 lang="zh-cn">12月12日：一天三件事</h4><p>El sábado 12 de diciembre: CET-4 por la mañana, CET-6 por la tarde, cine y compras por la noche.</p></li>
+          <li data-page="6"><h4 lang="zh-cn">先暖后冷，怎么同时成立？</h4><p>Del 30 de noviembre al 9 de diciembre: temperaturas de 2 a 5 grados por encima de lo normal; luego llega una ola de frío.</p></li>
+          <li data-page="7"><h4 lang="zh-cn">易错诊所</h4><p>La clínica de errores.</p></li>
+        </ul>
+        <div class="lc-word" data-page="1"><p class="lc-term" lang="zh-cn">大雪</p><p class="lc-gloss">Gran Nieve, el 21.º término solar: el tercero del invierno.</p></div>
+        <ol class="lc-pages" start="2">
+          <li lang="zh-cn">生活</li>
+          <li lang="zh-cn">文化</li>
+          <li lang="zh-cn">体育</li>
+          <li lang="zh-cn">青年</li>
+          <li lang="zh-cn">深读</li>
+          <li lang="zh-cn">词语</li>
+          <li lang="zh-cn">测验与答案</li>
+        </ol>
+      </article>
+      <article class="lc-story">
+        <figure class="lc-media" data-image-slot data-alt="Un gran coro infantil con túnicas blancas canta en las escalinatas de la Casa Blanca en el encendido del árbol de Navidad, en 1923.">
+          <div class="lc-plate"><span class="lc-mast" lang="zh-tw">Lucerna</span></div>
+          <figcaption>Un coro infantil, Navidad de 1923.</figcaption>
+        </figure>
+        <h3 lang="zh-tw">耶誕城演唱會週末登場</h3>
+        <p class="lc-excerpt" lang="zh-tw">2026新北歡樂耶誕城「萌幻巨星耶誕演唱會」12月12日（週六）、13日（週日）晚上6點到10點，在新北市民廣場舉行，兩天一共19組歌手。</p>
+        <p class="lc-teaser">Este fin de semana, el concierto de la Ciudad Navideña toma la plaza cívica de Nueva Taipéi.</p>
+        <ul class="lc-more">
+          <li data-page="2"><h4 lang="zh-tw">大雪報到，冬天可能是暖冬</h4><p>El lunes 7 de diciembre llega la Gran Nieve; este invierno puede ser cálido.</p></li>
+          <li data-page="3"><h4 lang="zh-tw">香港冬日巡禮，三區小鎮</h4><p>El WinterFest de Hong Kong tiene tres zonas: Central, Tsim Sha Tsui y Causeway Bay.</p></li>
+          <li data-page="4"><h4 lang="zh-tw">TPBL本週四場，週末每天兩場</h4><p>Cuatro partidos de la TPBL esta semana, dos cada día del fin de semana.</p></li>
+          <li data-page="5"><h4 lang="zh-tw">Stray Kids大巨蛋演唱會，12月12日開唱</h4><p>El sábado 12 de diciembre, a las 18:00, Stray Kids tocan en el Taipei Dome; las entradas están agotadas.</p></li>
+          <li data-page="6"><h4 lang="zh-tw">12月12日星期六，本週最忙的一天</h4><p>El sábado 12 de diciembre es el día más ajetreado de la semana: el concierto de la Ciudad Navideña y Stray Kids la misma noche.</p></li>
+          <li data-page="7"><h4 lang="zh-tw">易錯診所</h4><p>La clínica de errores.</p></li>
+        </ul>
+        <div class="lc-word" data-page="1"><p class="lc-term" lang="zh-tw">耶誕城</p><p class="lc-gloss">Ciudad Navideña: la ciudad navideña de Nueva Taipéi, con concierto y luces.</p></div>
+        <ol class="lc-pages" start="2">
+          <li lang="zh-tw">生活</li>
+          <li lang="zh-tw">文化</li>
+          <li lang="zh-tw">體育</li>
+          <li lang="zh-tw">青年</li>
+          <li lang="zh-tw">深讀</li>
+          <li lang="zh-tw">語言</li>
+          <li lang="zh-tw">測驗與答案</li>
+        </ol>
+      </article>
+      </div>
+    </div>
+  </body>
+</html>
