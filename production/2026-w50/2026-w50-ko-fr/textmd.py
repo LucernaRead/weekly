@@ -193,20 +193,20 @@ def collect(build_dir):
                                         # .match_set are exercise items; tag them so
                                         # the dedup below keeps one copy per call
                                         # site (per exercise block), not one per book.
-                                        items.append((cur, ln, seq, s, is_ex_item, False, False)); seq += 1
+                                        items.append((cur, ln, seq, s, is_ex_item, False, False, method == "head")); seq += 1
                         # keyword body= for .ex (any receiver)
                         for kw in node.keywords:
                             if kw.arg in ("body", "opts") and method == "ex":
                                 for ln, s in strings_from(kw.value):
                                     if is_exercise_prose(s):
-                                        items.append((cur, ln, seq, s, True, False, False)); seq += 1
+                                        items.append((cur, ln, seq, s, True, False, False, False)); seq += 1
                         # F8: match_set head= kwarg (P2/P4 "D　짝 맞추기" heading)
                         if method == "match_set":
                             for kw in node.keywords:
                                 if kw.arg == "head":
                                     for ln, s in strings_from(kw.value):
                                         if is_prose(s):
-                                            items.append((cur, ln, seq, s, False, False, False)); seq += 1
+                                            items.append((cur, ln, seq, s, False, False, False, True)); seq += 1
                 # module-level prose constants (topics, briefs, nums, rows, quotes, letters...)
                 if isinstance(node, ast.Assign) and isinstance(node.value, (ast.List, ast.Tuple, ast.Dict)):
                     skip_names = {"OUT"}
@@ -223,18 +223,18 @@ def collect(build_dir):
                                     # legitimately labels several rows).
                                     for ln, s in strings_from(row):
                                         if is_cell(s):
-                                            items.append((cur, ln, seq, s, False, True, True)); seq += 1
+                                            items.append((cur, ln, seq, s, False, True, True, False)); seq += 1
                                     continue
                                 for ln, s in strings_from(row):
                                     # fix2/M6: data records — short_ok admits a short
                                     # heading ("O TETRA"); is_rec=True marks the item
                                     # as a record element for the dedup below.
                                     if is_prose(s, short_ok=True):
-                                        items.append((cur, ln, seq, s, False, True, False)); seq += 1
+                                        items.append((cur, ln, seq, s, False, True, False, False)); seq += 1
                         else:  # Dict — no row structure; keep the old path.
                             for ln, s in strings_from(node.value):
                                 if is_prose(s, short_ok=True):
-                                    items.append((cur, ln, seq, s, False, True, False)); seq += 1
+                                    items.append((cur, ln, seq, s, False, True, False, False)); seq += 1
                 # A1 (D6 fix 2026-11-11): module-level plain-string assignments
                 # (wt/lt/lcn/etvous/MODELO...). A top-level `x = "..."` is prose
                 # used twice (wrap() for box height + p.para/f.para print); the
@@ -242,7 +242,7 @@ def collect(build_dir):
                 # drops ast.Name args, so these were silently missing from text.md.
                 if isinstance(node, ast.Assign) and isinstance(node.value, ast.Constant) and isinstance(node.value.value, str):
                     if is_prose(node.value.value, short_ok=True):
-                        items.append((cur, node.value.lineno, seq, node.value.value, False, True, False)); seq += 1
+                        items.append((cur, node.value.lineno, seq, node.value.value, False, True, False, False)); seq += 1
     # sort by (page, file order approx via seq) — seq already reflects file
     # order; keep seq order, group by page preserving first-seen page order
     # R2-1 (2026-11-12): the old global `seen` dedup (one copy of each
@@ -257,9 +257,22 @@ def collect(build_dir):
     # either, so a prose line that happens to share an exercise string is
     # still kept in its own place.
     seen = set()
+    seen_head = set()
     pages = {}
-    for pg, ln, sq, s, is_ex, is_rec, is_cell_item in sorted(items, key=lambda t: t[2]):
+    for pg, ln, sq, s, is_ex, is_rec, is_cell_item, is_head in sorted(items, key=lambda t: t[2]):
         norm = re.sub(r"\s+", " ", s).strip()
+        # sync-C (2026-12-05): a section head repeats verbatim across pages
+        # ("D\u3000\ubb38\uc7a5 \ub9cc\ub4e4\uae30" P6+P8, "A\u3000\uc774\ud574" P2/P3/P4/P5...).
+        # The global dedup kept only the first copy, so later pages lost
+        # their heading in .text.md (ko-de F2: P8 Q133-136 filed under C).
+        # Heads are therefore deduped per (page, string): one copy per page.
+        if is_head:
+            hkey = (pg, norm)
+            if hkey in seen_head:
+                continue
+            seen_head.add(hkey)
+            pages.setdefault(pg, []).append(norm)
+            continue
         # fix3/M7: a record cell is kept once per row it belongs to (the
         # same date/competition legitimately labels several rows), never
         # collapsed by the global dedup — same rationale as the per-call-site

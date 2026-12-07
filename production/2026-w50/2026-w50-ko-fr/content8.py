@@ -23,8 +23,8 @@ f.ex("B1", "Texte à trous", "B", "Résultats du CSAT le 11 décembre",
      "수능 성적은 12월 ___일에 나와요. (A. 7 · B. 11)", size=13.8, gap=0)
 f.ex("B1", "Texte à trous", "A", "Le Festival d'hiver de Séoul ouvre le 11 décembre",
      "서울윈터페스티벌은 12월 ___일에 열려요. (A. 11 · B. 9)", size=13.8, gap=0)
-f.ex("B1", "Texte à trous", "B", "Barrage, match retour le 13 décembre",
-     "승강 2차전은 12월 ___일에 열려요. (A. 9 · B. 13)", size=13.8, gap=0)
+f.ex("B1", "Texte à trous", "B", "Barrage, match retour le 12 décembre",
+     "승강 2차전은 12월 ___일에 열려요. (A. 9 · B. 12)", size=13.8, gap=0)
 f.ex("B1", "Texte à trous", "A", "Oak Valley ouvre le 11 décembre (prévu)",
      "오크밸리는 12월 ___일에 개장 예정이에요. (A. 11 · B. 4)", size=13.8, gap=0)
 f.ex("B1", "Texte à trous", "A", "Débuts de NMIXX au Japon le 9 décembre",
