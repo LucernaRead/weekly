@@ -1,7 +1,8 @@
 # -*- coding: utf-8 -*-
 # W50 zh-tw core, VOL.7: P5 youth, P6 deep read.
-# P5: Stray Kids Taipei Dome Dec 12 + Dec 5 concert-night review (TO-FILL)
-#     + AAA Kaohsiung review (winners TO-FILL) + Ashin Dec 6 review (TO-FILL).
+# P5: Stray Kids Taipei Dome Dec 12 + Dec 5 concert-night review (filled 2026-12-06)
+#     + AAA Kaohsiung review (Day 1 winners filled; Day 2 pending, evening
+#     follow-up) + Ashin Dec 6 review (pending, evening follow-up).
 # P6: Christmas-economy deep read — Dec 12, the busiest day; timeline Dec 7-13.
 import sys, os
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -16,15 +17,15 @@ p = BSPage4()
 p.band("青年　Giovani", "Lucerna", "第5版　Stray Kids　開唱夜　AAA　Stray Kids, notte dei concerti, AAA")
 f = Flow(p, [(COLX[i], CW) for i in range(3)], 208, 2560, tag="P5-main")
 f.title("Stray Kids大巨蛋，12月12日開唱", 32)
-f.para("Stray Kids台北只有一場：世界巡演〈RUN IT TAIPEI〉12月12日（週六）晚上6點在台北大巨蛋開唱，票價2,880元到6,880元，VIP套票7,880元，門票已經全部賣完。台北市政府把12月12日下午2點到晚上10點列為重大活動，散場時捷運國父紀念館站人多，要提早出門。")
-f.para("同一個巡演的香港站12月5日在啟德體育園，現場情況請見右邊的待補框。第一次在台北大巨蛋開專場，對歌迷來說，是今年最重要的一晚。")
-f.gloss("Gli Stray Kids suonano il 12 dicembre al Taipei Dome: è l'unico concerto a Taiwan, i biglietti sono esauriti. Prezzi da 2.880 a 6.880 dollari; all'uscita la stazione MRT Sun Yat-sen Memorial Hall sarà affollata: esci in anticipo.")
+f.para("Stray Kids台北只有一場：世界巡演〈RUN IT TAIPEI〉12月12日（週六）晚上6點在台北大巨蛋開唱，票價2,880元到6,880元，VIP套票7,880元，門票還在賣。台北市政府把12月12日下午2點到晚上10點列為重大活動，散場時捷運國父紀念館站人多，要提早出門。")
+f.para("同一個巡演的香港站12月5日在啟德體育園，現場情況請見右邊的現場框。第一次在台北大巨蛋開專場，對歌迷來說，是今年最重要的一晚。")
+f.gloss("Gli Stray Kids suonano il 12 dicembre al Taipei Dome: è l'unico concerto a Taiwan, i biglietti sono ancora in vendita. Prezzi da 2.880 a 6.880 dollari; all'uscita la stazione MRT Sun Yat-sen Memorial Hall sarà affollata: esci in anticipo.")
 f.title("12月5日，台港同夜開唱", 32)
 f.para("12月5日（週六）晚上，台北和香港同一晚有四場大秀：劉若英《飛行日》巡演最終回，晚上6點30分在台北小巨蛋；韓國獨立搖滾JANNABI亞巡最終站，晚上6點在台北流行音樂中心；Stray Kids在香港啟德體育園；RubberBand《沐光公園》音樂會，晚上7點30分在西九文化區安盛竹翠公園。香港迪士尼聖誕音樂會最後兩場也在12月5日、6日晚上7點15分，鋼琴家涂毓麟和超過100位香港兒童合唱團一起演出。")
-f.para("四場演出的現場情況，請見右邊的待補框。想去的人，要先查票價和交通：JANNABI票價1,980元到4,980元，Stray Kids香港站座位799港元到2,299港元，RubberBand票價580、780、980港元。")
+f.para("四場演出的現場情況，請見右邊的現場框。想去的人，要先查票價和交通：JANNABI票價1,980元到4,980元，Stray Kids香港站座位799港元到2,299港元，RubberBand票價580、780、980港元。")
 f.gloss("La sera del 5 dicembre Taipei e Hong Kong ospitano quattro grandi spettacoli nella stessa notte: 劉若英 alla Taipei Arena, i JANNABI al Taipei Music Center, gli Stray Kids a Kai Tak, i RubberBand a West Kowloon. Anche gli ultimi due concerti natalizi Disney sono il 5 e il 6 dicembre, con il pianista 涂毓麟 e un coro di bambini.")
 f.title("AAA高雄兩天，阿信小巨蛋開唱", 32)
-f.para("第11屆AAA亞洲明星盛典12月5日（週六）、6日（週日）在高雄國家體育場連續兩天舉行，首度擴大為雙日，兩天一共10萬張門票售罄。12月5日由TWICE子瑜和ZEROBASEONE成韓彬主持，台灣代表告五人登台；12月6日由IVE張員瑛和池昌旭主持，子瑜改以歌手身分演出。得獎名單請見右邊的待補框。阿信第一次個人演唱會《ASHIN LIVE 阿信．創作現場｜不見不散》12月6日（週日）晚上7點在台北小巨蛋，阿信出道至今創作超過246首歌曲，票價800元到4,500元。現場情況請見右邊的待補框。")
+f.para("第11屆AAA亞洲明星盛典12月5日（週六）、6日（週日）在高雄國家體育場連續兩天舉行，首度雙日，兩天一共10萬張門票售罄。12月5日由TWICE子瑜和ZEROBASEONE成韓彬主持，台灣代表告五人登台；12月6日由IVE張員瑛和池昌旭主持，子瑜改以歌手身分演出。得獎名單請見右邊的現場框。阿信第一次個人演唱會《ASHIN LIVE 阿信．創作現場｜不見不散》12月6日（週日）晚上7點在台北小巨蛋，阿信出道至今創作超過246首歌曲，票價800元到4,500元。現場情況請見右邊的現場框。")
 f.gloss("L'11ª edizione degli AAA Asia Artist Awards è il 5 e 6 dicembre allo Stadio Nazionale di Kaohsiung: 100.000 biglietti esauriti in due giorni. 子瑜 presenta il primo giorno e il secondo canta. Il primo concerto solista di 阿信 è il 6 dicembre alla Taipei Arena, biglietti da 800 a 4.500 dollari.")
 f.box("練習例子　Esempio di esercizio", [
     ("Stray Kids台北場最高票價6,880元，最低2,880元，6,880減2,880等於4,000元。RubberBand兩張980港元的票，980加980等於1,960港元。", "serif", False, INK, 22, 1.4),
@@ -88,7 +89,7 @@ for t in [
     "日期：12月12日（六）18:00",
     "地點：台北大巨蛋，台灣唯一一場",
     "票價：2,880到6,880元，VIP 7,880元",
-    "門票：已經全部賣完",
+    "門票：還在賣",
     "交通：捷運國父紀念館站，散場人多",
 ]:
     yy = p.para(rx + 22, yy + 24, t, 22.5, "serif", False, INK, CW - 44, 1.32) + 8
@@ -110,11 +111,18 @@ for t in [
 ]:
     yy = p.para(rx + 22, yy + 24, t, 22.5, "serif", False, INK, CW - 44, 1.32) + 8
 by4 = by3 + 436
-p.rect(rx, by4, CW, 350, fill=BOX)
+p.rect(rx, by4, CW, 731, fill=BOX)
 yy = by4 + 18
-p.text(rx + 22, yy + 26, "現場與得獎（待補）　Dal vivo", 25, "sans", True, OLIVE); yy += 56
-yy = p.para(rx + 22, yy + 24, "12月5日四場演出的現場情況、阿信12月6日個人演唱會的現場情況，還有AAA得獎名單，演出和典禮結束後補。", 22.5, "serif", False, INK, CW - 44, 1.36) + 4
-p.para(rx + 22, yy + 21, "TO-FILL: resoconti dal vivo dei quattro spettacoli del 5 dicembre, del concerto solista di Ashin del 6 dicembre e dei vincitori degli AAA — da compilare dopo gli spettacoli e la cerimonia.", 20, "sans", False, GREY, CW - 44, 1.3)
+p.text(rx + 22, yy + 26, "現場與得獎　Dal vivo", 25, "sans", True, OLIVE); yy += 56
+for t in [
+    "劉若英：小巨蛋3小時、27首歌；4年53城112場巡演落幕。",
+    "JANNABI唱了《淚橋》。Stray Kids香港30首歌，安可兩次，8人全員。",
+    "RubberBand：西九3小時、29首歌，安可兩次，6號唱了《夢之延續》。",
+    "AAA第一天大賞：ATEEZ、RIIZE、ITZY；影帝金宣虎、影后高允真。告五人得獎，高允真一人拿三獎。第二天：TXT、CORTIS、NMIXX。",
+    "第二天演員大賞：朴志訓、邊佑錫、金裕貞；阿信33首歌，安可兩次。",
+]:
+    yy = p.para(rx + 22, yy + 24, t, 22.5, "serif", False, INK, CW - 44, 1.32) + 8
+yy = p.para(rx + 22, yy + 21, "5 dicembre: 劉若英 27 canzoni; JANNABI; Stray Kids 30; RubberBand 29. AAA: ATEEZ, RIIZE, ITZY, TXT, CORTIS, NMIXX. 阿信: 33.", 20, "sans", False, GREY, CW - 44, 1.3)
 p.foot(5)
 p.save(f"{OUT}/p5-youth.svg")
 print("P5 saved, exercises so far:", len(REG))
@@ -206,7 +214,7 @@ yy = by + 18
 p.text(rx + 22, yy + 26, "數字一覽　I numeri in breve", 25, "sans", True, OLIVE); yy += 56
 for t in [
     "耶誕演唱會：12月12、13日，19組歌手",
-    "Stray Kids：台北唯一一場，門票賣完",
+    "Stray Kids：台北唯一一場，門票還在賣",
     "德國市集：台北場84攤，三場最多",
     "耶誕城：11月13日到12月27日，一共45天",
     "冬日巡禮：全城超過十萬份優惠",
