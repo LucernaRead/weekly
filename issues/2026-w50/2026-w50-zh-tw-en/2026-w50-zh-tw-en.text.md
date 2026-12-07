@@ -146,9 +146,9 @@ Stray Kids 12
 
 6
 
-點開唱，台灣只有這一場，門票已經全部賣完。德國聖
+點開唱，台灣只有這一場，門票還在賣。德國聖誕市集
 
-誕市集台北場開幕：
+台北場開幕：
 
 12
 
@@ -186,7 +186,7 @@ two nights. Dec 12 also brings the first virtual-live show, with virtual and rea
 
 Stray Kids
 
-大巨蛋開唱，門票賣完了
+大巨蛋開唱，門票還在賣
 
 Stray Kids
 
@@ -222,7 +222,7 @@ VIP
 
 7,880
 
-元，門票已經全部賣完。台北市政府把
+元，門票還在賣。台北市政府把
 
 12
 
@@ -238,9 +238,9 @@ VIP
 
 10
 
-點列為重大活動，散場時捷運國
+點列為重大活動，散場時捷運國父紀念
 
-父紀念館站人會很多，要提早出門。
+館站人會很多，要提早出門。
 
 德國聖誕市集台北場
 
@@ -288,9 +288,9 @@ Notes
 
 ｜
 
-Stray Kids play Taipei Dome on Dec 12, their only show in Taiwan, and tickets are sold out. The German Christmas Market's Taipei stop runs Dec
+Stray Kids play Taipei Dome on Dec 12, their only show in Taiwan, and tickets are still on sale. The German Christmas Market's Taipei stop runs
 
-11–13 at Yuanshan Expo Park, 84 stalls in all, closing at 20:00 on Sunday. German porcelain maker MEISSEN exhibits in Taiwan for the first time.
+Dec 11–13 at Yuanshan Expo Park, 84 stalls in all, closing at 20:00 on Sunday. German porcelain maker MEISSEN exhibits in Taiwan for the first time.
 
 耶誕演唱會小表
 
@@ -550,9 +550,9 @@ A2
 
 Fill in
 
-Stray Kids
+AAA
 
-台北演唱會門票已經
+兩天的門票已經
 
 ___
 
@@ -809,13 +809,9 @@ days warm up again, with highs up to 30°C.
 
 9
 
-日、
+日鋒面通過，東北季風增強，
 
-10
-
-日的鋒面會不會報到，
-
-請見右邊的待補框。
+北部轉涼，請見右邊的天氣框。
 
 Notes
 
@@ -827,11 +823,11 @@ above normal and rainfall is near normal. Days
 
 reach 27–31°C, mornings and evenings
 
-17–21°C — a gap of over 10°C. A front may
+17–21°C — a gap of over 10°C. A front passes
 
-approach on Dec 9–10, raising the chance of
+on Dec 9, the northeast monsoon strengthens,
 
-rain.
+the north cools, and the chance of rain rises.
 
 12
 
@@ -1479,19 +1475,9 @@ It's cold — how do you keep warm? New
 
 rules — want to try them? Write to us!
 
-本週天氣（待補）
+本週天氣
 
 Weather
-
-氣象署一週預報目前只到
-
-12
-
-月
-
-6
-
-日。
 
 12
 
@@ -1499,11 +1485,23 @@ Weather
 
 7
 
-日到
+日、
 
-13
+8
 
-日的實際天氣，還有
+日還是暖熱，台北白天
+
+30°C
+
+左右；
+
+12
+
+月
+
+8
+
+日鋒面接近，
 
 12
 
@@ -1511,23 +1509,63 @@ Weather
 
 9
 
-日、
+日鋒面通過，東北季風增強，北部轉
+
+涼。
+
+12
+
+月
 
 10
 
-日鋒面會不會報到，截稿後
+日到
 
-補。
+12
 
-TO-FILL: the Central Weather
+日台北白天
 
-Administration weekly forecast only
+21
 
-covers to Dec 6. Fill in the actual Dec
+到
 
-7-13 weather and whether the Dec 9-10
+23°C
 
-front arrives.
+，早晚
+
+19
+
+到
+
+20°C
+
+，北部、東半
+
+部有短暫雨。
+
+13
+
+日季風減弱、氣溫回
+
+升，台北
+
+19
+
+到
+
+25°C
+
+，多雲短暫雨。
+
+Dec 7-8 still warm, Taipei up to 32°C. A
+
+front passes Dec 9; the monsoon cools
+
+the north to 21-23°C on Dec 10-12, with
+
+brief rain. Dec 13: monsoon eases, Taipei
+
+19-25°C, brief rain.
 
 繁體中文週報
 
@@ -1804,9 +1842,9 @@ Dcard
 
 得獎名單是熱門話題，《雙囍》得了
 
-4
+3
 
-項，是本屆最多的。
+項，與《功夫》並列本屆最多。
 
 Notes
 
@@ -1826,7 +1864,13 @@ list is hot on Dcard's film board, and
 
 《雙囍》
 
-took 4 awards, the most this year.
+took 3 awards, tied with
+
+《功夫》
+
+for the most
+
+this year.
 
 讀懂了嗎？
 
@@ -2014,7 +2058,9 @@ Fill in
 
 ___
 
-項，是本屆最多的。
+項，與《功夫》並列本屆
+
+最多。
 
 B1
 
@@ -2178,9 +2224,9 @@ d.
 
 得了
 
-4
+3
 
-項，本屆最多
+項，與《功夫》並列最多
 
 一百多年前的劇場舞台（資料照片）。從舞台到銀
 
@@ -2342,9 +2388,11 @@ Film file
 
 金馬：《雙囍》
 
-4
+3
 
-項最多
+項，與《功夫》並列
+
+最多
 
 熱議：
 
@@ -2499,7 +2547,7 @@ TPBL
 
 日），請見
 
-右邊的待補框。
+右邊的賽果框。
 
 12
 
@@ -2567,9 +2615,9 @@ second.
 
 日在西貢舉行。壁球是香港主場賽
 
-事，遊艇展在西貢一帶。兩場活動的賽
+事，遊艇展在西貢一帶。壁球決賽的情
 
-果和現場情況，請見右邊的待補框。
+況，請見右邊的賽果框。
 
 Notes
 
@@ -3195,9 +3243,9 @@ Games
 
 2
 
-本週賽果（待補）
+本週賽果
 
-Results to fill
+Results
 
 12
 
@@ -3205,7 +3253,15 @@ Results to fill
 
 2
 
-日、
+日：國王
+
+104
+
+比
+
+99
+
+戰神
 
 12
 
@@ -3213,7 +3269,15 @@ Results to fill
 
 4
 
-日、
+日：國王
+
+98
+
+比
+
+79
+
+特攻
 
 12
 
@@ -3221,7 +3285,47 @@ Results to fill
 
 5
 
-日、
+日：海神
+
+143
+
+比
+
+102
+
+雲豹
+
+半場
+
+84
+
+分、全場
+
+143
+
+分，破聯盟紀錄
+
+12
+
+月
+
+5
+
+日：攻城獅加時
+
+96
+
+比
+
+92
+
+勝戰神
+
+攻城獅隊史例行賽第
+
+100
+
+勝
 
 12
 
@@ -3229,15 +3333,73 @@ Results to fill
 
 6
 
-日六場比賽的賽果，還有香港壁球公
+日：海神
 
-開賽的賽果，截稿後補。
+109
 
-TO-FILL: results of the six games (Dec 2,
+比
 
-Dec 4, Dec 5, Dec 6) and the Hong Kong
+107
 
-Squash Open — fill in after the games.
+夢想家
+
+蘇文儒
+
+0.2
+
+秒準絕殺，海神
+
+4
+
+連勝
+
+12
+
+月
+
+6
+
+日：攻城獅
+
+87
+
+比
+
+78
+
+特攻
+
+陳力生
+
+20
+
+分，攻城獅主場二連勝
+
+女單冠軍：艾舒比妮
+
+3
+
+比
+
+2
+
+勝艾哈瑪美
+
+男單冠軍：阿薩爾
+
+3
+
+比
+
+0
+
+勝柯爾
+
+Aquas won 109-107 on a 0.2-second
+
+buzzer-beater; Lioneers 87-78. Squash:
+
+Asal and ElSherbini.
 
 你呢？
 
@@ -3374,7 +3536,7 @@ VIP
 
 元，門票
 
-已經全部賣完。台北市政府把
+還在賣。台北市政府把
 
 12
 
@@ -3382,9 +3544,7 @@ VIP
 
 12
 
-日
-
-下午
+日下午
 
 2
 
@@ -3392,11 +3552,9 @@ VIP
 
 10
 
-點列為重大活動，散
+點列為重大活動，散場時捷
 
-場時捷運國父紀念館站人多，要提早出
-
-門。
+運國父紀念館站人多，要提早出門。
 
 同一個巡演的香港站
 
@@ -3408,7 +3566,7 @@ VIP
 
 日在啟德體
 
-育園，現場情況請見右邊的待補框。第
+育園，現場情況請見右邊的現場框。第
 
 一次在台北大巨蛋開專場，對歌迷來
 
@@ -3422,11 +3580,11 @@ Stray Kids play Taipei Dome on Dec
 
 12, their only show in Taiwan, and tickets are
 
-sold out. Prices run NT$2,880–6,880, and the
+still on sale. Prices run NT$2,880–6,880, and
 
-MRT's Sun Yat-sen Memorial Hall station will
+the MRT's Sun Yat-sen Memorial Hall station
 
-be crowded after the show — leave early.
+will be crowded after the show — leave early.
 
 12
 
@@ -3516,7 +3674,7 @@ RubberBand
 
 位香港兒童合唱團一起演出。
 
-四場演出的現場情況，請見右邊的待補
+四場演出的現場情況，請見右邊的現場
 
 框。想去的人，要先查票價和交通：
 
@@ -3610,13 +3768,13 @@ AAA
 
 日（週日）在高雄國家體育場連
 
-續兩天舉行，首度擴大為雙日，兩天一
-
-共
+續兩天舉行，首度雙日，兩天一共
 
 10
 
-萬張門票售罄。
+萬
+
+張門票售罄。
 
 12
 
@@ -3632,9 +3790,9 @@ TWICE
 
 ZEROBASEONE
 
-成韓彬主持，
+成韓彬主持，台灣代
 
-台灣代表告五人登台；
+表告五人登台；
 
 12
 
@@ -3646,19 +3804,19 @@ ZEROBASEONE
 
 IVE
 
-張
+張員瑛和
 
-員瑛和池昌旭主持，子瑜改以歌手身分
+池昌旭主持，子瑜改以歌手身分演出。
 
-演出。得獎名單請見右邊的待補框。阿
+得獎名單請見右邊的現場框。阿信第一
 
-信第一次個人演唱會《
+次個人演唱會《
 
 ASHIN LIVE
 
-阿
+阿信．創
 
-信．創作現場｜不見不散》
+作現場｜不見不散》
 
 12
 
@@ -3666,15 +3824,15 @@ ASHIN LIVE
 
 6
 
-日
+日（週日）
 
-（週日）晚上
+晚上
 
 7
 
-點在台北小巨蛋，阿信出道
+點在台北小巨蛋，阿信出道至今創
 
-至今創作超過
+作超過
 
 246
 
@@ -3686,9 +3844,7 @@ ASHIN LIVE
 
 4,500
 
-元。現場情況請見右邊的待補
-
-框。
+元。現場情況請見右邊的現場框。
 
 Notes
 
@@ -4118,7 +4274,7 @@ VIP 7,880
 
 元
 
-門票：已經全部賣完
+門票：還在賣
 
 交通：捷運國父紀念館站，散場人多
 
@@ -4204,39 +4360,111 @@ RubberBand
 
 舞台
 
-現場與得獎（待補）
+現場與得獎
 
 Live reports
 
-12
+劉若英：小巨蛋
 
-月
+3
 
-5
+小時、
 
-日四場演出的現場情況、阿信
+27
 
-12
+首歌；
 
-月
+4
+
+年
+
+53
+
+城
+
+112
+
+場巡演落幕。
+
+JANNABI
+
+唱了《淚橋》。
+
+Stray Kids
+
+香港
+
+30
+
+首歌，安可兩次，
+
+8
+
+人全員。
+
+RubberBand
+
+：西九
+
+3
+
+小時、
+
+29
+
+首歌，
+
+安可兩次，
 
 6
 
-日個人演唱會的現場情況，還有
+號唱了《夢之延續》。
 
 AAA
 
-得獎名單，演出和典禮結束後
+第一天大賞：
 
-補。
+ATEEZ
 
-TO-FILL: live reports from the four Dec
+、
 
-5 shows, Ashin's Dec 6 solo concert, and
+RIIZE
 
-the AAA winners — fill in after the shows
+、
 
-and the ceremony.
+ITZY
+
+；影帝金宣虎、影后高允真。告
+
+五人得獎，高允真一人拿三獎。第二
+
+天：
+
+TXT
+
+、
+
+CORTIS
+
+、
+
+NMIXX
+
+。
+
+第二天演員大賞：朴志訓、邊佑錫、
+
+金裕貞；阿信
+
+33
+
+首歌，安可兩次。
+
+Dec 5: Liu 27, JANNABI, Stray Kids 30,
+
+RubberBand 29. AAA: ATEEZ, RIIZE,
+
+ITZY, TXT, CORTIS, NMIXX. Ashin 33.
 
 繁體中文週報
 
@@ -4849,7 +5077,9 @@ By the numbers
 
 Stray Kids
 
-：台北唯一一場，門票賣完
+：台北唯一一場，門票還在
+
+賣
 
 德國市集：台北場
 
@@ -5188,15 +5418,17 @@ means all tickets are sold;
 
 回
 
-is the last show of a tour. Stray Kids'
+is the last show of a tour. The AAA's
 
-Taipei show is sold out, and Rene Liu
+100,000 tickets for two days are sold out,
 
-sings the
+and Rene Liu sings the
 
 《飛行日》
 
-finale on Dec 5.
+finale
+
+on Dec 5.
 
 B1
 
@@ -5222,9 +5454,9 @@ B1
 
 106.
 
-Stray Kids
+AAA
 
-台北場門票怎麼樣？
+兩天的門票怎麼樣？
 
 A.
 
@@ -5234,13 +5466,9 @@ B.
 
 全部賣完了
 
-C. 12
+C.
 
-月
-
-12
-
-日才開賣
+還沒開始賣
 
 B1
 
@@ -5785,9 +6013,9 @@ A2
 
 114.
 
-Stray Kids
+AAA
 
-台北演唱會門票已經賣完了。
+兩天的門票已經賣完了。
 
 (A.
 
@@ -6623,7 +6851,7 @@ All notes in English
 
 賣完
 
-— Stray Kids' Taipei tickets have all sold out.
+— The AAA tickets for the two days have all sold out.
 
 9.
 
@@ -6697,11 +6925,17 @@ All notes in English
 
 — Page 3 —
 
-29. B —
+29. A —
 
 《雙囍》
 
-took 4 awards, the most this year.
+took 3 awards, tied with
+
+《功夫》
+
+for the most this
+
+year.
 
 30. A — The Central Christmas tree is 22 metres tall.
 
@@ -6727,11 +6961,17 @@ took 4 awards, the most this year.
 
 37. 8 — The Avatar collector's edition comes out Dec 8.
 
-38. 4 —
+38. 3 —
 
 《雙囍》
 
-took 4 awards, the most this year.
+took 3 awards, tied with
+
+《功夫》
+
+for the most this
+
+year.
 
 39. 13 — About 130,000 pots of chrysanthemums.
 
@@ -6755,7 +6995,7 @@ took 4 awards, the most this year.
 
 《雙囍》
 
-: 4 awards, Golden Horse 63 — the most.
+: 3 awards, Golden Horse 63 — tied for the most.
 
 — Page 4 —
 
@@ -6959,7 +7199,7 @@ finale, Taipei Arena, 18:30.
 
 — Crowd Lu is the Dec 12 closing act.
 
-106. B — Stray Kids' Taipei tickets are all sold out.
+106. B — The AAA tickets for the two days are all sold out.
 
 107.
 
@@ -6993,7 +7233,7 @@ finale: Taipei Arena.
 
 113. A — Dec 12: GENBLUE open, Crowd Lu closes.
 
-114. B — Stray Kids' Taipei tickets have all sold out.
+114. B — The AAA tickets for the two days have all sold out.
 
 115. B — Sunday until 20:00, not 21:00.
 
@@ -7003,11 +7243,17 @@ finale: Taipei Arena.
 
 118. B — The Avatar collector's edition comes out Dec 8.
 
-119. C —
+119. A —
 
 《雙囍》
 
-took 4 awards, the most this year.
+took 3 awards, tied with
+
+《功夫》
+
+for the most this
+
+year.
 
 120. A — Nov 27–Dec 13: 17 days in all.
 

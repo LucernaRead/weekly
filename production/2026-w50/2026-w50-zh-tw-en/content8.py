@@ -17,8 +17,8 @@ f = Flow(p, [(COLX[i], CW) for i in range(4)], 200, 1050, tag="P8-ex")
 f.head("A　判斷對錯　True or false", 21, OLIVE, 5)
 f.ex("A2", "完形單選", "A", "Dec 12: GENBLUE open, Crowd Lu closes.",
      "耶誕城演唱會12月12日由盧廣仲開場。(A. 錯 · B. 對)", size=13.8, gap=0)
-f.ex("A2", "完形單選", "B", "Stray Kids' Taipei tickets have all sold out.",
-     "Stray Kids台北演唱會門票已經賣完了。(A. 錯 · B. 對)", size=13.8, gap=0)
+f.ex("A2", "完形單選", "B", "The AAA tickets for the two days have all sold out.",
+     "AAA兩天的門票已經賣完了。(A. 錯 · B. 對)", size=13.8, gap=0)
 f.ex("B1", "完形單選", "B", "Sunday until 20:00, not 21:00.",
      "德國聖誕市集台北場星期日到晚上9點。(A. 對 · B. 錯)", size=13.8, gap=0)
 f.ex("B1", "完形單選", "A", "Major Snow is the 21st of the 24 solar terms.",
@@ -28,7 +28,7 @@ f.ex("B1", "完形單選", "A", "The TPBL has two games on Dec 12, not one.",
 f.ex("B2", "完形單選", "B", "The Avatar collector's edition comes out Dec 8.",
      "阿凡達典藏版12月8日發行。(A. 錯 · B. 對)", size=13.8, gap=0)
 f.head("B　本週大測驗　The big quiz", 21, OLIVE, 5)
-f.ex("A2", "單選", "C", "《雙囍》 took 4 awards, the most this year.",
+f.ex("A2", "單選", "A", "《雙囍》 took 3 awards, tied with 《功夫》 for the most this year.",
      "《雙囍》得了幾項？ A. 3項 · B. 2項 · C. 4項", size=13.8, gap=0)
 f.ex("A2", "單選", "A", "Nov 27–Dec 13: 17 days in all.",
      "菊展展了幾天？ A. 17天 · B. 16天 · C. 18天", size=13.8, gap=0)
