@@ -24,23 +24,22 @@ moth(p, 975, 420)
 # band
 p.rect(MX, 470, RIGHT - MX, 118, fill=CLOTH)
 p.text(MX + 30, 524, "流行語大賞、12月1日に発表！", 36, "sans", True, ONCLOTH)
-p.text(MX + 30, 568, "12月1日（火）午後2時、東京會舘で発表されます。", 23, "serif", False, ONCLOTH)
+p.text(MX + 30, 568, "12月1日（火）午後2時、東京會舘で発表されました。", 23, "serif", False, ONCLOTH)
 p.text(RIGHT - 30, 524, "ことばの祭典　More on p. 7", 24, "sans", True, GOOSE, anchor="end")
 p.text(RIGHT - 30, 568, "M-1準決勝は12月3日", 21, "sans", False, GOOSE, anchor="end")
 
 # ---- headline (span cols 0-2) ----
 hy = 590
 p.text(MX, hy + 26, "トップニュース　Top story", 22, "sans", True, OLIVE)
-hy = p.para(MX, hy + 92, "2026年のことば、大賞は『___』", 56, "serif", True, INK, 1388, 1.06)
+hy = p.para(MX, hy + 92, "2026年のことば、大賞は『りくりゅう』", 56, "serif", True, INK, 1388, 1.06)
 p.text(MX, hy + 30, "『新語・流行語大賞』と『今年の新語』、同じ日に発表です", 25, "serif", False, GREY)
 hy += 46
 p.text(MX, hy + 28, "Lucerna編集部　読むレベル：A2", 20, "sans", False, GREY)
 hy += 48
 f = Flow(p, [(COLX[0], CW), (COLX[1], CW), (COLX[2], CW)], hy, 1828, tag="P1-headline")
-f.para("流行語の大賞は、1日（火よう日）に発表されます。『2026 T&D保険グループ新語・流行語大賞』です。トップテンと大賞は、12月1日（火よう日）午後2時に、東京會舘で発表されます。ノミネート30語は、11月5日に発表されました。")
-f.para("大賞は、___ です。トップテンは、___ です。")
-f.bridge("TO-FILL：12月1日（火）午後2時の発表の後に、大賞の名前とトップテン10語をここに入れます。")
-f.para("三省堂の『今年の新語2026』も、1日の夜7時に発表されます。場所は、渋谷の東京カルチャーカルチャーです。『国語辞典ナイト』と一緒です。流行語大賞が世相の話題なら、こちらは辞書に載せる価値で選びます。（7面）")
+f.para("流行語の大賞は、1日（火よう日）に発表されました。『2026 T&D保険グループ新語・流行語大賞』です。トップテンと大賞は、12月1日（火よう日）午後2時に、東京會舘で発表されました。ノミネート30語は、11月5日に発表されました。")
+f.para("大賞は、『りくりゅう』です。トップテンは、『あかり、信じてるからな』『AI暴走』『言語化』『酷暑日』『消費税1％』『好きすぎて滅！』『ちいかわ（現象）』『ナフサ』『ボンボンドロップシール（ボンドロ）』です。")
+f.para("三省堂の『今年の新語2026』も、1日の夜7時に発表されました。場所は、渋谷の東京カルチャーカルチャーです。『国語辞典ナイト』と一緒です。流行語大賞が世相の話題なら、こちらは辞書に載せる価値で選びます。（7面）")
 f.para("京都の紅葉の見頃は、12月14日ごろです。日本気象株式会社の11月4日の予報です。高台寺と東寺のライトアップは、12月13日（日よう日）までです。『今年の漢字』の発表は、12月14日です。場所は、京都の清水寺です。")
 f.para("『Lucerna』日本語版の第7号です。今週も、本物の日本のニュースを、やさしい日本語でお届けします。どうぞ楽しんでください！")
 f.gloss("ノミネート 候補に選ばれること — being chosen as a candidate　見頃 the best time to see them　発表 announcement.")
@@ -51,12 +50,12 @@ f.box("数字で見る今週　Week in numbers", [
     ("31 — M-1の準決勝は31組です", "serif", False, INK, 20, 1.35),
 ])
 f.head("今すぐ練習　Practice now", 25)
-f.ex("A2", "fill-in", "1", "The Buzzword Grand Prize is announced on 1 December",
-     "流行語の大賞は12月 ___ 日に発表されます。", size=19.5, gap=6)
+f.ex("A2", "fill-in", "1", "The Buzzword Grand Prize was announced on 1 December",
+     "流行語の大賞は12月 ___ 日に発表されました。", size=19.5, gap=6)
 f.ex("A2", "fill-in", "30", "30 words were nominated",
      "ノミネートは ___ 語です。", size=19.5, gap=6)
-f.ex("A2", "fill-in", "7", "Sanseido’s new words are announced 1 December at 7 p.m.",
-     "三省堂の新語は12月1日の夜 ___ 時に発表されます。", size=19.5, gap=6)
+f.ex("A2", "fill-in", "7", "Sanseido’s new words were announced 1 December at 7 p.m.",
+     "三省堂の新語は12月1日の夜 ___ 時に発表されました。", size=19.5, gap=6)
 f.ex("A2", "fill-in", "14", "Kyoto’s leaves peak around 14 December",
      "京都の紅葉は12月 ___ 日ごろ見頃です。", size=19.5, gap=6)
 f.ex("A2", "fill-in", "31", "31 acts reach the M-1 semi-final",
@@ -74,7 +73,7 @@ p.text(gx + 22, gy + 76, "日本の「今、熱い話題」", 24, "sans", True, 
 p.text(gx + 22, gy + 106, "発表と予報の日付つきでお届けします", 19, "sans", False, GREY)
 topics = [
     "流行語大賞 — 1日（火）午後2時に発表",
-    "M-1準決勝 — 3日（木）31組が挑む",
+    "M-1準決勝 — 3日（木）31組が挑んだ",
     "GPファイナル — 10日（木）重慶で開幕",
     "FNS歌謡祭 — 9日（水）第2夜",
 ]
@@ -125,9 +124,8 @@ caption(p, ix, iy + 320, iw,
 # col 2 mini feature
 f2 = Flow(p, [(COLX[2], CW)], 1908, 2290, tag="P1-shingo")
 f2.head("「今年の新語」も1日に発表", 25)
-f2.para("三省堂の『今年の新語2026』は、12月1日（火よう日）の夜7時に発表されます。辞書を作る人が選ぶ10語です。（7面）", 22.5)
-f2.para("ベスト10は、___ です。", 22.5)
-f2.bridge("TO-FILL：12月1日（火）夜7時の発表の後に、ベスト10の10語をここに入れます。")
+f2.para("三省堂の『今年の新語2026』は、12月1日（火よう日）の夜7時に発表されました。辞書を作る人が選ぶ10語です。（7面）", 22.5)
+f2.para("ベスト10は、ギュられる、ドパる、フレネミー、マイクロアグレッション、重だるい、フィジカルAI、予後、トクリュウ、お盆玉、宮都です。", 22.5)
 f2.end_report()
 # col 3 brief box
 bx = COLX[3]
@@ -136,7 +134,7 @@ p.text(bx + 22, 1938, "短いニュース　News in brief", 24, "sans", True, OL
 brefs = [
     ("NHK杯", "マリニンが305.31点で優勝しました。千葉百音は214.57点で2位です。（4面）"),
     ("紅葉", "京都の紅葉は14日ごろ見頃です。高台寺のライトアップは13日までです。（3面）"),
-    ("J1", "J1第18節は12月4日から6日。結果は、___ です。（4面）"),
+    ("J1", "J1第18節は12月4日から6日。FC東京が川崎Fに1-0で勝ち、首位を守りました。（4面）"),
 ]
 byy = 1968
 for h, b in brefs:
@@ -149,11 +147,11 @@ p.hline(MX, RIGHT, qy, OLIVE, 2)
 p.text(MX, qy + 36, "クイズ　Quick quiz", 26, "sans", True, OLIVE)
 p.text(RIGHT, qy + 36, "Read the front page and choose the correct answer　Answers on page 8", 20, "sans", False, GREY, anchor="end")
 qf = Flow(p, [(COLX[i], CW) for i in range(4)], qy + 54, 2540, tag="P1-quiz")
-qf.ex("A2", "multiple choice", "A", "The Buzzword Grand Prize is announced on 1 December",
-      "流行語の大賞はいつ発表されますか。 A. 12月1日　B. 12月3日　C. 12月9日", size=21)
+qf.ex("A2", "multiple choice", "A", "The Buzzword Grand Prize was announced on 1 December",
+      "流行語の大賞はいつ発表されましたか。 A. 12月1日　B. 12月3日　C. 12月9日", size=21)
 qf.ex("A2", "multiple choice", "B", "30 words were nominated",
       "ノミネートは何語ですか。 A. 10語　B. 30語　C. 42組", size=21)
-qf.ex("A2", "multiple choice", "C", "Sanseido’s new words are announced 1 December at 7 p.m.",
+qf.ex("A2", "multiple choice", "C", "Sanseido’s new words were announced 1 December at 7 p.m.",
       "三省堂の新語の発表は、12月1日の何時ですか。 A. 朝9時　B. 午後2時　C. 夜7時", size=21)
 qf.ex("A2", "multiple choice", "A", "Kyoto’s leaves peak around 14 December",
       "京都の紅葉はいつごろ見頃ですか。 A. 12月14日ごろ　B. 11月30日ごろ　C. 12月6日ごろ", size=21)
