@@ -3,7 +3,7 @@
 - slug：`2026-w50-ko-en`（fan-out 版；读者语英语）
 - 刊期：2026-12-07（周一）至 2026-12-13（周日）；VOL.7
 - 8 页（1950×2700，4 栏），150 道练习（A2 51 / B1 72 / B2 27），题型：完成句子 48、单选 52、词汇配对 16、完形单选 13、造句 8、句型转换 4、判断 4、翻译 4、写作 1
-- 状态：**fan-out 自查完成（构建与门禁见 §5），未入仓、未发布**——入仓/lint/commit 由协调员做（本任务不跑 insert.py、不 push、不跑 lint --write；不提交任何东西）。**建完 ≠ 定稿**——各版 round1 独立校对另派。**2026-12-02 fix4b 同步完成**：core-ko fix4 + fix1 m1 已同步渲染，全量机械门禁 15/15 通过（见 `SYNC-LOG.md` 与 §5 末“SYNC fix4b”块）；仍待第 2 轮全量校对（含 P6 Note 行 3 行后的版式目检），未入仓、未发布。
+- 状态：**fan-out 自查完成（构建与门禁见 §5），未入仓、未发布**——入仓/lint/commit 由协调员做（本任务不跑 insert.py、不 push、不跑 lint --write；不提交任何东西）。**已定稿（proofread-round3.md，2026-12-05，结论：定稿——round2 唯一缺陷 R2-1 已清零，fix5 的 13 处改动全部在位，机械门禁全绿，8 卡目检干净，零问题轮）。**（原句：建完 ≠ 定稿——各版 round1 独立校对另派。）**2026-12-02 fix4b 同步完成**：core-ko fix4 + fix1 m1 已同步渲染，全量机械门禁 15/15 通过（见 `SYNC-LOG.md` 与 §5 末“SYNC fix4b”块）；未入仓、未发布。
 - 核心版：`production/2026-w50/core-ko/`（round4 定稿，零问题；本版只改讲解层，韩语正文、事实、数字、答案键 150 题一字未动）
 - 源核心指纹（实测）：印版 `Lucerna-VOL7.pdf` 68917679 字节，SHA-256 `fe3024fb411b9457e8427f6d620ddd5fafb3112473b31925a0834b1400d54da5`；网版 `Lucerna-VOL7-web.pdf` 3989708 字节，SHA-256 `4222d610ed91272f06fd4e192982f6f9b5dac17ecf8a3a2a4d728496016aaaea`；文本导出 `2026-w50-ko-zh-cn.text.md` 37879 字节，SHA-256 `48609dc1caa6c74a4cfa0401f12d118b9673d2503b0f8bd015e265b0e8d6c289`，515 项、1049 行
 
@@ -30,12 +30,12 @@
 | P7 | 말 공부 | A2→B2 | 12 |
 | P8 | 시험과 답 | 混合 | 38 |
 
-## §3 成品指纹（实测，2026-12-02 fix4b 同步渲染后；旧 04:16 渲染指纹见 SYNC-LOG §四，已作废）
+## §3 成品指纹（实测，2026-12-05 fix5 同步渲染后；fix4b 2026-12-02 渲染指纹见 SYNC-LOG §四，已作废）
 
-- 印版 `Lucerna-VOL7-ko-en.pdf`：67486489 字节，SHA-256 `8624f3d81481474baff556e9f860a042bf6f135e28719bdfd8a51053dbbf43eb`
-- 网版 `Lucerna-VOL7-ko-en-web.pdf`：3710015 字节（< 7 MB），SHA-256 `1e620921283c02d02396a4c18c6585db61019c0807d8db2a860c24ba206d7733`
-- 文本导出 `2026-w50-ko-en.text.md`：41475 字节，SHA-256 `6fe8ab773a4ed4bb20fc5ca376a7e83ae26856bfe38849ef87789e0fd7cbfc77`；546 项、1129 行（含 Answers 附录 150/150，按页分组），标题 `# VOL.7 · Korean text · English explanations`
-- 文字层：pdftotext 印版 50439 字节，网版 50439 字节，逐字节一致（print==web；另 -layout 102784 / 102784、-raw 49415 / 49415，三模式全一致）
+- 印版 `Lucerna-VOL7-ko-en.pdf`：8910631 字节，SHA-256 `7f7e9a193b90d4e23d33fa7f86c87077836e0e0a8ca45e040c96ce879ba3837b`
+- 网版 `Lucerna-VOL7-ko-en-web.pdf`：3169686 字节（< 7 MB），SHA-256 `ff4bdc60bde92da8c83be8115f97dcc65f78399798ddf896c00863d7ad02c3c8`
+- 文本导出 `2026-w50-ko-en.text.md`：41875 字节，SHA-256 `16b2749e1f620ef77123d1edc10fed985bd981c56811f4032cd41e443e9800ea`；558 项、1153 行（含 Answers 附录 150/150，按页分组），标题 `# VOL.7 · Korean text · English explanations`（2026-12-05 textmd 导出修补后重导出，见 §7；印版/网版指纹未变）
+- 文字层：pdftotext 印版 50663 字节，网版 50663 字节，逐字节一致（print==web；另 -layout 103155 / 103155、-raw 49648 / 49648，三模式全一致）
 - P8 答案最小字号：min=9.975pt（门槛 9.75pt；P8 全 775 spans 最小 9.975pt，答案区 329 spans 最小 9.975pt、中位 9.975pt）
 
 ## §4 构建与复现
@@ -46,7 +46,8 @@
   - `.text.md` 用本版 `textmd.py` 从源码导出，绝不从 PDF 提取
   - 渲染锁：共享 `render.lock.d`（token `ko-fanout-A-en-2026-12-02T04:09:13Z`，04:09:13Z 取锁，994 MB 可用，04:16:04Z 读回验证后释放）；渲染前查内存 ≥500 MB（brief 规则）
 - 渲染日志：TOTAL 150；by level {'A2': 51, 'B1': 72, 'B2': 27}；by page {1: 10, 2: 18, 3: 18, 4: 18, 5: 18, 6: 18, 7: 12, 8: 38}；by type {'fill-in': 48, 'multiple choice': 52, 'matching': 16, 'transformation': 4, 'sentence building': 8, 'true/false': 4, 'cloze': 13, 'translation': 4, 'writing': 1}；0 OVERFLOW
-- **fix4b 同步渲染（2026-12-02 16:24–16:28 UTC，`wait-and-render3.sh`，锁 `ko-en-sync-fix4b-2026-12-02T1540Z`，取锁时可用内存 2145MB）**：run.py / dump_reg.py / render.py / webpdf.py / textmd.py / append_answers.py 全部 rc=0；TOTAL 150，0 OVERFLOW（P6-feature 终版 y=1092 < 1180）；产物 SHA 见 §3。中间 15:52 渲染（P6 仍带溢出）已被取代、作废；16:16 轮 dump_reg rc=120（磁盘配额瞬时满）后重试成功。详见 `SYNC-LOG.md` §四。
+- **fix4b 同步渲染（2026-12-02 16:24–16:28 UTC，`wait-and-render3.sh`，锁 `ko-en-sync-fix4b-2026-12-02T1540Z`，取锁时可用内存 2145MB）**：run.py / dump_reg.py / render.py / webpdf.py / textmd.py / append_answers.py 全部 rc=0；TOTAL 150，0 OVERFLOW（P6-feature 终版 y=1092 < 1180）；产物 SHA 见旧版 §3（已作废）。中间 15:52 渲染（P6 仍带溢出）已被取代、作废；16:16 轮 dump_reg rc=120（磁盘配额瞬时满）后重试成功。详见 `SYNC-LOG.md` §四（fix4b 版，存于 `hidden_files/w50/scratch-ko-en-sync-fix4b/`）。
+- **fix5 同步渲染（2026-12-05 13:39–13:44 UTC，`hidden_files/w50/scratch-ko-sync-A/wait-and-render-all.sh`，锁 `ko-sync-A-fix5-en-20261205T1338Z`，13:39:54Z 取锁，21×5s 轮询，内存 1148MB，13:44:15Z 释放）**：run.py / dump_reg.py / render.py / webpdf.py / textmd.py / append_answers.py 全部 rc=0；TOTAL 150，0 OVERFLOW。13 处源码改动（M1 13→12、M2 Final B、错字）+ 门禁全绿（见 SYNC-LOG.md §五）；产物 SHA 见 §3。注：印版 8.9 MB（非 67 MB）是原图已瘦身（2026-12-04，12.7 MB → 274 KB）的结果，非缺图——`pdfimages` 确认 6 张图在场。
 
 ## §5 门禁（构建方全校，最终 SVG 与最终渲染成品）
 
@@ -92,3 +93,25 @@
 
 - 读者来信：截稿前未收到真实来信与 8 版优秀作文，P7 刊编辑部示例信 + 顺延披露（Note — 说明），承诺顺延至 VOL.8
 - 高考答案 12-01 17:00 确定、K 联赛决赛 12-05–06 赛果：见核心 KIT TO-FILL，印版按交稿日如实写为预定（예정），不写赛果
+
+## §7 textmd.py 导出修补（2026-12-05，ko textmd-fix；日志见 scratch-ko-textmd-fix/FIX-LOG.md）
+
+- 缺陷（sync-A round2 R2-1 / ko-de round1 F2 同类）：`textmd.py` 全局去重吞掉了跨页重复的小节标题，已发 `.text.md` 的 P8 缺 "D 문장 만들기"（Q133–136 错归 C 下），P3/P4/P5 的 A/B/C/D 重复标题亦缺失；印版 PDF 与 P8 SVG 本有 D 标题，错只在导出层。
+- 修法（sync-C 同一补丁，`scratch-ko-sync-c/patch_textmd.py`）：`head()` 收集的标题按（页，标题）去重；本版 `textmd.py` 副本 md5 `47888bfc…` → `b6efd893…`（与 sync-C 三版修后一致）。
+- 重导出：旧工具逐字节复现已发文件（基线已验）；新工具唯一增量为恢复的 11 个标题（+22 行），其余 0 行变化。`.text.md` 41,709 字节 / 1,131 行 / SHA `90be3de5…` → 41,875 字节 / 1,153 行 / SHA `16b2749e…`（558 项；§3 原写 546 项系 fix5 后未更新的旧数，旧工具实测 547 项）。P8 核查通过：D 出现一次、C<D<E、Q133–136 在 D 下、8 个 P8 标题各一次。
+- 未做：未渲染（印版/网版 PDF、SVG、cards 未动）、未改源码内容、未 commit、未 push、未跑 lint --write。定稿与否由另派 round3 独立校对裁决。
+
+## core fix6 + evening-fill 同步 (2026-12-06/07, sync agent; 渲染 2026-12-07 02:47–03:02 UTC, 门禁 03:10:16Z)
+
+- 依据：core-ko print `c8b53628d13cd78e` (68,918,442 B), web `0ef3f23088b6c821`, text `533ab23c354fcdbc`。同步内容与核心逐字一致：fix6 时态修正（E1–E5：발매됐어요/나왔어요/개봉했어요；Q67/Q73/Q81 stems，键不变，Q81 键文本本身改）、P5 标题「인기상과 본상이 정해졌어요」、AAA 본상 box（Day-1 대상 + Day-2 대상：TXT/CORTIS/NMIXX/박지훈/김유정/변우석；fix6b 压缩 + trims：去 Disney+ 句、EXO/HUI 短语）、Final A 填数（대전 3-1 울산，강원 1-1 FC서울，전북 2-1 인천；서울 74，대전 59，울산 57，강원 55 (50 GF)，전북 55 (49 GF)，인천 52）、ACL pending 行（서울·대전 본선 직행 확정；울산·강원의 출전 대회는 코리아컵 결승 뒤에 정해져요；pass-2 trim 去日期）、강등 pending 行、F1 恢复句「장원영은 여섯 번째로 사회를 봤어요」+ Q71 봤어요、F2「12월 18일까지」（正文/日期 box/Q90 选项 A；Q90 注：by Dec 18）。
+- 先前修正存活（渲染后 grep 核实）：fix5 同步（Final B、Q55/Q64/Q118 键与注）全在；textmd.py D-标题修补未动；content12/7/8 未动。
+- 产物：印版 `Lucerna-VOL7-ko-en.pdf` 8910298 字节，SHA-256 `301c84053f1a50a478fd13bfb2c3e1f9adb2c6f6f145b4c3326e12092aa1471c`；网版 `Lucerna-VOL7-ko-en-web.pdf` 3171462 字节（< 7 MB），SHA-256 `57568ca64168707527c2565d33fe6d65e0c4e327aa7c5ce6e9e73595e96f2f12`；文本导出 `2026-w50-ko-en.text.md` 42118 字节 / 1158 行 / 560 项 + Answers 附录 150/150，SHA-256 `810046a121a777ce068504cfde937cd62b90ebe50a0cc3812af1c765b351ce6d`。文字层 pdftotext 印版==网版三模式逐字节一致（default/-layout/-raw：50885/104342/49883）。
+- 门禁（`hidden_files/w50/scratch-ko-sync-dec06/run-gates-sync.sh en`，gates-en.log，全绿 RC=0）：freeze diff 仅 P3/P4/P5/P6/P8 变化 {P3(2,6) P4(51,27) P5(45,33) P6(3,5) P8(2,2)}（P1/P2/P7 零）；p8 compare CLEAN，keydiff=[81]（预期 Q81 键改）；keycheck mismatches [44, 81, 92, 97, 109, 133, 134, 135, 136, 140, 150]（均为注截断/换行/开放题等既有 artefact 类，韩文键文本本身一致；Q81 亦仅注截断）；occlusion 0；boxtitle defects 0（102 titles）；spill 0；check_core 0 miss；check_gloss 11 miss（既有假阳性集）；F5 SVG 8/8 OK；F8 缺失 0；P8 min font 9.975pt；sweep 0；leakage 0；P8-D 核查通过。
+- 说明：run.py 各版均有 1 条 `FLOW OVERFLOW [P4-feature] y=1181 need 98`（与核心 fill pass-2 相同：末列 gloss box 被 clamp 在 y=1180，end y 恒为 1278；occlusion 0 为准，无重叠、无截断）。印版大小因既有 assets 而异（ko-de/es 全分辨率原图约 67.5 MB；ko-en/fr/it/nl/pt 瘦身后约 8.9 MB；ko-ja 14.4 MB）——渲染忠实嵌入既有 assets，本轮未动 assets。未 commit、未 push、未跑 lint --write；定稿与否由独立重校裁决。
+
+## FIX-B (B1/B2) 同步 (2026-12-06/07, sync-B agent; 渲染 2026-12-07 04:27:07 UTC, 门禁 05:02:57Z)
+
+- 依据：core-ko FIX-B print `de39456d1019b928` (68,918,710 B), web `8b81430867502656`, text `81ffe41d0213b0b2`。同步内容与核心逐字一致（content34.py 仅 3 处）：B1 P4 intro 恢复句「FC서울은 이미 일곱 번째 우승을 확정했어요.」（P7 引文 content7.py:123 的唯一原文来源，本版引文本就存在）；B2a :138 ACL tuple「본선 직행 확정」→「본선 진출권 확정」；B2b :139 강등 tuple（最终 1 行式）「강등 팀 — 승강 플레이오프 뒤에 정해져요」→「광주 잔류 — 승강 플레이오프 뒤에 정해져요」（2 行式未用——fix run 1 已证其 +27px 压坏 ru P4）。其余源码未动。
+- 产物：印版 `Lucerna-VOL7-ko-en.pdf` 8910574 字节，SHA-256 `3e120583145b06cda980dc4d91a68d0434332e97e93f7b7cd5da802b6549b1c4`；网版 `Lucerna-VOL7-ko-en-web.pdf` 3171733 字节（< 7 MB），SHA-256 `6a6e892d361a677dbd7ef1c6c91a89959341de84ed2bc2d792f430f51606d571`；文本导出 `2026-w50-ko-en.text.md` 42184 字节 / 1158 行 / 560 项 + Answers 附录 150/150，SHA-256 `9d10213ecc85bc15d6cde4d6120f487ffc114e2935b2ed5058a08b9cf2cf3dd4`。文字层 pdftotext 印版==网版三模式逐字节一致（default/-layout/-raw：50951/104496/49949）。
+- 门禁（`hidden_files/w50/scratch-ko-syncB-dec06/run-gates-syncB.sh en`，gates-en.log，全绿 RC=0）：freeze baseline prefix deleted by another agent before gates (see SYNC-LOG) — substitute P4-only SVG text check PASS (9/9): B1/B2a/B2b new strings on P4 only, old strings absent everywhere, P7 quote count 1; prefix p8 compare skipped, self-compare CLEAN keydiff=[]；keycheck mismatches 11 [44, 81, 92, 97, 109, 133, 134, 135, 136, 140, 150]（与 8-sync 集完全一致，均为注截断/换行/开放题等既有 artefact 类，韩文键文本本身一致）；occlusion 0；boxtitle defects 0（102 titles）；spill 0；check_core gloss 0 失败、phrases verbatim True、orphan 0；check_gloss 11 miss（8-sync 既有名义值）；F5 SVG 8/8 OK；F8 缺失 0；P8 min font 9.975pt；sweep 0；leakage 0；P8-D 核查通过。
+- 说明：run.py 有 1 条 `FLOW OVERFLOW [P4-feature] y=1181 need 98`（与核心 FIX-B run 2 相同：末列 gloss box 被 clamp 在 y=1180；occlusion 0 为准，无重叠、无截断）。本次重渲染使 8-sync 产物上所授 FINAL（如有）失效，须独立重校。未 commit、未 push、未跑 lint --write；定稿与否由独立重校裁决。

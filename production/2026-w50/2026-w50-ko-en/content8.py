@@ -23,8 +23,8 @@ f.ex("B1", "cloze", "B", "CSAT scores out Dec 11",
      "수능 성적은 12월 ___일에 나와요. (A. 7 · B. 11)", size=13.8, gap=0)
 f.ex("B1", "cloze", "A", "Seoul Winter Festival opens Dec 11",
      "서울윈터페스티벌은 12월 ___일에 열려요. (A. 11 · B. 9)", size=13.8, gap=0)
-f.ex("B1", "cloze", "B", "Relegation playoff 2nd leg Dec 13",
-     "승강 2차전은 12월 ___일에 열려요. (A. 9 · B. 13)", size=13.8, gap=0)
+f.ex("B1", "cloze", "B", "Relegation playoff 2nd leg Dec 12",
+     "승강 2차전은 12월 ___일에 열려요. (A. 9 · B. 12)", size=13.8, gap=0)
 f.ex("B1", "cloze", "A", "Oak Valley opens Dec 11 (planned)",
      "오크밸리는 12월 ___일에 개장 예정이에요. (A. 11 · B. 4)", size=13.8, gap=0)
 f.ex("B1", "cloze", "A", "NMIXX Japan debut Dec 9",
