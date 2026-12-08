@@ -29,9 +29,9 @@ f.para("香港12月展覽潮：《葬送的芙莉蓮特展》香港站11月24日
 f.para("第60屆工展會12月12日（週六）到2027年1月4日在銅鑼灣維多利亞公園舉行，超過900個攤位，門票10元。大館12米高聖誕樹12月1日到2027年1月3日，張國榮紀念展「風華70・設計共鳴」展到2027年1月4日。")
 f.gloss("Three Hong Kong anime shows: the Frieren exhibition, Nov 24 to Jan 3, 2027 at Mong Kok's CTMA Centre; the DoReMi 25th-anniversary show from Dec 4 at the same venue; the Bocchi the Rock! animation show from Nov 13 at Kai Tak Twin Towers. The 工展會 (Hong Kong Brands and Products Expo) runs Dec 12 to Jan 4, 2027 at Victoria Park, over 900 stalls, tickets HK$10.")
 f.title("福袋開賣，頭獎是台積電股票", 32)
-f.para("福袋一袋249元，頭獎是台積電股票：萊爾富2027羊年福袋12月9日開賣，一袋249元、限量10萬袋。登錄序號可以抽台積電股票1張（2名，約231萬元）及10股（300名）。")
+f.para("福袋一袋249元，頭獎是台積電股票：萊爾富2027羊年福袋12月1日開賣，一袋249元、限量10萬袋。登錄序號抽台積電股票1張（2名，約231萬元）及現金1萬元（20名），2027年2月19日開獎；開卡立即抽台積電股票10股（300名），當場揭曉。")
 f.para("序號登錄12月9日到2027年2月17日，2027年2月19日開獎。每年超商福袋都是台灣年末固定話題，今年頭獎直接掛台積電股票，話題性更強。")
-f.gloss("萊爾富's 2027 Year of the Goat lucky bags went on sale Dec 9: NT$249 a bag, limited to 100,000 bags. Register the serial number to draw for 1 TSMC share (2 winners) or 10 shares (300 winners); the draw is Feb 19, 2027.")
+f.gloss("萊爾富's 2027 Year of the Goat lucky bags went on sale Dec 1: NT$249 a bag, limited to 100,000 bags. Register the serial number for a draw of 1 TSMC share (2 winners) or NT$10,000 cash (20 winners), drawn Feb 19, 2027; opening the card is a separate instant draw for 10 TSMC shares (300 winners), revealed on the spot.")
 f.box("練習例子　Practice example", [
 ("福袋一袋249元，兩袋249加249等於498元。工展會門票10元，5個人去，10乘5等於50元。", "serif", False, INK, 22, 1.4),
 ("Work it out: how much are two lucky bags together? How much are tickets for 5 people at the 工展會?", "sans", False, GREY, 19.5, 1.35),
@@ -116,18 +116,19 @@ for t in [
 ]:
     yy = p.para(rx + 22, yy + 24, t, 22.5, "serif", False, INK, CW - 44, 1.32) + 8
 by4 = by3 + 436
-p.rect(rx, by4, CW, 470, fill=BOX)
+p.rect(rx, by4, CW, 648, fill=BOX)
 yy = by4 + 18
 p.text(rx + 22, yy + 26, "福袋小檔　Lucky-bag file", 25, "sans", True, OLIVE); yy += 56
 for t in [
-"開賣：12月9日，一袋249元",
+"開賣：12月1日，一袋249元",
 "限量：10萬袋",
 "頭獎：台積電股票1張，2名",
-"二獎：台積電10股，300名",
-"開獎：2027年2月19日",
+"現金獎：1萬元，20名",
+"二獎：台積電10股，300名，開卡立即抽",
+"登錄抽開獎：2027年2月19日",
 ]:
     yy = p.para(rx + 22, yy + 24, t, 22.5, "serif", False, INK, CW - 44, 1.32) + 8
-yy = p.para(rx + 22, yy + 21, "Lucky bags: NT$249, 100,000 bags. Top prize: 1 TSMC share (2 winners). Draw Feb 19, 2027.", 20, "sans", False, GREY, CW - 44, 1.3)
+yy = p.para(rx + 22, yy + 21, "Lucky bags: NT$249, 100,000 bags. Top prize: 1 TSMC share (2 winners); NT$10,000 cash (20 winners). Registration draw Feb 19, 2027; instant draw at card opening: 10 shares (300 winners).", 20, "sans", False, GREY, CW - 44, 1.3)
 p.foot(5)
 p.save(f"{OUT}/p5-youth.svg")
 print("P5 saved, exercises so far:", len(REG))
@@ -144,9 +145,9 @@ f.para("暖冬遲到，先看三個數字：白天31到32度，12月還穿短袖
 f.para("12月14日前後有降溫訊號，但強度未必達到冷氣團標準。暖冬不等於一直不冷，氣溫可能突然下降。看數字，不看感覺。")
 f.gloss("Plan the week from the timeline first. Warm winter in three numbers: daytime 31–32°C, the 14°C threshold, and the Dec 8 average.")
 f.title("黑面琵鷺選台南過冬", 32)
-f.para("全球約三分之一的黑面琵鷺選擇在台南過冬。台南七股、學甲一帶的濕地，是每年冬季賞黑琵的熱點，配合台南市政府的生態導覽和保育宣導。")
+f.para("全球約四分之一的黑面琵鷺選擇在台南過冬。台南七股、學甲一帶的濕地，是每年冬季賞黑琵的熱點，配合台南市政府的生態導覽和保育宣導。")
 f.para("12月正值黑琵過冬高峰。濕地邊走一走，就能看到牠們站在淺水裡找東西吃。")
-f.gloss("About a third of the world's black-faced spoonbills winter in Tainan; the Qigu and Xuejia wetlands are the hot spots for watching them. December is the peak of the wintering season, with the city government's eco-tours and conservation outreach.")
+f.gloss("About a quarter of the world's black-faced spoonbills winter in Tainan; the Qigu and Xuejia wetlands are the hot spots for watching them. December is the peak of the wintering season, with the city government's eco-tours and conservation outreach.")
 f.end_report()
 
 # ---- chart: Dec 14-20 timeline (7 days, 6 intervals) ----
@@ -187,7 +188,7 @@ e.ex("B2", "單選", "C", "A cold air mass means Taipei's low below 14°C.",
      "冷氣團的定義是什麼？", opts=["A. 台北最低溫32度以下", "B. 台北最低溫17度以下", "C. 台北最低溫14度以下"], size=22.5, gap=8)
 e.ex("B2", "單選", "A", "The 30-year average for the first cold air mass is Dec 8.",
      "近30年平均首波冷氣團哪天報到？", opts=["A. 12月8日", "B. 12月14日", "C. 12月31日"], size=22.5, gap=8)
-e.ex("B2", "單選", "B", "About a third of the world's black-faced spoonbills winter in Tainan.",
+e.ex("B2", "單選", "C", "About a quarter of the world's black-faced spoonbills winter in Tainan.",
      "全球約幾分之一的黑面琵鷺在台南過冬？", opts=["A. 二分之一", "B. 三分之一", "C. 四分之一"], size=22.5, gap=8)
 e.ex("B2", "單選", "C", "The Qigu and Xuejia wetlands are the spoonbill hot spots.",
      "台南哪裡是賞黑琵的熱點？", opts=["A. 玉山", "B. 墾丁", "C. 七股、學甲"], size=22.5, gap=8)
@@ -207,7 +208,7 @@ e.ex("B2", "完成句子", "14", "A cold air mass means Taipei's low below 14°C
      "冷氣團的定義是台北最低溫___度以下。", instr="Fill in", size=22.5, gap=8)
 e.ex("B2", "完成句子", "8", "The 30-year average first arrival is Dec 8.",
      "近30年平均首波12月___日報到。", instr="Fill in", size=22.5, gap=8)
-e.ex("B2", "完成句子", "三分之一", "About a third of the world's black-faced spoonbills winter in Tainan.",
+e.ex("B2", "完成句子", "四分之一", "About a quarter of the world's black-faced spoonbills winter in Tainan.",
      "全球約___的黑面琵鷺在台南過冬。", instr="Fill in", size=22.5, gap=8)
 e.ex("B2", "完成句子", "七股", "The Qigu and Xuejia wetlands are the spoonbill hot spots.",
      "___、學甲一帶的濕地是賞黑琵熱點。", instr="Fill in", size=22.5, gap=8)
@@ -228,7 +229,7 @@ for t in [
 "馬拉松：12月20日06:30，約2.8萬人",
 "暖冬：白天31到32°C，門檻14°C",
 "首波：近30年平均12月8日報到",
-"黑琵：全球約三分之一在台南過冬",
+"黑琵：全球約四分之一在台南過冬",
 "福袋：一袋249元，限量10萬袋",
 "工展會：超過900攤，門票10元",
 "莫內展：57件真跡、53位藝術家",

@@ -3864,7 +3864,7 @@ Park, over 900 stalls, tickets HK$10.
 
 月
 
-9
+1
 
 日開賣，一
 
@@ -3876,9 +3876,9 @@ Park, over 900 stalls, tickets HK$10.
 
 10
 
-萬袋。登錄序號可以
+萬袋。登錄序號抽台
 
-抽台積電股票
+積電股票
 
 1
 
@@ -3890,9 +3890,31 @@ Park, over 900 stalls, tickets HK$10.
 
 231
 
-萬元）
+萬元）及現
 
-及
+金
+
+1
+
+萬元（
+
+20
+
+名），
+
+2027
+
+年
+
+2
+
+月
+
+19
+
+日開
+
+獎；開卡立即抽台積電股票
 
 10
 
@@ -3900,7 +3922,7 @@ Park, over 900 stalls, tickets HK$10.
 
 300
 
-名）。
+名），當場揭曉。
 
 序號登錄
 
@@ -3946,15 +3968,19 @@ Notes
 
 's 2027 Year of the Goat lucky
 
-bags went on sale Dec 9: NT$249 a bag,
+bags went on sale Dec 1: NT$249 a bag,
 
 limited to 100,000 bags. Register the serial
 
-number to draw for 1 TSMC share (2 winners)
+number for a draw of 1 TSMC share (2
 
-or 10 shares (300 winners); the draw is Feb 19,
+winners) or NT$10,000 cash (20 winners),
 
-2027.
+drawn Feb 19, 2027; opening the card is a
+
+separate instant draw for 10 TSMC shares
+
+(300 winners), revealed on the spot.
 
 練習例子
 
@@ -4486,7 +4512,7 @@ Lucky-bag file
 
 月
 
-9
+1
 
 日，一袋
 
@@ -4510,6 +4536,16 @@ Lucky-bag file
 
 名
 
+現金獎：
+
+1
+
+萬元，
+
+20
+
+名
+
 二獎：台積電
 
 10
@@ -4518,9 +4554,11 @@ Lucky-bag file
 
 300
 
-名
+名，開卡立
 
-開獎：
+即抽
+
+登錄抽開獎：
 
 2027
 
@@ -4536,9 +4574,15 @@ Lucky-bag file
 
 Lucky bags: NT$249, 100,000 bags. Top
 
-prize: 1 TSMC share (2 winners). Draw
+prize: 1 TSMC share (2 winners);
 
-Feb 19, 2027.
+NT$10,000 cash (20 winners).
+
+Registration draw Feb 19, 2027; instant
+
+draw at card opening: 10 shares (300
+
+winners).
 
 繁體中文週報
 
@@ -4681,7 +4725,7 @@ average.
 
 黑面琵鷺選台南過冬
 
-全球約三分之一的黑面琵鷺選擇在台南
+全球約四分之一的黑面琵鷺選擇在台南
 
 過冬。台南七股、學甲一帶的濕地，是
 
@@ -4699,7 +4743,7 @@ Notes
 
 ｜
 
-About a third of the world's
+About a quarter of the world's
 
 black-faced spoonbills winter in Tainan; the
 
@@ -5219,7 +5263,7 @@ By the numbers
 
 日報到
 
-黑琵：全球約三分之一在台南過冬
+黑琵：全球約四分之一在台南過冬
 
 福袋：一袋
 
@@ -6050,7 +6094,7 @@ Next week (VOL.9)
 
 月
 
-21
+22
 
 日、平安夜
 
@@ -7401,7 +7445,7 @@ tops the chart.
 
 89. A — The 30-year average for the first cold air mass is Dec 8.
 
-90. B — About a third of the world's black-faced spoonbills winter in
+90. C — About a quarter of the world's black-faced spoonbills winter in
 
 Tainan.
 
@@ -7423,9 +7467,9 @@ Tainan.
 
 97.
 
-三分之一
+四分之一
 
-— About a third of the world's black-faced spoonbills
+— About a quarter of the world's black-faced spoonbills
 
 winter in Tainan.
 
@@ -7559,9 +7603,9 @@ lucky bag costs NT$249, not NT$231.
 
 is 17 metres tall.
 
-128. B — About a third of the world's black-faced spoonbills winter in
+128. C — About a quarter of the world's black-faced spoonbills winter
 
-Tainan.
+in Tainan.
 
 129. 150 — Up to 150 meteors an hour.
 

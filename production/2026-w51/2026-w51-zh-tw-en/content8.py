@@ -46,7 +46,7 @@ f.ex("B2", "單選", "C", "From Dec 14 to Dec 20 is 6 days in between.",
      "12月14日到12月20日，中間隔幾天？", opts=["A. 5天", "B. 7天", "C. 6天"], size=13.8, gap=0)
 f.ex("B2", "單選", "C", "Taichung's main tree 「童話奇想曲」 is 17 metres tall.",
      "台中主燈「童話奇想曲」幾公尺高？", opts=["A. 12公尺", "B. 22公尺", "C. 17公尺"], size=13.8, gap=0)
-f.ex("B2", "單選", "B", "About a third of the world's black-faced spoonbills winter in Tainan.",
+f.ex("B2", "單選", "C", "About a quarter of the world's black-faced spoonbills winter in Tainan.",
      "全球約幾分之一的黑面琵鷺在台南過冬？ A. 二分之一 · B. 三分之一 · C. 四分之一", size=13.8, gap=0)
 f.head("C　完成句子　Fill in", 21, OLIVE, 5)
 f.ex("A2", "完成句子", "150", "Up to 150 meteors an hour.",

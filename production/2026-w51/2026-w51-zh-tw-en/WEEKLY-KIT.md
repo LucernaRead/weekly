@@ -30,10 +30,10 @@
 ## Fan-out method
 
 - Core `production/2026-w51/core-zh-tw/` is FINAL (independent proofread
-  round 3: **Verdict: FINAL — 0 issues**, build 5; print 12,309,881 B SHA
-  `3af8b7bd90d57f927babdb5073c878782e3280d2bd8de578d91b94e08f42ca84`,
-  web 2,414,336 B SHA
-  `8f38234f08621c0e9e1141aa05fb554be0639f2be3787a10820d042ea1544507`).
+  round 8: **Verdict: FINAL — 0 issues**, build 10; print 12,315,130 B SHA
+  `ebc735e36c97225c12de5697d9c2795d76f9f72e6e6ced42ee7d888c6fa43f6c`,
+  web 2,421,652 B SHA
+  `ffb21ae664c6ad0f96b5275ee293f37047b905e34fb3301e2b62768872af15ea`).
   This edition changes **only the explanation layer**: glosses, bylines,
   exercise notes, match-set notes, grey prompts, chart captions, P7
   language columns, P8 writing note and keys footer, badge and footers
@@ -84,9 +84,10 @@
   #1, 7 cheap alternatives); HK anime exhibitions (Frieren Nov 24–Jan 3
   Mong Kok, DoReMi 25th from Dec 4, Bocchi from Nov 13 Kai Tak) + 60th
   工展會 Dec 12–Jan 4 (900+ stalls, $10); 萊爾富 lucky bag (249/bag,
-  100,000 bags, top prize 1 TSMC share, draw Feb 19 2027).
+  100,000 bags; registration draw: 1 TSMC share ×2 + NT$10,000 cash ×20,
+  drawn Feb 19 2027; instant draw at card opening: 10 TSMC shares ×300).
 - **P6 Deep read:** Warm winter by the numbers (31–32°C, 14°C threshold,
-  Dec 8 average) + black-faced spoonbills in Tainan (global ~1/3
+  Dec 8 average) + black-faced spoonbills in Tainan (global ~1/4
   overwinter, Qigu/Xuejia wetlands) + Dec 14–20 timeline chart.
 - **P7 Language focus:** A2 meteor words （流星雨／極大期／輻射點／
   火流星）, B1 price words （漲價／福袋／兌換／刪帳號）, B2 marathon words
@@ -94,7 +95,7 @@
   daytime, 50嵐 north-only rise, marathon Dec 19 vs 20); sentence frame
   「越……越……」; readers' corner = editor's example letter (future tense,
   meteor + marathon) + deferral disclosure; 8 quotes of the week verbatim
-  from this issue's articles; VOL.9 preview （冬至 Dec 21, 平安夜
+  from this issue's articles; VOL.9 preview （冬至 Dec 22, 平安夜
   8-year biggest full moon Dec 24, HBL follow-up, letters + best P8
   writing).
 - **P8 Test & keys:** A true/false 6, B big quiz 10, C fill-in 10,
@@ -111,40 +112,43 @@
 - **By type:** 單選 67 · 完成句子 54 · 配對 16 · 完形單選 12 · 寫作 1 (registry).
 - **Images per page:** P1 0, P2 1, P3 1, P4 1, P5 1, P6 0, P7 1, P8 1 — 6 photos total, same verified files as the core.
 - **Charts (same as core):** P4 timeline dots cx 188.0, 483.88, 1075.62, 1371.5; P6 timeline dots cx 188.0, 385.25, 582.5, 977.0, 1371.5 (`checks.py` PASS).
-- **MCQ key balance (registry, 79 MCQs):** A 27 / B 27 / C 25 — same as core.
+- **MCQ key balance (registry, 79 MCQs):** A 27 / B 25 / C 27 — same as core build 10 (keys 90/128 B→C); recounted for build 6, unchanged.
 
 ## Delivered files
 
 | File | Bytes | SHA-256 |
 |---|---|---|
-| `Lucerna-VOL8-zh-tw-en.pdf` (print) | 12084559 | `58d17dbef3c5f09ca1699a661d95fe40f837326a6482faa1174d5c5454323d24` |
-| `Lucerna-VOL8-zh-tw-en-web.pdf` (web, text layer) | 2194162 | `7e3ef1042284bf9894df609ae43f10883576db066ebed03d73a516c115e415c9` |
-| `2026-w51-zh-tw-en.text.md` | 54859 | `093b3e395135c65c375297b5000fa64b8962c6cbbb97ea2e3d0ccdafecebfb1f` |
+| `Lucerna-VOL8-zh-tw-en.pdf` (print) | 12086284 | `1dd766bb9c0f4eae8edc75897309f7a01432beff91046678172e79e013a0a741` |
+| `Lucerna-VOL8-zh-tw-en-web.pdf` (web, text layer) | 2197620 | `e99ea2c891d835838d90ccbd0263f0c07c2bdf502cc246df434dda5d66d5426f` |
+| `2026-w51-zh-tw-en.text.md` | 55248 | `29c34f871e6a2c8f302da9075501e3aba0db90f10cf515a5139d98df326c120e` |
 
-- 8 SVGs in `svg/` (cascade build, freeze baseline 8/8 byte-identical;
-  only p3-culture.svg + p5-youth.svg changed vs build 4 — the cascade fix).
+- 8 SVGs in `svg/` (cascade fix build 6, freeze baseline 8/8 byte-identical;
+  only p5-youth.svg changed vs correction build 5 — the 10-share fix).
 - ABSTRACT.txt (reader-language abstract, single line): 326 bytes, SHA-256
   `cf268d49a3f0b1bbb2181c96d990c56af9354ae97a55d6dad871fa7d50baf7d2`.
-- SVG hashes (cascade build): p1 `868e1afe3fa7d0cc`, p2 `1c910397a8c9`,
-  p3 `84bc443eea4fd5fb`, p4 `951b3dcfdd5fa899`, p5 `56991e1407c5d62d`,
-  p6 `282aa50d26dff9aa`, p7 `f39528ea6dfe5a04`, p8 `33db951792f9e9d9`.
+- SVG hashes (cascade fix build 6): p1 `868e1afe3fa7d0cc`, p2 `1c910397a8c9`,
+  p3 `84bc443eea4fd5fb`, p4 `951b3dcfdd5fa899`, p5 `180e8660269dd2c5`,
+  p6 `f96b786791ee715b`, p7 `ae14c6b44d0ae091`, p8 `413d499b93c519aa`.
 
-## Gates (cascade build; logs in `hidden_files/w51/scratch-cascade-zh-tw-en-dec07/`)
+## Gates (cascade fix build 6; logs in `hidden_files/w51/scratch-fix-zh-tw-en-10share-dec08/`)
 
 | Gate | Result |
 |---|---|
-| `run.py` registry | TOTAL 150, zero FLOW OVERFLOW / HEAD TOO WIDE (`run-cascade.log`) |
-| `checks.py` | CHECKS PASS, SIMP_ONLY_HITS [] (`checks-cascade.log`) |
-| `freeze.py baseline` | 8/8 SVGs byte-identical (`freeze-baseline-post.log`) |
-| `freeze.py diff --strict-cjk` vs core | rc=1 — ADJUDICATED PASS: only added CJK is 英/語 (18 chars: 9+9, same as build 4 — cascade changed no CJK vs core) (`freeze-diff-cascade.json`) |
-| `p8.py extract --total 150` | 150/150 (`p8-extract-cascade.log`) |
-| `p8.py compare` vs core | CLEAN, missing [] extra 0 keydiff [] (`p8-compare-cascade.json`) |
-| `occlusion_audit.py` | rc=0, 0 flags, NEW vs core: 0, self-test OK (`occlusion-cascade.log`) |
-| `boxtitle_check.py` | 49 titles, 783 body lines, 0 DEFECT, 0 OBSERVE (`boxtitle-cascade.log`) |
-| `spill_sweep.py` | 0 SPILL, 155 OBSERVE — same non-spill class as core's 154 (`spill-cascade.log`) |
-| print/web PDFs | print 12,084,559 B / web 2,194,162 B, 8 pages each, 1462.5×2025 pt (`render-cascade.log`) |
-| font minima (PyMuPDF, both PDFs) | per-page [12.0, 11.62, 11.62, 11.62, 11.62, 12.75, 11.62, 9.75] pt — identical to the core; 0 spans below the 9.75 pt W50 floor |
-| pdftotext print-vs-web | IDENTICAL, 114,193 bytes each |
+| `run.py` registry | TOTAL 150, zero FLOW OVERFLOW / HEAD TOO WIDE (`run-build6.log`; P5-main ends y=2507, bottom 2560) |
+| `checks.py` | CHECKS PASS, SIMP_ONLY_HITS [] (`checks-build6.log`) |
+| `freeze.py baseline` | 8/8 SVGs byte-identical (`freeze-baseline-build6.log`) |
+| `freeze.py diff` build 5 → build 6 | ONLY p5 (+33/−11 strings); p1–p4, p6–p8 0/0 (`freeze-diff-build5-build6.json`) |
+| `p8.py extract --total 150` | 150/150 (`p8-extract-build6.log`) |
+| `p8.py compare` vs build 5 | CLEAN, missing [] extra 0 keydiff [] (`p8-compare-build6.json`) |
+| `p8.py compare` vs core build 10 | CLEAN, missing [] extra 0 keydiff [] (`p8-compare-core10.json`) |
+| `occlusion_audit.py` | rc=0, 0 flags, NEW vs core: 0, self-test OK (`occlusion-build6.log`) |
+| `boxtitle_check.py` | 49 titles, 794 body lines, 0 DEFECT, 0 OBSERVE (`boxtitle-build6.log`) |
+| `spill_sweep.py` | 0 SPILL, 158 OBSERVE — same non-spill class as build 5 (`spill-build6b.log`) |
+| D2 eaten-space scan | 0 leading-space, 251 trailing-space (identical total to build 5, structural) (`d2-scan-build6.log`) |
+| print/web PDFs | print 12,086,284 B / web 2,197,620 B, 8 pages each, 1462.5×2025 pt (`render-driver.log`) |
+| font minima (PyMuPDF, both PDFs) | per-page [12.0, 11.62, 11.62, 11.62, 11.62, 12.75, 11.62, 9.75] pt — identical to build 5 and the core; 0 spans below the 9.75 pt W50 floor |
+| pdftotext print-vs-web | IDENTICAL, 114,794 bytes each |
+| P8 last baseline (PyMuPDF span origins, print PDF) | last body baseline 1907.46 pt = 2543.28 SVG units (ex. 74); footer 1968.0 pt = 2624.0 SVG; clearance 60.54 pt = 80.72 SVG units; inside the 2560 line — identical to build 5 |
 
 ## Fix record (build 1 → build 3)
 
@@ -183,6 +187,49 @@
   exercise key/stem depends on the dates or the caption year; ex. 66 note
   stays true. Only p3 + p5 SVGs changed; all gates re-run green (see
   "Gates (cascade build)" above); all 8 cards re-checked visually.
+  Full log: `FIX-LOG.md`.
+- **Correction build 5 (2026-12-08, fix agent corr-zh-tw-en-dec08):**
+  build numbering — highest recorded build is 4, plus the unnumbered
+  cascade fix, so this correction is build 5 (recorded explicitly here
+  and in `FIX-LOG.md`). Ported the three core build 8 + build 9 fixes
+  (core FINAL, independent proofread round 6, 0 issues) into this edition
+  only — core untouched, published history untouched. (1) 冬至 P7 preview
+  12月21日 → 12月22日 (solstice 2026-12-21 20:50 UTC = 12-22 04:50
+  Taiwan time); 平安夜 12月24日 verified correct, unchanged. (2) Hi-Life
+  福袋 on-sale 12月9日 → 12月1日 (para + English gloss + fiche);
+  registration Dec 9–Feb 17 and Feb 19 draw unchanged. (3) Spoonbill
+  三分之一 → 四分之一 (2026 census: global 7,746, Tainan 2,034 =
+  26.3%): para + English gloss + fiche + ex. 90 key B→C + ex. 97 key
+  三分之一→四分之一 + P8 ex. 128 key B→C; distractor option B
+  (三分之一) stays in both MCQs. MCQ balance A 27 / B 25 / C 27 (was
+  A 27 / B 27 / C 25). Only p5/p6/p7/p8 SVGs changed; p1–p4 byte-identical
+  (cards too). All gates re-run green (see "Gates (correction build 5)"
+  above); all 4 changed cards re-checked visually. Full log: `FIX-LOG.md`.
+- **Cascade fix build 6 (2026-12-08, fix agent fix-zh-tw-en-10share-dec08):**
+  ported the core build 10 fix (core FINAL, independent proofread round 8,
+  0 issues) into this edition only — core untouched, published history
+  untouched. The round-3 issue: the Hi-Life 10-share mechanism was written
+  as one registration draw. Truth (re-verified from
+  applealmond.com/posts/334947, fetched 2026-12-08): TWO mechanisms —
+  第一重登錄序號抽 1 TSMC share ×2 + NT$10,000 cash ×20, drawn Feb 19,
+  2027 15:00, registration Dec 9–Feb 17; 第二重開卡立即抽 10 TSMC shares
+  ×300, revealed at card opening, no registration. Changes, all in
+  `content56.py`: (1) para :32 split + cash prize, byte-identical to core
+  build 10; (2) English gloss :34 split in English; (3) fiche: new 現金獎
+  line, 二獎 gains 開卡立即抽, 開獎 → 登錄抽開獎, byte-identical to core;
+  (4) English fiche line split in English; (5) fiche box 470 → 648
+  (measured: last English baseline 2466.5 + 23.1 padding; first pass at
+  core's 570 spilled +2.9, fixed without shortening any wording).
+  Untouched: para :33, ex. 70 (key C; distractors A. 10股台積電 / B. 10萬元
+  stay valid), ex. 76 (key 2月19日). P5 cascade-lesson sweep of all English
+  notes (10-share mechanism, Hi-Life dates, 冬至, spoonbill): no other
+  English note states the mechanism — only the gloss + fiche line did, both
+  fixed; no stale wording left. Earlier fixes verified intact (冬至12月22日,
+  福袋 Dec 1, spoonbill 四分之一; 平安夜12月24日 unchanged). MCQ balance
+  recounted: A 27 / B 25 / C 27, unchanged. Only p5-youth.svg changed;
+  p1–p4, p6–p8 byte-identical (cards too). All gates re-run green (see
+  "Gates (cascade fix build 6)" above); all 8 cards re-checked visually.
+  Self-proofread: `proofread-round4-self.md` — 0 open findings.
   Full log: `FIX-LOG.md`.
 
 ## Translation decisions
