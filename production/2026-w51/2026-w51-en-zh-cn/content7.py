@@ -49,7 +49,7 @@ f.bridge("金句（原句）——学会它们，你也能这样写。")
 gold = [
     ("Guilty on 114 charges — and the verdict is 958 pages long.", "P1"),
     ("Schools break up on Friday — and Christmas begins.", "P2"),
-    ("Two films, three days — and one very busy cinema.", "P3"),
+    ("Two films, two days — and one very busy cinema.", "P3"),
     ("England must win in Adelaide — or the Ashes stay in Australia.", "P4"),
     ("A ban can close an account. It cannot close a phone.", "P5"),
     ("Fourteen million names. One database. No passwords.", "P6"),
@@ -66,7 +66,7 @@ f.ex("A2", "补全金句", "verdict", "verdict = 法院的裁决",
 f.ex("B1", "补全金句", "Christmas", "Christmas = 12月25日",
      "“Schools break up on Friday — and ___ begins.”", instr="填空")
 f.ex("A2", "补全金句", "films", "films = 在电影院",
-     "“Two ___, three days — and one very busy cinema.”", instr="填空")
+     "“Two ___, two days — and one very busy cinema.”", instr="填空")
 f.ex("B1", "补全金句", "Adelaide", "Adelaide = 第三场测试赛",
      "“England must win in ___ — or the Ashes stay in Australia.”", instr="填空")
 f.ex("B1", "补全金句", "phone", "phone = 口袋里的东西",

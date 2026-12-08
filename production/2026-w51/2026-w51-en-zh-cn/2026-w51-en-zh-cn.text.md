@@ -332,7 +332,7 @@ Two Films, One Final
 
 By The Lucerna newsroom　Reading level: A2 → B1
 
-Two of the biggest films of the year open three days apart. Avengers: Doomsday opens in cinemas on Wednesday, December 16. Robert Downey Jr. plays Doctor Doom — and the Fantastic Four and the X-Men share a film with the Avengers for the first time. Dune: Part Three opens on Friday, December 18. Denis Villeneuve adapts Dune Messiah, and previews start on Tuesday, December 15. Two films, three days — and one very busy cinema.
+Two of the biggest films of the year open two days apart. Avengers: Doomsday opens in cinemas on Wednesday, December 16. Robert Downey Jr. plays Doctor Doom — and the Fantastic Four and the X-Men share a film with the Avengers for the first time. Dune: Part Three opens on Friday, December 18. Denis Villeneuve adapts Dune Messiah, and previews start on Tuesday, December 15. Two films, two days — and one very busy cinema.
 
 On Saturday, December 19, at 6:30 p.m., Strictly Come Dancing has its final, live on BBC One. The Glitterball Trophy is decided by the public vote. The semi-final is on Saturday, December 12 — each couple dances two new routines. The new hosts are Emma Willis, Josh Widdicombe and Johannes Radebe. The Christmas special is on Friday, December 25, at 5:20 p.m.
 
@@ -448,7 +448,7 @@ By The Lucerna newsroom　Reading level: B1
 
 The third Test starts on Thursday, December 17, at Adelaide Oval — and it is the biggest Test of the series. Australia lead 2–0 after eight-wicket wins in Perth and Brisbane. A draw in Adelaide is enough for Australia to keep the Ashes. England must win to keep the series alive. It is not the final Test — two more follow, in Melbourne and Sydney. England must win in Adelaide — or the Ashes stay in Australia.
 
-Australia's captain is back. Pat Cummins returns to the side after injury. England have made one change: Josh Tongue comes in, and Mark Wood is out with a knee injury. The Test runs from Thursday, December 17, to Monday, December 21. Fifty thousand fans are expected at Adelaide Oval — and the whole of England will be watching, late at night.
+Australia's captain is back. Pat Cummins returns to the side after injury. England have made one change: Josh Tongue comes in for Gus Atkinson. Mark Wood is already out of the rest of the series with a knee injury. The Test runs from Thursday, December 17, to Monday, December 21. Fifty thousand fans are expected at Adelaide Oval — and the whole of England will be watching, late at night.
 
 THE THIRD TEST — TO BE FILLED IN
 
@@ -466,7 +466,7 @@ One more date: the World Darts Championship is under way at Alexandra Palace. Pa
 
 WHY ADELAIDE?
 
-Adelaide Oval, in South Australia, is one of the great cricket grounds. The third Test is played under lights — and the evening session is the hardest time to bat. Five days, one urn, everything to play for.
+Adelaide Oval, in South Australia, is one of the great cricket grounds. The third Test is played in daylight, with a red ball — and the first session, in the Adelaide heat, is the hardest time to bat. Five days, one urn, everything to play for.
 
 the urn = 灰烬杯争夺的小奖杯；a draw = 平局；aggregate = 两场比赛的总比分。
 
@@ -560,7 +560,7 @@ A Year Without Social Media — and the Biggest Game Ever
 
 By The Lucerna newsroom　Reading level: B1
 
-One year ago, Australia did something no country had done before: it banned social media for children under 16. The first anniversary is on Thursday, December 10. On Sunday, December 6, Meta, the company behind Facebook and Instagram, said it has removed 1,536,000 accounts that it assessed as belonging to Australians under 16 — 1,059,000 on Instagram and 477,000 on Facebook. That is double the 750,000 it reported at the end of June.
+One year ago, Australia did something no country had done before: it banned social media for children under 16. The first anniversary is on Thursday, December 10. On Sunday, December 6, Meta, the company behind Facebook and Instagram, said it has removed 1,536,000 accounts that it assessed as belonging to Australians under 16 — 1,059,000 on Instagram and 477,000 on Facebook. That is more than double the 750,000 it reported at the end of June.
 
 But the numbers count accounts, not children — one child can hold several accounts. And the ban has not stopped young people from going online. A survey by the eSafety Commissioner in July found that 81% of under-16s were still using at least one age-restricted platform in March 2026 — down from 86% before the ban. The government has proposed doubling the maximum fine for companies that do not comply — to A$99 million. A ban can close an account. It cannot close a phone.
 
@@ -842,7 +842,7 @@ GOLDEN SENTENCES
 
 —— From page 2 of this issue.
 
-“Two films, three days — and one very busy cinema.”
+“Two films, two days — and one very busy cinema.”
 
 —— From page 3 of this issue.
 
@@ -874,7 +874,7 @@ EXERCISE: “The ___ is 958 pages long.”
 
 EXERCISE: “Schools break up on Friday — and ___ begins.”
 
-EXERCISE: “Two ___, three days — and one very busy cinema.”
+EXERCISE: “Two ___, two days — and one very busy cinema.”
 
 EXERCISE: “England must win in ___ — or the Ashes stay in Australia.”
 

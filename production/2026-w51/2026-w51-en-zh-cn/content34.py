@@ -14,7 +14,7 @@ p.band("CULTURE", "The Lucerna", "A2 → B1　Two films, one final")
 f = Flow(p, [(COLX[0], CW), (COLX[1], CW), (COLX[2], CW)], 200, 2560, tag="P3-main")
 f.title("Two Films, One Final", 32)
 f.byline("By The Lucerna newsroom　Reading level: A2 → B1")
-f.para("Two of the biggest films of the year open three days apart. Avengers: Doomsday opens in cinemas on Wednesday, December 16. Robert Downey Jr. plays Doctor Doom — and the Fantastic Four and the X-Men share a film with the Avengers for the first time. Dune: Part Three opens on Friday, December 18. Denis Villeneuve adapts Dune Messiah, and previews start on Tuesday, December 15. Two films, three days — and one very busy cinema.")
+f.para("Two of the biggest films of the year open two days apart. Avengers: Doomsday opens in cinemas on Wednesday, December 16. Robert Downey Jr. plays Doctor Doom — and the Fantastic Four and the X-Men share a film with the Avengers for the first time. Dune: Part Three opens on Friday, December 18. Denis Villeneuve adapts Dune Messiah, and previews start on Tuesday, December 15. Two films, two days — and one very busy cinema.")
 f.para("On Saturday, December 19, at 6:30 p.m., Strictly Come Dancing has its final, live on BBC One. The Glitterball Trophy is decided by the public vote. The semi-final is on Saturday, December 12 — each couple dances two new routines. The new hosts are Emma Willis, Josh Widdicombe and Johannes Radebe. The Christmas special is on Friday, December 25, at 5:20 p.m.")
 f.box("STRICTLY FINAL — TO BE FILLED IN", [
 ("The Strictly final is on Saturday, December 19. The winner will be filled in here before printing. 【TO-FILL T3】", "serif", False, INK, 20.5, 1.35),
@@ -103,7 +103,7 @@ f = Flow(p, [(COLX[0], CW), (COLX[1], CW), (COLX[2], CW)], 200, 2560, tag="P4-ma
 f.title("England Must Win in Adelaide", 32)
 f.byline("By The Lucerna newsroom　Reading level: B1")
 f.para("The third Test starts on Thursday, December 17, at Adelaide Oval — and it is the biggest Test of the series. Australia lead 2–0 after eight-wicket wins in Perth and Brisbane. A draw in Adelaide is enough for Australia to keep the Ashes. England must win to keep the series alive. It is not the final Test — two more follow, in Melbourne and Sydney. England must win in Adelaide — or the Ashes stay in Australia.")
-f.para("Australia's captain is back. Pat Cummins returns to the side after injury. England have made one change: Josh Tongue comes in, and Mark Wood is out with a knee injury. The Test runs from Thursday, December 17, to Monday, December 21. Fifty thousand fans are expected at Adelaide Oval — and the whole of England will be watching, late at night.")
+f.para("Australia's captain is back. Pat Cummins returns to the side after injury. England have made one change: Josh Tongue comes in for Gus Atkinson. Mark Wood is already out of the rest of the series with a knee injury. The Test runs from Thursday, December 17, to Monday, December 21. Fifty thousand fans are expected at Adelaide Oval — and the whole of England will be watching, late at night.")
 f.box("THE THIRD TEST — TO BE FILLED IN", [
 ("The third Test is played on December 17–21, after this issue goes to press. The result will be filled in here before printing. 【TO-FILL T4】", "serif", False, INK, 20.5, 1.35),
 ], tsize=20.5)
@@ -114,7 +114,7 @@ f.box("MATCHWEEK 16 — TO BE FILLED IN", [
 ], tsize=20.5)
 f.para("One more date: the World Darts Championship is under way at Alexandra Palace. Page 5 has the darts — and the 19-year-old who wants to win it for the third time in a row.")
 f.box("WHY ADELAIDE?", [
-("Adelaide Oval, in South Australia, is one of the great cricket grounds. The third Test is played under lights — and the evening session is the hardest time to bat. Five days, one urn, everything to play for.", "serif", False, INK, 21.5, 1.4),
+("Adelaide Oval, in South Australia, is one of the great cricket grounds. The third Test is played in daylight, with a red ball — and the first session, in the Adelaide heat, is the hardest time to bat. Five days, one urn, everything to play for.", "serif", False, INK, 21.5, 1.4),
 ])
 f.gloss("the urn = 灰烬杯争夺的小奖杯；a draw = 平局；aggregate = 两场比赛的总比分。")
 f.head("A　COMPREHENSION", 25)
