@@ -3938,9 +3938,9 @@ dólares.
 
 10
 
-萬袋。登錄序號可以
+萬袋。登錄序號抽台
 
-抽台積電股票
+積電股票
 
 1
 
@@ -3952,9 +3952,31 @@ dólares.
 
 231
 
-萬元）
+萬元）及現
 
-及
+金
+
+1
+
+萬元（
+
+20
+
+名），
+
+2027
+
+年
+
+2
+
+月
+
+19
+
+日開
+
+獎；開卡立即抽台積電股票
 
 10
 
@@ -3962,7 +3984,7 @@ dólares.
 
 300
 
-名）。
+名），當場揭曉。
 
 序號登錄
 
@@ -4016,9 +4038,13 @@ dólares cada, só 100 mil sacos. Com o código
 
 sorteia-se 1 ação da TSMC (2 prémios) e 10
 
-ações (300 prémios); o sorteio é a 19 de
+000 dólares em dinheiro (20 prémios); o
 
-fevereiro de 2027.
+sorteio é a 19 de fevereiro de 2027. Abrir o
+
+cartão dá logo a hipótese de ganhar 10 ações
+
+(300 prémios); o resultado sai na hora.
 
 Exercício
 
@@ -4570,6 +4596,16 @@ Lucky-bag file
 
 名
 
+現金獎：
+
+1
+
+萬元，
+
+20
+
+名
+
 二獎：台積電
 
 10
@@ -4578,9 +4614,11 @@ Lucky-bag file
 
 300
 
-名
+名，開卡立
 
-開獎：
+即抽
+
+登錄抽開獎：
 
 2027
 

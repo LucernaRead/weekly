@@ -29,9 +29,9 @@ f.para("香港12月展覽潮：《葬送的芙莉蓮特展》香港站11月24日
 f.para("第60屆工展會12月12日（週六）到2027年1月4日在銅鑼灣維多利亞公園舉行，超過900個攤位，門票10元。大館12米高聖誕樹12月1日到2027年1月3日，張國榮紀念展「風華70・設計共鳴」展到2027年1月4日。")
 f.gloss("Três exposições de anime em Hong Kong: a de Frieren, de 24 de novembro a 3 de janeiro de 2027, na Praça Chong Hing em Mong Kok; a do 25.º aniversário de DoReMi, a partir de 4 de dezembro, no mesmo lugar; a de Bocchi, a partir de 13 de novembro, no Twin Towers de Kai Tak. A feira 工展會 é de 12 de dezembro a 4 de janeiro de 2027 no Parque Victoria: mais de 900 bancas, bilhete 10 dólares.")
 f.title("福袋開賣，頭獎是台積電股票", 32)
-f.para("福袋一袋249元，頭獎是台積電股票：萊爾富2027羊年福袋12月1日開賣，一袋249元、限量10萬袋。登錄序號可以抽台積電股票1張（2名，約231萬元）及10股（300名）。")
+f.para("福袋一袋249元，頭獎是台積電股票：萊爾富2027羊年福袋12月1日開賣，一袋249元、限量10萬袋。登錄序號抽台積電股票1張（2名，約231萬元）及現金1萬元（20名），2027年2月19日開獎；開卡立即抽台積電股票10股（300名），當場揭曉。")
 f.para("序號登錄12月9日到2027年2月17日，2027年2月19日開獎。每年超商福袋都是台灣年末固定話題，今年頭獎直接掛台積電股票，話題性更強。")
-f.gloss("Os sacos da sorte do Ano da Cabra da 萊爾富 vendem-se desde 1 de dezembro: 249 dólares cada, só 100 mil sacos. Com o código sorteia-se 1 ação da TSMC (2 prémios) e 10 ações (300 prémios); o sorteio é a 19 de fevereiro de 2027.")
+f.gloss("Os sacos da sorte do Ano da Cabra da 萊爾富 vendem-se desde 1 de dezembro: 249 dólares cada, só 100 mil sacos. Com o código sorteia-se 1 ação da TSMC (2 prémios) e 10 000 dólares em dinheiro (20 prémios); o sorteio é a 19 de fevereiro de 2027. Abrir o cartão dá logo a hipótese de ganhar 10 ações (300 prémios); o resultado sai na hora.")
 f.box("Exercício　Practice example", [
 ("福袋一袋249元，兩袋249加249等於498元。工展會門票10元，5個人去，10乘5等於50元。", "serif", False, INK, 22, 1.4),
 ("Calcula: quanto custam dois sacos da sorte? E os bilhetes da feira para 5 pessoas?", "sans", False, GREY, 19.5, 1.35),
@@ -116,15 +116,16 @@ for t in [
 ]:
     yy = p.para(rx + 22, yy + 24, t, 22.5, "serif", False, INK, CW - 44, 1.32) + 8
 by4 = by3 + 436
-p.rect(rx, by4, CW, 470, fill=BOX)
+p.rect(rx, by4, CW, 570, fill=BOX)
 yy = by4 + 18
 p.text(rx + 22, yy + 26, "Sacos da sorte　Lucky-bag file", 25, "sans", True, OLIVE); yy += 56
 for t in [
 "開賣：12月1日，一袋249元",
 "限量：10萬袋",
 "頭獎：台積電股票1張，2名",
-"二獎：台積電10股，300名",
-"開獎：2027年2月19日",
+"現金獎：1萬元，20名",
+"二獎：台積電10股，300名，開卡立即抽",
+"登錄抽開獎：2027年2月19日",
 ]:
     yy = p.para(rx + 22, yy + 24, t, 22.5, "serif", False, INK, CW - 44, 1.32) + 8
 yy = p.para(rx + 22, yy + 21, "Sacos da sorte: 249 dólares, 100 mil sacos. Grande prémio: 1 ação da TSMC. Sorteio: 19 de fevereiro de 2027.", 20, "sans", False, GREY, CW - 44, 1.3)

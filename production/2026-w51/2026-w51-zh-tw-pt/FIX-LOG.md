@@ -642,3 +642,162 @@ web `38cdd3b8…1f050` (2,092,331 B), text `09fd1639…559a0` (56,818 B).
 `print-b6.txt`, `web-b6.txt`, `before-fix-print.txt`,
 `print-old-new-b6.diff`, `gap-b6.log`, `gap_measure_b6.py`,
 `p8-baseline-b6.log`, `p8_baseline_b6.py`.
+
+## Cascade build 7 (2026-12-08, fix agent `cascade-zh-tw-pt-b7-dec08`) — Hi-Life 10-share mechanism split
+
+Core `core-zh-tw` build 10 just passed its round-7 self-check (0 open findings;
+independent proofread still follows there too). This cascade applies the core
+build-10 fix in-edition only; the core was never touched. Values verified
+against the fixed core build 10 sources (`content56.py` :32/:34/:126–128) —
+not copied verbatim: the Portuguese gloss was split to match, and the fiche
+Chinese lines are byte-identical to the core.
+
+Build-6 SHAs verified before touching anything (all matched the brief):
+print `4e30508a…` 11,689,926 B; web `4eef4f29…`; text `44e53b68…`;
+ABSTRACT `80f9b41c…` 299 B.
+
+### 1. The fix — `content56.py` (5 edits, all via exec Python replacements)
+
+- Truth re-verified by THIS agent from the primary source (not trusted from
+  the brief): applealmond.com/posts/334947, crawled 2026-12-08 12:45 UTC —
+  L42 「抽獎分為『序號登錄抽大獎』及『開卡立即抽』兩種方式」; L44–56 第一
+  重：台積電1張 (2名) + 現金10,000元 (20名), registration Dec 9–Feb 17,
+  2027, drawn Feb 19, 2027 15:00; L58–76 第二重：開卡立即抽，台積電10股
+  (300名), L76 「與登錄序號抽出的整張台積電股票是不同獎項」. Corroborated
+  by WalkerLand 2026-12-04, CTEE 2026-12-03, blocktempo, vocus unboxing.
+  The 249元福袋 shares both mechanisms (its 抽獎券: WalkerLand 「同享登錄
+  序號抽股票與開卡立即抽」).
+- Before: para :32 「登錄序號可以抽台積電股票1張（2名，約231萬元）及10股
+  （300名）。」; PT gloss :34 attached the Feb 19 draw to both prizes;
+  fiche :126–127 「二獎：台積電10股，300名」 / 「開獎：2027年2月19日」.
+- After:
+  1. para :32 → core build-10 verbatim: 「登錄序號抽台積電股票1張（2名，
+     約231萬元）及現金1萬元（20名），2027年2月19日開獎；開卡立即抽台積
+     電股票10股（300名），當場揭曉。」
+  2. PT gloss :34 → same split in Portuguese: 「Com o código sorteia-se 1
+     ação da TSMC (2 prémios) e 10 000 dólares em dinheiro (20 prémios); o
+     sorteio é a 19 de fevereiro de 2027. Abrir o cartão dá logo a hipótese
+     de ganhar 10 ações (300 prémios); o resultado sai na hora.」
+  3. fiche: new line 「現金獎：1萬元，20名」 between 頭獎 and 二獎; 二獎 →
+     「二獎：台積電10股，300名，開卡立即抽」; draw line → 「登錄抽開獎：
+     2027年2月19日」.
+  4. fiche box 470 → 570 (same as core build 10; the added line + the
+     wrapped 二獎 line cost ~123 units; spill_sweep confirms 0 SPILL).
+- NOT changed: para :33 (registration Dec 9–Feb 17, Feb 19 draw — correct);
+  ex. 70 (registry, 「福袋頭獎是什麼？」 key C 台積電股票1張 — 頭獎 is
+  still 1張; distractors A. 10股台積電 / B. 10萬元 stay valid: 10股 is a
+  real instant-draw prize, the cash prize is 1萬元 not 10萬元); ex. 76
+  fill-in 「2月19日」 (registration draw date, correct). PT grey fiche line
+  unchanged, per the core's reasoning: it names only the top prize and its
+  Feb 19 draw (「Grande prémio: 1 ação da TSMC. Sorteio: 19 de fevereiro de
+  2027.」), which stays true. No key changed.
+
+### 2. P5 cascade lesson — Portuguese notes swept for the same facts
+
+Whole-edition grep of the PT explanation layer (content56/7/8.py, content12/
+34.py): the 10-share mechanism lived only in content56.py :32/:34/:126–128
+(all fixed above). content8.py P8 notes carry no mechanism claim (key 70 note
+is price/limit only; key 76 note states the registration draw date, correct).
+No stale wording on Hi-Life dates, 冬至, or spoonbill in any PT note/gloss.
+No self-contradiction remains between the Chinese text and the PT layer.
+
+### 3. KIT §5 MCQ key balance — recounted, was missing (not stale)
+
+The edition KIT had no MCQ-balance line at all. Recounted from the registry
+in this build (script `mcq_balance.py` in scratch, runpy over all 5 content
+files): 79 MCQs (單選 67 + 完形單選 12), **A 27 / B 25 / C 27** — balanced,
+matches core build 9/10 (ex. 90 + ex. 128 B→C from build 6, ex. 114 B→A from
+core build 5, all reflected). Line added to KIT "Measured totals".
+
+### 4. Earlier core fixes verified intact, not regressed
+
+- 冬至12月22日 1× (`content7.py:141`), 「12月21日」 0× anywhere; 平安夜8年
+  最大滿月12月24日 correct, untouched. NOTE: this edition's KIT "Promises"
+  line still said 「冬至 Dec 21」 on disk (the publish agent's fix evidently
+  landed in the core KIT / published md, not here) — corrected to Dec 22 in
+  this build's KIT update; not reintroduced.
+- Hi-Life 福袋 12月1日開賣 intact (para :32, fiche 「開賣：12月1日」);
+  「12月9日開賣」 0×. Remaining 「12月9日」 only WTT finals Dec 9–13 +
+  registration Dec 9–Feb 17, 2027 (both correct).
+- Spoonbill 四分之一 intact in all 5 locations (para, PT gloss 「um
+  quarto」, P6 B2 單選 key C, P6 B2 完成句子 key, fiche); 「三分之一」 only
+  the 2 MCQ distractor options.
+
+### 5. Fiche box overflow — pre-empted, verified 0 SPILL
+
+Box enlarged 470 → 570 in the same edit round (core build 10 measured 61.7
+units/line, 2 added lines ≈ 123). spill_sweep on the rebuilt SVGs: 0 SPILL.
+Box bottom 2411.6, footer baseline 2624.0 — no conflict. Wording kept
+verbatim; the box is the last box in its column with empty space below it.
+
+## Rebuild (build 7)
+
+- `run.py`: rc=0, TOTAL **150** (A2 44 / B1 74 / B2 32), 0 FLOW OVERFLOW /
+  HEAD TOO WIDE. Flow ends identical to build 6 except P5-main 2259 → 2507
+  (bottom 2560; the longer para/gloss). Blast radius vs pre-fix SVGs: only
+  `p5-youth.svg` changed; p1–p4, p6–p8 byte-identical. Pre-fix reproduction
+  confirmed first (8/8 SVGs re-ran byte-identical to build 6).
+- Render lock: waiter `cascade-zh-tw-pt-b7-dec08` started 12:55:26Z, queued
+  behind `cascade-fix-zh-tw-ko-10share-dec08` (claimed 12:56:08Z, pid 38534
+  verified alive — `sleep 3600`, webpdf running; not touched), claimed
+  12:58:12Z (PID 38197, 1257 MB available), ran `run.py` + `render.py` +
+  `webpdf.py` + text.md export, released ~13:00Z after rc=0 throughout
+  (verified gone; no other holder's lock touched).
+- `render.py`: rc=0, 8 cards + print PDF 11,691,777 B.
+- `tools/webpdf.py`: rc=0, 2,100,963 bytes, 52,370 text bytes.
+- `export_zhtw_textmd.py`: rc=0, 57,115 bytes (was 56,819; the script's
+  printed byte count — 39,339 — is its pre-wrap count, same quirk as build
+  6's 39,131 vs 56,819; the file on disk is what counts, and its diff vs
+  build 6 is exactly the fixed strings).
+
+## New products (build 7)
+
+| Product | Bytes | SHA-256 |
+|---|---|---|
+| print `Lucerna-VOL8-zh-tw-pt.pdf` | 11,691,777 | `d5c432063d9340f724728eba4237ea56f21b175399d9895f8940742b33a4ae3d` |
+| web `Lucerna-VOL8-zh-tw-pt-web.pdf` | 2,100,963 | `880e53711e7100331285c781933ad033ecb18a9d3b215720d35e5965660c2305` |
+| text `2026-w51-zh-tw-pt.text.md` | 57,115 | `7b008b5ee5550d6d85ed8d8b0cf63addee84ed374b562eb05db75c3d4d007e0a` |
+| ABSTRACT.txt (unchanged) | 299 | `80f9b41c18422cc0d7062147ac0fc0139bd6cbdc8f7bff09bb1b0273b9de4cc1` |
+
+Old SHAs (build 6): print `4e30508a…` (11,689,926 B), web `4eef4f29…`
+(2,092,315 B), text `44e53b68…` (56,819 B).
+
+8 SVG hashes (build 7; only p5 changed vs build 6).
+
+## Gates (all re-run after the final fix)
+
+- `checks.py`: **PASS** (8 quotes exactly 2×, SIMP_ONLY_HITS [], P4/P6 chart dots identical to core).
+- `freeze.py baseline`: **8/8 SVGs byte-identical**, rc=0 (repointed files: content12/34/56/7/8).
+- `freeze.py diff --strict-cjk` (core-vs-edition): rc=1, exactly as build 6 — only Portuguese furniture CJK added (29 total; per-page counts identical to build 6: P5 still just 牙/語). Adjudicated, same as W50.
+- `freeze.py diff` build 6 → build 7: p1–p4, p6–p8 +0/−0; p5 +27/−8. Added/removed strings are exactly the fixed items (the 4 added Latin strings are the new PT gloss fragments — expected for a content fix, adjudicated as in build 6).
+- `p8.py extract`: **150/150**, rc=0.
+- `p8.py compare` core-vs-edition: **CLEAN**, missing=[] extra_count=0 keydiff=[], rc=0.
+- `occlusion_audit.py`: selftest OK (all 6 planted classes fired), **0 flags**.
+- `boxtitle_check.py`: **0 DEFECT** (49 titles, 818 body lines).
+- `spill_sweep.py`: **0 SPILL** (42 boxes, 175 candidates, 175 OBSERVE — was 171; the +4 are the same P5 OBSERVE entries shifted down by the reflow, no fiche-box candidates; adjudicated non-spill).
+- D2 eaten-space scan: byte-identical space-run sets build 6 vs build 7 (314 leading / 586 trailing in each — tspan-split artifacts; no new run introduced).
+- Print vs web PDF: `pdftotext -layout` output **byte-identical** (116,474 bytes each).
+- Old-vs-new extracted text: only P5 differs (fixed strings + P5 flow reflow — same exercise texts at lower y positions); P6–P8 print text byte-identical to build 6.
+- Junction re-measure (rendered cards): key 103 `muitas vezes 火流星` 7 px, key 56 `defrontam os 領航猿` 6 px, key 141 `de dezembro, 小美` 5 px; P5 gloss `A feira 工展會` 8 px; marginal key 79 unchanged at 3 px. Full scan: 484 spaced junctions, min 3 px, below-4px count exactly 1 (the marginal). Non-P5 junctions identical to build 6. No regression.
+- Font minima per page (PyMuPDF, print and web PDFs identical): [12.0, 11.62, 11.62, 11.62, 11.62, 12.75, 11.62, 9.75] pt; 0 spans below 9.75 pt. Identical to build 6.
+- P8 last baseline MEASURED (not flow cursor): SVG text y=2557.3 (金標籤 key-112 line); PDF span origin y=1918.0 pt from top (page 2025 pt; footer at 1968.0) — keys end 50.0 pt above the footer, inside the 2560 flow bottom. Identical to build 6.
+- Visual check: all 8 cards viewed — P5 para/gloss/fiche read the split wording with the 現金獎 line, the wrapped 二獎 line inside the taller cream box with clean bottom padding, ex. 70 stem + options intact, ex. 76 fill-in intact; P6 spoonbill 四分之一 intact; P7 VOL.9 preview 冬至12月22日 intact; P8 keys 70. C / 76. 2月19日 / 90. C / 97. 四分之一 / 114. A / 128. C correct; no overflow/overlap/footer intrusion on any page.
+
+## Self-proofread (build 7, cascade agent — NOT independent)
+
+- `proofread-round6-self.md` (NEW filename): whole print-text grep + flattened SVG verification + all 8 cards viewed — 0× 「及10股」, 0× 「全球約三分之一」, 0× 「12月21日」, 0× 「12月9日開賣」; split wording verified verbatim in SVG; P8 keys 70. C / 76. 2月19日 / 90. C / 97. 四分之一 / 114. A / 128. C re-verified in print text. **Build 7 self-check: 0 open findings.** A fresh independent proofreader follows — this log is not a FINAL certification.
+
+## Logs / scripts (build-7 scratch dir)
+
+`scratch-fix-zh-tw-pt-10share-dec08/`: `pre-fix-sha.txt`, `post-fix-sha.txt`,
+`build6/` (pre-fix SVGs + both PDFs + `.text.md` + ABSTRACT.txt + cards),
+`mcq_balance.py`, `run-b7.log`, `run-b7-render.log`, `render_driver_b7.sh`,
+`wait-and-render-b7.log`, `render-b7.log`, `webpdf-b7.log`, `export-b7.log`,
+`checks-b7.log`, `freeze-baseline/` (freeze reproduction copy),
+`freeze-baseline-b7.log`, `freeze-diff-core-b7.log/.json`,
+`freeze-diff-b6b7.log/.json`, `p8-extract-b7.log/.json`,
+`p8-compare-b7.log/.json`, `occlusion-b7.log/.json`,
+`occlusion-selftest-b7.log`, `boxtitle-b7.log`, `spill-b7.log`, `print-b7.txt`,
+`web-b7.txt`, `before-fix-print.txt`, `print-old-new-b7.diff`, `gap-b7.log`,
+`gap_measure_b7.py`, `p8-baseline-b7.log`, `p8_baseline_b7.py`,
+`d2-scan.py`, `d2-scan-b6.log`, `d2-scan-b7.log`, `b6svg/` (D2 baseline copy).
