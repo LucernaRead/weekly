@@ -138,7 +138,7 @@ for i, (q, en, pg) in enumerate(quotes):
 py = fy + 66 + 4 * 128 + 18
 p.rect(MX, py, RIGHT - MX, 118, fill=CLOTH)
 p.text(MX + 28, py + 44, "Анонс следующего выпуска　Next week (VOL.9)", 24, "sans", True, ONCLOTH)
-p.para(MX + 28, py + 84, "下週：冬至12月21日、平安夜8年最大滿月12月24日、HBL複賽後續，還有你們的來信和第8版最佳作文。下週見！", 21, "serif", False, ONCLOTH, RIGHT - MX - 56, 1.36)
+p.para(MX + 28, py + 84, "下週：冬至12月22日、平安夜8年最大滿月12月24日、HBL複賽後續，還有你們的來信和第8版最佳作文。下週見！", 21, "serif", False, ONCLOTH, RIGHT - MX - 56, 1.36)
 print("P7 teaser ends", py + 118)
 p.foot(7)
 p.save(f"{OUT}/p7-lang.svg")

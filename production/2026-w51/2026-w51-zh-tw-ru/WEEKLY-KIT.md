@@ -7,7 +7,8 @@
   exercise instructions, glosses, keys notes, box second lines, P8 key
   notes, badge, footers, section labels, chart titles, rail-box glosses.
 - Issue week: Mon 2026-12-14 to Sun 2026-12-20. VOL.8.
-- Source: FINAL core `core-zh-tw` (fix build 5). Fan-out only: the TARGET
+- Source: FINAL core `core-zh-tw` (fix build 10, round-8 proofread FINAL,
+  0 issues). Fan-out only: the TARGET
   content (Traditional Chinese articles, headlines, exercise stems, model
   text, captions) is BYTE-IDENTICAL to the core — verified in §4.
 - Masthead: `Lucerna 繁體中文週報 VOL.8 流星雨 雙片對決 馬拉松`, badge
@@ -53,20 +54,21 @@ Only the explanation layer is Russian; page contents in brief:
   P2 18, P3 18, P4 18, P5 18, P6 18, P7 12, P8 38; by type 單選 67 /
   完成句子 54 / 配對 16 / 完形單選 12 / 寫作 1. Identical to the core.
 - MCQ key balance (registry, 79 MCQs: 單選 67 + 完形單選 12): **A 27 /
-  B 27 / C 25** — identical to the core; no option-order change.
-- Print PDF `Lucerna-VOL8-zh-tw-ru.pdf`: **12,227,960 bytes**,
-  SHA-256 `0fde7e4c2dc8cd5c8f7ba995acbd57cb39a07ddccd40373b0bd2c81d7c8846a8`.
-- Web PDF `Lucerna-VOL8-zh-tw-ru-web.pdf`: **2,337,668 bytes**,
-  SHA-256 `fb59d59ce695042d523aa22827d1113b0b033fd4967e46bfcc10b0b719b2162b`.
+  B 25 / C 27** — identical to the core build 10; no option-order change.
+  (Build 5 was A 27 / B 27 / C 25; the two spoonbill MCQs flipped B→C.)
+- Print PDF `Lucerna-VOL8-zh-tw-ru.pdf`: **12,229,581 bytes**,
+  SHA-256 `2d25150724e7f29b145c981f62b372dbb4bdbea42b0cff5da32377cd840c20f6`.
+- Web PDF `Lucerna-VOL8-zh-tw-ru-web.pdf`: **2,341,029 bytes**,
+  SHA-256 `5b3771318ab07a3628a6486a27566ae3e76bc4e2ee64ca61db460de9757a3c12`.
 - Both PDFs: 8 pages. pdftotext `-layout` output byte-identical between
-  print and web (116,963 bytes each).
-- Text export `2026-w51-zh-tw-ru.text.md`: 65,119 bytes,
-  SHA-256 `212b24658889acd3f950b5299ec8f68ebac851ae5b3a5a55e26a3ded62e46f01`
+  print and web (117,568 bytes each).
+- Text export `2026-w51-zh-tw-ru.text.md`: 65,452 bytes,
+  SHA-256 `e11669f6cb814271e4ab241298d2f7ea9c65cb6754f978a366d4584f3af231d5`
   (exported from SVG source, never from PDF).
   ABSTRACT.txt: 587 bytes (Russian, single line).
-- SVG hashes (cascade build 5; only p3/p5 changed vs build 4): p1 `fd9bd5dfec8c2a23`, p2 `6023b3c2d055febc`,
-  p3 `6b0717123c653ba8`, p4 `4cad787bfca952fc`, p5 `ea2ed7e56f797c68`,
-  p6 `0dc0939a75378ac1`, p7 `5298862576f32501`, p8 `dbc1c7b15f6c1151`.
+- SVG hashes (correction build 7; only p5 changed vs build 6): p1 `fd9bd5dfec8c2a23`, p2 `6023b3c2d055febc`,
+  p3 `6b0717123c653ba8`, p4 `4cad787bfca952fc`, p5 `77e9a3396964b493`,
+  p6 `2a9a06a3ec3d88c4`, p7 `02c3bb7c810140c7`, p8 `6e11e32e6fcddb2c`.
 - Font minima (PyMuPDF, print PDF): per-page [12.0, 11.62, 11.62, 11.62,
   11.62, 12.75, 11.62, 9.75] pt — exactly the core's minima; 0 spans
   below 9.75 pt.
@@ -76,7 +78,8 @@ Only the explanation layer is Russian; page contents in brief:
   P2-main 1763/2560, P3-main 2357/2560 (exactly the core's end),
   P4-main 889/1020, P4-ex 1919/2560, P5-main 2259/2560, P6-main 431/860,
   P6-ex 1966/2560, P7-a2 1444/1560, P7-b1 1543/1560, P7-b2 1553/1560,
-  P8-ex 856/1050, P8-keys 2372/2560.
+  P8-ex 856/1050, P8-keys 2372/2560. (Build 7: P5-main 2507/2560, all
+  others identical.)
 
 ## 4. Gates (all pass)
 
@@ -117,8 +120,51 @@ Only the explanation layer is Russian; page contents in brief:
   (5 s tight polling after 120 s polling missed 4 rotations; memory
   1618 MB available at claim, ≥500 MB); render.py RC=0, webpdf.py RC=0,
   export RC=0. See FIX-LOG.md cascade section.
+- Correction build 6 (core build 9: solstice 22nd, Hi-Life sale Dec 1,
+  spoonbill 1/4, 2026-12-08): run.py TOTAL 150 (same distribution);
+  checks.py PASS; freeze.py baseline 8/8; freeze.py diff vs core
+  --strict-cjk added CJK 0; p8.py extract 150/150, compare vs core CLEAN
+  (missing=[], extra_count=0, keydiff=[]); occlusion_audit.py 0 flags;
+  boxtitle_check.py 49 titles, 762 body lines, 0 DEFECT, 0 OBSERVE;
+  spill_sweep.py 42 boxes, 168 candidates, 0 SPILL (168 OBSERVE, same
+  count as builds 4/5); D2 scan 792 intended-space pairs, 22 flags, all
+  adjudicated non-defects (scan window-boundary artifact: ink column
+  straddling int(space-x) counted as next token's ink; true gaps 3–6 px;
+  no flag on any changed line); print/web pdftotext -layout
+  byte-identical (116,978 bytes); P8 last key baseline 2557.28 (SVG) /
+  lowest ink row 2559 (rendered card), inside the 2560 guide, footer
+  rule at 2596 — unchanged from build 5; SVG text diff vs build 5 is
+  exactly the three fixes (p1–p4 byte-identical); all 8 cards visually
+  checked (p5/p6/p7/p8 fixes verified on the rendered cards). Render
+  lock 11:39:02Z–11:40:56Z (5 s tight polling; sleeper pid 61880 as
+  owner, released by trap; memory 1649 MB available at claim, ≥500 MB);
+  render.py RC=0, webpdf.py RC=0 (WROTE 2,337,630 bytes, 60,488 text
+  bytes), export RC=0. See FIX-LOG.md correction section.
+- Correction build 7 (core build 10: Hi-Life 10-share mechanism split +
+  cash prize, 2026-12-08): run.py TOTAL 150 (same distribution);
+  checks.py PASS; freeze.py baseline 8/8; freeze.py diff vs core
+  --strict-cjk added CJK 0; p8.py extract 150/150, compare vs core CLEAN
+  (missing=[], extra_count=0, keydiff=[]); occlusion_audit.py 0 flags;
+  boxtitle_check.py 49 titles, 770 body lines, 0 DEFECT, 0 OBSERVE;
+  spill_sweep.py 42 boxes, 173 candidates, 0 SPILL (173 OBSERVE, pure
+  P5 reflow — same classes as build 6); D2 scan 1344/1344 (print/web,
+  build 6 was 1335/1335; +9 all on the changed P5 lines, NOSPACE /
+  UNMATCHED, zero SPACE verdicts); print/web pdftotext -layout
+  byte-identical (117,568 bytes); P8 last key baseline 2557.3 (SVG text
+  y 2557.28) / footer 2624.0, gap 50.04 pt — unchanged from build 6;
+  font minima per page unchanged; all 8 cards visually checked.
+  Render lock 12:52:25Z–12:56Z (sleeper pid 36796 as owner; memory
+  1296 MB available at claim, ≥500 MB); render.py RC=0, webpdf.py RC=0
+  (WROTE 2,341,029 bytes, 60,768 text bytes), export RC=0. Release
+  note: first release used bare `rmdir` on the non-empty lock dir and
+  failed; the sleeper was killed before re-releasing, so the zh-tw-ko
+  cascade agent legitimately took the lock at 12:56:08Z after verifying
+  the pid dead — all lock-gated work had finished by 12:55. Lesson:
+  remove owner.txt first, then rmdir; never kill the sleeper before the
+  lock is fully released. See FIX-LOG.md correction section.
 - Self-proofread round 1: `proofread-round1.md` — **0 defects** after
   the fix rounds below. All 8 cards visually checked (see §5).
+- Self-proofread round 5: `proofread-round5-self.md` — **0 open findings**.
 
 ## 5. Fix record (build 1 → build 4)
 
