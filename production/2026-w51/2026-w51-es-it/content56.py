@@ -21,12 +21,12 @@ f.byline("De la redacción de La Lucerna　Nivel de lectura: B1")
 f.para("El jueves 17 de diciembre se dan a conocer las 18 canciones candidatas del Benidorm Fest 2027. Es el momento en que el festival pasa de nombres a música: empiezan las escuchas, los favoritos y la conversación en las redes.")
 f.para("Los artistas se presentaron el 14 de octubre, elegidos entre 896 canciones recibidas: Vicco, Merche, Isabel Aaiún, Bombai, Ladilla Rusa, Andrés Koi —ex-Dvicio— y Pipiolas, entre otros. Las galas serán en el Palau d'Esports L'Illa de Benidorm: semifinales el martes 26 y el jueves 28 de enero de 2027, y la final el sábado 30 de enero.")
 f.para("Sigue en el aire si el ganador representará a España en Eurovisión: el presidente de RTVE ha propuesto mantener la retirada y decide el Consejo de Administración. De momento, la música manda: el jueves 17, a escuchar.")
-f.para("Y en casa, en el sofá: el viernes 25 de diciembre llega a Netflix el volumen 2 de la temporada final de «Stranger Things»: tres episodios —«Shock Jock», «Escape from Camazotz» y «The Bridge»—. El volumen 1 se estrenó el 26 de noviembre, con cuatro episodios, y llegó a colapsar temporalmente la plataforma. El capítulo final, el jueves 31 de diciembre, también en cines en Estados Unidos. La pregunta de la semana: ¿qué pasará con Once y con Vecna?")
+f.para("Y en casa, en el sofá: hace un año, el jueves 25 de diciembre de 2025, llegó a Netflix el volumen 2 de la temporada final de «Stranger Things»: tres episodios —«Shock Jock», «Escape from Camazotz» y «The Bridge»—. El volumen 1 se había estrenado el 26 de noviembre, con cuatro episodios, y llegó a colapsar temporalmente la plataforma. El capítulo final, el miércoles 31 de diciembre, también en cines en Estados Unidos. La pregunta de la semana: ¿qué pasó con Once y con Vecna?")
 f.box("BENIDORM FEST, EN CIFRAS　In cifre", [
     ("18 — canciones candidatas, se conocen el jueves 17 (18 canzoni in gara, annunciate giovedì 17 dicembre)", "serif", False, INK, 21, 1.36),
     ("896 — canciones recibidas por RTVE (RTVE ha ricevuto 896 canzoni)", "serif", False, INK, 21, 1.36),
     ("30 — de enero, sábado: la final, en Benidorm (sabato 30 gennaio: la finale)", "serif", False, INK, 21, 1.36),
-    ("25 — de diciembre, viernes: «Stranger Things», volumen 2 (venerdì 25 dicembre: «Stranger Things», volume 2)", "serif", False, INK, 21, 1.36),
+    ("25 — de diciembre, jueves: «Stranger Things», volumen 2, hace un año (giovedì 25 dicembre: «Stranger Things», volume 2, un anno fa)", "serif", False, INK, 21, 1.36),
 ])
 f.gloss("la escucha, un ascolto · el favorito, il favorito per la vittoria · la semifinal, una semifinale · colapsar, andare in crash · el capítulo final, l'ultimo episodio.")
 f.end_report()
@@ -36,7 +36,7 @@ ix = COLX[3]
 illus_micro(p, ix + 65, 210, s=1.7)
 cy3 = caption(p, ix, 500, CW - 8, "El micrófono: el jueves 17 suenan las 18 canciones del Benidorm Fest.",
               "Ilustración de la redacción, no una fotografía")
-shb = ["Festival para unos, series para otros: el jueves suenan las canciones y el viernes 25 llega «Stranger Things».",
+shb = ["Festival para unos, series para otros: el jueves suenan las canciones y el viernes 25 vuelve «Stranger Things», un año después.",
        "Diciembre es mes de estrenos en la tele y en el cine: dos películas grandes esta semana y una serie para Navidad.",
        "Consejo de la redacción: escucha las 18 canciones el jueves y elige tu favorita antes de que lo hagan las redes."]
 sy3 = cy3 + 24
@@ -48,14 +48,14 @@ yy3 += 52
 for t in shb:
     yy3 = p.para(ix + 22, yy3 + 21, t, 21.5, "serif", False, INK, CW - 44, 1.42) + 12
 ey3 = sy3 + sh + 26
-etvous = "¿Y tú? ¿Qué canción te gusta más del Benidorm Fest? ¿Ves «Stranger Things» el 25 o esperas al final? Escribe dos frases en español."
-eh = 62 + len(wrap(etvous, "serif", False, 21.5, CW - 44)) * 30.5 + 12 + len(wrap("Qual è la tua canzone preferita del Benidorm Fest? «Stranger Things» la guardi il 25 o aspetti il finale? Scrivi due frasi e mandale.", "sans", False, 20, CW - 44)) * 29 + 20
+etvous = "¿Y tú? ¿Qué canción te gusta más del Benidorm Fest? ¿Vuelves a ver «Stranger Things» el 25 o esperas al final? Escribe dos frases en español."
+eh = 62 + len(wrap(etvous, "serif", False, 21.5, CW - 44)) * 30.5 + 12 + len(wrap("Qual è la tua canzone preferita del Benidorm Fest? «Stranger Things» la riguardi il 25 o aspetti il finale? Scrivi due frasi e mandale.", "sans", False, 20, CW - 44)) * 29 + 20
 p.rect(ix, ey3, CW, eh, fill="#f0eee5")
 yy3 = ey3 + 16
 p.text(ix + 22, yy3 + 26, "¿Y TÚ?　TOCCA A TE", 24, "sans", True, OLIVE)
 yy3 += 52
 yy3 = p.para(ix + 22, yy3 + 21, etvous, 21.5, "serif", False, INK, CW - 44, 1.42) + 10
-p.para(ix + 22, yy3 + 20, "Qual è la tua canzone preferita del Benidorm Fest? «Stranger Things» la guardi il 25 o aspetti il finale? Scrivi due frasi e mandale.", 20, "sans", False, GREY, CW - 44, 1.42)
+p.para(ix + 22, yy3 + 20, "Qual è la tua canzone preferita del Benidorm Fest? «Stranger Things» la riguardi il 25 o aspetti il finale? Scrivi due frasi e mandale.", 20, "sans", False, GREY, CW - 44, 1.42)
 print("P5 col3 ends", ey3 + eh)
 
 # ---- P5 exercises ----
@@ -72,9 +72,9 @@ e.ex("B1", "Scelta multipla", "C", "RTVE ha ricevuto 896 canzoni",
      "RTVE recibió... A. 18 canciones · B. 232 canciones · C. 896 canciones", size=20, gap=8)
 e.ex("B1", "Scelta multipla", "A", "La finale è sabato 30 gennaio 2027",
      "La final del Benidorm Fest es el... A. 30 de enero · B. 28 de enero · C. 26 de enero", size=20, gap=8)
-e.ex("B1", "Scelta multipla", "B", "Il volume 2 di «Stranger Things» esce il 25 dicembre",
-     "El volumen 2 de «Stranger Things» llega el... A. 26 de noviembre · B. 25 de diciembre · C. 31 de diciembre", size=20, gap=8)
-e.ex("B1", "Scelta multipla", "C", "L'ultimo episodio è giovedì 31 dicembre, anche nei cinema americani",
+e.ex("B1", "Scelta multipla", "B", "Il volume 2 di «Stranger Things» è uscito il 25 dicembre",
+     "El volumen 2 de «Stranger Things» se estrenó el... A. 26 de noviembre · B. 25 de diciembre · C. 31 de diciembre", size=20, gap=8)
+e.ex("B1", "Scelta multipla", "C", "L'ultimo episodio è mercoledì 31 dicembre, anche nei cinema americani",
      "El capítulo final es el... A. 25 de diciembre · B. 30 de enero · C. 31 de diciembre", size=20, gap=8)
 e.head("B　PALABRAS DEL TEXTO", 25)
 e.bridge("Completa con le parole del riquadro. Attenzione: alcune parole vanno coniugate.")
@@ -98,7 +98,7 @@ e.ex("B1", "Completare frasi", "viendo", "ver → viendo",
 e.ex("B1", "Completare frasi", "cantando", "cantar → cantando",
      "Vicco está ___ su canción en Benidorm. (cantar)", instr="Completa", size=20, gap=8)
 e.ex("B1", "Completare frasi", "esperando", "esperar → esperando",
-     "Todos están ___ el capítulo final. (esperar)", instr="Completa", size=20, gap=8)
+     "Todos estaban ___ el capítulo final. (esperar)", instr="Completa", size=20, gap=8)
 e.head("D　¿VERDADERO O FALSO?", 25)
 e.ex("B1", "Vero o falso", "Verdadero", "Le 18 canzoni si conoscono giovedì 17",
      "Se conocen 18 canciones el jueves 17. ¿Verdadero o falso?", instr="Vero o falso", size=20, gap=8)

@@ -62,7 +62,7 @@ f.ex("A2", "Formare frasi", "El martes se sortea El Gordo.", "Il tempo prima, il
      "el martes / se sortea / El Gordo → ___", instr="Costruisci", size=15.5, gap=1)
 f.ex("A2", "Formare frasi", "El jueves suenan las canciones.", "Il tempo prima",
      "el jueves / suenan / las canciones → ___", instr="Costruisci", size=15.5, gap=1)
-f.ex("B1", "Formare frasi", "El sábado es la gala de los Forqué.", "Soggetto + verbo + oggetto",
+f.ex("B1", "Formare frasi", "El sábado es la gala de los Forqué.", "Tempo + verbo + soggetto",
      "el sábado / es / la gala de los Forqué → ___", instr="Costruisci", size=15.5, gap=1)
 f.ex("B1", "Formare frasi", "¿A qué hora empieza el sorteo?", "La parola interrogativa prima",
      "¿ / a qué hora / empieza / el sorteo / ? → ___", instr="Costruisci", size=15.5, gap=1)

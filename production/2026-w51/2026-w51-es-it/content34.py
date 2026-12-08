@@ -103,7 +103,7 @@ e.ex("A2", "Formare frasi", "Las nominaciones se anuncian el martes 15.", "Sogge
      "las nominaciones / se anuncian / el martes 15 → ___", instr="Costruisci", size=20, gap=8)
 e.ex("B1", "Formare frasi", "«Dune: Parte tres» llega el viernes 18.", "Soggetto + verbo + tempo",
      "«Dune: Parte tres» / llega / el viernes 18 → ___", instr="Costruisci", size=20, gap=8)
-e.ex("B1", "Formare frasi", "Granada será Capital Europea de la Cultura en 2031.", "Soggetto + verbo + oggetto + tempo",
+e.ex("B1", "Formare frasi", "Granada será Capital Europea de la Cultura en 2031.", "Soggetto + verbo + predicativo + tempo",
      "Granada / será / Capital Europea de la Cultura / en 2031 → ___", instr="Costruisci", size=20, gap=8)
 e.ex("B1", "Trasformare frasi", "Todos preguntan cuándo es la gala de los Goya.", "Domanda indiretta, senza «?».",
      "«¿Cuándo es la gala de los Goya?» (todos preguntan) → ___", instr="Riscrivi", size=20, gap=8)

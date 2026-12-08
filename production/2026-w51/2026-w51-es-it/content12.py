@@ -261,7 +261,7 @@ e.ex("A2", "Completare frasi", "1786", "La Fira de Santa Llúcia esiste dal 1786
      "La Fira de Santa Llúcia se celebra desde ___.", instr="Completa", size=20, gap=8)
 e.ex("A2", "Completare frasi", "22", "La Feria del Belén di Siviglia dura fino al 22 dicembre",
      "La Feria del Belén de Sevilla abre hasta el ___ de diciembre.", instr="Completa", size=20, gap=8)
-e.ex("A2", "Completare frasi", "7", "La Navideña di Plaza Mayor dura fino al 7 gennaio",
+e.ex("A2", "Completare frasi", "7", "La Navideña di Plaza de España dura fino al 7 gennaio",
      "La Navideña de la Plaza de España abre hasta el ___ de enero.", instr="Completa", size=20, gap=8)
 e.ex("A2", "Completare frasi", "21", "La Feria de Santo Tomás di Bilbao è lunedì 21 dicembre",
      "La Feria de Santo Tomás es el lunes ___ de diciembre.", instr="Completa", size=20, gap=8)
