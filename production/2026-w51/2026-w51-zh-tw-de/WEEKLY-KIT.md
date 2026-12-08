@@ -26,35 +26,42 @@
 - **By type:** 單選 67 · 完成句子 54 · 配對 16 · 完形單選 12 · 寫作 1 (registry).
 - **Images per page:** P1 0, P2 1, P3 1, P4 1, P5 1, P6 0, P7 1, P8 1 — 6 photos total, same verified files as the core.
 - **Charts (same as core):** P4 timeline dots cx 188.0, 483.88, 1075.62, 1371.5; P6 timeline dots cx 188.0, 385.25, 582.5, 977.0, 1371.5 (`checks.py` PASS).
+- **MCQ key balance (recounted from the registry, build 9):** 79 MCQs (單選 67 + 完形單選 12): **A 27 / B 25 / C 27** — matches the core build-9 KIT figure; the build-8 B→C moves at ex. 90 and ex. 128 are reflected (both keys C in the registry and in the P8 extract).
 - **Per-page minimum font (PyMuPDF, print and web PDFs identical):** P1 12.0 · P2 11.62 · P3 11.62 · P4 11.62 · P5 11.62 · P6 12.75 · P7 11.62 · P8 9.75. Overall minimum 9.75pt (P8 answer keys at 9.75pt, SOP §1.1 floor); 0 spans below 9.75pt on either PDF.
 
-## Delivered files (cascade build 7, rendered 2026-12-07 19:43–19:47 UTC)
+## Delivered files (10-share split build 9, rendered 2026-12-08 13:01–13:02 UTC)
 
 | File | Bytes | SHA-256 |
 |---|---|---|
-| `Lucerna-VOL8-zh-tw-de.pdf` (print) | 12079963 | `28b525822a0c7c54f61a70743b8e8117c6e5cd2e1a0eaf3e03fda437e7faf7fe` |
-| `Lucerna-VOL8-zh-tw-de-web.pdf` (web, text layer) | 2192020 | `272d86573900edca96eba373dd39042bd5f12dd5dd444f2949c3830240802b30` |
-| `2026-w51-zh-tw-de.text.md` | 55443 | `2411f13f2e9edaff6deed81b13e46c9134658b3af489bb6b74e7f75f1bb2bf84` |
+| `Lucerna-VOL8-zh-tw-de.pdf` (print) | 12081624 | `bd2a7ac05261e126c14f11b8b29d1737864c350602d2727a4ec943d17734266f` |
+| `Lucerna-VOL8-zh-tw-de-web.pdf` (web, text layer) | 2195428 | `018989e25a317c0650dcf8308c18737e3973e5e0afb1a2ddd9b2662e578a6f67` |
+| `2026-w51-zh-tw-de.text.md` | 55670 | `e473f0d34883aabe9156fa6d2a4357869d9f586f9e11c82766194a8276e4eb19` |
 
 - 8 SVGs in `svg/`, 8 full-page PNGs in `cards/` (`p1-front.png` … `p8-test.png`, 1950×2700). Web PDF < 7 MB.
-- ABSTRACT.txt (reader-language abstract, single line): see file in this directory.
+- ABSTRACT.txt (reader-language abstract, single line): see file in this directory. Unchanged by build 9 (SHA `3fe2c26673ab2cd95643a6fbbd56870f38fcf552a18dc82207869d83390b627c`).
 
-## SVG sources (sha256, for freeze reproduction — cascade build 7, 2026-12-07)
+(Build-8 values, superseded by the 10-share split build 9: print 12,079,958 B SHA `c2702220…bbe29`, web 2,192,033 B SHA `b429ae9f…db033`, `.text.md` 55,443 B SHA `d1333648…f5616`.)
+
+## SVG sources (sha256, for freeze reproduction — 10-share split build 9, 2026-12-08)
 
 - `p1-front.svg` `9f7e6fe3dbb7e4deea5a674b1de4d33f80c46ff8fb304c61ac08146721ae52cb`
 - `p2-life.svg` `b094ef1527a8f2c5bbf8c4a00ac9a886627c067502f5a39d9b087563c5e36ffe`
 - `p3-culture.svg` `6d585b4284eb00a836f591b17c4798a78c586f419cb3e3b6a7f209ab6265a8dd`
 - `p4-sport.svg` `c5fe480ffd347334e2dc316ff152995b001b4ca906d289f337f0cd4b28f257b6`
-- `p5-youth.svg` `2310801a2ec9ecb0e85350f4cbec6a314c9cbceef2cc8759026a11e6893527c3`
-- `p6-deep.svg` `d405119f564ecdf9542c447de1bd939141eb96410a7d9c7af6ae5916b3729062`
-- `p7-lang.svg` `266df22aa05feb35dce4c1be97b02d0c320322c65267048a32d8bfb1cacf77c6`
-- `p8-test.svg` `f63c4b062e08ca2a8db8eefcb6275c7bf9c2fa37ea39a9b3d44439fa1b73b737`
+- `p5-youth.svg` `4f8c6fec0721a22b286282db58a705d966473758766967ad2dc6bb7955f0fccc`
+- `p6-deep.svg` `65eb69a966804f4873aa78b3aa6812d70cce4990b634039795bb08338615c780`
+- `p7-lang.svg` `c83e0356dbe94cbabfeabd417456e177310a3bba5e3c551b7199a1cb8de2afe4`
+- `p8-test.svg` `9522e5ddd09740773a7df83ce6aa5b79ae0ad3475937e4d592d1f1b9d4136c56`
+
+(Correction build-8 values, superseded by the 10-share split build 9: only `p5-youth.svg` (`c02c5d68…b17f30`) differs; p1/p2/p3/p4/p6/p7/p8 byte-identical between build 8 and build 9.)
+
+(Cascade build-7 values, superseded by the correction build 8: only `p5-youth.svg` (`2310801a…3527c3`), `p6-deep.svg` (`d405119f…3729062`), `p7-lang.svg` (`266df22a…fb1cacf77c6`) and `p8-test.svg` (`f63c4b06…73b737`) differ; p1/p2/p3/p4 byte-identical between build 7 and build 8.)
 
 (Build-5 values, superseded by the round-1 fixes: only `p5-youth.svg` differs — `e8b87ea5d5a498956e5d1af43cad3046ab29f884229c0e8ee6c9227c59935dd8`; all other pages byte-identical between build 5 and build 6.)
 
 (Build-6 values, superseded by the cascade build-7 fixes: only `p3-culture.svg` (`43ddab66…48c3`) and `p5-youth.svg` (`2e53561a…62e3e2`) differ; all other pages byte-identical between build 6 and cascade build 7.)
 
-## Gates (build 6, re-run fresh; logs in `hidden_files/w51/scratch-fanout-zh-tw-de-dec07/`)
+## Gates (build 6, historical — superseded by the correction build-8 gates below; logs in `hidden_files/w51/scratch-fanout-zh-tw-de-dec07/`)
 
 | Gate | Result |
 |---|---|
@@ -88,6 +95,63 @@
 ## Cascade fix (build 7, 2026-12-07 — full record in `FIX-LOG.md`)
 
 - Ported the two core build-7 fixes: P5 three dates (Bocchi 展 11月13日起、張國榮展展到 2027年1月4日、萊爾富福袋 12月9日開賣；`content56.py` 7 spots incl. glosses + fiches) and the P3 Monet caption (`content34.py:96-97`, AIC 1906 *Water Lilies*, not the Fubon exhibit). No exercise key depends on any of them (verified before editing). Only `p3`/`p5` SVGs changed; all gates re-run green; re-rendered 19:43–19:47 UTC. New print SHA `28b52582…af7fe`, web `272d8657…02b30`, `.text.md` `2411f13f…2bf84` (see §3).
+
+## Correction (build 8, 2026-12-08 — full record in `FIX-LOG.md`)
+
+- Ported the three core build-9 fixes (core round-6 independent proofread FINAL, 0 issues): (1) 冬至 12月21日 → 12月22日 (`content7.py:141` P7 teaser; solstice 2026-12-21 20:50 UTC = 12-22 04:50 Taiwan time); (2) 萊爾富福袋 12月9日開賣 → 12月1日開賣 (`content56.py:32` para, `:34` German gloss `seit 1. Dez.`, `:123` fiche); (3) 黑面琵鷺 全球約三分之一 → 四分之一 (2026 census: global 7,746 / Taiwan 4,719 / Tainan 2,034 = 26.3%): `content56.py:147` para, `:149` German gloss `ein Viertel`, `:190` B2 單選 key B→C + German statement `ein Viertel`, `:210` B2 完成句子 key 三分之一→四分之一 + German statement, `:231` fiche; `content8.py:49` P8 B2 單選 key B→C + German statement. Distractor option B (三分之一) stays in both MCQs; only the keys changed.
+- Untouched on purpose: 平安夜滿月 12月24日; 序號登錄 12月9日–2027年2月17日 / 2027年2月19日開獎; WTT 總決賽 12月9日–13日 (`content34.py:160`); build-7 cascade fixes (Bocchi 11月13日, 工展會/張國榮展 2027年1月4日, Monet caption AIC 1906) — all verified intact.
+- Only `p5`/`p6`/`p7`/`p8` SVGs changed; p1–p4 byte-identical. New print SHA `c2702220…bbe29`, web `b429ae9f…db033`, `.text.md` `d1333648…f5616` (see §3). All gates re-run green (gates table below).
+
+## 10-share split (build 9, 2026-12-08 — full record in `FIX-LOG.md`)
+
+- Ported the core build-10 fix (core round-8 independent proofread FINAL, 0 issues): the Hi-Life 10-share mechanism split. Build 8 wrongly said the serial-number registration draw covers both prizes; the truth (re-verified live from applealmond.com/posts/334947 this round) is TWO mechanisms: 第一重 登錄序號抽 = 台積電股票1張 (2名) + 現金1萬元 (20名), registration Dec 9–Feb 17, 2027, drawn Feb 19, 2027 15:00; 第二重 開卡立即抽 = 台積電股票10股 (300名), revealed at card opening, no registration, unrelated to Feb 19. Changes in `content56.py`: para :32 (byte-identical to core build 10), German gloss :34 (split in German, incl. NT$10.000 cash prize), fiche :123–128 (added 現金獎：1萬元，20名; 二獎 now 開卡立即抽; draw line now 登錄抽開獎：2027年2月19日), fiche box 470 → 570 (same as core). No key changed. Untouched on purpose: para :33 (registration, correct), ex. 70 (key C 1張; distractor A 10股 stays valid), ex. 76 (key 2月19日), the German fiche sub-line (top-prize draw only, as in the core), and the three build-8 fixes (冬至12月22日, 福袋12月1日開賣, spoonbill 四分之一) — all verified intact.
+- Only `p5-youth.svg` changed; p1–p4/p6–p8 byte-identical. New print SHA `bd2a7ac0…4266f`, web `018989e2…6f67`, `.text.md` `e473f0d3…eb19` (see §3). All gates re-run green (gates table below). Self-proofread: `proofread-round4-self.md`, 0 issues (independent round still required per SOP §8 rule 4).
+
+## Gates (correction build 8, re-run fresh; logs in `hidden_files/w51/scratch-corr-zh-tw-de-dec08/`)
+
+| Gate | Result |
+|---|---|
+| `run.py` registry | TOTAL 150, ALL DONE, rc=0 (`run-corr.log`); zero FLOW OVERFLOW / HEAD TOO WIDE |
+| `checks.py` | CHECKS PASS, SIMP_ONLY_HITS [] (`checks-corr.log`); chart dots exact (P4 `[188.0, 483.88, 1075.62, 1371.5]`, P6 `[188.0, 385.25, 582.5, 977.0, 1371.5]`) |
+| `freeze.py baseline` (core build 9) | 8/8 SVGs byte-identical, core untouched (`freeze-baseline-corr.log`) |
+| `freeze.py diff` build 7 → build 8 | p1–p4 +0/−0; p5 +3/−3; p6 +3/−3; p7 +1/−1; p8 +4/−4 — exactly the 11 changed strings, nothing else (`freeze-diff-corr.json/log`, `svg-textdiff.log`) |
+| `p8.py extract --total 150` | 150/150 (`p8-extract-corr.json/log`) |
+| `p8.py compare` vs core | CLEAN, missing=[] extra=0 keydiff=[] (`p8-compare-corr.json/log`) |
+| `occlusion_audit.py` | selftest OK, **0 flags** (`occlusion-corr.log`) |
+| `boxtitle_check.py` | 49 titles, 803 body lines, **0 DEFECT, 0 OBSERVE, 0 marginal** (`boxtitle-corr.log`) |
+| `spill_sweep.py` | **0 SPILL**, 159 OBSERVE (`spill-corr.log`) |
+| `pdf_edge_scan.py` (D2) | 8 pages, **0 TOUCH, 0 NEAR** (`edge-corr.log`, `edge/2026-w51-zh-tw-de.json`); min ink distance to any edge ≥ 54.0 pt |
+| `render.py` + `webpdf.py` + export | rc=0, rc=0, rc=0 (`render-corr.log`); lock 11:49:44–11:52:35Z, agent `corr-zh-tw-de-dec08` (mem available 1,664 MB), released via trap; waited ~26 min through 11 holders on 5 s polling |
+| print/web text (pdftotext `-layout`) | byte-identical, 109,568 B each (`print.txt`, `web.txt`) |
+| `.text.md` vs print PDF text layer | blank-normalized multiset: pdf-only = `Lucerna` masthead wordmark only (exporter strips it); md-only CJK/digit = heading digits only; **zero CJK differences** |
+| P8 baseline (PDF span origins) | last key span origin y = 1885.20 pt (2514 px of 2700), bbox bottom 1887.78 pt (2517 px) — inside the 2560 keys-flow line; footer at 1968 pt, clear below (`p8-baseline-corr.log`, `p8-baseline2-corr.log`, `p8-bottom.png`) |
+| TO-FILL occurrences in SVG | 1 (P2 weather box, same as core) |
+
+- **Visual QA (build 8):** all 4 changed cards viewed at full size — P5 福袋 para/gloss/fiche all read 12月1日, registration 12月9日 + 2月19日開獎 intact; P6 spoonbill para/gloss/fiche all read 四分之一, ex. 90 options keep 三分之一 as distractor B; P7 teaser reads 冬至12月22日 + 滿月12月24日; P8 keys 90 and 128 read C + `ein Viertel`, fill-in key 四分之一, all 150 keys complete with footer clear. No overflow, overlap, cut-off text, or occlusion on any changed page.
+
+## Gates (10-share split build 9, re-run fresh; logs in `hidden_files/w51/scratch-fix-zh-tw-de-10share-dec08/`)
+
+| Gate | Result |
+|---|---|
+| `run.py` registry | TOTAL 150, ALL DONE, rc=0 (`run-fix9.log`); zero FLOW OVERFLOW / HEAD TOO WIDE |
+| `checks.py` | CHECKS PASS, SIMP_ONLY_HITS [] (`checks-fix9.log`); chart dots exact (P4 `[188.0, 483.88, 1075.62, 1371.5]`, P6 `[188.0, 385.25, 582.5, 977.0, 1371.5]`) |
+| MCQ key balance (registry) | 79 MCQs: **A 27 / B 25 / C 27** — matches core build-9 KIT; ex. 90/128 keys C reflected |
+| `freeze.py baseline` (core build 10) | 8/8 SVGs byte-identical, core untouched (`freeze-baseline-fix9.log`) |
+| `freeze.py diff` build 8 → build 9 | ONLY p5 (+28/−10 strings); p1–p4, p6–p8 +0/−0 — exactly the split fragments, nothing else (`freeze-diff-fix9.json/log`) |
+| `p8.py extract --total 150` | 150/150 (`p8-extract-fix9.json/log`) |
+| `p8.py compare` vs core | CLEAN, missing=[] extra=0 keydiff=[] (`p8-compare-fix9.json/log`) |
+| `occlusion_audit.py` | selftest OK, **0 flags** (`occlusion-fix9.log`) |
+| `boxtitle_check.py` | 49 titles, 810 body lines, **0 DEFECT, 0 OBSERVE, 0 marginal** (`boxtitle-fix9.log`) |
+| `spill_sweep.py` | **0 SPILL**, 162 OBSERVE (`spill-fix9.log`); fiche box shows zero candidates |
+| `pdf_edge_scan.py` (D2) | 8 pages, **0 TOUCH, 0 NEAR** (`edge-fix9.log`, `edge/2026-w51-zh-tw-de.json`); min ink distance to any edge ≥ 54.0 pt |
+| D2 eaten-space scan | space-run sets byte-identical build 8 → build 9 (178 leading / 472 trailing) (`d2-scan-build8.log`, `d2-scan-fix9.log`) |
+| `render.py` + `webpdf.py` + export | rc=0, rc=0, rc=0 (`render-fix9.log`); lock 13:01:56–13:02:55Z, agent `fix-zh-tw-de-10share-dec08` (mem available 1,039 MB), released via trap; waited ~8 min through 3 holders on 5 s polling |
+| print/web text (pdftotext `-layout`) | byte-identical, 109,986 B each (`print.txt`, `web.txt`) |
+| `.text.md` vs print PDF text layer | blank-normalized multiset: pdf-only = `Lucerna` masthead wordmark only (exporter strips it); md-only CJK/digit = heading digits only; **zero CJK differences** |
+| P8 baseline (PDF span origins, re-measured) | last key span origin y = **1906.62 pt** (2542.2 SVG units), bbox bottom 1909.20 pt; footer baseline 1968.0 pt; clearance 61.4 pt baseline-to-baseline (58.8 pt bottom-to-footer); last body bottom 2545.6 SVG < 2560 (`p8-measure-fix9.log`, `p8-measure-web-fix9.log`); identical in print and web, identical to the true build-8 baseline |
+| TO-FILL occurrences in SVG | 1 (P2 weather box, same as core) |
+
+- **Visual QA (build 9):** all 8 cards viewed at full size — P5 para/gloss/fiche all read the split wording (現金獎 line, 二獎 開卡立即抽, 登錄抽開獎 2月19日, German gloss with NT$10.000 cash + «Beim Öffnen der Karte: sofort 10 TSMC-Aktien»), fiche box (570) holds all 6 lines + German line with clean bottom padding; P6 spoonbill 四分之一 intact; P7 teaser 冬至12月22日 + 滿月12月24日 intact; P8 keys 70. C / 76. 2月19日 / 90. C / 97. 四分之一 / 128. C correct, all 150 keys complete with footer clear. No overflow, overlap, cut-off text, or occlusion on any page.
 
 ## Proofread
 

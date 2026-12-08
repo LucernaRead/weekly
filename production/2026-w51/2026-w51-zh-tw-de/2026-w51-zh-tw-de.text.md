@@ -3894,7 +3894,7 @@ Eintritt HK$10.
 
 月
 
-9
+1
 
 日開賣，一
 
@@ -3906,9 +3906,9 @@ Eintritt HK$10.
 
 10
 
-萬袋。登錄序號可以
+萬袋。登錄序號抽台
 
-抽台積電股票
+積電股票
 
 1
 
@@ -3920,9 +3920,31 @@ Eintritt HK$10.
 
 231
 
-萬元）
+萬元）及現
 
-及
+金
+
+1
+
+萬元（
+
+20
+
+名），
+
+2027
+
+年
+
+2
+
+月
+
+19
+
+日開
+
+獎；開卡立即抽台積電股票
 
 10
 
@@ -3930,7 +3952,7 @@ Eintritt HK$10.
 
 300
 
-名）。
+名），當場揭曉。
 
 序號登錄
 
@@ -3976,17 +3998,19 @@ Hinweise
 
 Die Hi-Life-Glücksbeutel zum Jahr
 
-des Schafes 2027 sind seit 9. Dez. im Verkauf:
+des Schafes 2027 sind seit 1. Dez. im Verkauf:
 
 NT$249 pro Beutel, auf 100.000 Stück
 
-begrenzt. Mit der Seriennummer kann man
+begrenzt. Mit der Seriennummer: 1
 
-eine TSMC-Aktie (2 Gewinner) oder 10 Aktien
+TSMC-Aktie (2 Gewinner) und NT$10.000 in
 
-(300 Gewinner) gewinnen; Ziehung am 19.
+bar (20 Gewinner); Ziehung am 19. Feb. 2027.
 
-Feb. 2027.
+Beim Öffnen der Karte: sofort 10
+
+TSMC-Aktien (300 Gewinner).
 
 練習例子
 
@@ -4512,7 +4536,7 @@ Glücksbeutel
 
 月
 
-9
+1
 
 日，一袋
 
@@ -4536,6 +4560,16 @@ Glücksbeutel
 
 名
 
+現金獎：
+
+1
+
+萬元，
+
+20
+
+名
+
 二獎：台積電
 
 10
@@ -4544,9 +4578,11 @@ Glücksbeutel
 
 300
 
-名
+名，開卡立
 
-開獎：
+即抽
+
+登錄抽開獎：
 
 2027
 
@@ -4697,7 +4733,7 @@ Dez.
 
 黑面琵鷺選台南過冬
 
-全球約三分之一的黑面琵鷺選擇在台南
+全球約四分之一的黑面琵鷺選擇在台南
 
 過冬。台南七股、學甲一帶的濕地，是
 
@@ -4715,7 +4751,7 @@ Hinweise
 
 ｜
 
-Etwa ein Drittel aller
+Etwa ein Viertel aller
 
 Schwarzgesichtlöffler weltweit überwintert in
 
@@ -5271,7 +5307,7 @@ In Zahlen
 
 日報到
 
-黑琵：全球約三分之一在台南過冬
+黑琵：全球約四分之一在台南過冬
 
 福袋：一袋
 
@@ -6098,7 +6134,7 @@ Nächste Woche (VOL.9)
 
 月
 
-21
+22
 
 日、平安夜
 
@@ -7373,7 +7409,7 @@ hat über 900 Stände.
 
 89. A — Erste Kaltluftmasse im Schnitt am 8. Dez.
 
-90. B — Etwa ein Drittel der Löffler überwintert in Tainan.
+90. C — Etwa ein Viertel der Löffler überwintert in Tainan.
 
 91. C — Qigu und Xuejia: die besten Orte für Löffler.
 
@@ -7393,9 +7429,9 @@ hat über 900 Stände.
 
 97.
 
-三分之一
+四分之一
 
-— Etwa ein Drittel der Löffler überwintert in Tainan.
+— Etwa ein Viertel der Löffler überwintert in Tainan.
 
 98.
 
@@ -7513,7 +7549,7 @@ im Norden erhöht ab 30. Dez. die Preise.
 
 “: 17 Meter hoch.
 
-128. B — Etwa ein Drittel der Löffler überwintert in Tainan.
+128. C — Etwa ein Viertel der Löffler überwintert in Tainan.
 
 129. 150 — Bis zu 150 Sternschnuppen pro Stunde.
 
