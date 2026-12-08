@@ -3798,7 +3798,7 @@ entrada 10 HK$.
 
 月
 
-9
+1
 
 日開賣，一
 
@@ -3810,9 +3810,9 @@ entrada 10 HK$.
 
 10
 
-萬袋。登錄序號可以
+萬袋。登錄序號抽台
 
-抽台積電股票
+積電股票
 
 1
 
@@ -3824,9 +3824,31 @@ entrada 10 HK$.
 
 231
 
-萬元）
+萬元）及現
 
-及
+金
+
+1
+
+萬元（
+
+20
+
+名），
+
+2027
+
+年
+
+2
+
+月
+
+19
+
+日開
+
+獎；開卡立即抽台積電股票
 
 10
 
@@ -3834,7 +3856,7 @@ entrada 10 HK$.
 
 300
 
-名）。
+名），當場揭曉。
 
 序號登錄
 
@@ -3880,15 +3902,19 @@ Notes
 
 Las bolsas de la suerte 2027 de Hi-Life
 
-salen a la venta el 9 de dic.: 249 NT$ cada una,
+salen a la venta el 1 de dic.: 249 NT$ cada una,
 
 100.000 en total. Con el código se sortean 1
 
-acción de TSMC (2 ganadores) y 10 acciones
+acción de TSMC (2 ganadores) y 10.000 NT$
 
-(300 ganadores); el sorteo es el 19 de feb. de
+en efectivo (20 ganadores); el sorteo es el 19
 
-2027.
+de feb. de 2027. Al abrir la tarjeta se sortean al
+
+instante 10 acciones de TSMC (300
+
+ganadores).
 
 練習例子
 
@@ -4416,7 +4442,7 @@ La bolsa de la suerte
 
 月
 
-9
+1
 
 日，一袋
 
@@ -4440,6 +4466,16 @@ La bolsa de la suerte
 
 名
 
+現金獎：
+
+1
+
+萬元，
+
+20
+
+名
+
 二獎：台積電
 
 10
@@ -4448,9 +4484,11 @@ La bolsa de la suerte
 
 300
 
-名
+名，開卡立
 
-開獎：
+即抽
+
+登錄抽開獎：
 
 2027
 
@@ -4468,7 +4506,9 @@ Bolsas de la suerte: 249 NT$, 100.000
 
 bolsas. Primer premio: 1 acción de
 
-TSMC. Sorteo: 19 de feb. de 2027.
+TSMC. Sorteo del registro: 19 de feb. de
+
+2027.
 
 繁體中文週報
 
@@ -4609,7 +4649,7 @@ media 8 de dic.
 
 黑面琵鷺選台南過冬
 
-全球約三分之一的黑面琵鷺選擇在台南
+全球約四分之一的黑面琵鷺選擇在台南
 
 過冬。台南七股、學甲一帶的濕地，是
 
@@ -4627,17 +4667,19 @@ Notes
 
 ｜
 
-Alrededor de un tercio de las espátulas
+Alrededor de una cuarta parte de las
 
-de cara negra del mundo pasa el invierno en
+espátulas de cara negra del mundo pasa el
 
-Tainan; los humedales de Qigu y Xuejia son el
+invierno en Tainan; los humedales de Qigu y
 
-mejor lugar para verlas. Diciembre es el pico
+Xuejia son el mejor lugar para verlas.
 
-de la invernada, con visitas guiadas y
+Diciembre es el pico de la invernada, con
 
-campañas de conservación de la ciudad.
+visitas guiadas y campañas de conservación de
+
+la ciudad.
 
 12
 
@@ -5169,7 +5211,7 @@ En cifras
 
 日報到
 
-黑琵：全球約三分之一在台南過冬
+黑琵：全球約四分之一在台南過冬
 
 福袋：一袋
 
@@ -6004,7 +6046,7 @@ La semana que viene (VOL.9)
 
 月
 
-21
+22
 
 日、平安夜
 
@@ -7243,7 +7285,7 @@ lista.
 
 dic.
 
-90. B — Un tercio de las espátulas inverna en Tainan.
+90. C — Una cuarta parte de las espátulas inverna en Tainan.
 
 91. C — Los humedales de Qigu y Xuejia, el mejor lugar.
 
@@ -7265,9 +7307,9 @@ tiempo.
 
 97.
 
-三分之一
+四分之一
 
-— Un tercio de las espátulas inverna en Tainan.
+— Una cuarta parte de las espátulas inverna en Tainan.
 
 98.
 
@@ -7379,7 +7421,7 @@ NT$.
 
 metros.
 
-128. B — Un tercio de las espátulas inverna en Tainan.
+128. C — Una cuarta parte de las espátulas inverna en Tainan.
 
 129. 150 — Hasta 150 estrellas por hora.
 
