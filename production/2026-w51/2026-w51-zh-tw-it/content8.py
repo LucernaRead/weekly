@@ -46,7 +46,7 @@ f.ex("B2", "單選", "C", "Dal 14 al 20 dicembre passano 6 giorni.",
      "12月14日到12月20日，中間隔幾天？", opts=["A. 5天", "B. 7天", "C. 6天"], size=13.8, gap=0)
 f.ex("B2", "單選", "C", "L'albero principale 「童話奇想曲」 è alto 17 metri.",
      "台中主燈「童話奇想曲」幾公尺高？", opts=["A. 12公尺", "B. 22公尺", "C. 17公尺"], size=13.8, gap=0)
-f.ex("B2", "單選", "B", "Circa un terzo delle spatole sverna a Tainan.",
+f.ex("B2", "單選", "C", "Circa un quarto delle spatole sverna a Tainan.",
      "全球約幾分之一的黑面琵鷺在台南過冬？ A. 二分之一 · B. 三分之一 · C. 四分之一", size=13.8, gap=0)
 f.head("C　完成句子　Completare", 21, OLIVE, 5)
 f.ex("A2", "完成句子", "150", "雙子座流星雨每小時上看150顆。",

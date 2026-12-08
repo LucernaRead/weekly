@@ -2352,25 +2352,13 @@ d. 12
 
 1906
 
-年。真跡正在富邦美術館展
+年，美國芝加哥藝術學院
 
-出，展到
+藏。圖中這幅並非富邦美術館展出的版本。
 
-2027
+Claude Monet, Water Lilies (1906), Art Institute of Chicago
 
-年
-
-4
-
-月
-
-13
-
-日。
-
-Claude Monet, Water Lilies (1906) — Public domain
-
-(Wikimedia Commons)
+— Public domain (Wikimedia Commons)
 
 雙片小檔
 
@@ -3810,11 +3798,11 @@ DoReMi
 
 地；《孤獨搖滾！》動畫展
 
-12
+11
 
 月
 
-4
+13
 
 日起在
 
@@ -3886,11 +3874,15 @@ DoReMi
 
 展到
 
-12
+2027
+
+年
+
+1
 
 月
 
-13
+4
 
 日。
 
@@ -3916,9 +3908,11 @@ dal 4 dicembre, stessa sede; la mostra di
 
 搖滾
 
-dal 4 dicembre a Kai Tak. La Fiera
+dal 13 novembre a Kai Tak. La Fiera
 
-工展會
+工展
+
+會
 
 va dal 12 dicembre al 4 gennaio 2027 a
 
@@ -3956,9 +3950,9 @@ Victoria Park: più di 900 bancarelle, biglietto
 
 10
 
-萬袋。登錄序號可以
+萬袋。登錄序號抽台
 
-抽台積電股票
+積電股票
 
 1
 
@@ -3970,9 +3964,31 @@ Victoria Park: più di 900 bancarelle, biglietto
 
 231
 
-萬元）
+萬元）及現
 
-及
+金
+
+1
+
+萬元（
+
+20
+
+名），
+
+2027
+
+年
+
+2
+
+月
+
+19
+
+日開
+
+獎；開卡立即抽台積電股票
 
 10
 
@@ -3980,7 +3996,7 @@ Victoria Park: più di 900 bancarelle, biglietto
 
 300
 
-名）。
+名），當場揭曉。
 
 序號登錄
 
@@ -4030,15 +4046,21 @@ Capra) di
 
 萊爾富
 
-sono in vendita dal 1º
+sono in vendita dal 1°
 
 dicembre: 249 dollari l'una, 100.000 in tutto.
 
 Registrando il codice si partecipa all'estrazione
 
-di 1 azione TSMC (2 vincitori) e 10 azioni
+di 1 azione TSMC (2 vincitori) e di 10.000
 
-(300 vincitori). Estrazione il 19 febbraio 2027.
+dollari in contanti (20 vincitori), estrazione il
+
+19 febbraio 2027; aprendo la busta si scopre
+
+subito se si sono vinte 10 azioni TSMC (300
+
+vincitori).
 
 練習例子
 
@@ -4530,11 +4552,11 @@ DoReMi
 
 孤獨搖滾：
 
-12
+11
 
 月
 
-4
+13
 
 日起，啟德雙子匯
 
@@ -4594,6 +4616,16 @@ Buste fortunate
 
 名
 
+現金獎：
+
+1
+
+萬元，
+
+20
+
+名
+
 二獎：台積電
 
 10
@@ -4602,9 +4634,11 @@ Buste fortunate
 
 300
 
-名
+名，開卡立
 
-開獎：
+即抽
+
+登錄抽開獎：
 
 2027
 
@@ -4763,7 +4797,7 @@ dell'inverno mite: di giorno 31–32 °C, soglia
 
 黑面琵鷺選台南過冬
 
-全球約三分之一的黑面琵鷺選擇在台南
+全球約四分之一的黑面琵鷺選擇在台南
 
 過冬。台南七股、學甲一帶的濕地，是
 
@@ -4781,9 +4815,9 @@ Note
 
 ｜
 
-Circa un terzo delle spatole dalla faccia
+Circa un quarto delle spatole dalla
 
-nera del mondo sverna a Tainan: le zone
+faccia nera del mondo sverna a Tainan: le zone
 
 umide di Qigu e Xuejia sono il posto migliore
 
@@ -5317,7 +5351,7 @@ I numeri in breve
 
 日報到
 
-黑琵：全球約三分之一在台南過冬
+黑琵：全球約四分之一在台南過冬
 
 福袋：一袋
 
@@ -6146,7 +6180,7 @@ Prossimo numero (VOL.9)
 
 月
 
-21
+22
 
 日、平安夜
 
@@ -7527,7 +7561,7 @@ in testa.
 
 89. A — In media la prima ondata arriva l'8 dicembre.
 
-90. B — Circa un terzo delle spatole sverna a Tainan.
+90. C — Circa un quarto delle spatole sverna a Tainan.
 
 91. C — Qigu e Xuejia sono il posto migliore per vederle.
 
@@ -7547,9 +7581,9 @@ in testa.
 
 97.
 
-三分之一
+四分之一
 
-— Circa un terzo delle spatole sverna a Tainan.
+— Circa un quarto delle spatole sverna a Tainan.
 
 98.
 
@@ -7703,7 +7737,7 @@ tiene 20 concerti di fila al Coliseum.
 
 è alto 17 metri.
 
-128. B — Circa un terzo delle spatole sverna a Tainan.
+128. C — Circa un quarto delle spatole sverna a Tainan.
 
 129. 150 —
 

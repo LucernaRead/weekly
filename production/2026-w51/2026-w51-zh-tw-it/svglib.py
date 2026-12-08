@@ -446,6 +446,28 @@ class Page:
                 cur += _lw + sp * lead
                 t = t[lead:]
                 w = _pil(kind, bold, cls, size).getlength(t) if t else 0.0
+            # D2 fix (2026-12-08, ported from 2026-w51-zh-tw-ko svglib.py,
+            # itself from core-ko): CairoSVG also strips the TRAILING
+            # whitespace of a <text> element, and draws without the raqm
+            # kerning PIL measured with. For a run ending with a space,
+            # PIL's kerned width under-measures what CairoSVG draws, so
+            # the next run starts too far left and the space collapses.
+            # Measured in ko (Newsreader Regular 13pt): "52. A — WTT "
+            # kerned 80.23 vs unkerned 82.31 (deficit 2.08 px = 1.56 pt)
+            # — the P8 key-52 gap collapsed to 0.8 pt vs 2.3-2.5 pt normal.
+            # Advance by the unkerned width (sum of per-char advances),
+            # which equals the drawn visible width plus a full space
+            # advance for the stripped trailing space(s). Only runs
+            # ending with a space are affected; all others keep kerned
+            # advance, so no other line reflows. (Why the identical P4
+            # gloss phrase survived: ". WTT " at 18pt has deficit only
+            # 1.56 px = 1.17 pt against a 4.39 px space advance, leaving
+            # a ~2.1 pt gap; at 13pt the same deficit eats most of the
+            # 3.17 px space.)
+            trail = len(t) - len(t.rstrip(" "))
+            if trail and t.strip(" "):
+                _f = _pil(kind, bold, cls, size)
+                w = sum(_f.getlength(ch) for ch in t)
             if t:
                 self.add(f'<text x="{cur:.1f}" y="{y}" font-family="{_FAMILY[cls]}" font-size="{size}"{wt}{it} fill="{fill}" text-anchor="start"{spattr}>{esc(t)}</text>')
             # next run starts after this run's rendered span (incl. its
