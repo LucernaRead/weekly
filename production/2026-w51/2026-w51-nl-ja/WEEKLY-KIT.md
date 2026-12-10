@@ -12,12 +12,17 @@ are kept verbatim.
 
 ## Deliverables
 
-- Print PDF: `Lucerna-VOL8.pdf`, 26,259,528 B, 8 pages, sha256 `d008ad42269fb005f7569e56222f7e00909625cec04b502f03e55ea0d4765b6e`.
-- Web PDF: `Lucerna-VOL8.web.pdf`, 2,024,405 B, 8 pages, sha256 `c1ddf2c545369b2728f8da79ba1f97a346b59356ee821c37599275e99a3d5150`
-  (< 7 MB; pdftotext print vs web: 55,836 B each, byte-identical).
-- Text: `2026-w51-nl-ja.text.md`, 57,066 B, 1,356 lines, sha256 `b0ff1846c6478b2f5fd4b160c77af2ba20e549d6331e0f30601f463d8ac32732`
+- Print PDF: `Lucerna-VOL8.pdf`, 25,865,090 B, 8 pages, sha256 `330ee2fe0867af52fed15755df48e8eaa1f0076daeb86b750cbbe94a1a230609` (FIX7, 2026-12-10).
+- Web PDF: `Lucerna-VOL8.web.pdf`, 878,804 B, 8 pages, sha256 `3176fd2969541dd88213a7a1ba7dea33d9e9816f7b6a81263d2ac3a4132694c6`
+  (< 7 MB; flate-slimmed from the 2,005,385 B webpdf.py output, see `SLIM-LOG.md`; pdftotext print vs web: 55,810 B each, byte-identical).
+- Text: `2026-w51-nl-ja.text.md`, 57,024 B, 1,357 lines, sha256 `faf2666bae46e18557ddc23479113d7552d3baa4634c837963ca559269f0a0a0`
   (150 exercises, Answers appendix 1–150, exported from build sources).
-- Cards: `cards/` P1–P8 PNG 1950×2700, 9,490,688 B total (8 files).
+- Cards: `cards/` P1–P8 PNG 1950×2700, 9,481,966 B total (8 files).
+- Fonts (FIX7, 2026-12-10): the Japanese explanation layer is set in
+  **Noto Serif CJK JP / Noto Sans CJK JP** (TTC index 0; the edition's
+  own `svglib.py` `_jp_index`). Before FIX7 it was set in SC faces
+  (TTC index 2) — a published-edition defect, fixed in-map; see
+  `FIX7-LOG.md`. Print/web PDFs embed 23 CJKjp subsets each, 0 CJKsc.
 - ABSTRACT.txt: Japanese, single line, no ASCII double quotes, 540 B,
   sha256 `23cecac2ed4592a5360ec0b43bffc2e6cf8215ffe40a8f852fdf4d74f276eadb`.
 - Core fingerprint (verified untouched this round): print
@@ -222,6 +227,16 @@ are kept verbatim.
   queue: dead nl-it holder + 3 other waiters before me), render.py rc=0,
   webpdf.py rc=0, lock released 00:48:09Z, driver exit 0 (see
   `render5.log`, `render-driver.log` in scratch).
+- FIX7 (2026-12-10, published-edition correction — Japanese layer SC →
+  JP fonts): edition `svglib.py` only (`_sc_index` → `_jp_index`, TTC
+  index 2 → 0, families `Noto Serif/Sans CJK SC` → `… CJK JP`; D2 fix
+  kept). Whole edition re-rendered (8 pages; trial build in scratch
+  first, SVGs byte-identical trial-vs-real; vs pre-fix SVGs only the
+  font-family names differ). New SHAs: print 25,865,090 B
+  `330ee2fe…`; web (slimmed) 878,804 B `3176fd29…`; text/ABSTRACT
+  unchanged (`faf2666b…` / `23cecac2…`). All gates re-run green (see
+  Gates § FIX7 addendum); kinsoku 21 raw flags, 0 real violations;
+  Simplified residue 0 in rendered text. Full detail in `FIX7-LOG.md`.
 
 ## Gates (all run 2026-12-09 on the final build-5 artifacts unless noted)
 
@@ -269,6 +284,19 @@ are kept verbatim.
   photo placed; P8 answers end with Q150 `150. ✓ モデル文は本ページ H 欄（98 語）`
   with a clean gap above the footer.
 - pdftotext print vs web: 55,836 B each, byte-identical.
+
+FIX7 addendum (2026-12-10, re-run on the FIX7 artifacts; build-5 numbers
+above are history): `verify-nl-ja.py` rc=0 (TOTAL 150, SVGs byte-identical
+after the run, font families JP 711 / SC 0); `freeze.py baseline` 8/8;
+`freeze.py diff --strict-cjk` rc=1 expected, added CJK 3,303, added Latin
+65 (same as build 10); `p8.py compare` CLEAN, keydiff=[48, 124, 137, 138];
+`occlusion_audit.py` 0 flags; `boxtitle_check.py` 0 DEFECT, 1 OBSERVE
+(inherited P4); `spill_sweep.py` 1 SPILL, 95 OBSERVE (inherited P2);
+`style_check.py` rc=0, P8 min 10.12 pt; `pdf_edge_scan.py` 0 TOUCH,
+0 NEAR; `.text.md` re-export byte-identical to pre-fix (57,024 B);
+D2 re-test PASS; web re-slim 2,005,385 → 878,804 B, 8/8 DCTDecode,
+render diff worst 0.000337 ≤ 0.0005; kinsoku 21 raw flags, 0 real
+violations; Simplified residue 0 in rendered text. See `FIX7-LOG.md`.
 
 ## TO-FILL 5 items (core KIT §8, kept verbatim — fill before printing, never invent)
 
