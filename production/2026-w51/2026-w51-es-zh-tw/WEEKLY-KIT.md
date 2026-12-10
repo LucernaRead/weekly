@@ -302,15 +302,18 @@ only p5 SVG changed vs build 6 (p1–p4, p6, p7, p8 byte-identical);
   style_check.py、jpeg_passthrough.py、font_dedup.py、flate_to_jpeg.py。
   本版無 edition-local checks.py，亦無 tools/checks.py — KIT 不引用。
 
-## 9. 最終文件（2026-12-08 11:37 UTC 實測值，build 7；瘦身後文件為準）
+## 9. 最終文件（2026-12-10 FIX2 實測值；瘦身後文件為準）
+
+FIX2（SC→TC 字體修正，見 §11）重建 8 個 SVG 與兩份 PDF；以下為現行
+出貨值。Build 7 值已取代，保留於本節末作歷史。
 
 ```
 print PDF: La-Lucerna-VOL8-es-zh-tw.pdf
-  679,072 B
-  sha256 3262252ff52464b4c3d0a01bae810841e53b1ceecf0524ef9e2bd8959eda9271
+  666,662 B
+  sha256 05b4a9d06184a6e92e2c90983c37486feb25e0241ddda424ed51a515a691436b
 web PDF:   La-Lucerna-VOL8-es-zh-tw-web.pdf
-  760,911 B
-  sha256 7b559bde0f333cc774979be9514a16f31722c97eafe6229244686013eacf6fbb
+  765,856 B
+  sha256 ab6bd12457e15ab76ecb0a4a898c100655c94c630a4bc722249e539f403ba854
 text:      2026-w51-es-zh-tw.text.md
   51,085 B, 1,383 lines, 150 exercises
   sha256 283a51368149e7363645937dd3be165f8fd15a1e062e6dcf1c34ba873b48ad6a
@@ -319,9 +322,27 @@ ABSTRACT:  ABSTRACT.txt
   sha256 cc68e72464aca56334312dcbc01bae8ff4f17a3ccedc8b56a5b066587c1ade03
 ```
 
-SVG hashes（build 7＝出貨版，渲染後不變；p8 與 build 6 相同）：
+SVG hashes（FIX2＝現行出貨版，渲染後不變）：
 
 ```
+e37679996fbf1e4a00adb92a12dcec01284a7aba4368a657f90a45364ba7bd54  svg/p1-portada.svg
+13df2b0533ce2e4d7c1b0db6acb4880e4b076a058898ae667418f8137a32c63b  svg/p2-vida.svg
+ca7cc0a926d7bfa923a91af46bf4d7adcf9d81aa7c91c567c8ff313392456c94  svg/p3-cultura.svg
+6b0f0ad087f1fb498edd8fc2756153f750880f9d4bc21eb55f6382b843512923  svg/p4-deporte.svg
+e60efc4e635b49a0d1581398db4caf34903a8ea58b2479e123ae0348ef4157e3  svg/p5-juventud.svg
+8d2042b817a2f7bae0b60eeb61ed63609e4269176796079d0324058e1e2f4198  svg/p6-afondo.svg
+039dd53862847164902f206f2b14a347e9cbfd2901e99f7c60e799740c142848  svg/p7-lengua.svg
+f5b75593942db3a176363443d17e0d13c5b2e99525433c6c0402d100968a25bf  svg/p8-ejercicios.svg
+```
+
+Build 7 歷史值（2026-12-08 11:37 UTC 實測值，已由 FIX2 取代，僅作記錄）：
+
+```
+print PDF: 679,072 B
+  sha256 3262252ff52464b4c3d0a01bae810841e53b1ceecf0524ef9e2bd8959eda9271
+web PDF:   760,911 B
+  sha256 7b559bde0f333cc774979be9514a16f31722c97eafe6229244686013eacf6fbb
+SVG hashes（build 7；p8 與 build 6 相同）：
 7264006250d0eaada8758b47e22f6a6ae10bcd131934cc7972e96dba43f27270  svg/p1-portada.svg
 249769d3d8e4b11f6c8b1818f2c41dc90e28c47e22dfb0b3c28934d850dc0e3d  svg/p2-vida.svg
 84635bfac02e276e36c9b4d97a4d41295c9643a16cfef1bc7448854a922a013f  svg/p3-cultura.svg
@@ -337,3 +358,40 @@ da9ee0c1a748b242678dc22256dec1ae024dbc418f9e99b332f7ce067c51b4ae  svg/p8-ejercic
 ```
 La Lucerna 西班牙語週報：12月22日聖誕樂透 El Gordo 開獎、街頭聖誕市集、哥雅獎與福爾奎獎、甲級聯賽與國王盃、貝尼多姆音樂節與就職投票——用西班牙語閱讀學西班牙語，150道練習（A2–B2）附答案。
 ```
+
+## 11. FIX2 — SC→TC 字體修正（2026-12-10；詳見 FIX2-LOG.md）
+
+原因：build 7 出貨版誤用簡體 CJK 字體（Noto Serif/Sans CJK SC）；
+繁體讀者版 855 處字形錯誤／166 個不同字（掃描見 FIX2-LOG.md）。
+修正僅改版面字體選擇，core-es 不動，文字內容逐字節不變（text.md、
+ABSTRACT.txt SHA 與 build 7 相同；pdftotext 文字層五方逐字節相同）。
+
+- `svglib.py`（本版副本，僅此檔改動）：`_sc_index` → `_tc_index`
+  （TTC index 3，經 face-name 列表核實為 TC）；`_FAMILY` 改為
+  `Noto Serif CJK TC`／`Noto Sans CJK TC`；註解同步改 TC。
+- 重建：`run.py` rc=0，TOTAL 150，0 overflow；8 個 SVG 文字節點多集
+  與修復前相同（2,720 節點），僅 743 處 `CJK SC` → `CJK TC` 字體
+  字串；8 張卡片重渲；斷行掃描 383 段 0 違規。
+- 瘦身：print `jpeg_passthrough.py`（3,056,213 → 1,797,387 B）→
+  `font_dedup.py`（→ 666,662 B，< 1 MB）；web `flate_to_jpeg.py`
+  q80（902,530 → 765,856 B；web PDF 不做 font_dedup）。
+- 驗證：pdffonts 0 CJK SC（print 4 個合併 TC 字體；web 24 個 TC
+  字體）；SVG 0 `CJK SC`、743 次 `CJK TC`；web 圖片 3/3 DCTDecode；
+  8 頁；text 層逐字節相同；像素證據（週／獎／第／空四字 TC 核對）
+  見 FIX2-LOG.md。
+- 現行出貨值（§9）：
+
+```
+print PDF: 666,662 B
+  sha256 05b4a9d06184a6e92e2c90983c37486feb25e0241ddda424ed51a515a691436b
+web PDF:   765,856 B
+  sha256 ab6bd12457e15ab76ecb0a4a898c100655c94c630a4bc722249e539f403ba854
+text.md:   51,085 B（不變）
+  sha256 283a51368149e7363645937dd3be165f8fd15a1e062e6dcf1c34ba873b48ad6a
+ABSTRACT:  266 B（不變）
+  sha256 cc68e72464aca56334312dcbc01bae8ff4f17a3ccedc8b56a5b066587c1ade03
+```
+
+- 獨立校對第 4 輪（`proofread-round4.md`）：FIX2 落地已驗，唯一
+  issue 為本 KIT §9 仍列 build 7 舊值——即本次 KIT 修正所修之處；
+  其餘檢查全數通過。
