@@ -8,11 +8,11 @@ NOTO_DIR = "/usr/share/fonts/truetype/noto"
 NEWS_DIR = "/home/hatch/.local/share/fonts"
 DEJAVU_DIR = "/usr/share/fonts/truetype/dejavu"
 
-def _sc_index(path):
+def _tc_index(path):
     for i in range(12):
         try:
             f = ImageFont.truetype(path, 40, index=i)
-            if f.getname()[0].endswith("SC"):
+            if f.getname()[0].endswith("TC"):
                 return i
         except Exception:
             break
@@ -22,7 +22,7 @@ _SERIF = os.path.join(FONTS_DIR, "NotoSerifCJK-Regular.ttc")
 _SERIF_B = os.path.join(FONTS_DIR, "NotoSerifCJK-Bold.ttc")
 _SANS = os.path.join(FONTS_DIR, "NotoSansCJK-Regular.ttc")
 _SANS_B = os.path.join(FONTS_DIR, "NotoSansCJK-Bold.ttc")
-_IDX = {p: _sc_index(p) for p in (_SERIF, _SERIF_B, _SANS, _SANS_B)}
+_IDX = {p: _tc_index(p) for p in (_SERIF, _SERIF_B, _SANS, _SANS_B)}
 _NEWS = os.path.join(NEWS_DIR, "Newsreader-Regular.ttf")
 _NEWS_B = os.path.join(NEWS_DIR, "Newsreader-SemiBold.ttf")
 _NEWS_I = os.path.join(NEWS_DIR, "Newsreader-Italic.ttf")
@@ -54,10 +54,10 @@ _cache = {}
 
 # --- per-character font choice (SOP 1.1, Russian) ---------------------------
 # CairoSVG does NOT do per-glyph fallback for a font-family stack (verified:
-# "Newsreader, Noto Serif CJK SC" renders CJK as tofu). So each character is
+# "Newsreader, Noto Serif CJK TC" renders CJK as tofu). So each character is
 # assigned to the first font (in preference order) whose cmap contains it, and
 # text is emitted as one <text> per maximal same-font run with PIL-measured x.
-# serif: Newsreader (Latin) -> Noto Serif (Cyrillic) -> Noto Serif CJK SC
+# serif: Newsreader (Latin) -> Noto Serif (Cyrillic) -> Noto Serif CJK TC
 # (CJK) -> DejaVu Sans (symbols only). Newsreader has NO Cyrillic glyphs
 # (verified: @fontsource/newsreader 5.3.0 latin/latin-ext/vietnamese only;
 # cmap check: U+0401/U+0451 absent), so Cyrillic MUST NOT fall through to
@@ -65,10 +65,10 @@ _cache = {}
 # /usr/share/fonts/truetype/noto/ with Cyrillic in cmap) carries it, per
 # SOP 1.1 ("俄语目标语标题、正文 Noto Serif"). Bold Cyrillic = Noto Serif
 # Bold (700, SOP weight); the old build rendered ALL Russian text with
-# Noto Serif CJK SC -- the new engine keeps CJK SC only for CJK chars.
+# Noto Serif CJK TC -- the new engine keeps CJK TC only for CJK chars.
 # sans: Noto Sans (Cyrillic only; SOP: "俄语读者用 Noto Sans") -> Noto Sans
-# CJK SC (everything else incl. Latin, fr pilot precedent -- the old build
-# rendered all sans text with CJK SC, so Latin sans is unchanged) ->
+# CJK TC (everything else incl. Latin, fr pilot precedent -- the old build
+# rendered all sans text with CJK TC, so Latin sans is unchanged) ->
 # DejaVu Sans. Bold uses the 600/700 variants.
 # Italic (SOP 1.1: the weekly word): Latin chars in an italic run use
 # Newsreader-Italic; Cyrillic chars use NotoSerif-MediumItalic (a TRUE italic
@@ -92,8 +92,8 @@ _CMAP = {
 _CYR = range(0x0400, 0x0530)  # Cyrillic + Cyrillic Supplement
 _FAMILY = {"news": "Newsreader", "news_i": "Newsreader",
            "noto": "Noto Serif", "noto_i": "Noto Serif",
-           "serif": "Noto Serif CJK SC",
-           "sans": "Noto Sans CJK SC", "sans_noto": "Noto Sans",
+           "serif": "Noto Serif CJK TC",
+           "sans": "Noto Sans CJK TC", "sans_noto": "Noto Sans",
            "sans_noto_i": "Noto Sans", "deja": "DejaVu Sans"}
 _PATH = {
     ("serif", False, "news"): _NEWS, ("serif", True, "news"): _NEWS_B,
@@ -271,8 +271,28 @@ def _is_hangul(ch):
 def _breakable(ch):
     return ch == " "
 
+_NO_START = set("。、，．！？：；）」』】}),.:;!?")
+_NO_END = set("（(［｛〈《「『【")
+
+def _pull_token(new, tok):
+    """Pull the last token of `new` onto the front of `tok`; return (new, tok)."""
+    new = new.rstrip()
+    if not new:
+        return new, tok
+    if ord(new[-1]) >= 0x2E80:
+        return new[:-1], new[-1] + tok
+    i = len(new)
+    while i > 0 and ord(new[i - 1]) < 0x2E80 and new[i - 1] != " ":
+        i -= 1
+    return new[:i], new[i:] + tok
+
 def wrap(text, kind, bold, size, max_w, italic=False):
-    """Greedy wrap: Latin words kept whole where possible, CJK per char."""
+    """Greedy wrap: Latin words kept whole where possible, CJK per char.
+    Line-break rules (FIX2, port of pt-zh-tw FIX4 / nl-ja FIX4): a line may
+    not start with closing punctuation (start-pull: the preceding token
+    moves down with it) and may not end with an opening bracket (end-pull,
+    after start-pull: the bracket moves down to the next line's start).
+    Layout-only: no text is reworded."""
     lines, cur = [], ""
     tokens = []
     buf = ""
@@ -290,7 +310,15 @@ def wrap(text, kind, bold, size, max_w, italic=False):
         if text_w(trial, kind, bold, size, italic) <= max_w or not cur.strip():
             cur = trial
         else:
-            lines.append(cur.rstrip())
+            new = cur.rstrip()
+            while tok and tok[0] in _NO_START and new.strip():
+                new, tok = _pull_token(new, tok)
+            lines.append(new)
+            if lines[-1] and lines[-1][-1] in _NO_END:
+                while lines[-1] and lines[-1][-1] in _NO_END:
+                    ch = lines[-1][-1]
+                    lines[-1] = lines[-1][:-1]
+                    tok = ch + tok
             cur = tok.lstrip() if tok == " " else tok
     if cur.strip():
         lines.append(cur.rstrip())
