@@ -177,11 +177,40 @@ in the edition dir). Tools venv:
     SHA-256 `1315ec1dae695b7e1fd9809771f100d07e43552eae96e5450eadbffb44cc93a1`
   - ABSTRACT.txt (Japanese): 374 B,
     SHA-256 `5eadf284a41b0c3adc29d8d4bd846207dd479733c3f0088d38fa4c59a107c0b9`
+- Edition SHAs (FIX2, 2026-12-10 — font correction SC → JP, see FIX2-LOG.md;
+  text.md and ABSTRACT.txt unchanged, byte-identical):
+  - Print `Die-Lucerna-VOL8-de-ja.pdf` (slimmed): 539,689 B,
+    SHA-256 `93008140b18bc6acb4f5232d9626bb21da137bc7f7b0cbc5b6c3cbe50783e2a5`
+    (fat 9,343,411 B, SHA-256
+    `eaab464269e62aa28ef042e8d83a312f57e5d69bbac26b9da87681af6335437d`;
+    passthrough 2,290,018 B, SHA-256
+    `9af81f5d934dc5136e46d992a6af9878e37836812abf157295fdb89724a1aec9`)
+  - Web `Die-Lucerna-VOL8-de-ja.web.pdf` (flate-slimmed): 664,528 B,
+    SHA-256 `9d20b1356033b331459baca172dc3c4be9d83629dc76c51c7ecfebcdb997deb7`
+    (fat 1,510,809 B, SHA-256
+    `360394e4a409c7899b0266884a3cd6f92d8357a40cb2a3cb7b8b725c0d25d62a`)
+  - text.md `2026-w51-de-ja.text.md`: 49,802 B,
+    SHA-256 `1315ec1dae695b7e1fd9809771f100d07e43552eae96e5450eadbffb44cc93a1`
+    (unchanged)
+  - ABSTRACT.txt (Japanese): 374 B,
+    SHA-256 `5eadf284a41b0c3adc29d8d4bd846207dd479733c3f0088d38fa4c59a107c0b9`
+    (unchanged)
 - SVG hashes (first 8 hex, edition `svg/`):
   P1 `d1460b0e`, P2 `2c57c73f`, P3 `68e42733`, P4 `702bab22`,
   P5 `cdd4a241`, P6 `5d97572d`, P7 `c4ce9d39`, P8 `6b8fb138`.
+- SVG hashes (FIX2, full — changed only in font-family names):
+  P1 `1c78e34f3152f144b5527d5cdbba27fcef5496a0241c4ecf993a001cfdde2c3d`,
+  P2 `f0aba61b5092a62bce678492379b93c526a47a81438390b007415376f9a480bb`,
+  P3 `1f7d43db48b782af0cb89c797d47a71b7cca1a43e375bc282dea4d5bcc7caf12`,
+  P4 `cb5e57a0208047071944d7a0a9e0b506e83528b854d2dcea8edb3e9880209357`,
+  P5 `f567962274f9c76502041fbd4b85a543b161884d5296fe13ac16b5e0162a15f4`,
+  P6 `8a0f02dab03c16c9b16f1bc71f827ac25682dc246fbd8c2a94c5010305abe04b`,
+  P7 `24bc7d701fc30f557dee53ecefb34796d49acbf0f7a751607b4992675413da18`,
+  P8 `6246c9b7a93139a5f67193c8ec9fa57b7b742b506c33bc741276d05acc3e4a9b`.
 - Cards (bytes): p1 1,334,885; p2 860,463; p3 1,041,874; p4 1,262,550;
   p5 895,458; p6 863,748; p7 981,388; p8 1,328,152.
+- Cards (bytes, FIX2): p1 1,334,479; p2 859,882; p3 1,041,010;
+  p4 1,262,164; p5 894,925; p6 863,221; p7 980,633; p8 1,327,627.
 - Flow ends (run4.log): TOTAL 150, 0 FLOW OVERFLOW / TOO WIDE.
   P1-headline 1836, P1-advent 2261, P1-quiz 2486, P2-feature 1358,
   P2-ex 2270, P3-main 1285, P3 image ends 1628.305, P3-ex 1954,
@@ -265,6 +294,51 @@ in the edition dir). Tools venv:
   1,512,169 → 665,888 B (44.0%). DCTDecode filters counted: 5.
   Text layers re-verified identical after slimming (see §7).
 
+## §8b Gate results — FIX2 re-run (2026-12-10, font correction only; all
+identical to build 4 unless noted; logs in
+`scratch-correction-de-ja-dec09/`)
+
+- `run.py` (run-real.log): TOTAL 150, 0 FLOW OVERFLOW / TOO WIDE;
+  flow ends identical to build 4.
+- `verify.py` (verify.log): rc=0 — all values identical to §8
+  (TOTAL 150, freeze 150/150, notes translated 80).
+- `verify-fix2-deja.py` (supplement, JP font checks): rc=0, 14 PASS —
+  `_IDX` all 0, four TTC faces JP, SVG refs Serif JP 92 / Sans JP 412 /
+  SC 0, TO-FILL literal 0, fullwidth 0, P8 min 9.75pt, CJK 8 pages.
+- Freeze baseline: 8/8 byte-identical; core integrity confirmed.
+- Freeze diff core vs edition: added CJK 2289, added Latin 199
+  (identical to build 4). Freeze diff pre-fix vs post-fix: +0/−0 on all
+  8 pages — zero strings changed.
+- `p8.py` extract: 150/150 noted; compare: CLEAN, missing=[]
+  extra_count=0 keydiff=[].
+- Occlusion: real run 0 flags (selftest OK); 0 new vs core.
+- Boxtitle: 0 DEFECT, 31 titles, 338 body lines, 0 OBSERVE, 0 marginal.
+- Spill: 1 SPILL (inherited core N2, +10.40px), 86 OBSERVE.
+- Kinsoku sweep (`kinsoku_deja.py`, 1430 visual lines): 38 raw flags,
+  **0 real violations** (all bucket-grouping artifacts or German closing
+  quotes; identical flags reproduce on pre-fix SVGs).
+- Simplified residue (`scan_simplified_deja.py`, full-range 2,276-char
+  suspect set): rendered text 0 chars / 0 occurrences; build sources
+  2 chars in `svglib.py` code comments only (never rendered).
+- pdftotext print vs web (slimmed): byte-identical, 47,723 bytes
+  default; 8 pages, 1462.5 × 2025 pts, both PDFs.
+- style_check: rc=0 — P8 min font 9.75pt (P1–P7 min 11.62–12.75pt),
+  paper #fbfaf6 present, CJK chars in visible text: 338, badges 141
+  total, badge mismatches none.
+- pdf_edge_scan: 8 pages, 0 TOUCH, 0 NEAR.
+- Registry post-fix vs pre-fix: 0 differing entries; all 150 answer
+  keys and all 150 notes identical.
+- JP font verification: print fat 19 CJKjp / 0 CJKsc, print slim 4 merged
+  CJKjp / 0 SC; web fat + slim 19 CJKJP / 0 CJKSC; shipped cards
+  pixel-identical (0.000000) to the JP re-render, differ from the SC
+  re-render by the JP-vs-SC amount (P1 0.000145, P7 0.000304).
+- Web slim (FIX2): 1,510,809 → 664,528 B (44.0%), 5/5 DCTDecode,
+  0 Flate, render diff worst 0.000261 ≤ 0.0005.
+- Print slim (FIX2): 9,343,411 → 2,290,018 → 539,689 B; text layer
+  byte-identical at each step.
+- `.text.md` re-export: byte-identical to pre-fix (49,802 B, same SHA);
+  item 150 intact; Answers 150 lines, numbering continuous.
+
 ## §9 Fixes applied (see FIX-LOG.md for detail)
 
 - F2 (blocking): P2 RECHNEN rule cut through `Jahr.` — fixed with
@@ -284,6 +358,15 @@ in the edition dir). Tools venv:
 - Q150: verified per edition — printed P8 key and text.md Answers line
   150 agree; the de-family print path prints no ✓ for the writing
   exercise (correct form).
+- FIX2 (2026-12-10): Japanese reader layer SC → JP fonts (see FIX2-LOG.md
+  for full detail). Only the edition's own `svglib.py` changed
+  (`_sc_index` → `_jp_index`, TTC 0, JP families); whole edition
+  re-rendered (8 pages, TOTAL 150, geometry byte-identical apart from
+  font names); all gates re-run green; web re-slimmed (664,528 B, 5/5
+  DCTDecode); print slimmed (539,689 B, 4 merged CJKjp); text.md and
+  ABSTRACT.txt byte-identical; kinsoku re-sweep 0 real violations;
+  Simplified residue 0 in rendered text. No commit/push — correction
+  publish is a separate agent's job.
 
 ## §10 Proofread record
 
@@ -298,7 +381,8 @@ in the edition dir). Tools venv:
 
 Edition dir `production/2026-w51/2026-w51-de-ja/`:
 `Die-Lucerna-VOL8-de-ja.pdf`, `Die-Lucerna-VOL8-de-ja.web.pdf` (slimmed),
-`2026-w51-de-ja.text.md`, `ABSTRACT.txt`, `FIX-LOG.md`, `WEEKLY-KIT.md`,
+`2026-w51-de-ja.text.md`, `ABSTRACT.txt`, `FIX-LOG.md`, `FIX2-LOG.md`,
+`SLIM-LOG.md`, `WEEKLY-KIT.md`,
 `proofread-round1-self.md`, `assets/`, `bslib4.py`, `cards/` (8 PNGs),
 `content12.py`, `content34.py`, `content56.py`, `content7.py`,
 `content8.py`, `render.py`, `render_serial.py`, `run.py`, `svg/` (8 SVGs),
