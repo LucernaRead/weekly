@@ -195,7 +195,7 @@ p.text(MX, ey + 28, "EXERCÍCIOS", 28, "sans", True, OLIVE)
 p.text(RIGHT, ey + 28, "答えは8ページ", 20, "sans", False, GREY, anchor="end")
 e = Flow(p, [(COLX[i], CW) for i in range(4)], ey + 56, 2580, tag="P6-ex")
 e.head("A　LER OS GRÁFICOS", 25)
-e.bridge("上の二つの表を見て、正しい答えを選びましょう。")
+e.bridge("上の二つの表を見て、正しい答えを選んでください。")
 e.ex("B2", "選択", "B", "コロナがSRAG死者の50.4%。",
      "A covid-19 respondeu por... A. 49,6% · B. 50,4% · C. 8,193%", size=17, gap=0)
 e.ex("B2", "選択", "B", "他のウイルスは49.6%。",

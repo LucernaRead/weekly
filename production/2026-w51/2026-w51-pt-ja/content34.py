@@ -25,7 +25,7 @@ f.end_report()
 zx = COLX[2]
 image(p, "show.jpg", zx + 81, 200, 260, 392)
 caption(p, zx, 200 + 392, CW,
-        "2021年ブダペストでのコンサート：舞台の光とサングラスの歌手——今週、サンパウロではスレイヤー、ロベルト・カルロス、ライオネル・リッチーが公演する。",
+        "2021年ブダペストでのコンサート：舞台の光とサングラスをかけた歌手——今週、サンパウロではスレイヤー、ロベルト・カルロス、ライオネル・リッチーが公演する。",
         "Foto: Ruda Jesień / Wikimedia Commons — CC0")
 
 # col 3: calendar box + e você + words box (sequential)

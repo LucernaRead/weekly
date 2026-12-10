@@ -11,13 +11,15 @@ answer notes, section instructions). TO-FILL items are kept verbatim.
 
 ## Deliverables
 
-- Print PDF: `Lucerna-VOL8.pdf`, 12,758,685 B, 8 pages, sha256
-`04d46fc67a40b6ed33989cab8c63c3c7fbc24b839968fe2fb9124d15c61a9bb7`.
-- Web PDF: `Lucerna-VOL8.web.pdf`, 1,368,020 B, 8 pages, sha256
-`217df9bd45ede17ef3c7bfbd2503b092c6b0b7d7eb5450f3ea8a18a91279a377`
-(< 7 MB; print vs web pdftotext -layout identical, 107,481 B each).
-- Text: `2026-w51-pt-ja.text.md`, 51,956 B, 1,333 lines, sha256
-`e82f0b32452883db0fe77df43e8bb1376b64062a1fdf898a046bc4154f877caa`
+- Print PDF: `Lucerna-VOL8.pdf`, 12,757,578 B, 8 pages, sha256
+`1b2a0c7b33f3a64f9280d97140ed0efafeaa39b682ed8ab9ca53f6d47abfdb40`
+(FIX6, 2026-12-10: kinsoku round-6 re-render).
+- Web PDF: `Lucerna-VOL8.web.pdf`, 786,902 B, 8 pages, sha256
+`dea954f449f6bb699c274f27d35e566aef6e36058de2bd29adddb4f9698789b5`
+(FIX6, flate-slimmed q80; < 7 MB; print vs web pdftotext -layout
+identical, 107,492 B each; see SLIM-LOG.md).
+- Text: `2026-w51-pt-ja.text.md`, 51,968 B, 1,333 lines, sha256
+`66e60d34b0b39feb7c995887c80cae5d7dc3b473d1f9a7a5ee9c39ad257478f0`
 (150 exercises, Answers appendix 1–150, exported from build sources).
 - Cards: `cards/` P1–P8 PNG at 0.75× (1097×1519), 3,044,498 B total (8 files,
   in scratch `cards/` — the visual-check renders, not committed).
@@ -178,16 +180,62 @@ core ABSTRACT 418 B sha256
   identical. Q150 re-verified untouched. Render under the shared lock
   (fix-pt-ja-final4-dec08, claimed 00:33:37Z after a stale holder was
   cleared, released 00:36:07Z).
+- FIX5 font correction (SC → JP, 2026-12-10, see FIX5-LOG.md): published
+  edition's Japanese layer rendered in Simplified Chinese fonts (sweep:
+  873 wrong glyphs / 137 chars; pre-fix web PDF 18 CJKSC, 0 JP). Fixed
+  only this edition's `svglib.py` copy (`_sc_index` → `_jp_index`, TTC
+  index 2 → 0, `Noto Serif/Sans CJK JP` families; nl-ja FIX7 method).
+  Whole issue re-rendered; trial SVGs byte-identical to pre-fix after
+  normalising font-family names only. New SHAs in Deliverables above.
+  Gates re-run: freeze baseline 8/8 (core + edition), freeze diff
+  3865 CJK / 286 Latin (identical to FIX4), p8 CLEAN keydiff=[98],
+  occlusion 0 flags, boxtitle 0/0/0, spill 0 SPILL, style rc=0,
+  pdf_edge_scan 0/0, verify-pt-ja.py 33 PASS, kinsoku 1,390 lines 0
+  violations (+ 2 pre-existing strict-notes, recorded), Simplified
+  residue 0 in rendered text, web re-slimmed q80 (785,816 B, worst
+  render diff 0.000287). Print/web pdffonts now 18 CJKjp, 0 CJKsc;
+  SVGs 367 Serif JP + 294 Sans JP, 0 SC. text.md and ABSTRACT.txt
+  byte-identical (SHAs unchanged). A NEW full independent proofreading
+  round (round 6) is required on the new render; correction publish is
+  a separate job.
+- FIX6 kinsoku correction (round-6 issues, 2026-12-10, see FIX6-LOG.md):
+  round 6 ruled 2 line-head kinsoku violations real issues (JIS X 4051 /
+  JLReq). Fixed by rewording only the two Japanese source strings:
+  P3 caption `サングラスの歌手` → `サングラスをかけた歌手`
+  (`content34.py:28`; リッチー no longer straddles the break, now whole
+  on the last caption line); P6 section-A bridge `選びましょう` →
+  `選んでください。` (`content56.py:198`, the proofreader's suggested
+  form). Candidates were chosen by simulating the edition's own
+  `svglib.wrap()` offline and confirmed on a trial render first. Whole
+  issue re-rendered; new SHAs in Deliverables above. Gates re-run:
+  freeze baseline 8/8 (core + edition), freeze diff 3869 CJK / 286
+  Latin (the +4 CJK is exactly the two rewordings; all other pages
+  identical to FIX5), p8 CLEAN keydiff=[98], occlusion 0 flags,
+  boxtitle 0/0/0, spill 0 SPILL, style rc=0, pdf_edge_scan 0/0,
+  verify-pt-ja.py 33 PASS, kinsoku 1,390 lines 0 violations +
+  0 strict-notes (both notes gone), Simplified residue 0 in rendered
+  text, web re-slimmed q80 (786,902 B, worst render diff 0.000333).
+  Print/web pdffonts 18 CJKjp, 0 CJKsc; SVGs 367 Serif JP + 294 Sans
+  JP, 0 SC. text.md diff vs pre-fix: exactly the 2 lines; 150 answer
+  keys byte-identical to FIX5. Render under the shared lock
+  (w51-fix-pt-ja-r6, claimed 06:53:23Z after w51-fix-fr-ko released it,
+  memory gate ≥500 MB waited out, released 07:02Z). A NEW full
+  independent proofreading round (round 7, SOP §8.4) is required on
+  the new render; the correction publish is a separate job.
 
 ## Gates (all run 2026-12-08 on the final artifacts)
 
 - `run.py`: **PASS** — TOTAL 150, 0 FLOW OVERFLOW / HEAD TOO WIDE /
   BOX TITLE TOO WIDE, 0 warnings.
 - `freeze.py baseline` (true core, rebuilt from core sources): **8/8 SVGs
-  byte-identical**, rc=0. (Against the shipped core SVGs: 7/8 — p8 stale,
-  see FIX-LOG.md §1.)
-- `freeze.py diff` (true core): rc=0; added CJK 3865 chars, added Latin 286
-  strings (fix3: 284 — the +2 is the P4 strip now carrying "Sáb 05.12"
+  byte-identical**, rc=0. (FIX5 re-run: 8/8 against the shipped core SVGs
+  too — the fanout-time stale shipped p8 is resolved; shipped
+  `core-pt/svg/p8-avaliacao.svg` is now `aba91276bff825bb…`, matching
+  the rebuild. The old "7/8 — p8 stale" note no longer applies.)
+- `freeze.py diff` (true core): rc=0; added CJK 3869 chars, added Latin 286
+  strings (FIX6: 3869 — the +4 vs FIX5's 3865 is exactly the two
+  rewordings, P3 +3 and P6 +1 CJK chars; all other pages identical to
+  FIX5; fix3: 284 — the +2 is the P4 strip now carrying "Sáb 05.12"
   and "Qua 02.12" twice each after the date fix; P4 +62/−36 vs +60/−34,
   all other pages identical to fix3) — verified with a checker script
   (`freeze-verify3.log`): **0 unexplained added, 0 unexplained removed**
@@ -205,14 +253,27 @@ core ABSTRACT 418 B sha256
   0 marginal**.
 - `spill_sweep.py`: 31 boxes, 81 candidates, **0 SPILL, 81 OBSERVE**
   (all observes; pt-en had 69).
-- `three_way_check.py`: (a) registry keys vs core **150/150**; (b) registry
-  vs printed keys **149/150**, mismatch only Q150 (`Texto modelo abaixo`
-  vs `✓` — known artifact, same as en-ja); (c) key-in-article 64 checked,
-  **0 missing**.
-- `export_text_fanout.py`: `2026-w51-pt-ja.text.md` 51,956 bytes,
+- `style_check.py` (print PDF + svg/, FIX5 re-run): rc=0; 8 pages; P8 min
+  font 10.12 pt (floor 9.75); badges 141 total, 0 mismatches, Latin-only;
+  paper #fbfaf6 present; VOL.4/5 counts 0. (No badge count was recorded
+  in the KIT before; 141 is the FIX5-measured value — identical on the
+  pre-fix print PDF and the core print PDF.)
+- `pdf_edge_scan.py` (FIX5 re-run): rc=0; **8 pages, 0 TOUCH, 0 NEAR**.
+- `verify-pt-ja.py` (FIX5, adapted from the de-ja `verify.py` — see
+  FIX5-LOG.md): rc=0, **33 PASS** — TOTAL 150, SVG font families JP
+  only (Newsreader 1879 + Noto Sans CJK JP 294 + Noto Serif CJK JP 367,
+  0 SC), registry freeze vs core keydiff [98] only (deliberate).
+- `three_way_check.py`: (a) registry keys vs core **149/150**, diff only
+  Q98 (deliberate plural fix, FIX4); (b) registry vs printed keys
+  **149/150**, mismatch only Q150 (`Texto modelo abaixo` vs `✓` — known
+  artifact, same as en-ja); (c) key-in-article 64 checked, **0 missing**.
+- `export_text_fanout.py`: `2026-w51-pt-ja.text.md` 51,968 bytes,
   150 exercises, registry keydiff vs core [98] (deliberate Q98 fix).
-- pdftotext print vs web: **byte-identical, 107,481 B** each (-layout;
-  plain 50,806 B each).
+  (FIX6 re-export: diff vs the FIX5 file is exactly the 2 reworded
+  lines; the known Q150 exporter artifact line was restored to the
+  shipped ✓ form, matching the printed P8 text layer.)
+- pdftotext print vs web: **byte-identical, 107,492 B** each (-layout;
+  plain 50,818 B each).
 - D2 re-test on the rendered cards: footer, kicker, gloss lines, P8 keys
   and page lines all show correct spacing at CJK↔Latin boundaries in the
   extracted text; cards viewed visually (see below) — no eaten spaces.
@@ -277,3 +338,12 @@ of P1–P8), gate outputs (`run.log`, `freeze-baseline.log`,
 - Round-3 fix applied (2026-12-09): see FIX3-LOG.md. A NEW full independent
   proofreading round (round 4, SOP §8.4) is required on the new render
   before insertion.
+- FIX5 font correction applied (2026-12-10, published-edition correction):
+  see FIX5-LOG.md. A NEW full independent proofreading round (round 6,
+  SOP §8.4) is required on the new render; the correction publish is a
+  separate job. No insert, no commit, no push in this round.
+- FIX6 kinsoku correction applied (2026-12-10, published-edition
+  correction, second round): see FIX6-LOG.md. A NEW full independent
+  proofreading round (round 7, SOP §8.4) is required on the new render;
+  the correction publish is a separate job. No insert, no commit, no
+  push in this round.
