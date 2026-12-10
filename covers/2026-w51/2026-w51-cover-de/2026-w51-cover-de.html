@@ -1,0 +1,376 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light dark" />
+    <title>Die Lucerna · Wochenzeitung</title>
+    <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,600;6..72,700;6..72,800&amp;display=swap" rel="stylesheet" />
+    <style>
+      .lucerna-cover { --lc-bg: #fbfaf6; --lc-ink: #302c28; --lc-body: #3a3631; --lc-muted: #6f675d;
+        --lc-line: #d8d2c4; --lc-olive: #46581f; --lc-plate: #efebe1;
+        background: var(--lc-bg); color: var(--lc-body); padding: 8px 24px 28px;
+        font: 16px/1.55 "Newsreader", Georgia, "Noto Serif SC", "Songti SC", serif; }
+      @media (prefers-color-scheme: dark) {
+        .lucerna-cover { --lc-bg: #16180f; --lc-ink: #ece4cd; --lc-body: #cfc9b6; --lc-muted: #9a957f;
+          --lc-line: #3d3f2c; --lc-olive: #a9bf7d; --lc-plate: #26291a; }
+      }
+      .lucerna-cover * { box-sizing: border-box; }
+      .lucerna-cover .lc-wordmark-block { text-align: center; padding: 18px 0 20px; border-bottom: 2px solid var(--lc-ink); }
+      .lucerna-cover .lc-wordmark { margin: 0; color: var(--lc-ink); font-size: clamp(44px, 7vw, 80px); font-weight: 800; line-height: 1; }
+      .lucerna-cover .lc-wm-small { display: block; margin-top: 10px; font-size: 14px; font-weight: 600;
+        letter-spacing: .34em; text-transform: uppercase; color: var(--lc-olive); }
+      .lucerna-cover .lc-hero { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 28px 32px; padding-top: 24px; }
+      .lucerna-cover .lc-story { min-width: 0; }
+      .lucerna-cover .lc-media { margin: 0 0 12px; }
+      .lucerna-cover .lc-plate { display: flex; align-items: center; justify-content: center; aspect-ratio: 3 / 2;
+        background: var(--lc-plate); border: 1px solid var(--lc-line); }
+      .lucerna-cover .lc-mast { font-style: italic; font-size: 22px; color: var(--lc-ink); }
+      .lucerna-cover figcaption { margin-top: 6px; font-size: 12px; color: var(--lc-muted); }
+      .lucerna-cover h3 { margin: 0 0 8px; color: var(--lc-ink); font-size: 22px; line-height: 1.2; }
+      .lucerna-cover p { margin: 0 0 8px; }
+      .lucerna-cover .lc-teaser { color: var(--lc-muted); font-size: 14.5px; }
+      .lucerna-cover .lc-more { margin: 12px 0 0; padding: 10px 0 0; list-style: none; border-top: 1px solid var(--lc-line); }
+      .lucerna-cover .lc-more li + li { margin-top: 10px; }
+      .lucerna-cover .lc-more h4 { margin: 0 0 2px; color: var(--lc-ink); font-size: 16px; line-height: 1.3; }
+      .lucerna-cover .lc-more p { margin: 0; color: var(--lc-muted); font-size: 14px; }
+      .lucerna-cover .lc-word { margin-top: 12px; padding-top: 8px; border-top: 1px solid var(--lc-line); }
+      .lucerna-cover .lc-term { margin: 0; color: var(--lc-ink); font-size: 20px; font-style: italic; font-weight: 700; }
+      .lucerna-cover .lc-gloss { margin: 0; color: var(--lc-muted); font-size: 14px; }
+      .lucerna-cover .lc-pages { margin: 10px 0 0; padding-left: 1.6em; font-size: 14px; color: var(--lc-muted); }
+    </style>
+  </head>
+  <body data-story-langs="en de fr es it pt nl ru ja ko zh-cn zh-tw">
+    <div class="lucerna-cover">
+      <div class="lc-wordmark-block">
+        <h1 class="lc-wordmark">Die Lucerna<span class="lc-wm-small">Wochenzeitung</span></h1>
+      </div>
+      <div class="lc-hero">
+      <article class="lc-story">
+        <figure class="lc-media" data-image-slot data-alt="Ein Schwarz-Weiß-Luftbild des Wembley-Stadions von 1924, dessen Tribünen für ein Fußballspiel voll besetzt sind.">
+          <div class="lc-plate"><span class="lc-mast" lang="en">The Lucerna</span></div>
+          <figcaption>Das Wembley-Stadion aus der Luft, 1924.</figcaption>
+        </figure>
+        <h3 lang="en">City Guilty on 114 Charges</h3>
+        <p class="lc-excerpt" lang="en">On Sunday, December 6, the Premier League published the full verdict in the Manchester City case: 958 pages, largely unredacted.</p>
+        <p class="lc-teaser">City ist in 114 von 115 Anklagepunkten schuldig — doch eine Strafe steht noch nicht fest.</p>
+        <ul class="lc-more">
+          <li data-page="2"><h4 lang="en">Schools Break Up on Friday — and Christmas Begins</h4><p>Die meisten Schulen in England und Wales schließen am Freitag, 18. Dezember; Weihnachten ist am Freitag, 25. Dezember.</p></li>
+          <li data-page="3"><h4 lang="en">Two Films, One Final</h4><p>Avengers: Doomsday startet am 16. Dezember, Dune: Part Three am 18. Dezember; das Strictly-Finale ist am Samstag, 19. Dezember.</p></li>
+          <li data-page="4"><h4 lang="en">England Must Win in Adelaide</h4><p>Der dritte Test beginnt am Donnerstag, 17. Dezember, in Adelaide; Australien führt 2:0, England muss gewinnen.</p></li>
+          <li data-page="5"><h4 lang="en">A Year Without Social Media — and the Biggest Game Ever</h4><p>Australiens Social-Media-Verbot für unter 16-Jährige wird am 10. Dezember ein Jahr alt; GTA VI startete am 19. November.</p></li>
+          <li data-page="6"><h4 lang="en">Fourteen Million Names</h4><p>Am 4. Dezember nahmen Hacker etwa 14 Millionen Kundendaten von Woolworths — Namen und Adressen, aber keine Passwörter.</p></li>
+          <li data-page="7"><h4 lang="en">Words of the week</h4><p>Die Wörter der Woche: verdict und breach — und wie man sie benutzt.</p></li>
+        </ul>
+        <div class="lc-word" data-page="7"><p class="lc-term" lang="en">verdict</p><p class="lc-gloss">die Entscheidung eines Gerichts oder einer Kommission: „Das Urteil ist 958 Seiten lang.“</p></div>
+        <ol class="lc-pages" start="2">
+          <li lang="en">Life</li>
+          <li lang="en">Culture</li>
+          <li lang="en">Sport</li>
+          <li lang="en">Youth</li>
+          <li lang="en">Deep Read</li>
+          <li lang="en">Language in Hand</li>
+          <li lang="en">Exercises</li>
+        </ol>
+      </article>
+      <article class="lc-story">
+        <figure class="lc-media" data-image-slot data-alt="Ein Adventskranz aus grünen Tannenzweigen mit rosa Schleifen, violetten Kugeln und Tannenzapfen; vier violette und rosafarbene Kerzen, alle vier Flammen brennen.">
+          <div class="lc-plate"><span class="lc-mast" lang="de">Die Lucerna</span></div>
+          <figcaption>Ein Adventskranz mit vier Kerzen.</figcaption>
+        </figure>
+        <h3 lang="de">Vier Kerzen, ein Finale</h3>
+        <p class="lc-excerpt" lang="de">Am Sonntag, dem 20. Dezember, ist der vierte Advent. Alle vier Kerzen brennen auf dem Adventskranz — und in ganz Deutschland finden an diesem Sonntag die letzten großen Weihnachtsmärkte statt.</p>
+        <p class="lc-teaser">Am Sonntag, 20. Dezember, brennen vier Kerzen: vierter Advent und Handball-Finale.</p>
+        <ul class="lc-more">
+          <li data-page="2"><h4 lang="de">Der Fahrplan wechselt — und der Baum wird teurer</h4><p>Am Sonntag, 13. Dezember, wechselt die Bahn den Fahrplan: Hamburg–München in 5 Stunden 20 Minuten, der Baum wird teurer.</p></li>
+          <li data-page="3"><h4 lang="de">Vierter Advent, Glühwein und die längste Nacht</h4><p>Eine Tasse Glühwein kostet 2026 im Schnitt 4,60 Euro, in München bis 7,50 Euro; Wintersonnenwende ist Montag, 21. Dezember, 21:50 Uhr.</p></li>
+          <li data-page="4"><h4 lang="de">Dortmund bleibt vorn — und die Handballerinnen träumen vom Finale</h4><p>Dortmund gewann das Derby auf Schalke 1:0 und bleibt mit 27 Punkten vorn; Deutschland gewann beide Handballspiele, 29:23 und 33:13.</p></li>
+          <li data-page="5"><h4 lang="de">Bitcoin stürzt ab — und Wrapped ist da</h4><p>Bitcoin fiel von 58.900 Dollar am 2. Dezember auf 40.800 Dollar am 5. Dezember — minus 31 Prozent; Wrapped 2026 ist da.</p></li>
+          <li data-page="6"><h4 lang="de">Die Pflegereform: Was ändert sich für wen?</h4><p>Bundestag stimmt am 11. Dezember über die Pflege ab, Bundesrat 18. Dezember; Entlastungsbetrag steigt von 131 auf 393 Euro je Quartal.</p></li>
+          <li data-page="7"><h4 lang="de">Sätze der Woche &amp; Fehlerklinik</h4><p>Die Sätze der Woche aus dieser Ausgabe und die Fehlerklinik: Verb an zweiter Stelle, steigen statt sinken, Euro ohne Plural-s.</p></li>
+        </ul>
+        <div class="lc-word" data-page="1"><p class="lc-term" lang="de">Adventskranz</p><p class="lc-gloss">Ein Kranz mit vier Kerzen: Jeden Sonntag vor Weihnachten wird eine Kerze mehr angezündet; am 20. Dezember brennen alle vier.</p></div>
+        <ol class="lc-pages" start="2">
+          <li lang="de">Leben</li>
+          <li lang="de">Kultur</li>
+          <li lang="de">Sport</li>
+          <li lang="de">Jugend</li>
+          <li lang="de">Vertiefung</li>
+          <li lang="de">Sprache</li>
+          <li lang="de">Übungen</li>
+        </ol>
+      </article>
+      <article class="lc-story">
+        <figure class="lc-media" data-image-slot data-alt="Ein Sepiafoto des Palais Bourbon in Paris: ein langes Gebäude mit Säulen, hinter Bäumen und einem Eisenzaun, mit einer Laterne davor.">
+          <div class="lc-plate"><span class="lc-mast" lang="fr">Le Lucerna</span></div>
+          <figcaption>Das Palais Bourbon, Sitz der Assemblée.</figcaption>
+        </figure>
+        <h3 lang="fr">Budget 2027 : le 49.3 ou le vide</h3>
+        <p class="lc-excerpt" lang="fr">Jeudi 17 décembre à minuit, le délai de 70 jours expire. Le gouvernement Lecornu doit faire adopter le budget 2027 avant Noël.</p>
+        <p class="lc-teaser">Der Haushalt 2027 muss vor Weihnachten durch — sonst 49.3, Verordnungen oder Sondergesetz.</p>
+        <ul class="lc-more">
+          <li data-page="2"><h4 lang="fr">Noël : la prime, les cadeaux, la grippe</h4><p>Am Dienstag, 15. Dezember, wird die Weihnachtsprämie an RSA-Empfänger gezahlt; die Grippe ist in zwei Regionen epidemisch.</p></li>
+          <li data-page="3"><h4 lang="fr">Lyon s'illumine, Notre-Dame se colore</h4><p>Vom 5. bis 8. Dezember erleuchtet Lyon mit 27 Werken; sechs neue Glasfenster öffnen in Notre-Dame.</p></li>
+          <li data-page="4"><h4 lang="fr">Ligue 1 : 21 buts, le PSG s'envole ; les Bleues visent la finale</h4><p>Am 13. Spieltag fielen in neun Spielen 21 Tore; der PSG führt mit 32 Punkten, die Bleues schlugen Polen 30:17.</p></li>
+          <li data-page="5"><h4 lang="fr">Star Academy : Brieuc part, neuf élèves restent</h4><p>Am Samstag, 5. Dezember, um 21.10 Uhr, das Star-Academy-Prime auf TF1: Brieuc, 18, scheidet aus; neun Schüler bleiben.</p></li>
+          <li data-page="6"><h4 lang="fr">Budget 2027 : le compte à rebours de Noël</h4><p>Am Mittwoch, 9. Dezember, stimmt der Senat über den Haushalt ab; die Frist endet Donnerstag, 17. Dezember, um Mitternacht.</p></li>
+          <li data-page="7"><h4 lang="fr">Les phrases de la semaine</h4><p>Acht Sätze aus dieser Ausgabe, je ein Grammatikpunkt — vom 49.3 bis zur Fête des Lumières.</p></li>
+        </ul>
+        <div class="lc-word" data-page="1"><p class="lc-term" lang="fr">le 49.3</p><p class="lc-gloss">ein Artikel der Verfassung: Die Regierung kann einen Text ohne Abstimmung verabschieden.</p></div>
+        <ol class="lc-pages" start="2">
+          <li lang="fr">Vie quotidienne</li>
+          <li lang="fr">Culture</li>
+          <li lang="fr">Sport</li>
+          <li lang="fr">Jeunesse &amp; Musique</li>
+          <li lang="fr">Politique</li>
+          <li lang="fr">Langue en main</li>
+          <li lang="fr">Exercices</li>
+        </ol>
+      </article>
+      <article class="lc-story">
+        <figure class="lc-media" data-image-slot data-alt="Ein schwarz-weißer Stich eines belebten Ballsaals im Teatro Real 1890: Paare in Kleidung des 19. Jahrhunderts tanzen in einem prächtigen Saal.">
+          <div class="lc-plate"><span class="lc-mast" lang="es">La Lucerna</span></div>
+          <figcaption>Ein Ball im Teatro Real, 1890.</figcaption>
+        </figure>
+        <h3 lang="es">El Gordo llega el martes 22: la semana del décimo</h3>
+        <p class="lc-excerpt" lang="es">El martes 22 de diciembre, a las 9:00, empieza en el Teatro Real de Madrid el Sorteo Extraordinario de Navidad.</p>
+        <p class="lc-teaser">Am Dienstag, 22. Dezember, wird um 9:00 Uhr im Teatro Real in Madrid El Gordo gezogen.</p>
+        <ul class="lc-more">
+          <li data-page="2"><h4 lang="es">La Navidad toma las calles: mercados, luces y belenes</h4><p>Der Markt an der Plaza Mayor in Madrid läuft vom 27. November bis 31. Dezember mit 104 Ständen; die Fira de Santa Llúcia gibt es seit 1786.</p></li>
+          <li data-page="3"><h4 lang="es">El cine cierra el año: Goya, Forqué y dos estrenos</h4><p>Die Goya-Nominierungen kommen am 15. Dezember um 11:00 Uhr; 232 Filme konkurrieren. Die Forqué-Preise folgen am 19. Dezember.</p></li>
+          <li data-page="4"><h4 lang="es">La Liga cierra el año y la Copa visita los campos modestos</h4><p>Der 16. Spieltag läuft 11.–14. Dezember; die Copa-Sechzehntelfinals 15.–17. Dezember; der 17. Spieltag am 19. und 20. Dezember.</p></li>
+          <li data-page="5"><h4 lang="es">Benidorm Fest: el jueves 17 suenan las canciones</h4><p>Die 18 Songs des Benidorm Fest erklingen am 17. Dezember; RTVE wählte sie aus 896 Einsendungen, das Finale ist am 30. Januar.</p></li>
+          <li data-page="6"><h4 lang="es">Cómo se elige un presidente: la investidura</h4><p>Feijóo gewann am 29. November, braucht die Investitur: Die Cortes treten 23. Dezember zusammen, die Abstimmung folgt 15.–20. Januar.</p></li>
+          <li data-page="7"><h4 lang="es">Tres niveles, tres herramientas</h4><p>Drei Stufen, drei Werkzeuge: das Futur auf A2, Lotteriewörter auf B1 und die Wörter des Jahres auf B2.</p></li>
+        </ul>
+        <div class="lc-word" data-page="1"><p class="lc-term" lang="es">el décimo</p><p class="lc-gloss">ein Zehntel eines Lottoscheins: Er kostet 20 Euro und kann 400.000 Euro wert sein.</p></div>
+        <ol class="lc-pages" start="2">
+          <li lang="es">Vida</li>
+          <li lang="es">Cultura</li>
+          <li lang="es">Deporte</li>
+          <li lang="es">Juventud</li>
+          <li lang="es">A fondo</li>
+          <li lang="es">Lengua</li>
+          <li lang="es">Ejercicios</li>
+        </ol>
+      </article>
+      <article class="lc-story">
+        <figure class="lc-media" data-image-slot data-alt="Glatte Wüstendünen in der Dämmerung: dunkle, gewellte Sandkämme unter einem blassrosa-grauen Himmel, mit einer kleinen Sonne tief am Horizont.">
+          <div class="lc-plate"><span class="lc-mast" lang="it">La Lucerna</span></div>
+          <figcaption>Sanddünen unter blassem Himmel.</figcaption>
+        </figure>
+        <h3 lang="it">Mercoledì al cinema: Dune e Avengers lo stesso giorno</h3>
+        <p class="lc-excerpt" lang="it">Mercoledì 16 dicembre, in Italia, escono lo stesso giorno due film attesissimi: «Dune – Parte Tre», il terzo capitolo di Denis Villeneuve, e «Avengers: Doomsday», il nuovo film Marvel.</p>
+        <p class="lc-teaser">Zwei Blockbuster starten in Italien am selben Tag, zwei Tage vor den USA.</p>
+        <ul class="lc-more">
+          <li data-page="1"><h4 lang="it">Il cinema del 17</h4><p>Am Donnerstag, dem 17. Dezember, startet Ferzan Özpeteks «Nella gioia e nel dolore» im Kino.</p></li>
+          <li data-page="2"><h4 lang="it">Caro Natale: la spesa sale a 17,8 miliardi</h4><p>Weihnachten 2026 wird teurer: Die Italiener geben 17,8 Milliarden Euro aus, 8,4 Prozent mehr als 2025.</p></li>
+          <li data-page="3"><h4 lang="it">Sanremo 2027: venerdì 11 dicembre il cast dei Big</h4><p>Am Freitag, dem 11. Dezember, nennt Sarà Sanremo auf Rai 1 die 23 Big von Sanremo 2027; der Giovani-Sieger wird der 24. Campione.</p></li>
+          <li data-page="4"><h4 lang="it">La 14ª giornata: la Lazio resta prima</h4><p>Lazio spielt 2:2 gegen Atalanta und bleibt mit 36 Punkten vorn; die Roma verliert 0:1 in Bologna, das Derby ist am Sonntag, 13. Dezember.</p></li>
+          <li data-page="5"><h4 lang="it">Alex Fontana vince X Factor</h4><p>Am Donnerstag, dem 3. Dezember, gewann der 27-jährige Alex Fontana aus Neapel die 20. Staffel von X Factor mit seinem Song «Vivian».</p></li>
+          <li data-page="6"><h4 lang="it">La manovra e il caro bollette: i voti veri</h4><p>Diese Woche wird über das Haushaltsgesetz abgestimmt: rund 6.558 Änderungsanträge, das endgültige Ja bis 30.–31. Dezember.</p></li>
+        </ul>
+        <div class="lc-word" data-page="1"><p class="lc-term" lang="it">il Dunesday</p><p class="lc-gloss">der Dunesday: der Tag, an dem Dune und Avengers zusammen ins Kino kommen.</p></div>
+        <ol class="lc-pages" start="2">
+          <li lang="it">Vita</li>
+          <li lang="it">Cultura</li>
+          <li lang="it">Sport</li>
+          <li lang="it">Giovani</li>
+          <li lang="it">Approfondimento</li>
+          <li lang="it">Lingua</li>
+          <li lang="it">Valutazione</li>
+        </ol>
+      </article>
+      <article class="lc-story">
+        <figure class="lc-media" data-image-slot data-alt="Schwarz-Weiß-Foto eines alten Kinosaals: Bühne mit geschlossenem Vorhang, verzierte Decke und Sitzreihen.">
+          <div class="lc-plate"><span class="lc-mast" lang="pt">A Lucerna</span></div>
+          <figcaption>Der Saal eines alten Kinos.</figcaption>
+        </figure>
+        <h3 lang="pt">Dois gigantes do cinema em dois dias</h3>
+        <p class="lc-excerpt" lang="pt">Dezembro é o mês das franquias — e esta semana traz as duas maiores estreias do ano, com um dia de diferença.</p>
+        <p class="lc-teaser">Zwei Riesenfilme in zwei Tagen: «Avengers» am Mittwoch, «Dune» am Donnerstag.</p>
+        <ul class="lc-more">
+          <li data-page="2"><h4 lang="pt">O dinheiro de dezembro: o 13º e o Bolsa Família</h4><p>Die zweite Rate des 13. Gehalts ist bis Freitag, 18. Dezember, fällig; das Bolsa Família für Dezember kam am 10. Dezember bei allen an.</p></li>
+          <li data-page="3"><h4 lang="pt">Sandy &amp; Junior voltam — e o Natal acende</h4><p>Zwanzig Jahre nach dem Ende des Duos kehren Sandy &amp; Junior im Juli 2027 für sechs Abende in São Paulo auf die Bühne zurück.</p></li>
+          <li data-page="4"><h4 lang="pt">O Palmeiras é penta — e a temporada acabou</h4><p>Am Sonntag, dem 6. Dezember, schlug Palmeiras Grêmio im Mané Garrincha in Brasília mit 2:1 und holte zum fünften Mal die Copa do Brasil.</p></li>
+          <li data-page="5"><h4 lang="pt">Fuvest: a redação foi sobre a mortalidade — e agora, a espera</h4><p>Am Sonntag, 6. Dezember, begann die zweite Phase der Fuvest mit dem Thema Sterblichkeit; die erste Liste kommt am 26. Januar 2027.</p></li>
+          <li data-page="6"><h4 lang="pt">A covid volta a subir — e a vacina volta à conversa</h4><p>Das Fiocruz-Bulletin vom 3. Dezember warnt: Die Covid-Einweisungen steigen in zehn Bundesstaaten und im Bundesdistrikt.</p></li>
+          <li data-page="7"><h4 lang="pt">Papai Noel × Pai Natal</h4><p>In Brasilien heißt er Papai Noel, in Portugal Pai Natal: ein Weihnachtsfest, zwei Namen und zwei verschiedene Festessen.</p></li>
+        </ul>
+        <div class="lc-word" data-page="1"><p class="lc-term" lang="pt">estreia</p><p class="lc-gloss">Die erste Aufführung eines Films: «Avengers» startet am Mittwoch, 16. Dezember.</p></div>
+        <ol class="lc-pages" start="2">
+          <li lang="pt">Vida</li>
+          <li lang="pt">Cultura</li>
+          <li lang="pt">Esporte</li>
+          <li lang="pt">Jovens</li>
+          <li lang="pt">Aprofundamento</li>
+          <li lang="pt">Língua</li>
+          <li lang="pt">Avaliação</li>
+        </ol>
+      </article>
+      <article class="lc-story">
+        <figure class="lc-media" data-image-slot data-alt="Ein Schwarz-Weiß-Foto des Binnenhofs in Den Haag von 1934: historische Backsteingebäude mit Türmen am Wasser.">
+          <div class="lc-plate"><span class="lc-mast" lang="nl">De Lucerna</span></div>
+          <figcaption>Der Binnenhof in Den Haag, 1934.</figcaption>
+        </figure>
+        <h3 lang="nl">Buma haalt 17 december niet!</h3>
+        <p class="lc-excerpt" lang="nl">Sybrand Buma haalt de deadline van donderdag 17 december niet. Dat schrijft hij in een brief aan premier Rob Jetten.</p>
+        <p class="lc-teaser">Buma verpasst die Frist am 17. Dezember; sein Rat kommt erst um den 15. Januar.</p>
+        <ul class="lc-more">
+          <li data-page="2"><h4 lang="nl">De kerstvakantie begint — en de trein krijgt een nummer</h4><p>Die Weihnachtsferien beginnen am Samstag, 19. Dezember; ab Sonntag, 13. Dezember, haben NS-Züge Liniennummern.</p></li>
+          <li data-page="3"><h4 lang="nl">Maandag: de hele Top 2000-lijst</h4><p>Am Montag, 14. Dezember, hört man die ganze Top-2000-Liste mit 2000 Liedern; die Sendung läuft vom 24. Dezember bis Silvester.</p></li>
+          <li data-page="4"><h4 lang="nl">Speelronde 17: de laatste vóór de winterstop</h4><p>Spieltag 17 läuft von Freitag, 18. Dezember, bis Sonntag, 20. Dezember — die letzte volle Runde vor der Winterpause.</p></li>
+          <li data-page="5"><h4 lang="nl">Radio, muziek en overleven</h4><p>Am Freitag, 18. Dezember, startet 3FM Serious Request in Arnhem; Spotify Wrapped 2026 gibt es seit 2. Dezember.</p></li>
+          <li data-page="6"><h4 lang="nl">Fatbike vanaf 14 — en de cadeaukaart ligt plat</h4><p>Am Freitag, 4. Dezember, legte das Kabinett 14 als Mindestalter fürs Fatbike fest; Geschenkkarten sind seit 2. Dezember tot.</p></li>
+          <li data-page="7"><h4 lang="nl">Zinnen van de week</h4><p>Die Sätze der Woche, wörtlich aus den Artikeln dieser Ausgabe.</p></li>
+        </ul>
+        <div class="lc-word" data-page="7"><p class="lc-term" lang="nl">de fatbike</p><p class="lc-gloss">Ein dickes, schweres E-Bike mit dicken Reifen; ab 14 Jahren darf man damit fahren.</p></div>
+        <ol class="lc-pages" start="2">
+          <li lang="nl">Leven</li>
+          <li lang="nl">Cultuur</li>
+          <li lang="nl">Sport</li>
+          <li lang="nl">Jongeren</li>
+          <li lang="nl">Verdieping</li>
+          <li lang="nl">Taal</li>
+          <li lang="nl">Toets</li>
+        </ol>
+      </article>
+      <article class="lc-story">
+        <figure class="lc-media" data-image-slot data-alt="Die Basilius-Kathedrale in Moskau im Schnee, ihre bunten Zwiebeltürme über einem weißen Platz und einer verschneiten Straße.">
+          <div class="lc-plate"><span class="lc-mast" lang="ru">Lucerna</span></div>
+          <figcaption>Die Basilius-Kathedrale im Schnee.</figcaption>
+        </figure>
+        <h3 lang="ru">Чемпионат России: фигурное катание в Челябинске</h3>
+        <p class="lc-excerpt" lang="ru">Чемпионат России пройдёт в Челябинске: 16–21 декабря, а соревновательные дни — 17–20 декабря.</p>
+        <p class="lc-teaser">Russlands Meisterschaften im Eiskunstlauf starten in Tscheljabinsk.</p>
+        <ul class="lc-more">
+          <li data-page="2"><h4 lang="ru">Рождество в Москве: куда пойти 14–20 декабря</h4><p>Das Weihnachtsfestival läuft bis 10. Januar, mit einer Schnitzeljagd an 34 Orten; Eislauftag auf dem WDNCh ist der 20. Dezember.</p></li>
+          <li data-page="3"><h4 lang="ru">«Щелкунчик» и зимние фестивали</h4><p>Der Nussknacker beginnt am 17. Dezember im Bolschoi; Karten kosten 5.000 bis 50.000 Rubel, nur mit Namen.</p></li>
+          <li data-page="4"><h4 lang="ru">Корнев: три золота + Овечкин: гол в Калгари</h4><p>Kornew gewann drei Goldmedaillen in Peking; Owetschkin traf am 5. Dezember in Calgary nach 21 Spielen ohne Tor.</p></li>
+          <li data-page="5"><h4 lang="ru">Кино 17 декабря: «Дюна» и «Простоквашино»</h4><p>Am 17. Dezember starten drei Filme: Dune Teil drei, Winter in Prostokwaschino und Drei Recken; Dune läuft ab 18. Dezember.</p></li>
+          <li data-page="6"><h4 lang="ru">Наука: нейросеть ищет палладий</h4><p>Ein neuronales Netz findet Palladium in Massenspektrometrie-Daten, schon bei 10 Nanomol pro Liter.</p></li>
+          <li data-page="7"><h4 lang="ru">Фразы недели</h4><p>Die Sätze der Woche, wörtlich aus den Artikeln dieser Ausgabe.</p></li>
+        </ul>
+        <div class="lc-word" data-page="7"><p class="lc-term" lang="ru">метель</p><p class="lc-gloss">starker Schnee mit Wind; ein Schneesturm. Im Heft: «Метель — не страшно, дома тепло!»</p></div>
+        <ol class="lc-pages" start="2">
+          <li lang="ru">Жизнь</li>
+          <li lang="ru">Культура</li>
+          <li lang="ru">Спорт</li>
+          <li lang="ru">Молодёжь</li>
+          <li lang="ru">Большой разбор</li>
+          <li lang="ru">Язык</li>
+          <li lang="ru">Тест и ответы</li>
+        </ol>
+      </article>
+      <article class="lc-story">
+        <figure class="lc-media" data-image-slot data-alt="Die rosa-braune Steinfassade eines alten Kinos mit hohen Bogenfenstern, Schnitzereien und kleinen Balkonen.">
+          <div class="lc-plate"><span class="lc-mast" lang="ja">Lucerna</span></div>
+          <figcaption>Die verzierte Fassade eines Kinos.</figcaption>
+        </figure>
+        <h3 lang="ja">『VIVANT』、公開3日で58億円</h3>
+        <p class="lc-excerpt" lang="ja">『VIVANT』は、12月4日（金よう日）に公開されました。全国443館で公開されました。IMAXは、65館です。主演は、堺雅人さんです。TBSのドラマ『VIVANT』の映画です。</p>
+        <p class="lc-teaser">VIVANT spielte in drei Tagen 5,8 Milliarden Yen ein — der beste Kinostart in Japan.</p>
+        <ul class="lc-more">
+          <li data-page="1"><h4 lang="ja">今夜、ふたご座流星群</h4><p>Der Geminiden-Meteorstrom erreicht in der Nacht zum Montag, 14. Dezember, gegen 23 Uhr seinen Höhepunkt.</p></li>
+          <li data-page="2"><h4 lang="ja">年末のお金と宝くじ</h4><p>Geld zum Jahresende: Der Strom- und Gasrabatt beginnt im Dezember, der Jahresend-Lotto läuft bis 25. Dezember.</p></li>
+          <li data-page="3"><h4 lang="ja">今年の漢字と紅白</h4><p>Das Kanji des Jahres wird am 14. Dezember im Kiyomizu-dera in Kyoto bekannt gegeben; Kōhaku läuft am 31. Dezember.</p></li>
+          <li data-page="4"><h4 lang="ja">高校駅伝、20日に京都で</h4><p>Der Schul-Ekiden läuft am 20. Dezember in Kyoto mit 58 Schulen; der 20. J1-Spieltag bringt am 19. Dezember 10 Spiele.</p></li>
+          <li data-page="5"><h4 lang="ja">M-1、決勝は20日</h4><p>Das M-1-Comedyfinale ist am 20. Dezember um 18.30 Uhr; 10 Acts kämpfen um 10 Millionen Yen Preisgeld.</p></li>
+          <li data-page="6"><h4 lang="ja">日銀、利上げへ</h4><p>Die Bank von Japan tagt am 17. und 18. Dezember und plant, den Leitzins auf etwa 1,5 % anzuheben.</p></li>
+        </ul>
+        <div class="lc-word" data-page="1"><p class="lc-term" lang="ja">興行収入</p><p class="lc-gloss">die Kinokasse: das Geld, das ein Film mit dem Kartenverkauf einnimmt.</p></div>
+        <ol class="lc-pages" start="2">
+          <li lang="ja">生活</li>
+          <li lang="ja">文化</li>
+          <li lang="ja">スポーツ</li>
+          <li lang="ja">若者・エンタメ</li>
+          <li lang="ja">深読み</li>
+          <li lang="ja">ことば</li>
+          <li lang="ja">テストと答え</li>
+        </ol>
+      </article>
+      <article class="lc-story">
+        <figure class="lc-media" data-image-slot data-alt="Zwei blaue zylindrische Lithium-Ionen-Zellen liegen in einer gelben Kunststoffhalterung auf einer grauen Holzfläche.">
+          <div class="lc-plate"><span class="lc-mast" lang="ko">Lucerna</span></div>
+          <figcaption>Zwei blaue Lithium-Ionen-Zellen.</figcaption>
+        </figure>
+        <h3 lang="ko">LG 공장이 멈췄어요</h3>
+        <p class="lc-excerpt" lang="ko">12월 6일 일요일 새벽에 LG에너지솔루션이 외부 사이버 공격을 확인했어요. 국내외 모든 공장의 생산을 선제 중단했어요. 15곳 중 7곳이 다시 문을 열었어요. 12월 7일 월요일 오후에 안전 점검을 마친 7곳이 먼저 돌아왔어요.</p>
+        <p class="lc-teaser">Ein Cyberangriff stoppte LG Energy Solution; 7 von 15 Werken laufen wieder.</p>
+        <ul class="lc-more">
+          <li data-page="2"><h4 lang="ko">독감이 빠르게 퍼지고 있어요</h4><p>Die Grippe breitet sich schnell aus: 48,2 Fälle pro 1.000 Patienten, etwa das 3,7-Fache des Schwellenwerts.</p></li>
+          <li data-page="2"><h4 lang="ko">연말정산 미리보기, 12월 18일에 끝나요</h4><p>Die Steuervorschau auf Hometax endet am 18. Dezember; die echte Abrechnung folgt im Januar 2027.</p></li>
+          <li data-page="3"><h4 lang="ko">서울의 겨울이 켜져요 — 스케이트장부터 영화 두 편까지</h4><p>Das Seoul Winter Festival läuft vom 11. Dezember bis 31. Januar; die Eisbahn am Seoul Plaza öffnet am 18. Dezember.</p></li>
+          <li data-page="4"><h4 lang="ko">FC서울, 10년 만의 우승</h4><p>Der FC Seoul holte nach 10 Jahren wieder den Titel, mit 74 Punkten, dem siebten insgesamt; die Ehrung war am 7. Dezember.</p></li>
+          <li data-page="5"><h4 lang="ko">12월의 새 노래와 콘서트 — 정국부터 DAY6까지</h4><p>Neue Lieder kommen am 14. Dezember, und drei Tage große Jahresendkonzerte laufen vom 18. bis 20. Dezember in Seoul.</p></li>
+          <li data-page="6"><h4 lang="ko">배터리가 멈추면, 무엇이 멈출까요?</h4><p>Batterien sind das Herz des Elektroautos: Stoppt die Lieferung, können auch Autofabriken stoppen, und diese Woche ist entscheidend.</p></li>
+        </ul>
+        <div class="lc-word" data-page="1"><p class="lc-term" lang="ko">재가동</p><p class="lc-gloss">Neustart: die Produktion beginnt nach einem Stopp wieder.</p></div>
+        <ol class="lc-pages" start="2">
+          <li lang="ko">생활</li>
+          <li lang="ko">문화</li>
+          <li lang="ko">스포츠</li>
+          <li lang="ko">청년</li>
+          <li lang="ko">깊이 읽기</li>
+          <li lang="ko">말 공부</li>
+          <li lang="ko">시험과 답</li>
+        </ol>
+      </article>
+      <article class="lc-story">
+        <figure class="lc-media" data-image-slot data-alt="Ein leerer Kinosaal: Reihen roter Sitze blicken auf eine Bühne mit geschlossenem rotem Vorhang, warmes Licht.">
+          <div class="lc-plate"><span class="lc-mast" lang="zh-cn">Lucerna</span></div>
+          <figcaption>Ein leerer Kinosaal mit roten Sitzen.</figcaption>
+        </figure>
+        <h3 lang="zh-cn">复联5来了，预售破亿</h3>
+        <p class="lc-excerpt" lang="zh-cn">《复仇者联盟5：毁灭之日》12月16日星期三，在内地上映，比北美早两天。这一天，全国的电影院都要热闹起来了。电影还没上映，票已经卖疯了：12月4日开预售，影迷提前12天抢票，有的场次开票就“秒没”。</p>
+        <p class="lc-teaser">Avengers 5 startet am 16. Dezember in China; der Vorverkauf knackte 100 Millionen Yuan.</p>
+        <ul class="lc-more">
+          <li data-page="2"><h4 lang="zh-cn">冰雪大世界开园在即，去哈尔滨吗？</h4><p>Die Eis- und Schneewelt Harbin öffnet voraussichtlich Mitte Dezember; mit 1,25 Millionen Quadratmetern ist sie die größte bisher.</p></li>
+          <li data-page="3"><h4 lang="zh-cn">中餐申遗成功了：报的不是一道菜</h4><p>Am 1. Dezember kam die chinesische Küche auf die UNESCO-Liste; China hat nun 46 Einträge, die meisten weltweit.</p></li>
+          <li data-page="4"><h4 lang="zh-cn">雪橇世界杯来了，CBA一周七赛日</h4><p>Vom 14. bis 20. Dezember findet der Rodel-Weltcup in Yanqing statt, und die CBA spielt in der zweiten Phase jeden Tag.</p></li>
+          <li data-page="5"><h4 lang="zh-cn">考研初试，这个周末</h4><p>Am 19. und 20. Dezember schreiben 3,47 Millionen Kandidaten die Aufnahmeprüfung, 40.000 mehr als letztes Jahr.</p></li>
+          <li data-page="6"><h4 lang="zh-cn">347万：三连降之后，第一次回升</h4><p>2027 meldeten sich 3,47 Millionen zur Aufnahmeprüfung an, 40.000 mehr als im Vorjahr — der erste Anstieg nach drei Rückgängen.</p></li>
+          <li data-page="7"><h4 lang="zh-cn">流行语里的新词</h4><p>Am 1. Dezember kamen die zehn Schlagwörter 2026 heraus; Token steht oben, und fünf von zehn haben mit KI zu tun.</p></li>
+        </ul>
+        <div class="lc-word" data-page="1"><p class="lc-term" lang="zh-cn">预售</p><p class="lc-gloss">Vorverkauf: Karten kaufen, bevor ein Film startet. Der Film läuft noch nicht, aber die Karten gibt es schon.</p></div>
+        <ol class="lc-pages" start="2">
+          <li lang="zh-cn">生活</li>
+          <li lang="zh-cn">文化</li>
+          <li lang="zh-cn">体育</li>
+          <li lang="zh-cn">青年</li>
+          <li lang="zh-cn">深读</li>
+          <li lang="zh-cn">词语</li>
+          <li lang="zh-cn">测验与答案</li>
+        </ol>
+      </article>
+      <article class="lc-story">
+        <figure class="lc-media" data-image-slot data-alt="Helle Sternschnuppen ziehen über einen dunklen, sternenübersäten Nachthimmel über einer stillen Landschaft.">
+          <div class="lc-plate"><span class="lc-mast" lang="zh-tw">Lucerna</span></div>
+          <figcaption>Sternschnuppen am dunklen Nachthimmel.</figcaption>
+        </figure>
+        <h3 lang="zh-tw">今晚流星雨，抬頭就能看</h3>
+        <p class="lc-excerpt" lang="zh-tw">雙子座流星雨今晚到極大，台北天文館預報12月14日（週一）晚上10點左右達極大，天頂每小時流星數上看150顆，是今年最後一場大型流星雨。</p>
+        <p class="lc-teaser">Heute Nacht erreichen die Geminiden ihren Höhepunkt: bis zu 150 Sternschnuppen pro Stunde.</p>
+        <ul class="lc-more">
+          <li data-page="1"><h4 lang="zh-tw">雙片連兩天上映，影廳規格也對決</h4><p>Dune: Teil drei startet in Taiwan am Dienstag, dem 15. Dezember; Avengers: Doomsday folgt am Mittwoch, dem 16. Dezember.</p></li>
+          <li data-page="2"><h4 lang="zh-tw">12月還穿短袖，冬天去哪了</h4><p>Anfang Dezember blieb es in Taiwan warm, tagsüber 31 bis 32 Grad; die erste Kaltluftmasse kam bis zum 7. Dezember nicht.</p></li>
+          <li data-page="2"><h4 lang="zh-tw">LINE刪帳號倒數，只綁臉書的要小心</h4><p>LINE-Konten nur mit Facebook brauchen bis 31. Dezember, 23:59 Uhr, eine Telefonnummer, sonst werden sie gelöscht.</p></li>
+          <li data-page="3"><h4 lang="zh-tw">莫內真跡來台北，57件一次看</h4><p>Monets Seerosen und 57 Originale sind ab Samstag, 12. Dezember, im Fubon-Kunstmuseum in Taipeh zu sehen, bis 13. April 2027.</p></li>
+          <li data-page="4"><h4 lang="zh-tw">臺北馬拉松星期日開跑</h4><p>Der Taipei-Marathon startet am Sonntag, 20. Dezember, um 6:30 Uhr mit etwa 28.000 Läufern.</p></li>
+          <li data-page="5"><h4 lang="zh-tw">連吃藍莓一個月，結果變超窮</h4><p>Ein Taiwaner aß einen Monat lang jeden Tag eine Handvoll Blaubeeren — und stellte nur fest, dass er dadurch sehr arm wurde.</p></li>
+        </ul>
+        <div class="lc-word" data-page="1"><p class="lc-term" lang="zh-tw">極大期</p><p class="lc-gloss">Der Höhepunkt eines Meteorschauers, wenn die meisten Sternschnuppen fallen. Die Geminiden erreichen ihn am 14. Dezember um 22 Uhr.</p></div>
+        <ol class="lc-pages" start="2">
+          <li lang="zh-tw">生活</li>
+          <li lang="zh-tw">文化</li>
+          <li lang="zh-tw">體育</li>
+          <li lang="zh-tw">青年</li>
+          <li lang="zh-tw">深讀</li>
+          <li lang="zh-tw">語言</li>
+          <li lang="zh-tw">測驗與答案</li>
+        </ol>
+      </article>
+      </div>
+    </div>
+  </body>
+</html>

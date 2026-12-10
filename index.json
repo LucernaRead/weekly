@@ -33927,8 +33927,140 @@
       "draft": false
     }
   ],
-  "coverCount": 72,
+  "coverCount": 84,
   "covers": [
+    {
+      "slug": "2026-w51-cover-en",
+      "week": "2026-w51",
+      "lang": "en",
+      "dir": "covers/2026-w51/2026-w51-cover-en",
+      "html": "covers/2026-w51/2026-w51-cover-en/2026-w51-cover-en.html",
+      "htmlBytes": 35736,
+      "htmlSha256": "b3ec538c6a6db7c1b43d9378f1cfe9ef3ffaabd6e4fd4fb14ff74a51b8d3be7c",
+      "md": null,
+      "pdf": null
+    },
+    {
+      "slug": "2026-w51-cover-de",
+      "week": "2026-w51",
+      "lang": "de",
+      "dir": "covers/2026-w51/2026-w51-cover-de",
+      "html": "covers/2026-w51/2026-w51-cover-de/2026-w51-cover-de.html",
+      "htmlBytes": 36092,
+      "htmlSha256": "3ff55b33bbcf5ca4e5878c5d34bdf19cc779c20fffbeb0b3e3627b71737e8009",
+      "md": null,
+      "pdf": null
+    },
+    {
+      "slug": "2026-w51-cover-fr",
+      "week": "2026-w51",
+      "lang": "fr",
+      "dir": "covers/2026-w51/2026-w51-cover-fr",
+      "html": "covers/2026-w51/2026-w51-cover-fr/2026-w51-cover-fr.html",
+      "htmlBytes": 36733,
+      "htmlSha256": "8a7d452ef3cd85901de7543e1afbda1a84f00f5a176481f5919f2a091bd4f6e9",
+      "md": null,
+      "pdf": null
+    },
+    {
+      "slug": "2026-w51-cover-es",
+      "week": "2026-w51",
+      "lang": "es",
+      "dir": "covers/2026-w51/2026-w51-cover-es",
+      "html": "covers/2026-w51/2026-w51-cover-es/2026-w51-cover-es.html",
+      "htmlBytes": 36693,
+      "htmlSha256": "3cbb76d4bdae5df48e4017dd5045ad8987abf03b064f493c6c24e9739a6a9455",
+      "md": null,
+      "pdf": null
+    },
+    {
+      "slug": "2026-w51-cover-it",
+      "week": "2026-w51",
+      "lang": "it",
+      "dir": "covers/2026-w51/2026-w51-cover-it",
+      "html": "covers/2026-w51/2026-w51-cover-it/2026-w51-cover-it.html",
+      "htmlBytes": 36130,
+      "htmlSha256": "a28dfa64d2de23e5b7a4d08928a14d62f003c0ae5bb078c27dc8cd4ae85f6a11",
+      "md": null,
+      "pdf": null
+    },
+    {
+      "slug": "2026-w51-cover-pt",
+      "week": "2026-w51",
+      "lang": "pt",
+      "dir": "covers/2026-w51/2026-w51-cover-pt",
+      "html": "covers/2026-w51/2026-w51-cover-pt/2026-w51-cover-pt.html",
+      "htmlBytes": 36342,
+      "htmlSha256": "9d9ae5d5e63c20a0099eeae81a37c1312f55e73343cbf8aebd1c366a805d2ab6",
+      "md": null,
+      "pdf": null
+    },
+    {
+      "slug": "2026-w51-cover-nl",
+      "week": "2026-w51",
+      "lang": "nl",
+      "dir": "covers/2026-w51/2026-w51-cover-nl",
+      "html": "covers/2026-w51/2026-w51-cover-nl/2026-w51-cover-nl.html",
+      "htmlBytes": 36058,
+      "htmlSha256": "10a9c62ac6e53cb9547d832dfc16a990cd63c17c65a9cf2cb67de81e1d35c516",
+      "md": null,
+      "pdf": null
+    },
+    {
+      "slug": "2026-w51-cover-ru",
+      "week": "2026-w51",
+      "lang": "ru",
+      "dir": "covers/2026-w51/2026-w51-cover-ru",
+      "html": "covers/2026-w51/2026-w51-cover-ru/2026-w51-cover-ru.html",
+      "htmlBytes": 43649,
+      "htmlSha256": "713e76b3e4a04dea0b87f8cebe3b3f2cba86e0da074353b63ab90f5356dac7d6",
+      "md": null,
+      "pdf": null
+    },
+    {
+      "slug": "2026-w51-cover-ja",
+      "week": "2026-w51",
+      "lang": "ja",
+      "dir": "covers/2026-w51/2026-w51-cover-ja",
+      "html": "covers/2026-w51/2026-w51-cover-ja/2026-w51-cover-ja.html",
+      "htmlBytes": 37426,
+      "htmlSha256": "b4895167599aa754041851b4bd8176925ff3c3e00886847eb4264804cf1c33c2",
+      "md": null,
+      "pdf": null
+    },
+    {
+      "slug": "2026-w51-cover-ko",
+      "week": "2026-w51",
+      "lang": "ko",
+      "dir": "covers/2026-w51/2026-w51-cover-ko",
+      "html": "covers/2026-w51/2026-w51-cover-ko/2026-w51-cover-ko.html",
+      "htmlBytes": 37289,
+      "htmlSha256": "98d370546984dd2a015d5a208dbb800253d8de1d3c11675a7e7f32d872e11955",
+      "md": null,
+      "pdf": null
+    },
+    {
+      "slug": "2026-w51-cover-zh-cn",
+      "week": "2026-w51",
+      "lang": "zh-cn",
+      "dir": "covers/2026-w51/2026-w51-cover-zh-cn",
+      "html": "covers/2026-w51/2026-w51-cover-zh-cn/2026-w51-cover-zh-cn.html",
+      "htmlBytes": 34529,
+      "htmlSha256": "6110b141d385fbaada50b321ccab05ae86cb8d265a9618dbd5cb3f3174f32e2b",
+      "md": null,
+      "pdf": null
+    },
+    {
+      "slug": "2026-w51-cover-zh-tw",
+      "week": "2026-w51",
+      "lang": "zh-tw",
+      "dir": "covers/2026-w51/2026-w51-cover-zh-tw",
+      "html": "covers/2026-w51/2026-w51-cover-zh-tw/2026-w51-cover-zh-tw.html",
+      "htmlBytes": 34516,
+      "htmlSha256": "9ec8d5aea1f4d3632a123b63ccce7e305023f9580b8320d9bb6cd0f04abaf37d",
+      "md": null,
+      "pdf": null
+    },
     {
       "slug": "2026-w50-cover-en",
       "week": "2026-w50",
@@ -34723,6 +34855,174 @@
     }
   ],
   "coverImages": [
+    {
+      "week": "2026-w51",
+      "lang": "en",
+      "more": null,
+      "path": "covers/2026-w51/images/en.webp",
+      "bytes": 187388,
+      "sha256": "46b35dff1dea1783de7e5d1dcdfbc27a0e76aa6c57c4e420c075788a8282f14c"
+    },
+    {
+      "week": "2026-w51",
+      "lang": "en",
+      "more": 0,
+      "path": "covers/2026-w51/images/en-0.webp",
+      "bytes": 241390,
+      "sha256": "79ad14d12a5afc590a4943f07e5876df17c4805ee91417d858892c411b472cad"
+    },
+    {
+      "week": "2026-w51",
+      "lang": "de",
+      "more": null,
+      "path": "covers/2026-w51/images/de.webp",
+      "bytes": 110832,
+      "sha256": "5df9a85a7410cf1eefc75c8d1b30acd0ebf399219784e0e0375b395500f3df01"
+    },
+    {
+      "week": "2026-w51",
+      "lang": "fr",
+      "more": null,
+      "path": "covers/2026-w51/images/fr.webp",
+      "bytes": 90544,
+      "sha256": "2e69bc998ae658c262160d07f2e7de298a00c3dc1d0d90cecca8c84c6f030c97"
+    },
+    {
+      "week": "2026-w51",
+      "lang": "fr",
+      "more": 0,
+      "path": "covers/2026-w51/images/fr-0.webp",
+      "bytes": 143644,
+      "sha256": "05cf18515ff40bb271ce2893039fefb648f730cee769e986aba4098b88c0948a"
+    },
+    {
+      "week": "2026-w51",
+      "lang": "es",
+      "more": null,
+      "path": "covers/2026-w51/images/es.webp",
+      "bytes": 377746,
+      "sha256": "8b1c96bae4ee60a31843cad5374bb1ba5f6ae775b96c64dbb034b21e950709d7"
+    },
+    {
+      "week": "2026-w51",
+      "lang": "it",
+      "more": null,
+      "path": "covers/2026-w51/images/it.webp",
+      "bytes": 15336,
+      "sha256": "bddfa29cc4ae1b43b3b7cd3905fae398331b09387f3b0dd66b95de79d1ababd0"
+    },
+    {
+      "week": "2026-w51",
+      "lang": "it",
+      "more": 4,
+      "path": "covers/2026-w51/images/it-4.webp",
+      "bytes": 44726,
+      "sha256": "80d83e5f79129af5f0ad6c14119d2dac494d5896eb0ed0be45eff344652b1539"
+    },
+    {
+      "week": "2026-w51",
+      "lang": "pt",
+      "more": null,
+      "path": "covers/2026-w51/images/pt.webp",
+      "bytes": 139022,
+      "sha256": "a23784589ff6fc3cb887abc757593dd1c36cb2ef0853af7a4c7c98b3ecac022f"
+    },
+    {
+      "week": "2026-w51",
+      "lang": "nl",
+      "more": null,
+      "path": "covers/2026-w51/images/nl.webp",
+      "bytes": 55548,
+      "sha256": "960e62458a7033be4d62d172f48ed0416a9d9d9a339b5d622eb1b1b45f5f954f"
+    },
+    {
+      "week": "2026-w51",
+      "lang": "nl",
+      "more": 0,
+      "path": "covers/2026-w51/images/nl-0.webp",
+      "bytes": 88830,
+      "sha256": "bb7a0a67fe86692bbcea7b2dc06c5e6d4635110271c72cd839214e819916f4c4"
+    },
+    {
+      "week": "2026-w51",
+      "lang": "nl",
+      "more": 4,
+      "path": "covers/2026-w51/images/nl-4.webp",
+      "bytes": 115328,
+      "sha256": "fea0640230de0ce16b800383b7bd7d017df38a3ff35e1f1eb142771fd947cfc8"
+    },
+    {
+      "week": "2026-w51",
+      "lang": "ru",
+      "more": null,
+      "path": "covers/2026-w51/images/ru.webp",
+      "bytes": 140548,
+      "sha256": "688bd799b14fbbefd34b1bbc007ec4b53f7959b674958ce84ee70365b9f7ef47"
+    },
+    {
+      "week": "2026-w51",
+      "lang": "ru",
+      "more": 0,
+      "path": "covers/2026-w51/images/ru-0.webp",
+      "bytes": 309274,
+      "sha256": "ea7f0652a0f1259bd23f8e6a8065cfa07c0f221ba3029e8437c60602fa1d2a8b"
+    },
+    {
+      "week": "2026-w51",
+      "lang": "ja",
+      "more": null,
+      "path": "covers/2026-w51/images/ja.webp",
+      "bytes": 165254,
+      "sha256": "30b691afa3287236df75156c89f719959646a54c00fb0cd5af56897c5880a975"
+    },
+    {
+      "week": "2026-w51",
+      "lang": "ja",
+      "more": 4,
+      "path": "covers/2026-w51/images/ja-4.webp",
+      "bytes": 35138,
+      "sha256": "2df7e237091cac9543ac43109b22598c08fc2b1eb8d1cd3d5c39eab8934e80a7"
+    },
+    {
+      "week": "2026-w51",
+      "lang": "ko",
+      "more": null,
+      "path": "covers/2026-w51/images/ko.webp",
+      "bytes": 206314,
+      "sha256": "ce95d5796f984f0f7be51e22c9dd5a9ebebe06be8f505f31a9eed4139c4e93bc"
+    },
+    {
+      "week": "2026-w51",
+      "lang": "ko",
+      "more": 0,
+      "path": "covers/2026-w51/images/ko-0.webp",
+      "bytes": 180138,
+      "sha256": "3c698df0e71f9dabed0afc1f71780bf2b7e61332fe510c075a5242710a0958cf"
+    },
+    {
+      "week": "2026-w51",
+      "lang": "zh-cn",
+      "more": null,
+      "path": "covers/2026-w51/images/zh-cn.webp",
+      "bytes": 59154,
+      "sha256": "16ebbf1309438844ef47cb1535901095c675144ddb58d19eff284db98d4e7e9d"
+    },
+    {
+      "week": "2026-w51",
+      "lang": "zh-cn",
+      "more": 0,
+      "path": "covers/2026-w51/images/zh-cn-0.webp",
+      "bytes": 105192,
+      "sha256": "dbd1d17a1054bd3b476d0b8eebfff27c4df06bfdd30f254abb0880630b674150"
+    },
+    {
+      "week": "2026-w51",
+      "lang": "zh-tw",
+      "more": null,
+      "path": "covers/2026-w51/images/zh-tw.webp",
+      "bytes": 87756,
+      "sha256": "6de2cc46208f0a79843f1e65973de5357bd968010a95b38aac55a3c3bfd9d18f"
+    },
     {
       "week": "2026-w50",
       "lang": "en",

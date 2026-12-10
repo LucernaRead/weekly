@@ -1,0 +1,376 @@
+<!doctype html>
+<html lang="zh-cn">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light dark" />
+    <title>Lucerna · 周报</title>
+    <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,600;6..72,700;6..72,800&amp;display=swap" rel="stylesheet" />
+    <style>
+      .lucerna-cover { --lc-bg: #fbfaf6; --lc-ink: #302c28; --lc-body: #3a3631; --lc-muted: #6f675d;
+        --lc-line: #d8d2c4; --lc-olive: #46581f; --lc-plate: #efebe1;
+        background: var(--lc-bg); color: var(--lc-body); padding: 8px 24px 28px;
+        font: 16px/1.55 "Newsreader", Georgia, "Noto Serif SC", "Songti SC", serif; }
+      @media (prefers-color-scheme: dark) {
+        .lucerna-cover { --lc-bg: #16180f; --lc-ink: #ece4cd; --lc-body: #cfc9b6; --lc-muted: #9a957f;
+          --lc-line: #3d3f2c; --lc-olive: #a9bf7d; --lc-plate: #26291a; }
+      }
+      .lucerna-cover * { box-sizing: border-box; }
+      .lucerna-cover .lc-wordmark-block { text-align: center; padding: 18px 0 20px; border-bottom: 2px solid var(--lc-ink); }
+      .lucerna-cover .lc-wordmark { margin: 0; color: var(--lc-ink); font-size: clamp(44px, 7vw, 80px); font-weight: 800; line-height: 1; }
+      .lucerna-cover .lc-wm-small { display: block; margin-top: 10px; font-size: 14px; font-weight: 600;
+        letter-spacing: .34em; text-transform: uppercase; color: var(--lc-olive); }
+      .lucerna-cover .lc-hero { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 28px 32px; padding-top: 24px; }
+      .lucerna-cover .lc-story { min-width: 0; }
+      .lucerna-cover .lc-media { margin: 0 0 12px; }
+      .lucerna-cover .lc-plate { display: flex; align-items: center; justify-content: center; aspect-ratio: 3 / 2;
+        background: var(--lc-plate); border: 1px solid var(--lc-line); }
+      .lucerna-cover .lc-mast { font-style: italic; font-size: 22px; color: var(--lc-ink); }
+      .lucerna-cover figcaption { margin-top: 6px; font-size: 12px; color: var(--lc-muted); }
+      .lucerna-cover h3 { margin: 0 0 8px; color: var(--lc-ink); font-size: 22px; line-height: 1.2; }
+      .lucerna-cover p { margin: 0 0 8px; }
+      .lucerna-cover .lc-teaser { color: var(--lc-muted); font-size: 14.5px; }
+      .lucerna-cover .lc-more { margin: 12px 0 0; padding: 10px 0 0; list-style: none; border-top: 1px solid var(--lc-line); }
+      .lucerna-cover .lc-more li + li { margin-top: 10px; }
+      .lucerna-cover .lc-more h4 { margin: 0 0 2px; color: var(--lc-ink); font-size: 16px; line-height: 1.3; }
+      .lucerna-cover .lc-more p { margin: 0; color: var(--lc-muted); font-size: 14px; }
+      .lucerna-cover .lc-word { margin-top: 12px; padding-top: 8px; border-top: 1px solid var(--lc-line); }
+      .lucerna-cover .lc-term { margin: 0; color: var(--lc-ink); font-size: 20px; font-style: italic; font-weight: 700; }
+      .lucerna-cover .lc-gloss { margin: 0; color: var(--lc-muted); font-size: 14px; }
+      .lucerna-cover .lc-pages { margin: 10px 0 0; padding-left: 1.6em; font-size: 14px; color: var(--lc-muted); }
+    </style>
+  </head>
+  <body data-story-langs="en de fr es it pt nl ru ja ko zh-cn zh-tw">
+    <div class="lucerna-cover">
+      <div class="lc-wordmark-block">
+        <h1 class="lc-wordmark">Lucerna<span class="lc-wm-small">周报</span></h1>
+      </div>
+      <div class="lc-hero">
+      <article class="lc-story">
+        <figure class="lc-media" data-image-slot data-alt="1924年温布利球场的黑白航拍照片，看台上坐满了来看足球赛的观众。">
+          <div class="lc-plate"><span class="lc-mast" lang="en">The Lucerna</span></div>
+          <figcaption>1924年从空中俯瞰的温布利球场。</figcaption>
+        </figure>
+        <h3 lang="en">City Guilty on 114 Charges</h3>
+        <p class="lc-excerpt" lang="en">On Sunday, December 6, the Premier League published the full verdict in the Manchester City case: 958 pages, largely unredacted.</p>
+        <p class="lc-teaser">曼城115项指控中有114项成立，但处罚尚未决定。</p>
+        <ul class="lc-more">
+          <li data-page="2"><h4 lang="en">Schools Break Up on Friday — and Christmas Begins</h4><p>英格兰和威尔士多数学校12月18日星期五放假；圣诞节是12月25日星期五。</p></li>
+          <li data-page="3"><h4 lang="en">Two Films, One Final</h4><p>《复仇者联盟：毁灭日》12月16日上映，《沙丘：第三部》12月18日上映；《舞动奇迹》决赛在12月19日星期六。</p></li>
+          <li data-page="4"><h4 lang="en">England Must Win in Adelaide</h4><p>第三场测试赛12月17日星期四在阿德莱德开赛；澳大利亚2比0领先，英格兰必须取胜才能留住系列赛。</p></li>
+          <li data-page="5"><h4 lang="en">A Year Without Social Media — and the Biggest Game Ever</h4><p>澳大利亚16岁以下社交媒体禁令12月10日满一周年；《GTA VI》11月19日发售，销量创纪录。</p></li>
+          <li data-page="6"><h4 lang="en">Fourteen Million Names</h4><p>12月4日，黑客窃取了约1400万条沃尔沃斯顾客记录——姓名和地址，但没有密码。</p></li>
+          <li data-page="7"><h4 lang="en">Words of the week</h4><p>本周的单词是 verdict 和 breach，一起来学它们的用法吧。</p></li>
+        </ul>
+        <div class="lc-word" data-page="7"><p class="lc-term" lang="en">verdict</p><p class="lc-gloss">法院或委员会的裁决：「裁决书长达958页。」</p></div>
+        <ol class="lc-pages" start="2">
+          <li lang="en">Life</li>
+          <li lang="en">Culture</li>
+          <li lang="en">Sport</li>
+          <li lang="en">Youth</li>
+          <li lang="en">Deep Read</li>
+          <li lang="en">Language in Hand</li>
+          <li lang="en">Exercises</li>
+        </ol>
+      </article>
+      <article class="lc-story">
+        <figure class="lc-media" data-image-slot data-alt="绿色冷杉枝编成的将临期花环，缀着粉色丝带、紫色彩球和松果；四支紫色和粉色蜡烛，四支都燃着火焰。">
+          <div class="lc-plate"><span class="lc-mast" lang="de">Die Lucerna</span></div>
+          <figcaption>四支蜡烛的将临期花环。</figcaption>
+        </figure>
+        <h3 lang="de">Vier Kerzen, ein Finale</h3>
+        <p class="lc-excerpt" lang="de">Am Sonntag, dem 20. Dezember, ist der vierte Advent. Alle vier Kerzen brennen auf dem Adventskranz — und in ganz Deutschland finden an diesem Sonntag die letzten großen Weihnachtsmärkte statt.</p>
+        <p class="lc-teaser">12月20日星期日，四支蜡烛点燃：第四个将临主日与手球决赛同日。</p>
+        <ul class="lc-more">
+          <li data-page="2"><h4 lang="de">Der Fahrplan wechselt — und der Baum wird teurer</h4><p>12月13日星期日，德国铁路更换时刻表：汉堡至慕尼黑只需5小时20分钟，圣诞树也涨价了。</p></li>
+          <li data-page="3"><h4 lang="de">Vierter Advent, Glühwein und die längste Nacht</h4><p>2026年一杯热红酒平均4.60欧元，慕尼黑最高7.50欧元；冬至是12月21日星期一21点50分。</p></li>
+          <li data-page="4"><h4 lang="de">Dortmund bleibt vorn — und die Handballerinnen träumen vom Finale</h4><p>多特蒙德在德比中1比0战胜沙尔克，以27分继续领跑；德国队在手球小组赛两战全胜，比分29比23和33比13。</p></li>
+          <li data-page="5"><h4 lang="de">Bitcoin stürzt ab — und Wrapped ist da</h4><p>比特币从12月2日约58900美元跌至5日40800美元，三天跌约31%；Spotify年度回顾12月2日发布。</p></li>
+          <li data-page="6"><h4 lang="de">Die Pflegereform: Was ändert sich für wen?</h4><p>联邦议院12月11日、联邦参议院12月18日就护理改革表决；减负金额从每季度131欧元提高到393欧元。</p></li>
+          <li data-page="7"><h4 lang="de">Sätze der Woche &amp; Fehlerklinik</h4><p>本周句子引自本期文章，易错诊所讲：动词居第二位、steigen 不是 sinken、Euro 复数不加 -s。</p></li>
+        </ul>
+        <div class="lc-word" data-page="1"><p class="lc-term" lang="de">Adventskranz</p><p class="lc-gloss">四支蜡烛的花环：圣诞节前的每个星期日多点一支，12月20日四支全部点燃。</p></div>
+        <ol class="lc-pages" start="2">
+          <li lang="de">Leben</li>
+          <li lang="de">Kultur</li>
+          <li lang="de">Sport</li>
+          <li lang="de">Jugend</li>
+          <li lang="de">Vertiefung</li>
+          <li lang="de">Sprache</li>
+          <li lang="de">Übungen</li>
+        </ol>
+      </article>
+      <article class="lc-story">
+        <figure class="lc-media" data-image-slot data-alt="巴黎波旁宫的棕褐色老照片：带圆柱长廊的长楼掩映在树木和铁栅栏后，前方有一盏路灯。">
+          <div class="lc-plate"><span class="lc-mast" lang="fr">Le Lucerna</span></div>
+          <figcaption>国民议会所在地：波旁宫。</figcaption>
+        </figure>
+        <h3 lang="fr">Budget 2027 : le 49.3 ou le vide</h3>
+        <p class="lc-excerpt" lang="fr">Jeudi 17 décembre à minuit, le délai de 70 jours expire. Le gouvernement Lecornu doit faire adopter le budget 2027 avant Noël.</p>
+        <p class="lc-teaser">2027年预算必须在圣诞节前通过，否则只能动用49.3条款。</p>
+        <ul class="lc-more">
+          <li data-page="2"><h4 lang="fr">Noël : la prime, les cadeaux, la grippe</h4><p>12月15日星期二，圣诞津贴发给RSA领取者；流感在两个大区流行。</p></li>
+          <li data-page="3"><h4 lang="fr">Lyon s'illumine, Notre-Dame se colore</h4><p>12月5日至8日，里昂以27件作品点亮灯光；巴黎圣母院六扇新彩绘玻璃揭幕。</p></li>
+          <li data-page="4"><h4 lang="fr">Ligue 1 : 21 buts, le PSG s'envole ; les Bleues visent la finale</h4><p>第13轮九场比赛共进21球；巴黎圣日耳曼32分领跑，法国女手30比17战胜波兰。</p></li>
+          <li data-page="5"><h4 lang="fr">Star Academy : Brieuc part, neuf élèves restent</h4><p>12月5日星期六21点10分，TF1《明星学院》晚会：18岁的布里厄克被淘汰，还剩九名学员。</p></li>
+          <li data-page="6"><h4 lang="fr">Budget 2027 : le compte à rebours de Noël</h4><p>12月9日星期三，参议院就整部预算表决；最后期限是12月17日星期四午夜。</p></li>
+          <li data-page="7"><h4 lang="fr">Les phrases de la semaine</h4><p>本期八个句子，各带一个语法点——从49.3条款到灯光节。</p></li>
+        </ul>
+        <div class="lc-word" data-page="1"><p class="lc-term" lang="fr">le 49.3</p><p class="lc-gloss">宪法条款：政府无需表决即可通过法案。</p></div>
+        <ol class="lc-pages" start="2">
+          <li lang="fr">Vie quotidienne</li>
+          <li lang="fr">Culture</li>
+          <li lang="fr">Sport</li>
+          <li lang="fr">Jeunesse &amp; Musique</li>
+          <li lang="fr">Politique</li>
+          <li lang="fr">Langue en main</li>
+          <li lang="fr">Exercices</li>
+        </ol>
+      </article>
+      <article class="lc-story">
+        <figure class="lc-media" data-image-slot data-alt="1890年皇家剧院舞会的黑白版画：身着19世纪礼服的舞伴们在华丽的大厅里翩翩起舞。">
+          <div class="lc-plate"><span class="lc-mast" lang="es">La Lucerna</span></div>
+          <figcaption>1890年皇家剧院的一场舞会。</figcaption>
+        </figure>
+        <h3 lang="es">El Gordo llega el martes 22: la semana del décimo</h3>
+        <p class="lc-excerpt" lang="es">El martes 22 de diciembre, a las 9:00, empieza en el Teatro Real de Madrid el Sorteo Extraordinario de Navidad.</p>
+        <p class="lc-teaser">圣诞彩票“大胖子”12月22日星期二上午9点在马德里皇家剧院开奖。</p>
+        <ul class="lc-more">
+          <li data-page="2"><h4 lang="es">La Navidad toma las calles: mercados, luces y belenes</h4><p>马德里马约尔广场圣诞市场11月27日至12月31日开放，共104个摊位；巴塞罗那圣卢西亚集市始于1786年。</p></li>
+          <li data-page="3"><h4 lang="es">El cine cierra el año: Goya, Forqué y dos estrenos</h4><p>戈雅奖提名12月15日星期二11点公布，232部西班牙长片参评；福尔克奖12月19日星期六揭晓。</p></li>
+          <li data-page="4"><h4 lang="es">La Liga cierra el año y la Copa visita los campos modestos</h4><p>第16轮12月11日至14日；国王杯32强赛12月15日至17日；第17轮12月19日、20日收官本年度。</p></li>
+          <li data-page="5"><h4 lang="es">Benidorm Fest: el jueves 17 suenan las canciones</h4><p>贝尼多姆音乐节18首参赛歌曲12月17日星期四公布，西班牙电视台从896首投稿中选出，决赛在1月30日星期六。</p></li>
+          <li data-page="6"><h4 lang="es">Cómo se elige un presidente: la investidura</h4><p>费霍11月29日赢得大选，但仍需就职投票：新议会12月23日成立，投票预计1月15日至20日。</p></li>
+          <li data-page="7"><h4 lang="es">Tres niveles, tres herramientas</h4><p>三个级别，三件工具：A2学将来时，B1学彩票词汇，B2学年度词汇。</p></li>
+        </ul>
+        <div class="lc-word" data-page="1"><p class="lc-term" lang="es">el décimo</p><p class="lc-gloss">一张彩票的十分之一：20欧元一张，最高可值40万欧元。</p></div>
+        <ol class="lc-pages" start="2">
+          <li lang="es">Vida</li>
+          <li lang="es">Cultura</li>
+          <li lang="es">Deporte</li>
+          <li lang="es">Juventud</li>
+          <li lang="es">A fondo</li>
+          <li lang="es">Lengua</li>
+          <li lang="es">Ejercicios</li>
+        </ol>
+      </article>
+      <article class="lc-story">
+        <figure class="lc-media" data-image-slot data-alt="黄昏时分平滑的沙漠沙丘：暗色起伏的沙脊在淡粉灰色天空下延展，地平线低处有一轮小小的太阳。">
+          <div class="lc-plate"><span class="lc-mast" lang="it">La Lucerna</span></div>
+          <figcaption>苍白天空下的沙漠沙丘。</figcaption>
+        </figure>
+        <h3 lang="it">Mercoledì al cinema: Dune e Avengers lo stesso giorno</h3>
+        <p class="lc-excerpt" lang="it">Mercoledì 16 dicembre, in Italia, escono lo stesso giorno due film attesissimi: «Dune – Parte Tre», il terzo capitolo di Denis Villeneuve, e «Avengers: Doomsday», il nuovo film Marvel.</p>
+        <p class="lc-teaser">两部大片同一天在意大利上映，比美国早两天。</p>
+        <ul class="lc-more">
+          <li data-page="1"><h4 lang="it">Il cinema del 17</h4><p>12月17日星期四，费尔赞·厄兹佩泰克的新片《Nella gioia e nel dolore》在意大利上映。</p></li>
+          <li data-page="2"><h4 lang="it">Caro Natale: la spesa sale a 17,8 miliardi</h4><p>2026年圣诞节更贵了：意大利人将花178亿欧元，比2025年多8.4%。</p></li>
+          <li data-page="3"><h4 lang="it">Sanremo 2027: venerdì 11 dicembre il cast dei Big</h4><p>12月11日星期五，意大利电视1台《成为圣雷莫》公布2027年圣雷莫音乐节的23位大牌歌手；青年组冠军成为第24位。</p></li>
+          <li data-page="4"><h4 lang="it">La 14ª giornata: la Lazio resta prima</h4><p>拉齐奥2比2战平亚特兰大，以36分继续领跑；罗马0比1负于博洛尼亚，德比在12月13日星期日。</p></li>
+          <li data-page="5"><h4 lang="it">Alex Fontana vince X Factor</h4><p>12月3日星期四，27岁的那不勒斯人亚历克斯·丰塔纳凭借《Vivian》赢得第20季《X Factor》。</p></li>
+          <li data-page="6"><h4 lang="it">La manovra e il caro bollette: i voti veri</h4><p>预算法案本周付诸表决，约有6558项修正案；最终批准预计在12月30日至31日之前。</p></li>
+        </ul>
+        <div class="lc-word" data-page="1"><p class="lc-term" lang="it">il Dunesday</p><p class="lc-gloss">Dunesday：杜恩与复仇者联盟同日在影院上映的那一天。</p></div>
+        <ol class="lc-pages" start="2">
+          <li lang="it">Vita</li>
+          <li lang="it">Cultura</li>
+          <li lang="it">Sport</li>
+          <li lang="it">Giovani</li>
+          <li lang="it">Approfondimento</li>
+          <li lang="it">Lingua</li>
+          <li lang="it">Valutazione</li>
+        </ol>
+      </article>
+      <article class="lc-story">
+        <figure class="lc-media" data-image-slot data-alt="一座老电影院放映厅的黑白照片：幕布紧闭的舞台、装饰华丽的天花板和一排排座椅。">
+          <div class="lc-plate"><span class="lc-mast" lang="pt">A Lucerna</span></div>
+          <figcaption>一座老电影院的放映厅。</figcaption>
+        </figure>
+        <h3 lang="pt">Dois gigantes do cinema em dois dias</h3>
+        <p class="lc-excerpt" lang="pt">Dezembro é o mês das franquias — e esta semana traz as duas maiores estreias do ano, com um dia de diferença.</p>
+        <p class="lc-teaser">两天连映两部巨片：星期三《复仇者联盟》，星期四《沙丘》。</p>
+        <ul class="lc-more">
+          <li data-page="2"><h4 lang="pt">O dinheiro de dezembro: o 13º e o Bolsa Família</h4><p>第十三个月工资第二笔须在12月18日星期五前到账；12月家庭补助金已于12月10日发放给所有家庭。</p></li>
+          <li data-page="3"><h4 lang="pt">Sandy &amp; Junior voltam — e o Natal acende</h4><p>组合解散二十年后，桑迪和朱尼奥尔将于2027年7月在圣保罗连演六晚，重返舞台。</p></li>
+          <li data-page="4"><h4 lang="pt">O Palmeiras é penta — e a temporada acabou</h4><p>12月6日星期日，帕尔梅拉斯在巴西利亚加林查体育场2比1击败格雷米奥，第五次捧起巴西杯。</p></li>
+          <li data-page="5"><h4 lang="pt">Fuvest: a redação foi sobre a mortalidade — e agora, a espera</h4><p>12月6日星期日，Fuvest 第二阶段开考，作文题关于死亡；首批录取名单将于2027年1月26日公布。</p></li>
+          <li data-page="6"><h4 lang="pt">A covid volta a subir — e a vacina volta à conversa</h4><p>12月3日星期四，菲奥克鲁斯公报发出警告：新冠住院病例在十个州和联邦区上升。</p></li>
+          <li data-page="7"><h4 lang="pt">Papai Noel × Pai Natal</h4><p>在巴西他叫帕派·诺埃尔，在葡萄牙叫派·纳塔尔：同一个圣诞节，两个名字，两顿不同的晚餐。</p></li>
+        </ul>
+        <div class="lc-word" data-page="1"><p class="lc-term" lang="pt">estreia</p><p class="lc-gloss">一部电影的首次放映：《复仇者联盟》将于12月16日星期三首映。</p></div>
+        <ol class="lc-pages" start="2">
+          <li lang="pt">Vida</li>
+          <li lang="pt">Cultura</li>
+          <li lang="pt">Esporte</li>
+          <li lang="pt">Jovens</li>
+          <li lang="pt">Aprofundamento</li>
+          <li lang="pt">Língua</li>
+          <li lang="pt">Avaliação</li>
+        </ol>
+      </article>
+      <article class="lc-story">
+        <figure class="lc-media" data-image-slot data-alt="1934年海牙内庭的黑白照片：带塔楼的历史砖楼临水而立。">
+          <div class="lc-plate"><span class="lc-mast" lang="nl">De Lucerna</span></div>
+          <figcaption>1934年的海牙内庭。</figcaption>
+        </figure>
+        <h3 lang="nl">Buma haalt 17 december niet!</h3>
+        <p class="lc-excerpt" lang="nl">Sybrand Buma haalt de deadline van donderdag 17 december niet. Dat schrijft hij in een brief aan premier Rob Jetten.</p>
+        <p class="lc-teaser">布马赶不上12月17日的期限，建议要到1月15日前后才来。</p>
+        <ul class="lc-more">
+          <li data-page="2"><h4 lang="nl">De kerstvakantie begint — en de trein krijgt een nummer</h4><p>圣诞假期12月19日星期六开始，NS火车从12月13日起有了线路号。</p></li>
+          <li data-page="3"><h4 lang="nl">Maandag: de hele Top 2000-lijst</h4><p>12月14日星期一公布Top 2000全部2000首歌，播出从12月24日持续到除夕。</p></li>
+          <li data-page="4"><h4 lang="nl">Speelronde 17: de laatste vóór de winterstop</h4><p>第17轮从12月18日星期五到20日星期日，是冬歇期前最后一轮完整比赛。</p></li>
+          <li data-page="5"><h4 lang="nl">Radio, muziek en overleven</h4><p>12月18日星期五，3FM慈善募捐广播在阿纳姆开始。</p></li>
+          <li data-page="6"><h4 lang="nl">Fatbike vanaf 14 — en de cadeaukaart ligt plat</h4><p>12月4日，内阁把胖胎车最低年龄定为14岁；礼品卡从12月2日起不能用了。</p></li>
+          <li data-page="7"><h4 lang="nl">Zinnen van de week</h4><p>本周金句，逐字摘自本期文章。</p></li>
+        </ul>
+        <div class="lc-word" data-page="7"><p class="lc-term" lang="nl">de fatbike</p><p class="lc-gloss">轮胎粗、车身重的电动自行车，14岁起可以骑。</p></div>
+        <ol class="lc-pages" start="2">
+          <li lang="nl">Leven</li>
+          <li lang="nl">Cultuur</li>
+          <li lang="nl">Sport</li>
+          <li lang="nl">Jongeren</li>
+          <li lang="nl">Verdieping</li>
+          <li lang="nl">Taal</li>
+          <li lang="nl">Toets</li>
+        </ol>
+      </article>
+      <article class="lc-story">
+        <figure class="lc-media" data-image-slot data-alt="莫斯科雪中的圣瓦西里大教堂，彩色洋葱顶高耸在白色广场和积雪道路之上。">
+          <div class="lc-plate"><span class="lc-mast" lang="ru">Lucerna</span></div>
+          <figcaption>莫斯科雪中的圣瓦西里大教堂。</figcaption>
+        </figure>
+        <h3 lang="ru">Чемпионат России: фигурное катание в Челябинске</h3>
+        <p class="lc-excerpt" lang="ru">Чемпионат России пройдёт в Челябинске: 16–21 декабря, а соревновательные дни — 17–20 декабря.</p>
+        <p class="lc-teaser">俄罗斯花样滑冰锦标赛在车里雅宾斯克开幕，佩特罗相与特鲁索娃参赛。</p>
+        <ul class="lc-more">
+          <li data-page="2"><h4 lang="ru">Рождество в Москве: куда пойти 14–20 декабря</h4><p>圣诞节庆从12月11日持续到1月10日，34个场地有寻宝游戏；12月20日是全俄展览中心的滑冰日。</p></li>
+          <li data-page="3"><h4 lang="ru">«Щелкунчик» и зимние фестивали</h4><p>《胡桃夹子》12月17日起在莫斯科大剧院上演；门票5000至50000卢布，实名制，仅官网发售。</p></li>
+          <li data-page="4"><h4 lang="ru">Корнев: три золота + Овечкин: гол в Калгари</h4><p>科尔涅夫在北京夺得三枚金牌；奥维奇金12月5日在卡尔加里进球，终结了21场进球荒。</p></li>
+          <li data-page="5"><h4 lang="ru">Кино 17 декабря: «Дюна» и «Простоквашино»</h4><p>12月17日三部影片上映：《沙丘3》《普罗斯托克瓦希诺之冬》《三勇士》；《沙丘》18日在全球上映。</p></li>
+          <li data-page="6"><h4 lang="ru">Наука: нейросеть ищет палладий</h4><p>俄罗斯科学家教会神经网络在质谱数据中寻找钯，浓度低至每升10纳摩尔也能找到。</p></li>
+          <li data-page="7"><h4 lang="ru">Фразы недели</h4><p>本周金句，逐字摘自本期文章。</p></li>
+        </ul>
+        <div class="lc-word" data-page="7"><p class="lc-term" lang="ru">метель</p><p class="lc-gloss">伴着大风的强降雪，即暴风雪。</p></div>
+        <ol class="lc-pages" start="2">
+          <li lang="ru">Жизнь</li>
+          <li lang="ru">Культура</li>
+          <li lang="ru">Спорт</li>
+          <li lang="ru">Молодёжь</li>
+          <li lang="ru">Большой разбор</li>
+          <li lang="ru">Язык</li>
+          <li lang="ru">Тест и ответы</li>
+        </ol>
+      </article>
+      <article class="lc-story">
+        <figure class="lc-media" data-image-slot data-alt="一家老电影院粉棕色的石头外墙，有高高的拱形窗户、雕刻和小阳台。">
+          <div class="lc-plate"><span class="lc-mast" lang="ja">Lucerna</span></div>
+          <figcaption>一家电影院的外观。</figcaption>
+        </figure>
+        <h3 lang="ja">『VIVANT』、公開3日で58億円</h3>
+        <p class="lc-excerpt" lang="ja">『VIVANT』は、12月4日（金よう日）に公開されました。全国443館で公開されました。IMAXは、65館です。主演は、堺雅人さんです。TBSのドラマ『VIVANT』の映画です。</p>
+        <p class="lc-teaser">《VIVANT》上映3天票房58亿日元，创日本电影史上最高开画纪录。</p>
+        <ul class="lc-more">
+          <li data-page="1"><h4 lang="ja">今夜、ふたご座流星群</h4><p>双子座流星雨将于12月14日星期一夜间达到极大，23时左右是高峰。</p></li>
+          <li data-page="2"><h4 lang="ja">年末のお金と宝くじ</h4><p>年末的钱：电费燃气费优惠12月开始，年末巨奖彩票卖到12月25日。</p></li>
+          <li data-page="3"><h4 lang="ja">今年の漢字と紅白</h4><p>今年的汉字12月14日在京都清水寺揭晓，红白歌会12月31日播出。</p></li>
+          <li data-page="4"><h4 lang="ja">高校駅伝、20日に京都で</h4><p>高中驿传12月20日在京都举行，58所学校参赛；J1第20轮12月19日有10场比赛。</p></li>
+          <li data-page="5"><h4 lang="ja">M-1、決勝は20日</h4><p>M-1决赛12月20日18时30分开始，10组对决，冠军奖金1000万日元。</p></li>
+          <li data-page="6"><h4 lang="ja">日銀、利上げへ</h4><p>日本银行12月17、18日开会，计划把政策利率提高到约1.5%。</p></li>
+        </ul>
+        <div class="lc-word" data-page="1"><p class="lc-term" lang="ja">興行収入</p><p class="lc-gloss">票房收入：电影票卖出的钱。《VIVANT》上映3天票房58亿日元。</p></div>
+        <ol class="lc-pages" start="2">
+          <li lang="ja">生活</li>
+          <li lang="ja">文化</li>
+          <li lang="ja">スポーツ</li>
+          <li lang="ja">若者・エンタメ</li>
+          <li lang="ja">深読み</li>
+          <li lang="ja">ことば</li>
+          <li lang="ja">テストと答え</li>
+        </ol>
+      </article>
+      <article class="lc-story">
+        <figure class="lc-media" data-image-slot data-alt="灰色木板上，黄色支架里放着两节蓝色圆柱形锂离子电池。">
+          <div class="lc-plate"><span class="lc-mast" lang="ko">Lucerna</span></div>
+          <figcaption>黄色支架上的两节蓝色锂离子电池。</figcaption>
+        </figure>
+        <h3 lang="ko">LG 공장이 멈췄어요</h3>
+        <p class="lc-excerpt" lang="ko">12월 6일 일요일 새벽에 LG에너지솔루션이 외부 사이버 공격을 확인했어요. 국내외 모든 공장의 생산을 선제 중단했어요. 15곳 중 7곳이 다시 문을 열었어요. 12월 7일 월요일 오후에 안전 점검을 마친 7곳이 먼저 돌아왔어요.</p>
+        <p class="lc-teaser">网络攻击导致LG新能源工厂停产，15家工厂中7家已复工。</p>
+        <ul class="lc-more">
+          <li data-page="2"><h4 lang="ko">독감이 빠르게 퍼지고 있어요</h4><p>流感迅速蔓延：每1000名门诊患者中有48.2例，约为流行基准的3.7倍。</p></li>
+          <li data-page="2"><h4 lang="ko">연말정산 미리보기, 12월 18일에 끝나요</h4><p>国税厅年终结算预览12月18日截止，正式结算在2027年1月进行。</p></li>
+          <li data-page="3"><h4 lang="ko">서울의 겨울이 켜져요 — 스케이트장부터 영화 두 편까지</h4><p>首尔冬季庆典从12月11日持续到1月31日，首尔广场溜冰场12月18日开放。</p></li>
+          <li data-page="4"><h4 lang="ko">FC서울, 10년 만의 우승</h4><p>首尔FC以74分夺得10年来首个冠军，这是队史第七冠，颁奖礼在12月7日举行。</p></li>
+          <li data-page="5"><h4 lang="ko">12월의 새 노래와 콘서트 — 정국부터 DAY6까지</h4><p>新歌12月14日发行，首尔12月18日至20日有三天大型年终演唱会。</p></li>
+          <li data-page="6"><h4 lang="ko">배터리가 멈추면, 무엇이 멈출까요?</h4><p>电池是电动汽车的心脏：供应一停，汽车工厂也可能停摆，本周是关键一周。</p></li>
+        </ul>
+        <div class="lc-word" data-page="1"><p class="lc-term" lang="ko">재가동</p><p class="lc-gloss">复工：停产之后重新开始生产。</p></div>
+        <ol class="lc-pages" start="2">
+          <li lang="ko">생활</li>
+          <li lang="ko">문화</li>
+          <li lang="ko">스포츠</li>
+          <li lang="ko">청년</li>
+          <li lang="ko">깊이 읽기</li>
+          <li lang="ko">말 공부</li>
+          <li lang="ko">시험과 답</li>
+        </ol>
+      </article>
+      <article class="lc-story">
+        <figure class="lc-media" data-image-slot data-alt="空荡荡的电影院大厅：一排排红座椅正对舞台，红幕布合着，灯光暖黄。">
+          <div class="lc-plate"><span class="lc-mast" lang="zh-cn">Lucerna</span></div>
+          <figcaption>空荡荡的电影院大厅，红座椅。</figcaption>
+        </figure>
+        <h3 lang="zh-cn">复联5来了，预售破亿</h3>
+        <p class="lc-excerpt" lang="zh-cn">《复仇者联盟5：毁灭之日》12月16日星期三，在内地上映，比北美早两天。这一天，全国的电影院都要热闹起来了。电影还没上映，票已经卖疯了：12月4日开预售，影迷提前12天抢票，有的场次开票就“秒没”。</p>
+        <p class="lc-teaser">《复联5》12月16日上映，预售已破亿。</p>
+        <ul class="lc-more">
+          <li data-page="2"><h4 lang="zh-cn">冰雪大世界开园在即，去哈尔滨吗？</h4><p>12月中旬，哈尔滨冰雪大世界预计开园，园区125万平方米，历届最大。</p></li>
+          <li data-page="3"><h4 lang="zh-cn">中餐申遗成功了：报的不是一道菜</h4><p>12月1日，中餐列入人类非遗代表作名录，中国非遗项目总数46个，世界第一。</p></li>
+          <li data-page="4"><h4 lang="zh-cn">雪橇世界杯来了，CBA一周七赛日</h4><p>12月14日到20日，雪橇世界杯在延庆举行，CBA第二阶段每天都有比赛。</p></li>
+          <li data-page="5"><h4 lang="zh-cn">考研初试，这个周末</h4><p>12月19日到20日，347万考生参加考研初试，人数比去年多4万。</p></li>
+          <li data-page="6"><h4 lang="zh-cn">347万：三连降之后，第一次回升</h4><p>2027年考研报名347万人，比去年多4万，三连降后第一次回升。</p></li>
+          <li data-page="7"><h4 lang="zh-cn">流行语里的新词</h4><p>12月1日，2026年十大流行语公布，词元登顶，十个词里五个和AI有关。</p></li>
+        </ul>
+        <div class="lc-word" data-page="1"><p class="lc-term" lang="zh-cn">预售</p><p class="lc-gloss">预售：电影还没上映，先买票，叫预售。</p></div>
+        <ol class="lc-pages" start="2">
+          <li lang="zh-cn">生活</li>
+          <li lang="zh-cn">文化</li>
+          <li lang="zh-cn">体育</li>
+          <li lang="zh-cn">青年</li>
+          <li lang="zh-cn">深读</li>
+          <li lang="zh-cn">词语</li>
+          <li lang="zh-cn">测验与答案</li>
+        </ol>
+      </article>
+      <article class="lc-story">
+        <figure class="lc-media" data-image-slot data-alt="漆黑繁星的夜空中，几道明亮的流星划过，下方是一片寂静的景色。">
+          <div class="lc-plate"><span class="lc-mast" lang="zh-tw">Lucerna</span></div>
+          <figcaption>流星划过漆黑的夜空。</figcaption>
+        </figure>
+        <h3 lang="zh-tw">今晚流星雨，抬頭就能看</h3>
+        <p class="lc-excerpt" lang="zh-tw">雙子座流星雨今晚到極大，台北天文館預報12月14日（週一）晚上10點左右達極大，天頂每小時流星數上看150顆，是今年最後一場大型流星雨。</p>
+        <p class="lc-teaser">今晚双子座流星雨迎来极大，每小时最多150颗，而且没有月光干扰。</p>
+        <ul class="lc-more">
+          <li data-page="1"><h4 lang="zh-tw">雙片連兩天上映，影廳規格也對決</h4><p>《沙丘：第三部》12月15日星期二在台湾上映，《复仇者联盟：末日崛起》12月16日星期三接着上映。</p></li>
+          <li data-page="2"><h4 lang="zh-tw">12月還穿短袖，冬天去哪了</h4><p>12月初台湾持续偏暖，白天31到32度，截至12月7日，台北还没有首波大陆冷气团。</p></li>
+          <li data-page="2"><h4 lang="zh-tw">LINE刪帳號倒數，只綁臉書的要小心</h4><p>只绑Facebook、没绑电话的LINE账号，要在12月31日星期四晚上11点59分前完成电话设定，不然会被删除。</p></li>
+          <li data-page="3"><h4 lang="zh-tw">莫內真跡來台北，57件一次看</h4><p>莫内《睡莲》等57件真迹，12月12日星期六起在台北富邦美术馆展出，展到2027年4月13日。</p></li>
+          <li data-page="4"><h4 lang="zh-tw">臺北馬拉松星期日開跑</h4><p>台北马拉松12月20日星期日早上6点半起跑，全马9000人、半马19000人，合计约2.8万名跑者。</p></li>
+          <li data-page="5"><h4 lang="zh-tw">連吃藍莓一個月，結果變超窮</h4><p>台湾网友每天吃一拳头蓝莓、连续一个月，结论是「变得超穷的啦！」原文超过6万人点赞。</p></li>
+        </ul>
+        <div class="lc-word" data-page="1"><p class="lc-term" lang="zh-tw">極大期</p><p class="lc-gloss">流星雨数量最多的时候。双子座流星雨12月14日晚上10点到极大期。</p></div>
+        <ol class="lc-pages" start="2">
+          <li lang="zh-tw">生活</li>
+          <li lang="zh-tw">文化</li>
+          <li lang="zh-tw">體育</li>
+          <li lang="zh-tw">青年</li>
+          <li lang="zh-tw">深讀</li>
+          <li lang="zh-tw">語言</li>
+          <li lang="zh-tw">測驗與答案</li>
+        </ol>
+      </article>
+      </div>
+    </div>
+  </body>
+</html>

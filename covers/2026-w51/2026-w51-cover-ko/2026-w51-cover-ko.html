@@ -1,0 +1,376 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light dark" />
+    <title>Lucerna · 위클리</title>
+    <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,600;6..72,700;6..72,800&amp;display=swap" rel="stylesheet" />
+    <style>
+      .lucerna-cover { --lc-bg: #fbfaf6; --lc-ink: #302c28; --lc-body: #3a3631; --lc-muted: #6f675d;
+        --lc-line: #d8d2c4; --lc-olive: #46581f; --lc-plate: #efebe1;
+        background: var(--lc-bg); color: var(--lc-body); padding: 8px 24px 28px;
+        font: 16px/1.55 "Newsreader", Georgia, "Noto Serif SC", "Songti SC", serif; }
+      @media (prefers-color-scheme: dark) {
+        .lucerna-cover { --lc-bg: #16180f; --lc-ink: #ece4cd; --lc-body: #cfc9b6; --lc-muted: #9a957f;
+          --lc-line: #3d3f2c; --lc-olive: #a9bf7d; --lc-plate: #26291a; }
+      }
+      .lucerna-cover * { box-sizing: border-box; }
+      .lucerna-cover .lc-wordmark-block { text-align: center; padding: 18px 0 20px; border-bottom: 2px solid var(--lc-ink); }
+      .lucerna-cover .lc-wordmark { margin: 0; color: var(--lc-ink); font-size: clamp(44px, 7vw, 80px); font-weight: 800; line-height: 1; }
+      .lucerna-cover .lc-wm-small { display: block; margin-top: 10px; font-size: 14px; font-weight: 600;
+        letter-spacing: .34em; text-transform: uppercase; color: var(--lc-olive); }
+      .lucerna-cover .lc-hero { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 28px 32px; padding-top: 24px; }
+      .lucerna-cover .lc-story { min-width: 0; }
+      .lucerna-cover .lc-media { margin: 0 0 12px; }
+      .lucerna-cover .lc-plate { display: flex; align-items: center; justify-content: center; aspect-ratio: 3 / 2;
+        background: var(--lc-plate); border: 1px solid var(--lc-line); }
+      .lucerna-cover .lc-mast { font-style: italic; font-size: 22px; color: var(--lc-ink); }
+      .lucerna-cover figcaption { margin-top: 6px; font-size: 12px; color: var(--lc-muted); }
+      .lucerna-cover h3 { margin: 0 0 8px; color: var(--lc-ink); font-size: 22px; line-height: 1.2; }
+      .lucerna-cover p { margin: 0 0 8px; }
+      .lucerna-cover .lc-teaser { color: var(--lc-muted); font-size: 14.5px; }
+      .lucerna-cover .lc-more { margin: 12px 0 0; padding: 10px 0 0; list-style: none; border-top: 1px solid var(--lc-line); }
+      .lucerna-cover .lc-more li + li { margin-top: 10px; }
+      .lucerna-cover .lc-more h4 { margin: 0 0 2px; color: var(--lc-ink); font-size: 16px; line-height: 1.3; }
+      .lucerna-cover .lc-more p { margin: 0; color: var(--lc-muted); font-size: 14px; }
+      .lucerna-cover .lc-word { margin-top: 12px; padding-top: 8px; border-top: 1px solid var(--lc-line); }
+      .lucerna-cover .lc-term { margin: 0; color: var(--lc-ink); font-size: 20px; font-style: italic; font-weight: 700; }
+      .lucerna-cover .lc-gloss { margin: 0; color: var(--lc-muted); font-size: 14px; }
+      .lucerna-cover .lc-pages { margin: 10px 0 0; padding-left: 1.6em; font-size: 14px; color: var(--lc-muted); }
+    </style>
+  </head>
+  <body data-story-langs="en de fr es it pt nl ru ja ko zh-cn zh-tw">
+    <div class="lucerna-cover">
+      <div class="lc-wordmark-block">
+        <h1 class="lc-wordmark">Lucerna<span class="lc-wm-small">위클리</span></h1>
+      </div>
+      <div class="lc-hero">
+      <article class="lc-story">
+        <figure class="lc-media" data-image-slot data-alt="1924년 웸블리 경기장을 하늘에서 찍은 흑백 사진, 관중으로 가득 찬 관중석이 보여요.">
+          <div class="lc-plate"><span class="lc-mast" lang="en">The Lucerna</span></div>
+          <figcaption>1924년, 하늘에서 본 웸블리 경기장.</figcaption>
+        </figure>
+        <h3 lang="en">City Guilty on 114 Charges</h3>
+        <p class="lc-excerpt" lang="en">On Sunday, December 6, the Premier League published the full verdict in the Manchester City case: 958 pages, largely unredacted.</p>
+        <p class="lc-teaser">시티는 115개 혐의 중 114개에서 유죄, 아직 징계는 정해지지 않았어요.</p>
+        <ul class="lc-more">
+          <li data-page="2"><h4 lang="en">Schools Break Up on Friday — and Christmas Begins</h4><p>잉글랜드와 웨일스의 대부분 학교는 12월 18일 금요일에 방학해요. 크리스마스는 12월 25일 금요일이에요.</p></li>
+          <li data-page="3"><h4 lang="en">Two Films, One Final</h4><p>어벤져스: 둠스데이는 12월 16일, 듄: 파트 쓰리는 12월 18일 개봉해요. 스트릭틀리 결승은 12월 19일 토요일이에요.</p></li>
+          <li data-page="4"><h4 lang="en">England Must Win in Adelaide</h4><p>세 번째 테스트는 12월 17일 목요일 애들레이드에서 시작해요. 호주가 2승 0패로 앞서고, 잉글랜드는 꼭 이겨야 해요.</p></li>
+          <li data-page="5"><h4 lang="en">A Year Without Social Media — and the Biggest Game Ever</h4><p>호주의 16세 미만 SNS 금지는 12월 10일에 1주년을 맞아요. GTA VI는 11월 19일에 출시돼 기록을 세웠어요.</p></li>
+          <li data-page="6"><h4 lang="en">Fourteen Million Names</h4><p>12월 4일, 해커들이 울워스 고객 기록 약 1,400만 건을 가져갔어요. 이름과 주소였고, 비밀번호는 없었어요.</p></li>
+          <li data-page="7"><h4 lang="en">Words of the week</h4><p>이번 주 단어: verdict와 breach, 그리고 쓰는 법이에요.</p></li>
+        </ul>
+        <div class="lc-word" data-page="7"><p class="lc-term" lang="en">verdict</p><p class="lc-gloss">법원이나 위원회의 결정. '판결문은 958쪽이에요.'</p></div>
+        <ol class="lc-pages" start="2">
+          <li lang="en">Life</li>
+          <li lang="en">Culture</li>
+          <li lang="en">Sport</li>
+          <li lang="en">Youth</li>
+          <li lang="en">Deep Read</li>
+          <li lang="en">Language in Hand</li>
+          <li lang="en">Exercises</li>
+        </ol>
+      </article>
+      <article class="lc-story">
+        <figure class="lc-media" data-image-slot data-alt="초록 전나무 가지로 만든 대림절 리스. 분홍 리본, 보라색 장식 구슬, 솔방울이 달렸고, 보라색과 분홍색 초 네 개 모두에 불이 켜져 있어요.">
+          <div class="lc-plate"><span class="lc-mast" lang="de">Die Lucerna</span></div>
+          <figcaption>네 개의 초가 꽂힌 대림절 리스.</figcaption>
+        </figure>
+        <h3 lang="de">Vier Kerzen, ein Finale</h3>
+        <p class="lc-excerpt" lang="de">Am Sonntag, dem 20. Dezember, ist der vierte Advent. Alle vier Kerzen brennen auf dem Adventskranz — und in ganz Deutschland finden an diesem Sonntag die letzten großen Weihnachtsmärkte statt.</p>
+        <p class="lc-teaser">12월 20일 일요일, 네 개의 초가 켜져요. 대림절 네 번째 주일과 핸드볼 결승.</p>
+        <ul class="lc-more">
+          <li data-page="2"><h4 lang="de">Der Fahrplan wechselt — und der Baum wird teurer</h4><p>12월 13일 일요일, 독일철도가 시간표를 바꿔요. 함부르크–뮌헨은 5시간 20분, 크리스마스 트리는 더 비싸져요.</p></li>
+          <li data-page="3"><h4 lang="de">Vierter Advent, Glühwein und die längste Nacht</h4><p>2026년 글뤼바인 한 잔은 평균 4.60유로, 뮌헨에서는 최대 7.50유로예요. 동지는 12월 21일 월요일 21시 50분이에요.</p></li>
+          <li data-page="4"><h4 lang="de">Dortmund bleibt vorn — und die Handballerinnen träumen vom Finale</h4><p>도르트문트가 샬케 더비에서 1대0으로 이기고 27점으로 선두. 독일은 핸드볼 두 경기 29대23, 33대13 승리.</p></li>
+          <li data-page="5"><h4 lang="de">Bitcoin stürzt ab — und Wrapped ist da</h4><p>비트코인은 12월 2일 58,900달러에서 5일 40,800달러로 3일 만에 31% 급락. 랩드 2026은 12월 2일 공개.</p></li>
+          <li data-page="6"><h4 lang="de">Die Pflegereform: Was ändert sich für wen?</h4><p>연방의회는 12월 11일, 연방참의원은 12월 18일에 돌봄 개혁을 표결해요. 지원금은 분기당 131유로에서 393유로로 늘어요.</p></li>
+          <li data-page="7"><h4 lang="de">Sätze der Woche &amp; Fehlerklinik</h4><p>이번 주 문장은 이번 호에서 인용. 실수 병원: 동사 2번째 자리, steigen과 sinken, Euro에 -s 없음.</p></li>
+        </ul>
+        <div class="lc-word" data-page="1"><p class="lc-term" lang="de">Adventskranz</p><p class="lc-gloss">네 개의 초가 꽂힌 리스예요. 성탄절 전 일요일마다 초가 하나씩 더 켜지고, 12월 20일에는 네 개가 모두 켜져요.</p></div>
+        <ol class="lc-pages" start="2">
+          <li lang="de">Leben</li>
+          <li lang="de">Kultur</li>
+          <li lang="de">Sport</li>
+          <li lang="de">Jugend</li>
+          <li lang="de">Vertiefung</li>
+          <li lang="de">Sprache</li>
+          <li lang="de">Übungen</li>
+        </ol>
+      </article>
+      <article class="lc-story">
+        <figure class="lc-media" data-image-slot data-alt="파리의 부르봉 궁전을 찍은 세피아 사진. 기둥이 늘어선 긴 건물이 나무와 철제 울타리 뒤에 보이고, 앞에 가로등이 있어요.">
+          <div class="lc-plate"><span class="lc-mast" lang="fr">Le Lucerna</span></div>
+          <figcaption>국민의회 의사당, 부르봉 궁전.</figcaption>
+        </figure>
+        <h3 lang="fr">Budget 2027 : le 49.3 ou le vide</h3>
+        <p class="lc-excerpt" lang="fr">Jeudi 17 décembre à minuit, le délai de 70 jours expire. Le gouvernement Lecornu doit faire adopter le budget 2027 avant Noël.</p>
+        <p class="lc-teaser">2027년 예산은 크리스마스 전에 통과돼야 해요. 안 되면 49.3조예요.</p>
+        <ul class="lc-more">
+          <li data-page="2"><h4 lang="fr">Noël : la prime, les cadeaux, la grippe</h4><p>12월 15일 화요일, 크리스마스 수당이 RSA 수급자에게 지급돼요. 독감은 두 지역에서 유행 중이에요.</p></li>
+          <li data-page="3"><h4 lang="fr">Lyon s'illumine, Notre-Dame se colore</h4><p>12월 5일부터 8일까지 리옹이 27개 작품으로 빛나요. 노트르담에서는 새 스테인드글라스 6점이 공개돼요.</p></li>
+          <li data-page="4"><h4 lang="fr">Ligue 1 : 21 buts, le PSG s'envole ; les Bleues visent la finale</h4><p>13라운드 9경기에서 21골이 나왔어요. PSG가 32점으로 선두, 여자 핸드볼 대표팀은 폴란드를 30-17로 이겼어요.</p></li>
+          <li data-page="5"><h4 lang="fr">Star Academy : Brieuc part, neuf élèves restent</h4><p>12월 5일 토요일 21시 10분, TF1 스타 아카데미. 18살 브리외가 탈락하고 9명이 남았어요.</p></li>
+          <li data-page="6"><h4 lang="fr">Budget 2027 : le compte à rebours de Noël</h4><p>12월 9일 수요일, 상원이 예산 전체를 표결해요. 마감은 12월 17일 목요일 자정이에요.</p></li>
+          <li data-page="7"><h4 lang="fr">Les phrases de la semaine</h4><p>이번 호에서 뽑은 문장 여덟 개, 각각 문법 포인트 하나씩. 49.3조부터 빛의 축제까지예요.</p></li>
+        </ul>
+        <div class="lc-word" data-page="1"><p class="lc-term" lang="fr">le 49.3</p><p class="lc-gloss">헌법 조항. 정부가 표결 없이 법안을 통과시킬 수 있어요.</p></div>
+        <ol class="lc-pages" start="2">
+          <li lang="fr">Vie quotidienne</li>
+          <li lang="fr">Culture</li>
+          <li lang="fr">Sport</li>
+          <li lang="fr">Jeunesse &amp; Musique</li>
+          <li lang="fr">Politique</li>
+          <li lang="fr">Langue en main</li>
+          <li lang="fr">Exercices</li>
+        </ol>
+      </article>
+      <article class="lc-story">
+        <figure class="lc-media" data-image-slot data-alt="1890년 테아트로 레알의 무도회를 그린 흑백 판화. 19세기 옷차림의 커플들이 화려한 홀에서 춤을 춰요.">
+          <div class="lc-plate"><span class="lc-mast" lang="es">La Lucerna</span></div>
+          <figcaption>1890년 테아트로 레알의 무도회.</figcaption>
+        </figure>
+        <h3 lang="es">El Gordo llega el martes 22: la semana del décimo</h3>
+        <p class="lc-excerpt" lang="es">El martes 22 de diciembre, a las 9:00, empieza en el Teatro Real de Madrid el Sorteo Extraordinario de Navidad.</p>
+        <p class="lc-teaser">엘 고르도 추첨은 12월 22일 화요일 오전 9시, 마드리드 테아트로 레알에서 시작돼요.</p>
+        <ul class="lc-more">
+          <li data-page="2"><h4 lang="es">La Navidad toma las calles: mercados, luces y belenes</h4><p>마드리드 마요르 광장 시장은 11월 27일부터 12월 31일까지, 104개 점포. 산타 루시아 시장은 1786년부터예요.</p></li>
+          <li data-page="3"><h4 lang="es">El cine cierra el año: Goya, Forqué y dos estrenos</h4><p>고야상 후보는 12월 15일 화요일 오전 11시에 발표돼요. 장편 232편이 경쟁하고, 포르케상은 12월 19일 토요일이에요.</p></li>
+          <li data-page="4"><h4 lang="es">La Liga cierra el año y la Copa visita los campos modestos</h4><p>16라운드는 12월 11~14일, 코파델레이 32강은 12월 15~17일, 17라운드는 12월 19~20일에 해를 마감해요.</p></li>
+          <li data-page="5"><h4 lang="es">Benidorm Fest: el jueves 17 suenan las canciones</h4><p>베니도름 페스트 18곡은 12월 17일 목요일에 공개돼요. RTVE가 896곡 중 골랐고, 결승은 1월 30일 토요일이에요.</p></li>
+          <li data-page="6"><h4 lang="es">Cómo se elige un presidente: la investidura</h4><p>페이호는 11월 29일에 이겼지만, 총리 취임 투표가 필요해요. 새 의회는 12월 23일에 열리고, 투표는 1월 15~20일이에요.</p></li>
+          <li data-page="7"><h4 lang="es">Tres niveles, tres herramientas</h4><p>세 단계, 세 가지 도구. A2는 미래형, B1은 복권 단어, B2는 올해의 단어예요.</p></li>
+        </ul>
+        <div class="lc-word" data-page="1"><p class="lc-term" lang="es">el décimo</p><p class="lc-gloss">복권 한 장의 10분의 1이에요. 20유로이고, 40만 유로가 될 수 있어요.</p></div>
+        <ol class="lc-pages" start="2">
+          <li lang="es">Vida</li>
+          <li lang="es">Cultura</li>
+          <li lang="es">Deporte</li>
+          <li lang="es">Juventud</li>
+          <li lang="es">A fondo</li>
+          <li lang="es">Lengua</li>
+          <li lang="es">Ejercicios</li>
+        </ol>
+      </article>
+      <article class="lc-story">
+        <figure class="lc-media" data-image-slot data-alt="황혼의 매끈한 사막 모래 언덕. 옅은 분홍빛 회색 하늘 아래 어두운 물결 모양의 모래 능선이 펼쳐지고, 지평선 낮게 작은 태양이 있어요.">
+          <div class="lc-plate"><span class="lc-mast" lang="it">La Lucerna</span></div>
+          <figcaption>창백한 하늘 아래 사막 모래 언덕.</figcaption>
+        </figure>
+        <h3 lang="it">Mercoledì al cinema: Dune e Avengers lo stesso giorno</h3>
+        <p class="lc-excerpt" lang="it">Mercoledì 16 dicembre, in Italia, escono lo stesso giorno due film attesissimi: «Dune – Parte Tre», il terzo capitolo di Denis Villeneuve, e «Avengers: Doomsday», il nuovo film Marvel.</p>
+        <p class="lc-teaser">이탈리아에서는 두 편의 대작 영화가 같은 날 개봉해요. 미국보다 이틀 빨라요.</p>
+        <ul class="lc-more">
+          <li data-page="1"><h4 lang="it">Il cinema del 17</h4><p>12월 17일 목요일, 페르잔 외즈페테크의 영화 «Nella gioia e nel dolore»가 이탈리아 영화관에서 개봉해요.</p></li>
+          <li data-page="2"><h4 lang="it">Caro Natale: la spesa sale a 17,8 miliardi</h4><p>2026년 크리스마스는 더 비싸져요. 이탈리아 사람들은 178억 유로를 써요. 2025년보다 8.4% 늘었어요.</p></li>
+          <li data-page="3"><h4 lang="it">Sanremo 2027: venerdì 11 dicembre il cast dei Big</h4><p>12월 11일 금요일, 라이 1의 사라 산레모에서 산레모 2027의 23명이 발표돼요. 조바니 우승자는 24번째 캄피오네가 돼요.</p></li>
+          <li data-page="4"><h4 lang="it">La 14ª giornata: la Lazio resta prima</h4><p>라치오는 아탈란타와 2-2로 비기고 승점 36점으로 선두를 지켰어요. 더비는 12월 13일 일요일이에요.</p></li>
+          <li data-page="5"><h4 lang="it">Alex Fontana vince X Factor</h4><p>12월 3일 목요일, 27살 나폴리 출신 알렉스 폰타나가 «Vivian»으로 20번째 X 팩터에서 우승했어요.</p></li>
+          <li data-page="6"><h4 lang="it">La manovra e il caro bollette: i voti veri</h4><p>이번 주에 예산법안이 표결에 부쳐져요. 수정안은 약 6,558건이고, 최종 승인은 12월 30~31일까지 나올 전망이에요.</p></li>
+        </ul>
+        <div class="lc-word" data-page="1"><p class="lc-term" lang="it">il Dunesday</p><p class="lc-gloss">던스데이: 듄과 어벤져스가 함께 영화관에서 개봉하는 날이에요.</p></div>
+        <ol class="lc-pages" start="2">
+          <li lang="it">Vita</li>
+          <li lang="it">Cultura</li>
+          <li lang="it">Sport</li>
+          <li lang="it">Giovani</li>
+          <li lang="it">Approfondimento</li>
+          <li lang="it">Lingua</li>
+          <li lang="it">Valutazione</li>
+        </ol>
+      </article>
+      <article class="lc-story">
+        <figure class="lc-media" data-image-slot data-alt="오래된 영화관 상영실을 찍은 흑백 사진. 닫힌 커튼의 무대, 장식된 천장, 좌석 행렬.">
+          <div class="lc-plate"><span class="lc-mast" lang="pt">A Lucerna</span></div>
+          <figcaption>오래된 영화관의 상영관.</figcaption>
+        </figure>
+        <h3 lang="pt">Dois gigantes do cinema em dois dias</h3>
+        <p class="lc-excerpt" lang="pt">Dezembro é o mês das franquias — e esta semana traz as duas maiores estreias do ano, com um dia de diferença.</p>
+        <p class="lc-teaser">이틀 연속 초대형 영화: 수요일엔 '어벤져스', 목요일엔 '듄'.</p>
+        <ul class="lc-more">
+          <li data-page="2"><h4 lang="pt">O dinheiro de dezembro: o 13º e o Bolsa Família</h4><p>13번째 월급의 두 번째 분할금은 12월 18일 금요일까지. 12월 볼사 파밀리아는 10일에 모두에게 지급됐어요.</p></li>
+          <li data-page="3"><h4 lang="pt">Sandy &amp; Junior voltam — e o Natal acende</h4><p>듀오 해체 20년 만에 샌디와 주니오르가 2027년 7월 상파울루에서 여섯 밤 무대에 돌아와요.</p></li>
+          <li data-page="4"><h4 lang="pt">O Palmeiras é penta — e a temporada acabou</h4><p>12월 6일 일요일, 파우메이라스가 브라질리아에서 그레미우를 2대 1로 꺾고 브라질컵 다섯 번째 우승을 차지했어요.</p></li>
+          <li data-page="5"><h4 lang="pt">Fuvest: a redação foi sobre a mortalidade — e agora, a espera</h4><p>12월 6일 일요일, 푸베스트 2단계가 시작됐어요. 논술 주제는 '죽음'. 첫 합격자 발표는 2027년 1월 26일이에요.</p></li>
+          <li data-page="6"><h4 lang="pt">A covid volta a subir — e a vacina volta à conversa</h4><p>12월 3일 목요일 피오크루스 보고가 경고했어요. 코로나 입원이 10개 주와 연방구에서 늘고 있어요.</p></li>
+          <li data-page="7"><h4 lang="pt">Papai Noel × Pai Natal</h4><p>브라질에선 파파이 노엘, 포르투갈에선 파이 나탈. 하나의 크리스마스, 두 개의 이름, 두 가지 저녁 식사예요.</p></li>
+        </ul>
+        <div class="lc-word" data-page="1"><p class="lc-term" lang="pt">estreia</p><p class="lc-gloss">영화의 첫 상영. '어벤져스'는 12월 16일 수요일에 개봉해요.</p></div>
+        <ol class="lc-pages" start="2">
+          <li lang="pt">Vida</li>
+          <li lang="pt">Cultura</li>
+          <li lang="pt">Esporte</li>
+          <li lang="pt">Jovens</li>
+          <li lang="pt">Aprofundamento</li>
+          <li lang="pt">Língua</li>
+          <li lang="pt">Avaliação</li>
+        </ol>
+      </article>
+      <article class="lc-story">
+        <figure class="lc-media" data-image-slot data-alt="1934년 헤이그 비넨호프의 흑백 사진. 탑이 있는 오래된 벽돌 건물들이 물가에 서 있어요.">
+          <div class="lc-plate"><span class="lc-mast" lang="nl">De Lucerna</span></div>
+          <figcaption>1934년 헤이그의 비넨호프.</figcaption>
+        </figure>
+        <h3 lang="nl">Buma haalt 17 december niet!</h3>
+        <p class="lc-excerpt" lang="nl">Sybrand Buma haalt de deadline van donderdag 17 december niet. Dat schrijft hij in een brief aan premier Rob Jetten.</p>
+        <p class="lc-teaser">부마는 12월 17일 기한을 못 지키고, 조언은 1월 15일쯤에야 와요.</p>
+        <ul class="lc-more">
+          <li data-page="2"><h4 lang="nl">De kerstvakantie begint — en de trein krijgt een nummer</h4><p>크리스마스 방학은 12월 19일 토요일부터 시작되고, NS 기차는 12월 13일부터 노선 번호가 생겨요.</p></li>
+          <li data-page="3"><h4 lang="nl">Maandag: de hele Top 2000-lijst</h4><p>12월 14일 월요일에 Top 2000 전체 2000곡이 발표되고, 방송은 12월 24일부터 섣달그믐까지 이어져요.</p></li>
+          <li data-page="4"><h4 lang="nl">Speelronde 17: de laatste vóór de winterstop</h4><p>17라운드는 12월 18일 금요일부터 20일 일요일까지, 겨울 휴식기 전 마지막 풀라운드예요.</p></li>
+          <li data-page="5"><h4 lang="nl">Radio, muziek en overleven</h4><p>12월 18일 금요일, 아른험에서 3FM 시리어스 리퀘스트가 시작돼요.</p></li>
+          <li data-page="6"><h4 lang="nl">Fatbike vanaf 14 — en de cadeaukaart ligt plat</h4><p>12월 4일, 내각은 팻바이크 최소 연령을 14세로 정했어요. 기프트카드는 12월 2일부터 안 돼요.</p></li>
+          <li data-page="7"><h4 lang="nl">Zinnen van de week</h4><p>이번 주 문장. 이번 호 기사에서 한 글자도 바꾸지 않고 가져왔어요.</p></li>
+        </ul>
+        <div class="lc-word" data-page="7"><p class="lc-term" lang="nl">de fatbike</p><p class="lc-gloss">두꺼운 타이어의 무거운 전기 자전거. 14세부터 탈 수 있어요.</p></div>
+        <ol class="lc-pages" start="2">
+          <li lang="nl">Leven</li>
+          <li lang="nl">Cultuur</li>
+          <li lang="nl">Sport</li>
+          <li lang="nl">Jongeren</li>
+          <li lang="nl">Verdieping</li>
+          <li lang="nl">Taal</li>
+          <li lang="nl">Toets</li>
+        </ol>
+      </article>
+      <article class="lc-story">
+        <figure class="lc-media" data-image-slot data-alt="눈 내리는 모스크바의 성 바실리 대성당. 알록달록한 양파 돔이 하얀 광장과 눈 덮인 길 위에 솟아 있어요.">
+          <div class="lc-plate"><span class="lc-mast" lang="ru">Lucerna</span></div>
+          <figcaption>모스크바, 눈 속의 성 바실리 대성당.</figcaption>
+        </figure>
+        <h3 lang="ru">Чемпионат России: фигурное катание в Челябинске</h3>
+        <p class="lc-excerpt" lang="ru">Чемпионат России пройдёт в Челябинске: 16–21 декабря, а соревновательные дни — 17–20 декабря.</p>
+        <p class="lc-teaser">러시아 피겨스케이팅 선수권이 첼랴빈스크에서 열려요. 페트로샨과 트루소바가 출전해요.</p>
+        <ul class="lc-more">
+          <li data-page="2"><h4 lang="ru">Рождество в Москве: куда пойти 14–20 декабря</h4><p>크리스마스 축제는 12월 11일부터 1월 10일까지예요. 34곳에서 퀘스트가 있고, 12월 20일은 VDNKh 스케이트 날이에요.</p></li>
+          <li data-page="3"><h4 lang="ru">«Щелкунчик» и зимние фестивали</h4><p>호두까기 인형은 12월 17일부터 볼쇼이 극장에서 공연해요. 표는 5,000루블부터 50,000루블, 실명제예요.</p></li>
+          <li data-page="4"><h4 lang="ru">Корнев: три золота + Овечкин: гол в Калгари</h4><p>코르네프는 베이징에서 금메달 3개를 땄어요. 오베치킨은 12월 5일 캘거리에서 골을 넣어 21경기 무득점을 깼어요.</p></li>
+          <li data-page="5"><h4 lang="ru">Кино 17 декабря: «Дюна» и «Простоквашино»</h4><p>12월 17일에 영화 세 편이 개봉해요. 듄 파트 3, 프로스토크바시노의 겨울, 세 명의 보가티르. 듄은 전 세계에서 18일에 개봉해요.</p></li>
+          <li data-page="6"><h4 lang="ru">Наука: нейросеть ищет палладий</h4><p>러시아 과학자들이 신경망에게 질량분석 데이터에서 팔라듐을 찾는 법을 가르쳤어요. 농도는 고작 리터당 10나노몰이에요.</p></li>
+          <li data-page="7"><h4 lang="ru">Фразы недели</h4><p>이번 주 문장은 이번 호 기사에서 그대로 가져온 문장이에요.</p></li>
+        </ul>
+        <div class="lc-word" data-page="7"><p class="lc-term" lang="ru">метель</p><p class="lc-gloss">강한 바람과 함께 내리는 많은 눈. 눈보라예요.</p></div>
+        <ol class="lc-pages" start="2">
+          <li lang="ru">Жизнь</li>
+          <li lang="ru">Культура</li>
+          <li lang="ru">Спорт</li>
+          <li lang="ru">Молодёжь</li>
+          <li lang="ru">Большой разбор</li>
+          <li lang="ru">Язык</li>
+          <li lang="ru">Тест и ответы</li>
+        </ol>
+      </article>
+      <article class="lc-story">
+        <figure class="lc-media" data-image-slot data-alt="오래된 영화관의 분홍빛 갈색 석조 외관. 높은 아치 창문과 조각, 작은 발코니가 있어요.">
+          <div class="lc-plate"><span class="lc-mast" lang="ja">Lucerna</span></div>
+          <figcaption>영화관 외관.</figcaption>
+        </figure>
+        <h3 lang="ja">『VIVANT』、公開3日で58億円</h3>
+        <p class="lc-excerpt" lang="ja">『VIVANT』は、12月4日（金よう日）に公開されました。全国443館で公開されました。IMAXは、65館です。主演は、堺雅人さんです。TBSのドラマ『VIVANT』の映画です。</p>
+        <p class="lc-teaser">VIVANT는 개봉 3일 만에 58억 엔을 벌어들였어요. 일본 영화 사상 최고의 기록이에요.</p>
+        <ul class="lc-more">
+          <li data-page="1"><h4 lang="ja">今夜、ふたご座流星群</h4><p>쌍둥이자리 유성우는 12월 14일 월요일 밤에 극대예요. 23시쯤이 절정이에요.</p></li>
+          <li data-page="2"><h4 lang="ja">年末のお金と宝くじ</h4><p>연말 돈 이야기: 전기·가스 할인은 12월부터 시작되고, 연말 점보는 12월 25일까지예요.</p></li>
+          <li data-page="3"><h4 lang="ja">今年の漢字と紅白</h4><p>올해의 한자는 12월 14일 교토 기요미즈데라에서 발표돼요. 홍백은 12월 31일에 방송돼요.</p></li>
+          <li data-page="4"><h4 lang="ja">高校駅伝、20日に京都で</h4><p>고교 역전은 12월 20일 교토에서 열려요. 58개 학교가 출전해요. J1 20라운드는 12월 19일에 10경기예요.</p></li>
+          <li data-page="5"><h4 lang="ja">M-1、決勝は20日</h4><p>M-1 결승은 12월 20일 18시 30분부터예요. 10개 팀이 겨루고 우승 상금은 1000만 엔이에요.</p></li>
+          <li data-page="6"><h4 lang="ja">日銀、利上げへ</h4><p>일본은행은 12월 17일과 18일에 회의를 열어요. 정책금리를 1.5% 정도로 올릴 방침이에요.</p></li>
+        </ul>
+        <div class="lc-word" data-page="1"><p class="lc-term" lang="ja">興行収入</p><p class="lc-gloss">영화 티켓 판매 수입이에요. VIVANT는 개봉 3일 만에 58억 엔의 흥행수입을 올렸어요.</p></div>
+        <ol class="lc-pages" start="2">
+          <li lang="ja">生活</li>
+          <li lang="ja">文化</li>
+          <li lang="ja">スポーツ</li>
+          <li lang="ja">若者・エンタメ</li>
+          <li lang="ja">深読み</li>
+          <li lang="ja">ことば</li>
+          <li lang="ja">テストと答え</li>
+        </ol>
+      </article>
+      <article class="lc-story">
+        <figure class="lc-media" data-image-slot data-alt="회색 나무판 위에 노란 받침대에 담긴 파란 원통형 리튬이온 배터리 셀 두 개가 놓여 있어요.">
+          <div class="lc-plate"><span class="lc-mast" lang="ko">Lucerna</span></div>
+          <figcaption>노란 받침대 위 파란 리튬이온 배터리 셀 두 개.</figcaption>
+        </figure>
+        <h3 lang="ko">LG 공장이 멈췄어요</h3>
+        <p class="lc-excerpt" lang="ko">12월 6일 일요일 새벽에 LG에너지솔루션이 외부 사이버 공격을 확인했어요. 국내외 모든 공장의 생산을 선제 중단했어요. 15곳 중 7곳이 다시 문을 열었어요. 12월 7일 월요일 오후에 안전 점검을 마친 7곳이 먼저 돌아왔어요.</p>
+        <p class="lc-teaser">사이버 공격에 LG에너지솔루션 공장이 멈췄어요. 15곳 중 7곳이 다시 문을 열었어요.</p>
+        <ul class="lc-more">
+          <li data-page="2"><h4 lang="ko">독감이 빠르게 퍼지고 있어요</h4><p>독감이 빠르게 퍼지고 있어요. 외래환자 1,000명당 48.2명으로, 유행 기준의 약 3.7배예요.</p></li>
+          <li data-page="2"><h4 lang="ko">연말정산 미리보기, 12월 18일에 끝나요</h4><p>연말정산 미리보기 서비스는 12월 18일에 끝나요. 실제 정산은 2027년 1월에 해요.</p></li>
+          <li data-page="3"><h4 lang="ko">서울의 겨울이 켜져요 — 스케이트장부터 영화 두 편까지</h4><p>서울윈터페스티벌은 12월 11일부터 1월 31일까지 열려요. 서울광장 스케이트장은 12월 18일에 문을 열어요.</p></li>
+          <li data-page="4"><h4 lang="ko">FC서울, 10년 만의 우승</h4><p>FC서울이 승점 74점으로 10년 만의 우승, 통산 일곱 번째예요. 시상식은 12월 7일에 열렸어요.</p></li>
+          <li data-page="5"><h4 lang="ko">12월의 새 노래와 콘서트 — 정국부터 DAY6까지</h4><p>새 노래가 12월 14일에 나와요. 서울에서는 12월 18일부터 20일까지 3일 동안 연말 콘서트가 열려요.</p></li>
+          <li data-page="6"><h4 lang="ko">배터리가 멈추면, 무엇이 멈출까요?</h4><p>배터리는 전기차의 심장이에요. 배터리 공급이 멈추면 자동차 공장도 멈출 수 있어요. 이번 주가 분수령이에요.</p></li>
+        </ul>
+        <div class="lc-word" data-page="1"><p class="lc-term" lang="ko">재가동</p><p class="lc-gloss">생산을 멈췄다가 다시 시작하는 일이에요.</p></div>
+        <ol class="lc-pages" start="2">
+          <li lang="ko">생활</li>
+          <li lang="ko">문화</li>
+          <li lang="ko">스포츠</li>
+          <li lang="ko">청년</li>
+          <li lang="ko">깊이 읽기</li>
+          <li lang="ko">말 공부</li>
+          <li lang="ko">시험과 답</li>
+        </ol>
+      </article>
+      <article class="lc-story">
+        <figure class="lc-media" data-image-slot data-alt="텅 빈 영화관. 빨간 좌석이 줄지어 있고, 무대에는 닫힌 빨간 커튼과 따뜻한 불빛이 보여요.">
+          <div class="lc-plate"><span class="lc-mast" lang="zh-cn">Lucerna</span></div>
+          <figcaption>빈 영화관, 빨간 좌석.</figcaption>
+        </figure>
+        <h3 lang="zh-cn">复联5来了，预售破亿</h3>
+        <p class="lc-excerpt" lang="zh-cn">《复仇者联盟5：毁灭之日》12月16日星期三，在内地上映，比北美早两天。这一天，全国的电影院都要热闹起来了。电影还没上映，票已经卖疯了：12月4日开预售，影迷提前12天抢票，有的场次开票就“秒没”。</p>
+        <p class="lc-teaser">어벤져스 5가 12월 16일 중국에서 개봉해요. 북미보다 이틀 빠르고, 예매가 1억 위안을 넘었어요.</p>
+        <ul class="lc-more">
+          <li data-page="2"><h4 lang="zh-cn">冰雪大世界开园在即，去哈尔滨吗？</h4><p>하얼빈 빙설대세계가 12월 중순 개장 예정이에요. 125만 제곱미터로 역대 최대예요.</p></li>
+          <li data-page="3"><h4 lang="zh-cn">中餐申遗成功了：报的不是一道菜</h4><p>12월 1일, 중국 요리가 유네스코 대표목록에 올랐어요. 중국의 유산은 46건으로 세계 최다예요.</p></li>
+          <li data-page="4"><h4 lang="zh-cn">雪橇世界杯来了，CBA一周七赛日</h4><p>12월 14일부터 20일까지 루지 월드컵이 옌칭에서 열리고, CBA는 2단계에서 매일 경기를 해요.</p></li>
+          <li data-page="5"><h4 lang="zh-cn">考研初试，这个周末</h4><p>12월 19일과 20일, 347만 명이 대학원 입시를 봐요. 작년보다 4만 명 많아요.</p></li>
+          <li data-page="6"><h4 lang="zh-cn">347万：三连降之后，第一次回升</h4><p>2027년 대학원 입시 지원자는 347만 명으로, 작년보다 4만 명 많아 3년 연속 감소 뒤 처음 늘었어요.</p></li>
+          <li data-page="7"><h4 lang="zh-cn">流行语里的新词</h4><p>12월 1일, 2026년 유행어 10개가 발표됐어요. 1위는 '츠위안'이고, 열 개 중 다섯 개가 AI 관련이에요.</p></li>
+        </ul>
+        <div class="lc-word" data-page="1"><p class="lc-term" lang="zh-cn">预售</p><p class="lc-gloss">예매: 영화가 아직 개봉하지 않았는데, 먼저 표를 사는 것.</p></div>
+        <ol class="lc-pages" start="2">
+          <li lang="zh-cn">生活</li>
+          <li lang="zh-cn">文化</li>
+          <li lang="zh-cn">体育</li>
+          <li lang="zh-cn">青年</li>
+          <li lang="zh-cn">深读</li>
+          <li lang="zh-cn">词语</li>
+          <li lang="zh-cn">测验与答案</li>
+        </ol>
+      </article>
+      <article class="lc-story">
+        <figure class="lc-media" data-image-slot data-alt="별이 가득한 어두운 밤하늘을 밝은 유성이 여러 줄기로 가로지르고 있어요.">
+          <div class="lc-plate"><span class="lc-mast" lang="zh-tw">Lucerna</span></div>
+          <figcaption>어두운 밤하늘을 가로지르는 유성.</figcaption>
+        </figure>
+        <h3 lang="zh-tw">今晚流星雨，抬頭就能看</h3>
+        <p class="lc-excerpt" lang="zh-tw">雙子座流星雨今晚到極大，台北天文館預報12月14日（週一）晚上10點左右達極大，天頂每小時流星數上看150顆，是今年最後一場大型流星雨。</p>
+        <p class="lc-teaser">오늘 밤 쌍둥이자리 유성우가 극대예요. 시간당 최대 150개, 달빛 방해도 없어요.</p>
+        <ul class="lc-more">
+          <li data-page="1"><h4 lang="zh-tw">雙片連兩天上映，影廳規格也對決</h4><p>듄: 파트 3은 12월 15일 화요일 대만 개봉, 어벤져스: 둠스데이는 12월 16일 수요일에 이어요.</p></li>
+          <li data-page="2"><h4 lang="zh-tw">12月還穿短袖，冬天去哪了</h4><p>12월 초 대만은 낮 기온이 31~32도로 따뜻했고, 12월 7일까지 첫 한랭기단은 아직 오지 않았어요.</p></li>
+          <li data-page="2"><h4 lang="zh-tw">LINE刪帳號倒數，只綁臉書的要小心</h4><p>페이스북만 연결한 LINE 계정은 12월 31일 목요일 밤 11시 59분까지 전화번호를 등록해야 해요. 안 하면 삭제돼요.</p></li>
+          <li data-page="3"><h4 lang="zh-tw">莫內真跡來台北，57件一次看</h4><p>모네의 수련 등 진품 57점이 12월 12일 토요일부터 2027년 4월 13일까지 타이베이 푸본 미술관에서 전시돼요.</p></li>
+          <li data-page="4"><h4 lang="zh-tw">臺北馬拉松星期日開跑</h4><p>타이베이 마라톤은 12월 20일 일요일 오전 6시 30분에 출발해요. 참가자는 약 2만 8천 명이에요.</p></li>
+          <li data-page="5"><h4 lang="zh-tw">連吃藍莓一個月，結果變超窮</h4><p>대만의 한 네티즌이 블루베리를 한 줌씩 매일 한 달 동안 먹은 뒤 내린 결론은 '엄청 가난해졌다는 것'뿐이었어요.</p></li>
+        </ul>
+        <div class="lc-word" data-page="1"><p class="lc-term" lang="zh-tw">極大期</p><p class="lc-gloss">유성우가 가장 많이 떨어지는 정점. 쌍둥이자리 유성우는 12월 14일 밤 10시에 극대에 달해요.</p></div>
+        <ol class="lc-pages" start="2">
+          <li lang="zh-tw">生活</li>
+          <li lang="zh-tw">文化</li>
+          <li lang="zh-tw">體育</li>
+          <li lang="zh-tw">青年</li>
+          <li lang="zh-tw">深讀</li>
+          <li lang="zh-tw">語言</li>
+          <li lang="zh-tw">測驗與答案</li>
+        </ol>
+      </article>
+      </div>
+    </div>
+  </body>
+</html>
