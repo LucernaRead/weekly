@@ -72,7 +72,7 @@ SEARCHES
 
 OF THE WEEK
 
-世界正在搜索什麼
+世界正在搜尋什麼
 
 1. manchester city verdict
 
@@ -86,9 +86,9 @@ OF THE WEEK
 
 快照，12月初：
 
-搜索熱度在一天中會變化。
+搜尋熱度在一天中會變化。
 
-相對熱度，並非精確搜索次數。
+相對熱度，並非精確搜尋次數。
 
 IN THIS ISSUE
 
@@ -576,7 +576,7 @@ THE BAN IN NUMBERS
 
 If you want to practise darts English, try this: watch one match, and say what happened in three English sentences. “He hit the treble 20. He needs 32 to finish. He wins!” Three sentences — and a whole evening of practice.
 
-a ban = 禁止某事的規定；an account = 你在網站上的賬號；to comply = 遵守規定。
+a ban = 禁止某事的規定；an account = 你在網站上的帳號；to comply = 遵守規定。
 
 A　COMPREHENSION
 
@@ -684,7 +684,7 @@ A note on numbers: this paper prints the figures as they were published in Decem
 
 This issue went to press on Monday, December 7, 2026.
 
-a breach = 入侵計算機系統；a database = 信息庫；the dark web = 互聯網的隱秘部分。
+a breach = 入侵計算機系統；a database = 信息庫；the dark web = 互聯網的隱祕部分。
 
 READ THE CHART
 
@@ -1170,7 +1170,7 @@ ANSWERS　全部答案及簡要註釋（第1–8頁）
 
 64. [B1] 選擇題 — A (禁令一週年是12月10日)
 
-65. [B1] 選擇題 — D (Meta刪除了153.6萬個賬號)
+65. [B1] 選擇題 — D (Meta刪除了153.6萬個帳號)
 
 66. [B1] 選擇題 — B (81%的16歲以下青少年仍在使用某個平台)
 
@@ -1182,7 +1182,7 @@ ANSWERS　全部答案及簡要註釋（第1–8頁）
 
 70. [B1] 完成句子 — banned (ban → banned)
 
-71. [B1] 完成句子 — accounts (account = 你在網站上的賬號)
+71. [B1] 完成句子 — accounts (account = 你在網站上的帳號)
 
 72. [B1] 完成句子 — launched (launch → launched)
 
@@ -1190,7 +1190,7 @@ ANSWERS　全部答案及簡要註釋（第1–8頁）
 
 74. [B1] 詞語配對 — c (禁令 c)
 
-75. [B1] 詞語配對 — b (賬號 b)
+75. [B1] 詞語配對 — b (帳號 b)
 
 76. [B1] 詞語配對 — d (遵守 d)
 
@@ -1208,11 +1208,11 @@ ANSWERS　全部答案及簡要註釋（第1–8頁）
 
 83. [B2] 讀圖表 — B (基準利率為4%)
 
-84. [B2] 讀圖表 — C (市場認為加息概率約為75%)
+84. [B2] 讀圖表 — C (市場認為加息機率約為75%)
 
 85. [B2] 讀圖表 — D (65位經濟學家中有64位預計維持不變)
 
-86. [B2] 讀圖表 — A (自1月起能源賬單為2166英鎊)
+86. [B2] 讀圖表 — A (自1月起能源帳單為2166英鎊)
 
 87. [B2] 讀圖表 — D (政府補貼為100英鎊)
 
@@ -1296,7 +1296,7 @@ ANSWERS　全部答案及簡要註釋（第1–8頁）
 
 127. [B1] 選擇題 — A (基準利率為4%)
 
-128. [B1] 選擇題 — B (能源賬單漲至2166英鎊)
+128. [B1] 選擇題 — B (能源帳單漲至2166英鎊)
 
 129. [B1] 選擇題 — A (湯姆是曼徹斯特的一名老師)
 

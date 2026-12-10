@@ -61,19 +61,22 @@ row 2561, footer rule 2596, footer text 2624 — 35px / 26.3pt clear).
 B2 24. Types (translated names): 完成句子 33, 選擇題 45, 改寫 20
 (Rewrite 16 + Paraphrase 4), 詞語配對 20, 讀圖表 6, 補全金句 6,
 條件句 1, 被動語態 1, 改正錯誤 4, 完形填空 8, 對話 5, 寫作 1.
-- Print PDF: `The-Lucerna-VOL8-en-zh-tw.pdf` — 17,518,496 B, sha256
-`fa7cfe3cbbfc77da16fbf42063283d941e7b8f3e3171df8a6a7fc2b12ae4d1be`
-(post-cascade; was 17,518,427 B,
-`1028d39efd08ac41147c8592e80c38a03ef3bc314defb6f7ead68ea1d5fff733`).
-- Web PDF: `The-Lucerna-VOL8-en-zh-tw.web.pdf` — 2,127,148 B, sha256
-`22dad1fb10c6a3278bf39b137b3705262233dd22405232aebea83b275e1e9467`
-(post-cascade; was 2,127,078 B,
-`5c4307ef4edb8250735d16e0a33a7bdabd47567b9853992d194d7a40b5d01b90`)
-(via `tools/webpdf.py svg/ …`; Traditional CJK subset fonts embedded).
+- Print PDF: `The-Lucerna-VOL8-en-zh-tw.pdf` — 17,524,698 B, sha256
+`60cbeea7da5d555d876518883922ee663134388c3be3c536fb814c239f4fd18b`
+(post-correction-fix-round-2 2026-12-10; was 17,524,696 B,
+`bd0fb1200550425f27b7d9925d6e5312b428029405be95033a480aa50b5f71b8`).
+- Web PDF: `The-Lucerna-VOL8-en-zh-tw.web.pdf` — 806,298 B, sha256
+`5f7ec382007f5cf32699cdc27285b52ddb3d7a205e0b47deb893239a296ad1f0`
+(post-correction-fix-round-2 2026-12-10; was 806,513 B,
+`202de71163f5f55db1e8d231c6b98e08852b3cf4870fd5bbf9c8a024bd62db25`)
+(via `tools/webpdf.py svg/ …` then `tools/flate_to_jpeg.py --quality 80`;
+7/7 DCTDecode; Traditional CJK TC subset fonts embedded —
+`LucernaNotoSansCJKTC` / `LucernaNotoSerifCJKTC`; see SLIM-LOG.md).
 - Text export: `2026-w51-en-zh-tw.text.md`, 50,457 B, sha256
-`4f2a3c74f53064347761eb4126a3178a77e88911d21ade407b75f95b84dd90e6`
-(post-cascade; was 50,371 B,
-`123fb4dfdc9e962fb43f7bf62565381eb6d696b386b0aef9f41178cda1f9aaf3`)
+`bc7005353a5b8998d521e7ab4a795754da0c6feb8c60598591d0fc29f9a58d4b`
+(post-correction-fix-round-2 2026-12-10; was 50,457 B,
+`cd41e1b004def6fcfa5e7efde40e566d6cbb5768f5f0dcb71f32b6b9f412e000` —
+same byte count; diff is exactly the 10 fix lines)
 (exported from the build sources, not from the PDF).
 - ABSTRACT.txt: Traditional Chinese, one line, practice framing, no
 ASCII double quotes (338 B), sha256
@@ -107,6 +110,107 @@ spacing fix needed.
 render.py output per the W51 pattern — see FIX-LOG.md): jpeg
 passthrough 17,518,496 → 1,428,782 B, text layer byte-identical;
 + font_dedup → 679,121 B (< 1 MB), text layer byte-identical.
+
+## Correction fix (TC fonts + 隱祕, 2026-12-09/10)
+
+- Defects (coordinator-verified): (1) Chinese set in SC fonts —
+edition `svglib.py` used `_sc_index` (TTC index 2) and families
+"Noto Serif CJK SC" / "Noto Sans CJK SC"; print PDF 19 CJK subsets
+all CJKsc, 0 CJKtc; (2) web PDF unslimmed, 2,127,148 B, 7/7
+FlateDecode; (3) `隱秘部分` (text.md:687, content56.py:110) —
+Taiwan standard is `隱祕`.
+- Fix (edition files only; core-en untouched, tools untouched):
+`svglib.py:11,15,25` `_sc_index` → `_tc_index` (TTC index 3),
+`:52` comment, `:76–77` families → `Noto Serif CJK TC` /
+`Noto Sans CJK TC`; `content56.py:110` 隱秘→隱祕. New `verify.py`
+in this directory (adapted from de-zh-tw's, en-specific
+expectations; 80 checks, rc=0 in the build copy and in the edition
+dir). See FIX-LOG.md for the full record.
+- Re-render: run.py rc=0, TOTAL 150, MODEL 99; flow ends identical
+to the cascade (P3-main 1665, P4-main 1345, P5-main 1345, P7-main
+1787, P8-keys 2571/2560). Render lock `w51-fix-en-zh-tw`, claimed
+00:38:33Z (3,317 MB available), render.py rc=0, webpdf.py rc=0,
+released cleanly. Print PDF 17,524,696 B; unslimmed web PDF
+2,130,319 B → slimmed 806,513 B (37.9%, 7/7 DCTDecode q80).
+- Gates re-run green: freeze.py diff TOTAL added CJK 1,701 (per page
+138/164/129/118/122/132/310/588), added Latin 185 — identical to the
+pre-fix baseline; p8.py compare EXTRA_ONLY, missing=[], extra 26
+(same list), keydiff=[150]; occlusion_audit.py selftest OK, 0 flags
+(edition + core); verify.py rc=0 (80 PASS), SVGs byte-identical
+after the run; pdftotext print vs web byte-identical (46,512 B raw;
+100,250 B -layout); render diff web-vs-slim worst 0.000327 ≤ 0.0005.
+- TC verification: print PDF 19 CJK subsets all `NotoSerifCJKtc-*` /
+`NotoSansCJKtc-*`, 0 CJKsc; all 8 SVGs 44 serif-TC + 427 sans-TC
+font-family elements, 0 SC; SC-vs-TC reference renders differ
+(過 0.06874, 還 0.09743); card crops show the Taiwan-standard
+two-dot 辶 on 過 (P3/P7) and 還 (P2) — 啟/別 do not occur in this
+edition. `verify.py` SIMP probe `{}`.
+- Expanded sweep: OpenCC Simplified-only set (3,810 chars): text.md
+0, ABSTRACT 0, all 6 build sources 0; only hits are 3 chars in
+`svglib.py` code comments (體/帶 "自帶的", 陽 "重陽"), never
+rendered. Mainland terms adjudicated: 搜索 ×3 (Google Trends
+captions) and 概率 ×1 (Q84 note) are mainland wording (Taiwan:
+搜尋 / 機率) — pre-existing, both proofread rounds passed them,
+NOT changed (out of the 3-defect fix scope; coordinator to rule);
+信息庫 ×1, 曼城 (ABSTRACT) ×1, 平台 台, 看電影吃的 吃 are correct
+Taiwan usage, unchanged. 秘 0× / 祕 1× (the fixed 隱祕) in text.md.
+- New 4 SHAs: text
+`cd41e1b004def6fcfa5e7efde40e566d6cbb5768f5f0dcb71f32b6b9f412e000`
+(50,457 B); print
+`bd0fb1200550425f27b7d9925d6e5312b428029405be95033a480aa50b5f71b8`
+(17,524,696 B); web
+`202de71163f5f55db1e8d231c6b98e08852b3cf4870fd5bbf9c8a024bd62db25`
+(806,513 B); ABSTRACT unchanged
+`8c929b66769c69647c30b563e157fe1a89b777d251d26d27d147948d993d0ef9`
+(338 B).
+
+## Correction fix round 2 (Taiwan usage: 搜尋 / 機率 / 帳號・帳單, 2026-12-10)
+
+- Defects (coordinator-verified, independent proofread round 3,
+  NOT FINAL — 3 issues): (1) 搜索 ×3 (P1 Google Trends box,
+  content12.py:70,84,85) — Taiwan standard 搜尋; (2) 概率 ×1 (Q84
+  note, content56.py:128) — Taiwan standard 機率; (3) 賬號 ×4 +
+  賬單 ×2 (content56.py:26,31,45,59,132; content8.py:54) — Taiwan
+  standard 帳號 / 帳單. All Chinese-explanation-layer wording only;
+  English core untouched. See FIX-LOG.md for the full record.
+- Fix (edition files only; core-en untouched, tools untouched):
+  10 literal replacements with per-file count assertions
+  (content12 搜索→搜尋 ×3; content56 概率→機率 ×1, 賬號→帳號 ×4,
+  賬單→帳單 ×1; content8 賬單→帳單 ×1). Old wording 0× in all
+  edition `.py` after the fix.
+- Re-render: run.py rc=0, TOTAL 150, MODEL 99; flow ends identical
+  to round 1 (P3-main 1665, P4-main 1345, P5-main 1345, P7-main
+  1787, P8-keys 2571/2560). Render lock `w51-fix-en-zh-tw-r2`,
+  claimed 01:10:13Z at first attempt (1,303 MB available),
+  render.py rc=0, webpdf.py rc=0, released cleanly 01:11:38Z.
+  Print PDF 17,524,698 B; unslimmed web PDF 2,130,104 B → slimmed
+  806,298 B (37.9%, 7/7 DCTDecode q80). SVGs changed: p1, p5, p8
+  only; p2/p3/p4/p6/p7 byte-identical.
+- Gates re-run green: freeze.py diff TOTAL added CJK 1,701 (per page
+  138/164/129/118/122/132/310/588), added Latin 185 — identical to
+  the pre-fix baseline; p8.py compare EXTRA_ONLY, missing=[], extra
+  26 (same list), keydiff=[150]; occlusion_audit.py selftest OK,
+  0 flags (edition + core); verify.py rc=0 (80 PASS), P8 last text
+  row y=2558.78; pdftotext print vs web byte-identical (46,512 B raw;
+  100,250 B -layout); render diff web-vs-slim worst 0.000327 ≤ 0.0005.
+  Registry re-dumped: 150 entries, exactly 6 note-only diffs
+  (Q65/Q71/Q75/Q84/Q86/Q128), all 150 keys identical. `.text.md`
+  diff vs pre-fix exactly 10 lines; Answers 150 lines, numbering
+  continuous, 0 key diffs, item 150 intact.
+- Expanded sweep: 搜索 / 概率 / 賬 0× in text.md, all build sources,
+  all 8 SVGs, both PDF text layers. Mainland-wording battery 0 hits
+  except pre-adjudicated 平台 台 / 看電影吃的 吃 / 信息庫 /
+  曼城 (ABSTRACT), all intact; 計算機系統 ×2 reviewed and accepted
+  in round 3 §2e, unchanged.
+- New 4 SHAs: text
+  `bc7005353a5b8998d521e7ab4a795754da0c6feb8c60598591d0fc29f9a58d4b`
+  (50,457 B); print
+  `60cbeea7da5d555d876518883922ee663134388c3be3c536fb814c239f4fd18b`
+  (17,524,698 B); web
+  `5f7ec382007f5cf32699cdc27285b52ddb3d7a205e0b47deb893239a296ad1f0`
+  (806,298 B); ABSTRACT unchanged
+  `8c929b66769c69647c30b563e157fe1a89b777d251d26d27d147948d993d0ef9`
+  (338 B).
 
 ## Gates (final artifacts, 2026-12-07 ~18:00 UTC)
 
@@ -279,6 +383,15 @@ Ready for a FRESH full independent proofread — round 2 (SOP §8
 rule 4: a new independent proofreader verifies from scratch). The
 round-1-independent FINAL predates this cascade and does not cover
 the changed passages.
+- Correction fix (2026-12-09/10): SC→TC fonts + 隱秘→隱祕 + web
+PDF re-slim (see FIX-LOG.md, new section). All gates re-run green.
+The fresh full independent proofread must cover this fix too (the
+font change re-rendered all 8 pages).
+- Correction fix round 2 (2026-12-10): Taiwan usage — 搜索→搜尋 ×3,
+概率→機率 ×1, 賬號→帳號 ×4, 賬單→帳單 ×2 (see FIX-LOG.md, new
+section). All gates re-run green. Ready for a FRESH full independent
+proofread — round 4 (SOP §8 rule 4), which must also cover this fix
+(all 8 pages re-rendered; p1/p5/p8 content-changed).
 
 ## Notes / incidents
 

@@ -67,7 +67,7 @@ gy = 588
 p.rect(gx, gy, gw, 668, fill=BOX)
 p.text(gx + 22, gy + 40, "SEARCHES", 27, "sans", True, OLIVE)
 p.text(gx + 22, gy + 76, "OF THE WEEK", 27, "sans", True, OLIVE)
-p.text(gx + 22, gy + 106, "世界正在搜索什麼", 19, "sans", False, GREY)
+p.text(gx + 22, gy + 106, "世界正在搜尋什麼", 19, "sans", False, GREY)
 gt = [
 ("manchester city verdict", 250),
 ("i'm a celebrity final", 218),
@@ -81,8 +81,8 @@ for i, (lab, bw) in enumerate(gt):
     p.rect(gx + 22, byy + 34, bw, 22, fill=OLIVE)
     byy += 86
 p.text(gx + 22, byy + 16, "快照，12月初：", 18.5, "sans", False, GREY)
-p.text(gx + 22, byy + 42, "搜索熱度在一天中會變化。", 18.5, "sans", False, GREY)
-p.text(gx + 22, byy + 76, "相對熱度，並非精確搜索次數。", 19, "sans", False, GREY)
+p.text(gx + 22, byy + 42, "搜尋熱度在一天中會變化。", 18.5, "sans", False, GREY)
+p.text(gx + 22, byy + 76, "相對熱度，並非精確搜尋次數。", 19, "sans", False, GREY)
 
 # ---- sommaire (col 3) ----
 sy = 1280

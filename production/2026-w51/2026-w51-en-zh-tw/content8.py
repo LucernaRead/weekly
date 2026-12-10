@@ -51,7 +51,7 @@ mcq = [
     ("B1", "B", "第三場測試賽於12月17日開始", "The third Ashes Test starts on... A. Dec 11 · B. Dec 17 · C. Dec 25"),
     ("B1", "D", "洩露涉及約1400萬條記錄", "The Woolworths breach took about... A. 1.5 million records · B. 750,000 records · C. 10.3 million records · D. 14 million records"),
     ("B1", "A", "基準利率為4%", "Bank Rate is now... A. 4% · B. 3.75% · C. 4.25%"),
-    ("B1", "B", "能源賬單漲至2166英鎊", "The energy bill rises to... A. £1,723 · B. £2,166 · C. £443"),
+    ("B1", "B", "能源帳單漲至2166英鎊", "The energy bill rises to... A. £1,723 · B. £2,166 · C. £443"),
 ]
 for lv, k, nt, body in mcq:
     bf.ex(lv, "選擇題", k, nt, body, size=20.5)

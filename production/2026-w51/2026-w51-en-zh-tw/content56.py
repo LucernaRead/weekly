@@ -23,12 +23,12 @@ f.box("THE BAN IN NUMBERS", [
 ("1,536,000 — accounts removed. 81% — of under-16s still on at least one platform. A$99m — the proposed maximum fine.", "serif", False, INK, 21.5, 1.4),
 ])
 f.para("If you want to practise darts English, try this: watch one match, and say what happened in three English sentences. “He hit the treble 20. He needs 32 to finish. He wins!” Three sentences — and a whole evening of practice.", 23.5)
-f.gloss("a ban = 禁止某事的規定；an account = 你在網站上的賬號；to comply = 遵守規定。")
+f.gloss("a ban = 禁止某事的規定；an account = 你在網站上的帳號；to comply = 遵守規定。")
 f.head("A　COMPREHENSION", 25)
 f.bridge("讀第5頁文章，選出正確答案。")
 f.ex("B1", "選擇題", "A", "禁令一週年是12月10日",
 "The under-16 ban anniversary is on... A. Thu, Dec 10 · B. Sun, Dec 6 · C. Fri, Dec 18", size=22)
-f.ex("B1", "選擇題", "D", "Meta刪除了153.6萬個賬號",
+f.ex("B1", "選擇題", "D", "Meta刪除了153.6萬個帳號",
 "Meta removed... A. 750,000 accounts · B. 477,000 accounts · C. 1,059,000 accounts · D. 1,536,000 accounts", size=22)
 f.ex("B1", "選擇題", "B", "81%的16歲以下青少年仍在使用某個平台",
 "Under-16s still using a platform: ... A. 86% · B. 81% · C. 99%", size=22)
@@ -42,7 +42,7 @@ f.head("B　SENTENCES", 25)
 f.bridge("用文章中的詞語完成句子。")
 f.ex("B1", "完成句子", "banned", "ban → banned",
 "Australia ___ social media for children under 16.", instr="填空")
-f.ex("B1", "完成句子", "accounts", "account = 你在網站上的賬號",
+f.ex("B1", "完成句子", "accounts", "account = 你在網站上的帳號",
 "Meta removed 1,536,000 ___.", instr="填空")
 f.ex("B1", "完成句子", "launched", "launch → launched",
 "“GTA VI” ___ on November 19.", instr="填空")
@@ -56,7 +56,7 @@ f.match_set("B1", "詞語配對",
 "a rule that stops something",
 "to follow the rule"],
 ["c", "b", "d", "a"],
-["禁令 c", "賬號 b", "遵守 d", "三倍 a"],
+["禁令 c", "帳號 b", "遵守 d", "三倍 a"],
 instr="詞語配對")
 f.head("D　PRESENT CONTINUOUS", 25)
 f.bridge("用現在進行時改寫（正在發生的事）。")
@@ -107,7 +107,7 @@ f.para("The bills are still coming. From January 1, 2027, the energy price cap r
 f.para("One more number from the year's business news. Warren Buffett, the chairman emeritus of Berkshire Hathaway and the “Oracle of Omaha”, died peacefully on Tuesday, December 1, aged 96. He built Berkshire from a struggling textile mill into a company worth about $1 trillion. Buffett had stepped down as chief executive at the end of 2025 — his successor, Greg Abel, is from Edmonton, in Canada — and as chairman in September 2026. His fortune, about $150–160 billion, will go to charitable foundations — not to his children.")
 f.para("A note on numbers: this paper prints the figures as they were published in December 2026. The six results above will be filled in before printing. VOL.9 will carry what changed.")
 f.para("This issue went to press on Monday, December 7, 2026.", 23.5)
-f.gloss("a breach = 入侵計算機系統；a database = 信息庫；the dark web = 互聯網的隱秘部分。")
+f.gloss("a breach = 入侵計算機系統；a database = 信息庫；the dark web = 互聯網的隱祕部分。")
 # practice chart
 f.head("READ THE CHART", 25)
 f.para("How big was the breach? The chart is the published figures of December 2026 — not a prediction.", 22)
@@ -125,11 +125,11 @@ f.ex("B2", "讀圖表", "D", "洩露涉及約1400萬條記錄",
 "The breach took about... A. 1.5 million records · B. 750,000 records · C. 10.3 million records · D. 14 million records", size=22)
 f.ex("B2", "讀圖表", "B", "基準利率為4%",
 "Bank Rate is now... A. 3.75% · B. 4% · C. 4.25%", size=22)
-f.ex("B2", "讀圖表", "C", "市場認為加息概率約為75%",
+f.ex("B2", "讀圖表", "C", "市場認為加息機率約為75%",
 "Markets put about... A. 25% · B. 64% · C. 75% on a December rise", size=22)
 f.ex("B2", "讀圖表", "D", "65位經濟學家中有64位預計維持不變",
 "Economists expecting a hold: ... A. 65 of 65 · B. 1 of 65 · C. 75 of 100 · D. 64 of 65", size=22)
-f.ex("B2", "讀圖表", "A", "自1月起能源賬單為2166英鎊",
+f.ex("B2", "讀圖表", "A", "自1月起能源帳單為2166英鎊",
 "The energy bill from January is... A. £2,166 · B. £1,723 · C. £443", size=22)
 f.ex("B2", "讀圖表", "D", "政府補貼為100英鎊",
 "The government payment is... A. £2,166 · B. £443 · C. £1,723 · D. £100", size=22)
