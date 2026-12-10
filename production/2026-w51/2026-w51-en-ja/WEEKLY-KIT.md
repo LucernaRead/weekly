@@ -11,17 +11,35 @@ answer notes, section instructions). TO-FILL items are kept verbatim.
 
 ## Deliverables
 
-- Print PDF: `The-Lucerna-VOL8-en-ja.pdf`, 23,335,594 B, 8 pages, sha256
-`fba6d021fda55e9893dadf48fddc303be73ac87b980a889b7dbbca9b5e2511f5`.
-- Web PDF: `The-Lucerna-VOL8-en-ja.web.pdf`, 2,139,768 B, 8 pages, sha256
-`ecdac8dd30f6ded66a310a0c765ab1b34e4f75e4a75f180b7a40bbda71daea15`
+- Print PDF: `The-Lucerna-VOL8-en-ja.pdf`, 597,454 B, 8 pages, sha256
+`c4b3c6b6471c6614b600782b9418c576daddab3e536e29a5ba95227806b78399`
+(slimmed FIX3; fat render 23,332,262 B, sha256
+`b413124949e3c1e3f8424a172453409925f96b60076dfc5893d2e08b2d107e33`; FIX2
+slim 597,451 B, sha256
+`10737662924536bafe4162065917235ac39b815867154fae47124310c0485bea` — see
+FIX3-LOG.md and SLIM-LOG.md).
+- Web PDF: `The-Lucerna-VOL8-en-ja.web.pdf`, 812,687 B, 8 pages, sha256
+`0a12ae418b346e88a9adf483a47b200da5e367375dcaa1bace496d6abd2a4b13`
+(flate-slimmed FIX3, 38.0% of the 2,136,493 B fat render; FIX2 shipped
+812,690 B, sha256
+`16345d30285104ce1da2f912c7609936e599f46526da35ae1b74fce8843e958e`)
 (< 7 MB; print=47816B web=47816B identical=True).
 - Text: `2026-w51-en-ja.text.md`, 53,231 B, 1,343 lines, sha256
 `d0c7c25188ca13086ab3546f75d53db883c6a9aefcc28900e75227df5e47b86b`
 (150 exercises, Answers appendix 1–150, exported from build sources).
-- Cards: `cards/` P1–P8 PNG 1950×2700, 9,678,723 B total (8 files).
+- Cards: `cards/` P1–P8 PNG 1950×2700, 9,679,217 B total (8 files).
+  (FIX3 re-render: 9,679,217 B total; FIX2: 9,678,511 B — see FIX3-LOG.md.)
 - ABSTRACT.txt: Japanese, single line, no ASCII double quotes, 441 B, sha256
 `e730b0d9a4159afade6792c60423dcba19fd324049ebecd0d03e476d67034b15`.
+- Font record (FIX2, 2026-12-10): Japanese reader layer is set in
+**Noto Serif/Sans CJK JP** (TTC index 0) — `svglib.py` `_jp_index`,
+`_FAMILY` JP. Print PDF embeds 4 merged CJKjp subsets, web PDF 19 CJKJP
+subsets, 0 SC anywhere. (Pre-fix the edition wrongly used SC faces;
+see FIX2-LOG.md.)
+- SLIM record (FIX3): web 2,136,493 → 812,687 B (flate_to_jpeg q80,
+7/7 DCTDecode, render diff worst 0.000330 ≤ 0.0005); print 23,332,262 →
+7,242,548 → 597,454 B (jpeg_passthrough + font_dedup). Text layer
+byte-identical at every step. See SLIM-LOG.md.
 - Core fingerprint (verified untouched this round): print
 `The-Lucerna-VOL8-en.pdf` 16,610,773 B sha256
 `70037e1d4d51f89da240c097c807522fb81c5b7eef8dfaaf0856db6181773783`; web
@@ -208,3 +226,54 @@ P1-top / P8-bottom full-scale crops), gate outputs.
 - Independent proofread still required before insertion (repo AGENTS.md:
   one full independent proofreading round with zero findings + geometry
   audit with zero flags). No insert, no commit, no push in this round.
+
+## FIX2 — CJK font correction SC → JP (2026-12-10)
+
+Published-edition correction: the Japanese reader layer was typeset in
+Simplified Chinese fonts (425 wrong glyphs / 95 distinct chars, pixel-proved).
+Fix: this edition's `svglib.py` only — `_sc_index` → `_jp_index` (TTC
+index 0), families `Noto Serif/Sans CJK JP`. Full re-render (8 pages),
+all mechanical gates re-run green and identical to build 7
+(`verify-en-ja.py` rc=0, 89 PASS; freeze baseline 8/8; freeze diff added
+CJK 2095 / Latin 142; p8 EXTRA_ONLY [38, 41], keydiff=[]; occlusion 0
+flags; boxtitle 0/0; spill 0/160; style rc=0; edge 0/0; `.text.md`
+byte-identical; registry pre/post 0 differing entries). Print + web PDFs
+slimmed (see SLIM-LOG.md). New SHAs: print 597,451 B
+`10737662924536bafe4162065917235ac39b815867154fae47124310c0485bea`; web
+812,690 B `16345d30285104ce1da2f912c7609936e599f46526da35ae1b74fce8843e958e`;
+text/ABSTRACT unchanged. JP evidence: print 4 merged CJKjp / 0 SC, web
+19 CJKJP / 0 SC; SVGs 50 Serif JP + 376 Sans JP refs, 0 SC; cards
+pixel-identical to the JP re-render (P7 0.000000, P1 0.000000) vs SC
+render 0.000564 / 0.000157. Full record: FIX2-LOG.md.
+**Resolved in FIX3 (2026-12-10): the 4 kinsoku violations above are fixed**
+— pull-down ported into this edition's `wrap()` (`_NO_START` + `_NO_END`,
+Latin-word pull, end-pull after start-pull); whole-edition re-scan
+1,421 lines, 0 violations, 0 strict-notes; each spot visually confirmed
+eliminated on zoomed card crops. Full record: FIX3-LOG.md. No unresolved
+items remain from FIX2.
+
+## FIX3 — kinsoku pull-down (2026-12-10)
+
+Published-edition correction: 4 true kinsoku violations inherited from
+build 7 (found by the FIX2 sweep). Fix: this edition's `svglib.py` only —
+kinsoku pull-down ported from it-ja FIX3 (nl-ja FIX4): `_NO_START` (small
+kana, ー, closing brackets/punctuation incl. ：/；/〕/…/‥, ］/｝/】, ASCII)
++ `_NO_END` (（/〔/「/『/〈/《/【/“/‘) in `wrap()`; line-start pull first
+(CJK char or Latin word whole), line-end pull after (es-ja FIX3 lesson).
+Simulation-first: 391 CJK literals × 24 combos, old flags 268 → new 0,
+text mismatches 0. Trial build first: only the 4 intended line changes,
+P2/P3/P4/P7/P8 byte-identical; trial kinsoku scan 0/0; trial occlusion 0.
+Full re-render (8 pages), all mechanical gates re-run green and identical
+to FIX2 (`verify-en-ja.py` rc=0, 89 PASS; freeze baseline 8/8; freeze diff
+added CJK 2095 / Latin 142; p8 EXTRA_ONLY [38, 41], keydiff=[]; occlusion 0
+flags; boxtitle 0/0; spill 0/160; style rc=0; edge 0/0; `.text.md`
+byte-identical, diff 0 lines; registry pre/post 0 differing entries).
+Kinsoku re-scan: 1,421 lines, 0 violations, 0 strict-notes; all 4 spots
+visually confirmed eliminated (P1 `【TO-FILL T2】` whole on its own line;
+P5 line starts `ジ；`; P6 `う。` / `は。`). Print + web PDFs slimmed (see
+SLIM-LOG.md). New SHAs: print 597,454 B
+`c4b3c6b6471c6614b600782b9418c576daddab3e536e29a5ba95227806b78399`; web
+812,687 B `0a12ae418b346e88a9adf483a47b200da5e367375dcaa1bace496d6abd2a4b13`;
+text/ABSTRACT unchanged. JP evidence: print 4 merged CJKjp / 0 SC, web
+19 CJKJP / 0 SC; SVGs 50 Serif JP + 376 Sans JP refs, 0 SC. Full record:
+FIX3-LOG.md. Unresolved: none.
