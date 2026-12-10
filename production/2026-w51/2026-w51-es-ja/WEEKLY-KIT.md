@@ -143,6 +143,39 @@ UTC) → all gates PASS → fix5 (Stranger Things anniversary reframe +
 Q78 stem — see FIX-LOG.md) → build 7 (run.py 11:30:57 UTC, all gates
 re-run fresh) → build-7 render + slim (lock claimed 12:13:27 UTC
 after 222 × 5 s waits, released 12:16:54 UTC) → all gates PASS.
+- FIX2 (2026-12-10, published-edition correction — see FIX2-LOG.md):
+  the Japanese explanation layer was rendered in Simplified Chinese
+  fonts (sweep: 817 wrong-glyph occurrences / 152 distinct chars;
+  shipped web PDF 24 CJKSC subsets, 0 JP). Fix: this edition's own
+  `svglib.py` only — `_sc_index` → `_jp_index` (TTC index 2 → 0),
+  families `Noto Serif/Sans CJK SC` → `Noto Serif/Sans CJK JP`
+  (`_IDX` verified 0 for all four TTCs). Full re-render, all gates
+  re-run fresh, all green and identical to build 7 (freeze CJK 3537 /
+  Latin 112, p8 CLEAN, occlusion 0, D2 PASS min 0.486 pt, P8 baseline
+  1910.85 pt). Text export byte-identical to build 7; registry
+  identical pre/post fix; all 150 answer keys unchanged. New SHAs:
+  print 560,437 B `242769f3…`, web 740,310 B `891c9a0b…` (text and
+  ABSTRACT unchanged). **Unresolved: 9 pre-existing true kinsoku
+  violations** (build-7 geometry — lone ）/。 line starts, lines
+  ending in （/「; visually confirmed on cards), NOT fixed here: the
+  FIX2 brief's fix is the font defect only, and repairing them needs
+  a `wrap()` kinsoku pull-down (nl-ja FIX4 pattern) — a separate fix
+  for the coordinator to dispatch. The fresh proofread round must be
+  told about them.
+- FIX3 (2026-12-10, published-edition correction — see FIX3-LOG.md):
+  the 9 kinsoku violations + 1 strict-note are FIXED by porting the
+  nl-ja FIX4 `_NO_START` pull-down into this edition's `svglib.py`
+  `wrap()` (edition copy only), extended with ：/；/〕 and a new
+  `_NO_END` line-end pull-down for opening brackets （/〔/「/『.
+  No source string changed; `.text.md` byte-identical (diff 0 lines);
+  registry 0 differing entries; all 150 answer keys unchanged. Full
+  re-render, all gates re-run fresh, all green (freeze CJK 3537 /
+  Latin 112, p8 CLEAN, occlusion 0, D2 PASS min 0.486 pt, P8 baseline
+  1910.85 pt, kinsoku re-scan 0 violations / 0 strict-notes on 1,417
+  visual lines). New SHAs: print 560,460 B `8fcbf15f…`, web 740,331 B
+  `f6c7bb18…` (text and ABSTRACT unchanged). One reflowed box item
+  (P2 NAVIDAD #2) grows 3 → 4 lines, shifting the rest of its column
+  down 28.56 units — absorbed, no overflow.
 
 ```
 cd production/2026-w51/2026-w51-es-ja
@@ -278,16 +311,22 @@ the build-7 artifacts.
   zero in layout after the Q68 gloss shortening; measured fresh on
   the build-7 PDF with `p8_baseline7.py`, SVG→PDF cross-check
   1910.85 vs 1910.85 pt).
-- Print PDF (slim): 560,781 bytes,
-  sha256 4259bbb8e44156b8dfbf47c4467239cbe9bf9669a6aacbfc75bc1796ce1a32b3
-  (fat intermediate 7,547,120 B; after jpeg_passthrough 6,288,294 B;
-  after font_dedup 560,781 B — 4 CJK families merged across 8 pages).
-- Web PDF (slim): 745,482 bytes,
-  sha256 ff5f93374f16fe5a16b21adcb04796c422500c1707b7a5352dc31c1c4d396eb0
-  (fat intermediate 882,156 B; after flate_to_jpeg 745,482 B — 3
+- Print PDF (slim): 560,460 bytes,
+  sha256 8fcbf15fa237382da02d3ae5fb340b8e635421002c163220a991c663d743682a
+  (FIX3, 2026-12-10; FIX2 slim was 560,437 bytes,
+  sha256 242769f349b0dd4c0a269b41a4dc05859e255356925dd3651d792431634ba74a;
+  fat intermediate 7,541,295 B; after jpeg_passthrough 6,282,469 B;
+  after font_dedup 560,460 B — 4 CJK families merged across 8 pages,
+  all JP).
+- Web PDF (slim): 740,331 bytes,
+  sha256 f6c7bb1830c200471e200c9053ba9b4de313c30638a5b1a94806da29965f6e86
+  (FIX3, 2026-12-10; FIX2 slim was 740,310 bytes,
+  sha256 891c9a0ba1025e83e7cbdc3578ece0e3afb16528f84ad51e592c8eb9eb7f17bf;
+  fat intermediate 877,005 B; after flate_to_jpeg 740,331 B — 3
   images re-encoded at the same pixel dimensions, 0 skipped; NO
   font_dedup on web. Text layer byte-identical to the fat web PDF,
-  plain + layout.)
+  plain + layout; render diff web-vs-slim worst 0.000149 ≤ 0.0005.
+  See SLIM-LOG.md.)
 - text.md: 55,737 bytes,
   sha256 78a5bd4e5a14b485824f04e9cb4020a197bf70ebd56739dc4d21e0d7f0eec7a6
   (1,383 lines; registry keydiff vs core [137, 138, 150]; +101 B vs
@@ -440,3 +479,28 @@ the build-7 artifacts.
   print4/5-dedup.txt, print4/5-fat.txt, print4/5-prededup.txt,
   web4/5.txt, export_text_fanout.py, export4/5.log, three_way_check.py,
   three_way_check4/5.log, dump_reg.py, fix1.py, fix2.py, cjk-literals.json)
+- FIX2 scratch: /home/hatch/workspace/goals/lucernaread-social-media-operations/hidden_files/w51/scratch-correction-es-ja-dec09/
+  (backup/ pre-fix text.md + ABSTRACT + 8 SVGs, registry-prefixed.json,
+  registry.json, verify-es-ja.py/log, dump_reg-fix2.log,
+  three_way-fix2.log, export-fix2.log, freeze-fix2/log,
+  freeze-diff-fix2.json/log, p8-extract/compare-fix2.json/log,
+  occlusion-selftest/fix2.log/json, boxtitle/spill/style/edge-fix2.log,
+  d2-fix2.json/log, d2_check.py, p8-baseline-fix2.py/log, render-fix2.log,
+  run-fix2.log, trial-run.log, print-fat/passthrough/slim.pdf,
+  web-fat/slim.pdf, print/web-fat/slim.txt, renderdiff-web.log,
+  kinsoku_esja.py/log/report, kinsoku-flags-board.png,
+  scan_simplified_esja.py/log, jp_spotcheck_esja2.py, jp-spotcheck-2x.png,
+  cards-contact.png)
+- FIX3 scratch: /home/hatch/workspace/goals/lucernaread-social-media-operations/hidden_files/w51/scratch-fix-es-ja-kinsoku-dec09/
+  (backup/ pre-fix text.md + ABSTRACT + 8 SVGs + both shipped PDFs,
+  patch_svglib.py, simulate_wrap.py/log, trial-run.log,
+  trial-svgdiff.log, svg_text_diff.py, run-fix3.log, verify-fix3.log,
+  dump_reg.py/log, three_way_check.py/log, export-fix3.log,
+  freeze-fix3.log, freeze-diff-fix3.json/log, p8-extract/compare-fix3.log,
+  occlusion-selftest/fix3.log/json, boxtitle/spill/style/edge-fix3.log,
+  d2-fix3.json/log, d2_check.py, p8-baseline-fix3.log, render-fix3.log,
+  slim-web/print1/print2.log, print-fat/passthrough/slim.pdf,
+  web-fat/slim.pdf, print/web-fat/slim.txt, renderdiff-web.log,
+  renderdiff_web.py, kinsoku_esja_fix3.py/log/report, kinsoku-esja-lines.tsv,
+  kinsoku-fix3-board.png, cards-contact-fix3.png, make_boards.py,
+  scan_simplified_esja.py/log, registry.json)
