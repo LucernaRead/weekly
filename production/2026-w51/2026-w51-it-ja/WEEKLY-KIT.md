@@ -12,19 +12,47 @@ answer notes, section instructions). TO-FILL items are kept verbatim.
 
 ## Deliverables
 
-- Print PDF: `La-Lucerna-VOL8-it-ja.pdf`, 576,653 B, 8 pages, sha256
-`d972ffd4b520068c92df593124d6e998ffdd56ab37b436b68a1a427da0ad7c93`.
-(JPEG passthrough + A4×150 q80 + font dedup via the wired
-`tools/run_build.py` path; fat render was 18,433,962 B → 7,787,927 B after
-passthrough → 576,653 B after font dedup; pdftotext plain + layout
-byte-identical to the fat render at each step.)
-- Web PDF: `La-Lucerna-VOL8-it-ja.web.pdf`, 1,397,167 B, 8 pages, sha256
-`c3c4415547af3098f62dd9273cb7c18cd29918b4d32f9e2ba1b1aaf066656a9d`
-(via `tools/webpdf.py`; print=50,129 B web=50,129 B text identical=True).
+- Print PDF: `La-Lucerna-VOL8-it-ja.pdf`, 576,328 B, 8 pages, sha256
+`d7cd3ed5905bef039fd4cb2bbee1507ff4aa70e239fa7fc7cb2f56d6ec36fafc`.
+(FIX3 re-press 2026-12-10: kinsoku pull-down + one gloss 19 → 18.5 pt;
+JPEG passthrough + A4×150 q80 + font dedup; fat render was
+18,430,210 B → 7,784,175 B after passthrough → 576,328 B after font
+dedup; pdftotext plain + layout byte-identical to the fat render at
+each step. Pre-FIX3 (FIX2): 576,324 B,
+`dc5668f7d005468996734f9e36db0cac48d4fbfcf4c7db755a75ae9c0f7bf110`.)
+- Web PDF: `La-Lucerna-VOL8-it-ja.web.pdf`, 747,221 B, 8 pages, sha256
+`c90d93f64c74e6400aa68a6ce07eca5208a15d58fbb4803938f0fa3a2a997282`
+(via `tools/webpdf.py` + `tools/flate_to_jpeg.py --quality 80`;
+print=50,129 B web=50,129 B text identical=True. Pre-FIX3 (FIX2,
+flate-slimmed): 747,216 B,
+`a6ec5708ef2a194679bb85fc3813306a4903413a9f7847f86060f0d6acc4493e`.)
+- FIX2 font record: the published edition's Japanese layer was typeset
+  in Simplified Chinese fonts (692 wrong glyphs / 150 distinct chars,
+  pixel-proved). Fixed 2026-12-10 by switching this edition's own
+  `svglib.py` copy from `_sc_index` (TTC 2, SC) to `_jp_index` (TTC 0,
+  JP) + `Noto Serif/Sans CJK JP` families; full re-render, all gates
+  re-run green — see `FIX2-LOG.md` and `SLIM-LOG.md`. All 8 SVGs are JP
+  only (319 Serif JP + 350 Sans JP runs, 0 SC); print PDF embeds 4
+  merged CJKjp subsets, web PDF 21 CJKJP subsets, 0 SC either way.
+- FIX3 kinsoku record (2026-12-10, see `FIX3-LOG.md`): the 3
+  pre-existing true kinsoku violations + 1 strict-note from FIX2 are
+  FIXED — nl-ja FIX4's `_NO_START` pull-down ported into this
+  edition's `wrap()` (extended with ：/；/〕/…/‥, plus a new `_NO_END`
+  line-end pull-down for （/〔/「/『, end-pull AFTER start-pull per the
+  es-ja FIX3 lesson, plus a Latin-word pull so quoted Latin words such
+  as 「se」 can move down whole). One knock-on: the P1 Dunesday gloss
+  reflowed 2 → 3 lines at 19 pt and its 3rd line crossed the fixed
+  row-B rule at y=1864 (occlusion LINEX, visually confirmed) — absorbed
+  by setting that one gloss para 19 → 18.5 pt (text unchanged, 2 lines
+  again, 420.1 ≤ 422.5). Whole-edition kinsoku re-scan: 1,361 visual
+  lines, **0 violations, 0 strict-notes**, each spot visually confirmed
+  eliminated on zoomed card crops. All gates re-run green; `.text.md`
+  byte-identical, all 150 answer keys identical. All 8 SVGs JP only
+  (319 Serif JP + 351 Sans JP runs, 0 SC).
 - Text: `2026-w51-it-ja.text.md`, 53,088 B, sha256
 `57b739d4f96f81a234248dcb24df200644ff10fb8cebfd4d8164d2e3cb12f43c`
 (150 exercises, Answers appendix 1–150, exported from build sources).
-- Cards: `cards/` P1–P8 PNG 1950×2700, 7,724,485 B total (8 files).
+- Cards: `cards/` P1–P8 PNG 1950×2700, 7,722,092 B total (8 files).
 - ABSTRACT.txt: Japanese, single line, no ASCII double quotes, 361 B, sha256
 `ac00789117662719a0d45a00410fd9ceec618a8d63e5dcbb1086048fcd05abbb`.
 - Core fingerprint (verified untouched this round): print
@@ -133,6 +161,43 @@ core text `2026-w51-it.text.md` 45,580 B sha256
   (min −2.32 pt). Rewrote it to spaced junctions only, with the SVG as
   ground truth and PDF char alignment; the unspaced pairs are not
   defects (no space is intended there).
+- FIX2 font correction (2026-12-10, see `FIX2-LOG.md`): only this
+  edition's `svglib.py` changed (`_sc_index` → `_jp_index`, TTC 0,
+  `Noto Serif/Sans CJK JP`); trial build-copy first (0 geometry lines
+  differ after family normalisation), then full re-render under the
+  render lock (claimed 09:36Z, released 09:38:53Z; note: the lock
+  directory itself was missing at claim time — see FIX2-LOG.md),
+  web re-press (`flate_to_jpeg.py --quality 80`, 7/7 DCTDecode, render
+  diff worst 0.000153), print re-slim (18,430,208 → 7,784,173 →
+  576,324 B), all gates re-run green (verify-it-ja.py rc=0, freeze
+  8/8 + diff CJK 3639 / Latin 256 identical to build 7, p8 CLEAN
+  keydiff=[150], occlusion 0, boxtitle 0/0, spill 0/112, style rc=0,
+  edge 0/0, D2 PASS min 0.604 pt, three-way 150/150 × 3, text.md
+  byte-identical, all 150 answer keys identical). Kinsoku re-sweep
+  found 3 pre-existing true violations + 1 strict-note (build-7
+  geometry, verified on pre-fix SVGs and card crops — NOT fixed here).
+- FIX3 kinsoku pull-down (2026-12-10, see `FIX3-LOG.md`): only this
+  edition's `svglib.py` changed (nl-ja FIX4 `_NO_START` port +
+  `_NO_END`, end-pull after start-pull per the es-ja FIX3 lesson, plus
+  a Latin-word pull so quoted Latin words such as 「se」 can move down
+  whole) and `content12.py:112` (the P1 Dunesday gloss para 19 →
+  18.5 pt — the pull-down reflow needed 3 lines at 19 pt and the 3rd
+  crossed the fixed row-B rule at y=1864, occlusion LINEX, visually
+  confirmed; at 18.5 pt it is 2 lines again, text unchanged);
+  simulation-first (141 old wrap flags → 0 real new flags, 0 text
+  mismatches), trial build-copy first (kinsoku 0/0, occlusion 0), then
+  full re-render under the render lock (claimed 10:04:49Z, released
+  10:19Z by removing only `owner.txt`; note: the lock directory itself
+  was missing at claim time, same as FIX2), web re-press
+  (`flate_to_jpeg.py --quality 80`, 7/7 DCTDecode, render diff worst
+  0.000153), print re-slim (18,430,210 → 7,784,175 → 576,328 B), all
+  gates re-run green (verify-it-ja.py rc=0, freeze 8/8 + diff CJK 3639
+  / Latin 256 identical to build 7, p8 CLEAN keydiff=[150], occlusion
+  0, boxtitle 0/0, spill 0/111, style rc=0, edge 0/0, D2 PASS min
+  0.604 pt, three-way 150/150 × 3, text.md byte-identical, all 150
+  answer keys identical). Kinsoku re-scan: 1,361 visual lines,
+  **0 violations, 0 strict-notes** (each of the 3 + 1 spots visually
+  confirmed eliminated on zoomed card crops).
 
 ## Gates (all run 2026-12-07 on the final artifacts)
 
@@ -164,6 +229,43 @@ core text `2026-w51-it.text.md` 45,580 B sha256
   masthead/kicker clean, no overflow, overlap, or footer intrusion on
   any page; P8 keys bottom confirmed visually (full-scale crop) with a
   clean gap above the footer rule.
+
+## Gates re-run (FIX2, 2026-12-10 — font correction only, see FIX2-LOG.md)
+
+All green, all identical to build 7 unless noted: `verify-it-ja.py`
+rc=0 (TOTAL 150, `_IDX` all 0, JP families only, P7 verbatim 8/8,
+registry freeze vs core []); `freeze.py baseline` 8/8 byte-identical;
+`freeze.py diff` added CJK 3639 / Latin 256 (identical); `p8.py
+extract` 150/150, `compare` CLEAN keydiff=[150]; `occlusion_audit.py`
+selftest OK, 0 flags, core 0, NEW 0; `boxtitle_check.py` 0 DEFECT,
+0 OBSERVE; `spill_sweep.py` 0 SPILL, 112 OBSERVE; `style_check.py`
+rc=0, badges 141, 0 mismatches; `pdf_edge_scan.py` 8 pages, 0 TOUCH,
+0 NEAR; D2 PASS (73 junctions, min 0.604 pt); P8 last baseline
+1851.63 pt (SVG 2468.84 units); three-way 150/150 × 3; `.text.md`
+byte-identical to pre-fix; all 150 answer keys identical. Kinsoku
+re-sweep: 1,361 visual lines, **3 true violations + 1 strict-note**
+(P1 。 line-start, P7 」 line-start, P7 lone 。, P7 っ line-start —
+build-7 geometry, verified on pre-fix SVGs and card crops, NOT fixed
+here; separate kinsoku round needed). Simplified residue: 0 rendered
+(1 code-comment hit only, `帯` in `svglib.py:96`).
+
+## Gates re-run (FIX3, 2026-12-10 — kinsoku pull-down, see FIX3-LOG.md)
+
+All green, all identical to FIX2 unless noted: `verify-it-ja.py`
+rc=0 (TOTAL 150, `_IDX` all 0, JP families only, P7 verbatim 8/8,
+registry freeze vs core []); `freeze.py baseline` 8/8 byte-identical;
+`freeze.py diff` added CJK 3639 / Latin 256 (identical); `p8.py
+extract` 150/150, `compare` CLEAN keydiff=[150]; `occlusion_audit.py`
+selftest OK, 0 flags, core 0, NEW 0; `boxtitle_check.py` 0 DEFECT,
+0 OBSERVE; `spill_sweep.py` 0 SPILL, 111 OBSERVE (was 112);
+`style_check.py` rc=0, badges 141, 0 mismatches; `pdf_edge_scan.py`
+8 pages, 0 TOUCH, 0 NEAR; D2 PASS (73 junctions, min 0.604 pt);
+P8 last baseline 1851.63 pt (SVG 2468.84 units); three-way 150/150 × 3;
+`.text.md` byte-identical to pre-fix; all 150 answer keys identical.
+Kinsoku re-scan: 1,361 visual lines, **0 violations, 0 strict-notes**
+(all 3 + 1 spots fixed and visually confirmed on zoomed card crops).
+Simplified residue: 0 rendered (1 code-comment hit only, `帯` in
+`svglib.py:96`).
 
 ## TO-FILL 8 nodes (core, kept verbatim — fill before printing, never invent)
 

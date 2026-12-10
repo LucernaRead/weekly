@@ -109,7 +109,7 @@ my = 1652
 p.text(gx, my + 24, "LA PAROLA DELLA SETTIMANA", 22, "sans", True, OLIVE)
 p.hline(gx, gx + gw, my + 38, OLIVE, 2)
 y2 = p.para(gx, my + 76, "« il Dunesday » : il giorno in cui Dune e Avengers escono insieme al cinema.", 21.5, "serif", False, INK, gw, 1.4)
-p.para(gx, y2 + 28, "「il Dunesday」：2本の映画が同日公開される日。イタリアは12月16日、アメリカは12月18日。", 19, "sans", False, GREY, gw, 1.35)
+p.para(gx, y2 + 28, "「il Dunesday」：2本の映画が同日公開される日。イタリアは12月16日、アメリカは12月18日。", 18.5, "sans", False, GREY, gw, 1.35)  # FIX3: 19 -> 18.5 so the kinsoku reflow stays 2 lines (at 19 the pull-down needs 3 lines and the 3rd crosses the fixed row-B rule at y=1864); text unchanged
 
 # ---- row B ----
 p.hline(MX, RIGHT, 1864, LINE, 1.2)
