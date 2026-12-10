@@ -8,11 +8,11 @@ NOTO_DIR = "/usr/share/fonts/truetype/noto"
 NEWS_DIR = "/home/hatch/.local/share/fonts"
 DEJAVU_DIR = "/usr/share/fonts/truetype/dejavu"
 
-def _sc_index(path):
+def _jp_index(path):
     for i in range(12):
         try:
             f = ImageFont.truetype(path, 40, index=i)
-            if f.getname()[0].endswith("SC"):
+            if f.getname()[0].endswith("JP"):
                 return i
         except Exception:
             break
@@ -22,7 +22,7 @@ _SERIF = os.path.join(FONTS_DIR, "NotoSerifCJK-Regular.ttc")
 _SERIF_B = os.path.join(FONTS_DIR, "NotoSerifCJK-Bold.ttc")
 _SANS = os.path.join(FONTS_DIR, "NotoSansCJK-Regular.ttc")
 _SANS_B = os.path.join(FONTS_DIR, "NotoSansCJK-Bold.ttc")
-_IDX = {p: _sc_index(p) for p in (_SERIF, _SERIF_B, _SANS, _SANS_B)}
+_IDX = {p: _jp_index(p) for p in (_SERIF, _SERIF_B, _SANS, _SANS_B)}
 _NEWS = os.path.join(NEWS_DIR, "Newsreader-Regular.ttf")
 _NEWS_B = os.path.join(NEWS_DIR, "Newsreader-SemiBold.ttf")
 _NEWS_I = os.path.join(NEWS_DIR, "Newsreader-Italic.ttf")
@@ -54,10 +54,10 @@ _cache = {}
 
 # --- per-character font choice (SOP 1.1, Russian) ---------------------------
 # CairoSVG does NOT do per-glyph fallback for a font-family stack (verified:
-# "Newsreader, Noto Serif CJK SC" renders CJK as tofu). So each character is
+# "Newsreader, Noto Serif CJK JP" renders CJK as tofu). So each character is
 # assigned to the first font (in preference order) whose cmap contains it, and
 # text is emitted as one <text> per maximal same-font run with PIL-measured x.
-# serif: Newsreader (Latin) -> Noto Serif (Cyrillic) -> Noto Serif CJK SC
+# serif: Newsreader (Latin) -> Noto Serif (Cyrillic) -> Noto Serif CJK JP
 # (CJK) -> DejaVu Sans (symbols only). Newsreader has NO Cyrillic glyphs
 # (verified: @fontsource/newsreader 5.3.0 latin/latin-ext/vietnamese only;
 # cmap check: U+0401/U+0451 absent), so Cyrillic MUST NOT fall through to
@@ -65,9 +65,9 @@ _cache = {}
 # /usr/share/fonts/truetype/noto/ with Cyrillic in cmap) carries it, per
 # SOP 1.1 ("俄语目标语标题、正文 Noto Serif"). Bold Cyrillic = Noto Serif
 # Bold (700, SOP weight); the old build rendered ALL Russian text with
-# Noto Serif CJK SC -- the new engine keeps CJK SC only for CJK chars.
+# Noto Serif CJK JP -- the new engine keeps CJK JP only for CJK chars.
 # sans: Noto Sans (Cyrillic only; SOP: "俄语读者用 Noto Sans") -> Noto Sans
-# CJK SC (everything else incl. Latin, fr pilot precedent -- the old build
+# CJK JP (everything else incl. Latin, fr pilot precedent -- the old build
 # rendered all sans text with CJK SC, so Latin sans is unchanged) ->
 # DejaVu Sans. Bold uses the 600/700 variants.
 # Italic (SOP 1.1: the weekly word): Latin chars in an italic run use
@@ -92,8 +92,8 @@ _CMAP = {
 _CYR = range(0x0400, 0x0530)  # Cyrillic + Cyrillic Supplement
 _FAMILY = {"news": "Newsreader", "news_i": "Newsreader",
            "noto": "Noto Serif", "noto_i": "Noto Serif",
-           "serif": "Noto Serif CJK SC",
-           "sans": "Noto Sans CJK SC", "sans_noto": "Noto Sans",
+           "serif": "Noto Serif CJK JP",
+           "sans": "Noto Sans CJK JP", "sans_noto": "Noto Sans",
            "sans_noto_i": "Noto Sans", "deja": "DejaVu Sans"}
 _PATH = {
     ("serif", False, "news"): _NEWS, ("serif", True, "news"): _NEWS_B,
@@ -271,8 +271,34 @@ def _is_hangul(ch):
 def _breakable(ch):
     return ch == " "
 
+# Kinsoku sets (FIX3, 2026-12-10; ported from nl-ja FIX4, extended per
+# es-ja/it-ja FIX3): line-start-forbidden (small kana, chouonpu, closing
+# brackets/punctuation) and line-end-forbidden (opening brackets/quotes).
+# ASCII closing punctuation is deliberately NOT in _NO_START: the 52
+# Russian-punctuation raw flags are adjudicated non-violations (kinsoku
+# governs Japanese text only); pulling Russian words down would reflow
+# Russian lines for no benefit.
+_NO_START = set(
+    "\u3041\u3043\u3045\u3047\u3049\u3063\u3083\u3085\u3087\u308e"  # hiragana small kana
+    "\u30a1\u30a3\u30a5\u30a7\u30a9\u30c3\u30e3\u30e5\u30e7\u30ee\u30f5\u30f6"  # katakana small kana
+    "\u30fc"                      # prolonged-sound mark
+    "\u300b\u3009\uff3d\uff5d\u3011\u3015"  # closing brackets
+    "\u3002\u3001\uff0c\uff0e\uff09\u300d\u300f\uff01\uff1f\uff1a\uff1b\u2026\u2025"  # closing punctuation
+)
+_NO_END = set("\uff08\u3014\u300c\u300e\u3008\u300a\u3010\u201c\u2018")  # opening brackets/quotes
+
 def wrap(text, kind, bold, size, max_w, italic=False):
-    """Greedy wrap: Latin words kept whole where possible, CJK per char."""
+    """Greedy wrap: Latin words kept whole where possible, CJK per char.
+    Kinsoku (FIX3): a line may not start with a small kana, the
+    prolonged-sound mark, or a closing bracket/punctuation mark, and may
+    not end with an opening bracket/quote. When the greedy break would
+    strand such a character, the break moves one character earlier (the
+    preceding character moves down with it); a preceding Latin word
+    (e.g. quoted 'se') moves down whole. ORDER MATTERS (es-ja FIX3
+    lesson): the line-start pull runs FIRST, then the line-end pull --
+    a start pull can leave the line ending with an opening bracket,
+    which only the following end pull sees.
+    """
     lines, cur = [], ""
     tokens = []
     buf = ""
@@ -290,7 +316,34 @@ def wrap(text, kind, bold, size, max_w, italic=False):
         if text_w(trial, kind, bold, size, italic) <= max_w or not cur.strip():
             cur = trial
         else:
-            lines.append(cur.rstrip())
+            new = cur.rstrip()
+            if tok and tok[0] in _NO_START and new:
+                # line-start pull: pull preceding units down until the new
+                # line starts with an allowed character. A preceding CJK
+                # character moves down one char at a time (nl-ja FIX4);
+                # a preceding Latin word moves down whole (it-ja FIX3
+                # extension for quoted Latin words). A trailing run with
+                # no letter/digit (bare punctuation) is not pulled.
+                while new and tok and tok[0] in _NO_START:
+                    if ord(new[-1]) >= 0x2E80:
+                        tok = new[-1] + tok
+                        new = new[:-1]
+                    else:
+                        i = len(new)
+                        while i > 0 and ord(new[i - 1]) < 0x2E80 and new[i - 1] != " ":
+                            i -= 1
+                        word = new[i:]
+                        if not any(ch.isalnum() for ch in word):
+                            break
+                        tok = word + tok
+                        new = new[:i].rstrip()
+            # line-end pull (AFTER the start pull): pull trailing opening
+            # brackets down to the next line
+            while new and new[-1] in _NO_END:
+                tok = new[-1] + tok
+                new = new[:-1]
+            if new:
+                lines.append(new)
             cur = tok.lstrip() if tok == " " else tok
     if cur.strip():
         lines.append(cur.rstrip())

@@ -73,41 +73,54 @@ insertion).
   text layer). Render lock procedure: `render_lock.sh` (mkdir-atomic
   acquire, 5 s foreground tight poll, trap-based release, nohup
   detached + log polling); never touched another agent's lock.
-- Print PDF: `Lucerna-VOL8-ru-ja.pdf` — 25,029,896 B, sha256
-  `eb588dfe986dc688a490d3cf3b89460f0412292c4b4c07f07f2acd3335ee9091`
-  (~25 MB matches the W50 ru-ja precedent 25.8 MB — full CJK fonts
-  embedded by CairoSVG). Re-rendered 2026-12-08 06:29 UTC for the
-  palladium cascade fix (was 25,029,868 B,
-  `bb14bdfc4c0d615bade0a359d748bcf117d9aeeeb891c9c3f66426356a7edbaa`).
-- Web PDF: `Lucerna-VOL8-ru-ja-web.pdf` — 3,069,379 B, sha256
-  `bebd368bcee623f8da3fee9e92822c18de0117fdffc5fd0863d74e53e623405e`
-  (59,907 text bytes). Re-rendered 2026-12-08 06:30 UTC for the
-  palladium cascade fix (was 3,069,337 B,
-  `1c539b3ec2f26ca6119b331eb73b2eda940bd61fa8cf927be0171c3bfe453b25`,
-  59,857 text bytes).
+- Print PDF: `Lucerna-VOL8-ru-ja.pdf` — 856,602 B (slimmed, see
+  SLIM-LOG.md), sha256
+  `5223ef62a2338bb63b915779f698f6fb4ea672380b8724d398717177090d3115`
+  (fat CairoSVG render 25,028,094 B, sha256
+  `ed9237814e2b32fe82f473e808e4a2f476f41589c72c8190e807b41a8191ed92`).
+  Re-rendered 2026-12-10 11:44 UTC for the FIX3 kinsoku correction
+  (pull-down, see FIX3-LOG.md; FIX2 print was 856,600 B,
+  `664515a1a3206aa662029fc90ff2837b4222b5477ba2f270dece0b2094747e98`,
+  fat 25,028,093 B, `4dfd9a07…`).
+- Web PDF: `Lucerna-VOL8-ru-ja-web.pdf` — 1,056,725 B (flate-slimmed,
+  see SLIM-LOG.md), sha256
+  `8f9f40677142810e60341e182c028266eae48308a69f257f2fc00072dea536a2`
+  (59,906 text bytes). Re-rendered 2026-12-10 11:45 UTC for FIX3
+  (fat webpdf.py output 3,066,577 B, sha256
+  `ebbdc5a7d9cfcf773b3abbc665825cfa2dd7cf41081f6fa28b3facf6b14ab06a`;
+  FIX2 web was 1,056,706 B,
+  `05c52e9403d91a76ed66a848effc914baa1e42359017f34c64e9a613023030e4`,
+  fat 3,066,558 B, `1b9feb10…`, 59,907 text bytes).
 - Text export: `2026-w51-ru-ja.text.md`, 65,102 B, sha256
   `a8fa890d1ba02cb780df41664625068eeb3b7e36b6e900a36057ed08f505c1ca`
   (150 exercises, 288 blocks; exported from the build sources, not from
   the PDF; ex. 71 key `трилогия` unchanged; TO-FILL 10 occurrences).
-  Re-exported 2026-12-08 for the palladium cascade fix (was 65,054 B,
-  `bae213e6a311a020b75702a271b4a073522560359ede175777e4b9f203f8201b`);
-  diff vs the pre-fix export is exactly line 469, the palladium
-  sentence only.
+  Re-exported 2026-12-10 for FIX2: **byte-identical to the pre-fix file**
+  (same SHA); the font switch changed no text. Re-exported again
+  2026-12-10 for FIX3: **byte-identical again** (same SHA); the
+  pull-down changed no text.
 - ABSTRACT.txt: Japanese, one line, practice framing, no ASCII double
   quotes (543 B, sha256
   `e2262f3ccc740b29571c7df65e677af81f5c29bf250af1de1bdebd141114ea63`).
 
-## §5 — Edition SVG hashes (freeze baseline, final render)
+## §5 — Edition SVG hashes (freeze baseline, FIX3 render)
 
-- p1-pervaya `b742bb116800fd09`
-- p2-zhizn `585b90e1c55914e6`
-- p3-kultura `5ea444d668acde40`
-- p4-sport `c32b873b8f67b21e`
-- p5-molodezh `676a6c6940b1d029`
-- p6-razbor `a84eaadc56283036` (post cascade fix; was
-  `95a6becfc22f696f`)
-- p7-yazyk `a2dcb437cc32a14e`
-- p8-test `cc11fd2dc18f7f29`
+- p1-pervaya `f0245bef56e9ee6576362452f81727b3111a797265714cc231e47ebd9461e122`
+- p2-zhizn `a0272f8f1d2f094fc068fd77c4c4a87c97aa8d033c1b50ffda307c051e01f09a`
+- p3-kultura `b17d12a8dc0c2ff36c37c276b2650d80ee8f57204e5d79dff4d133446af6263e`
+- p4-sport `16f0cd2714885964ad16e20d2e3154c2fbf1687f3ff8c2ca60f945fb63fb2758`
+- p5-molodezh `526aa6069235657063a275b3e8f94df81febf4a311de21662e98e007f16cc455`
+- p6-razbor `368e1d9ae7a920e12fb7f6485971a2f603dc4d41169bf4fd08b7819e29ffd1c7`
+- p7-yazyk `cb6d155fedbb184bc6d7d4cee9d4311d669b5f7eb81335a35b6127bfb4021bb6`
+- p8-test `393f34a9060f91dd7282109eecd514c380cd3f25dc69f300547a3afe4c17a958`
+
+(FIX2 hashes differ from build 7 only in the font-family names —
+after normalising SC→JP the SVGs are byte-identical to build 7.
+FIX3: p1–p7 identical to FIX2; only p8 changed, by the one key 138
+reflow — see FIX3-LOG.md.
+Build-7 hashes: p1 `b742bb116800fd09`, p2 `585b90e1c55914e6`,
+p3 `5ea444d668acde40`, p4 `c32b873b8f67b21e`, p5 `676a6c6940b1d029`,
+p6 `a84eaadc56283036`, p7 `a2dcb437cc32a14e`, p8 `cc11fd2dc18f7f29`.)
 
 ## Gates (final render, 2026-12-07)
 
@@ -147,11 +160,60 @@ insertion).
 - pdftotext print vs web: byte-identical (59,907 B each, raw mode;
   107,989 B each with `-layout`). Re-verified 2026-12-08 after the
   cascade fix (was 59,857 B each).
-- Slim print PDF (gate artifact only, in scratch — the deliverable
-  print PDF stays the full CairoSVG render per SOP): JPEG passthrough
-  (A4 × 150 PPI, q80) + font dedup on a copy of the rebuilt print PDF
-  → 856,845 B (< 1 MB); pdftotext byte-identical to the print PDF.
-  (JPEG passthrough alone: 6,049,441 B; fonts dominate until dedup.)
+- Slim print PDF (build-7 record: gate artifact only, in scratch — the
+  deliverable print PDF stayed the full CairoSVG render per SOP):
+  JPEG passthrough (A4 × 150 PPI, q80) + font dedup on a copy of the
+  rebuilt print PDF → 856,845 B (< 1 MB); pdftotext byte-identical to
+  the print PDF. (JPEG passthrough alone: 6,049,441 B; fonts dominate
+  until dedup.) **FIX2 changes this: the slim print is now the shipped
+  print PDF — see SLIM-LOG.md.**
+- **FIX2 re-run (2026-12-10, see FIX2-LOG.md): all gates green,
+  identical to build 7 unless noted.** `verify-ru-ja.py` (new, adapted
+  from de-ja `verify.py`) rc=0, 27 PASS; freeze baseline 8/8; freeze
+  diff TOTAL added CJK 2,268 / added Latin 66 — identical to the
+  pre-fix diff; p8 extract 150/150, compare CLEAN; occlusion 0 flags
+  (selftest OK); gates.py 17/17 PASS rc=0 (every number identical to
+  build 7); check_core.py GOLDEN 8, BAD 0, gloss fails 0, collisions 0,
+  orphans 15 (same class); boxtitle 1 DEFECT + 1 OBSERVE (same two
+  inherited flags); spill 0 SPILL / 203 OBSERVE; style_check rc=0
+  (badges 135, 0 mismatches); pdf_edge_scan 0 TOUCH / 0 NEAR; .text.md
+  re-export byte-identical; registry pre- vs post-fix 0 differing
+  entries (all 150 keys identical); registry freeze vs core mismatch
+  exactly [150] (translated Q150 key, as in build 7). **Slim (shipped
+  PDFs, see SLIM-LOG.md):** web 3,066,558 → 1,056,706 B, 4/4 DCTDecode,
+  0 Flate, render diff worst 0.000350; print 25,028,093 → 6,047,638 →
+  856,600 B (< 1 MB), text byte-identical at each step. **JP font
+  verification:** fat print 16 CJKjp / 0 SC; shipped slim print 3 merged
+  CJKjp / 0 SC; web fat + slim 16 CJKJP / 0 SC; SVGs 222 serif JP + 278
+  sans JP / 0 SC; cards pixel-identical (0.000000) to a fresh JP-family
+  re-render and measurably different from the SC re-render (P7
+  0.000388). **Kinsoku re-sweep:** 1,551 visual lines, 58 raw flags,
+  **1 real violation** (P8 key 138, 「 at line end — pre-existing build-7
+  geometry, NOT fixed here; see FIX2-LOG.md Unresolved items);
+  strict-notes 0. **Simplified residue:** rendered text 0; build
+  sources only 8 hits in `svglib.py` comments (never rendered).
+- **FIX3 re-run (2026-12-10, see FIX3-LOG.md): all gates green,
+  identical to FIX2 unless noted.** `verify-ru-ja.py` rc=0, 27 PASS;
+  freeze baseline 8/8; freeze diff TOTAL added CJK 2,268 / added Latin
+  66 — identical to the pre-fix diff; p8 extract 150/150, compare
+  CLEAN; occlusion 0 flags (selftest OK); gates.py 17/17 PASS rc=0;
+  check_core.py GOLDEN 8, BAD 0, gloss fails 0, collisions 0, orphans
+  15 (same class); boxtitle 1 DEFECT + 1 OBSERVE (same two inherited
+  flags); spill 0 SPILL / 203 OBSERVE; style_check rc=0 (badges 135,
+  0 mismatches); pdf_edge_scan 0 TOUCH / 0 NEAR; .text.md re-export
+  byte-identical; registry pre- vs post-fix 0 differing entries (all
+  150 keys identical); registry freeze vs core mismatch exactly [150].
+  **Slim (shipped PDFs, see SLIM-LOG.md):** web 3,066,577 → 1,056,725 B,
+  4/4 DCTDecode, 0 Flate, render diff worst 0.000350; print 25,028,094
+  → 6,047,639 → 856,602 B (< 1 MB), text byte-identical at each step.
+  **JP font verification:** fat print 16 CJKjp / 0 SC; shipped slim
+  print 3 merged CJKjp / 0 SC; web fat + slim 16 CJKJP / 0 SC; SVGs 222
+  serif JP + 278 sans JP / 0 SC. **Kinsoku re-sweep:** 1,551 visual
+  lines, 57 raw flags, **0 real violations, 0 strict-notes** — the P8
+  key 138 「-at-line-end violation is fixed (see FIX3-LOG.md); the 57
+  are FIX2's 57 adjudicated non-violations, re-verified byte-identical.
+  **Simplified residue:** rendered text 0; build sources only 8 hits
+  in `svglib.py` comments (never rendered).
 - P8 min font: 9.75pt (both PDFs, PyMuPDF spans; matches core).
 - P8 keys LAST BASELINE y=2557.45 on the rendered P8 card
   (key 82, `82. «Чебурашка 3» выходит 1 января. — 主語＋動詞＋時`,
@@ -302,6 +364,18 @@ P8 keys (Russian key parts), `Страница N` page tags in quotes.
   proofread (round 2) is required before this edition can be called
   FINAL again; the coordinator dispatches it separately.
 - Fixes: see `FIX-LOG.md` (3 fixes — P1 bridge gloss, P2 word-card
-  spill, P6 palladium date).
+  spill, P6 palladium date) and `FIX2-LOG.md` (font SC → JP correction,
+  2026-12-10 — **this FIX2 INVALIDATES the round-2 FINAL the same way
+  the cascade fix invalidated round-1 FINAL**: the fix postdates it. A
+  FRESH full independent proofread is required before this edition can
+  be called FINAL again; the coordinator dispatches it separately.
+  The FIX2 agent also records 1 pre-existing true kinsoku violation
+  (P8 key 138, 「 at line end) for a separate kinsoku fix round —
+  see FIX2-LOG.md Unresolved items. That round is FIX3
+  (`FIX3-LOG.md`, kinsoku pull-down, 2026-12-10 — the violation is
+  fixed; **this FIX3 likewise INVALIDATES the round-2 FINAL**: a FRESH
+  full independent proofread is required before this edition can be
+  called FINAL again; the coordinator dispatches it separately.)
 - Independent proofread: round 1 FINAL (predates the cascade fix —
-  superseded); round 2 pending (this edition is ready for it).
+  superseded); round 2 FINAL (predates the FIX2 font correction —
+  superseded by FIX2, see above).
