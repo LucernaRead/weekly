@@ -112,8 +112,8 @@ print("P8 image ends", round(cy8, 1))
 
 # ================= keys =================
 p.hline(MX, RIGHT, 1320, OLIVE, 2)
-p.text(MX, 1358, "答案　答え合わせ — ページごとに、すべての答えに短い注つき", 25, "sans", True, OLIVE)
-p.text(RIGHT, 1358, "すべての注は日本語　✓ = ライティング課題", 19.5, "sans", False, GREY, anchor="end")
+p.text(MX, 1358, seg_title("答案　答え合わせ — ページごとに、すべての答えに短い注つき"), 25, "sans", True, OLIVE)
+p.text(RIGHT, 1358, seg_title("すべての注は日本語　✓ = ライティング課題"), 19.5, "sans", False, GREY, anchor="end")
 by_page = {}
 for e_ in REG:
     by_page.setdefault(e_["page"], []).append(e_)
