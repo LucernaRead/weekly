@@ -24,6 +24,329 @@ def reg_ex(level, typ, key, note=""):
                 "type": typ, "key": key, "note": note})
     return len(REG)
 
+# ---------------- Method C layer tagging (2026-12-11, zh-tw-ko proof) ----------------
+# In-band layer markers (U+E000 reader / U+E001 core) through svglib._runs /
+# _char_font: core Traditional Chinese stays on the TC face (TTC index 3,
+# _IDX UNCHANGED — unlike zh-tw-ja, this edition's core face does not
+# move); reader Korean goes to the KO face (TTC index 1). Segmentation
+# mirrors census.py v1 exactly (CENSUS.md); KR_FORM (empty — Hangul is
+# the only reader signal) and TC_TERMS are frozen from census.json —
+# they are edition-specific, regenerate per edition, do NOT copy to
+# another edition. Public names (seg_title / seg_note / seg_key /
+# seg_prose / mark_reader) so `from bslib4 import *` brings them into
+# the content files' scope. Markers are inserted at layer switches only
+# (_join_marked); a string with no switch carries no markers and renders
+# exactly as before. There is no seg_gloss here: this edition has no
+# " · " pair glosses — Flow.gloss strings are whole KO paragraphs and go
+# through seg_prose (in Flow.box).
+from svglib import LAYER_READER, LAYER_CORE
+import re as _re
+
+KR_FORM = frozenset('')
+TC_TERMS = frozenset(['(開放題，範文如下)', '2月19日', '50嵐', '《沙丘》星期二先上，《復聯》星期三接著來', '七股', '健康幣', '先看時間軸，再排一週的行程', '兌換', '冷氣團', '刪帳號', '劉德華', '劉德華星期五在紅館開唱', '勇士', '周杰倫', '四分之一', '國王', '封路', '年度回顧', '復仇者聯盟', '復聯', '復聯5', '新竹', '時間軸', '暖冬', '暖冬還沒走，首波冷氣團還沒來', '末日崛起', '極大期', '沙丘', '法厄同', '流星雨', '漲價', '火流星', '睡蓮', '短袖', '福袋', '福袋一袋249元，頭獎是台積電股票', '第三部', '臺北馬拉松星期日早上六點半起跑', '芙莉蓮', '莫內《睡蓮》來台北了', '莫內展', '藍莓文', '起跑', '輻射點', '金標籤', '限額', '雙子座流星雨今晚到極大', '電話', '領航猿', '馬拉松'])
+# KO_TITLE_CHARS: KR-form codepoints that never occur in TC text here.
+# (v1: empty — no Han-only Korean title piece needs a char set; the one
+# Han-only Korean title piece, '✓ = 작문 모범 답안', is handled by the
+# " = " legend rule in seg_title, not by a char set: its chars are
+# Hangul syllables, not Hanja at all.)
+KO_TITLE_CHARS = frozenset('')
+# T2_NO_FIRE_2ND: no TC + TC 2-piece title exists in this edition (the
+# box title is '練習例子　연습 예시', TC + KO). Kept empty so the audit
+# can add one if a TC + TC title turns up.
+T2_NO_FIRE_2ND = frozenset([])
+
+def _han(ch):
+    return ("\u4e00" <= ch <= "\u9fff" or "\u3400" <= ch <= "\u4dbf"
+            or "\U00020000" <= ch <= "\U0002a6df" or "\uf900" <= ch <= "\ufaff")
+
+def _hangul(ch):
+    return ("\uac00" <= ch <= "\ud7a3" or "\u1100" <= ch <= "\u11ff"
+            or "\u3130" <= ch <= "\u318f")
+
+def _has_hangul(s):
+    return any(_hangul(c) for c in s)
+
+def _join_marked(segs, start="core"):
+    """Join (layer, text) segments, emitting a marker only at a layer
+    switch. Empty segments are skipped. start is the layer in force
+    before the first segment (default core = no leading marker)."""
+    out, cur = [], start
+    for layer, t in segs:
+        if not t:
+            continue
+        if layer != cur:
+            out.append(LAYER_READER if layer == "reader" else LAYER_CORE)
+            cur = layer
+        out.append(t)
+    return "".join(out)
+
+def mark_reader(s):
+    """Tag a whole string as reader-layer (e.g. a KO instruction line)."""
+    return (LAYER_READER + s) if s else s
+
+def _is_tc_word(s):
+    if _has_hangul(s):
+        return False                       # KO word, not TC
+    if _re.fullmatch(r"[A-H][12]?", s):
+        return False                       # level codes
+    if _re.fullmatch(r"第\d+面", s):
+        return False                       # page markers
+    if _re.fullmatch(r"第\d+版", s):
+        return False                       # page markers (TC)
+    if _re.fullmatch(r"제\d+면", s):
+        return False                       # page markers (KO)
+    if _re.fullmatch(r"[A-Za-z0-9.\- /〜–—]+", s):
+        return False                       # Latin/digits
+    if _re.search(r"[A-Za-z]", s):
+        return False                       # mixed proper noun
+    return True
+
+def seg_title(s):
+    # Split on U+3000, " — " and "——"; the separator after each piece
+    # except the last stays attached to that piece (portable fix from
+    # ja-zh-cn). A piece containing a sentence terminator is split into
+    # sentences (quote-aware) and each sentence is classified by Hangul OR
+    # a KO-form char (KO_TITLE_CHARS). T2 (2nd piece READER when the 1st
+    # is a TC word) only applies to pieces without a terminator. " = "
+    # legend rule: a Han-only piece containing " = " is Korean discourse
+    # (the "✓ = X" legend defines X in the reader language) when another
+    # piece of the same string has Hangul — the only such string is the
+    # P8 keys header '모든 설명은 한국어　✓ = 작문 모범 답안'. Pieces
+    # marked ((N쪽)) skip the sentence split: their quoted sentence may
+    # be Han-only yet is KO discourse — the marker, not the sentence,
+    # identifies the line (no ((N쪽)) line exists in this edition; kept
+    # for parity with the proven implementation).
+    parts = _re.split(r"(\u3000| \u2014 |\u2014\u2014)", s)
+    pieces, seps = [], []
+    for i, p in enumerate(parts):
+        if i % 2 == 0:
+            pieces.append(p)
+        else:
+            seps.append(p)
+    out = []
+    for i, seg in enumerate(pieces):
+        sep = seps[i] if i < len(seps) else ""
+        if (any(c in "。！？" for c in seg)
+                and not _re.search(r"\(\(\d+쪽\)\)", seg)):
+            sents = _sentences(seg)
+            for j, sent in enumerate(sents):
+                layer = ("reader" if (_has_hangul(sent) or
+                                      any(c in KO_TITLE_CHARS for c in sent))
+                         else "core")
+                if j == len(sents) - 1:
+                    sent = sent + sep
+                out.append((layer, sent))
+        else:
+            if _has_hangul(seg) or any(c in KO_TITLE_CHARS for c in seg):
+                layer = "reader"
+            elif (" = " in seg and not _has_hangul(seg)
+                    and any(_has_hangul(q) for q in pieces)):
+                layer = "reader"
+            elif (i == 1 and len(pieces) == 2 and _is_tc_word(pieces[0])
+                    and seg not in T2_NO_FIRE_2ND):
+                layer = "reader"
+            else:
+                layer = "core"
+            out.append((layer, seg + sep))
+    return _join_marked(out)
+
+def _seg_quotes(s, base):
+    """Split 「...」 spans out as ("quote", span); resolved by the caller:
+    a Hangul span is a Korean phrase (reader), a Han-only span a quoted
+    TC term (core)."""
+    out, buf, i = [], "", 0
+    while i < len(s):
+        if s[i] == "\u300c":
+            j = s.find("\u300d", i)
+            if j == -1:
+                buf += s[i]; i += 1; continue
+            if buf:
+                out.append((base, buf)); buf = ""
+            out.append(("quote", s[i:j + 1]))
+            i = j + 1
+        else:
+            buf += s[i]; i += 1
+    if buf:
+        out.append((base, buf))
+    return out
+
+def _seg_note_list(s):
+    # Notes are Korean by construction in this edition (every note is a
+    # Korean explanation/translation of the key); " = " match notes split
+    # left CORE (the TC term) / right READER; 「」 spans split out and
+    # resolved inline (Hangul -> reader, Han-only -> core), matching the
+    # census pending resolutions. (No " = " notes exist in this edition;
+    # the branch is kept for parity with the proven implementation.)
+    def _resolve(segs):
+        out = []
+        for layer, t in segs:
+            if layer == "quote":
+                probe = t[1:-1]
+                out.append(("reader" if _has_hangul(probe) else "core", t))
+            else:
+                out.append((layer, t))
+        return out
+    if " = " in s:
+        left, right = s.split(" = ", 1)
+        return [("core", left + " = ")] + _resolve(_seg_quotes(right, "reader"))
+    return _resolve(_seg_quotes(s, "reader"))
+
+def seg_note(s):
+    return _join_marked(_seg_note_list(s))
+
+def seg_key(txt, typ=None):
+    # " ✓ " MUST be checked before " — ": the writing line's note contains
+    # " — ". Keys are TC in this edition (no 翻譯 exercises); notes are KO.
+    if " \u2713 " in txt:
+        head, note = txt.split(" \u2713 ", 1)
+        return _join_marked([("core", head + " \u2713 ")] + _seg_note_list(note))
+    if " \u2014 " in txt:
+        head, note = txt.split(" \u2014 ", 1)
+        m = _re.match(r"^(\d+)\. (.*)$", head)
+        n, key = m.group(1), m.group(2)
+        return _join_marked([("core", n + ". "), ("core", key), ("core", " \u2014 ")] + _seg_note_list(note))
+    return txt
+
+def _han_runs(s):
+    """Split s into alternating (is_han_run, text) pieces."""
+    out, buf, is_han = [], "", None
+    for ch in s:
+        h = _han(ch)
+        if is_han is None:
+            is_han, buf = h, ch
+        elif h == is_han:
+            buf += ch
+        else:
+            out.append((is_han, buf)); is_han, buf = h, ch
+    if buf:
+        out.append((is_han, buf))
+    return out
+
+def _sentences(chunk):
+    """Split chunk into sentences on 。！？ — but NOT on a terminator
+    inside 「」 or （） (a sentence-final 。 often sits inside the
+    closing quote — splitting there breaks the quote span, so
+    _seg_quotes can never recover the quoted TC text)."""
+    out, start, qd, pd = [], 0, 0, 0
+    for i, ch in enumerate(chunk):
+        if ch == "「":
+            qd += 1
+        elif ch == "」":
+            qd = max(0, qd - 1)
+        elif ch == "（":
+            pd += 1
+        elif ch == "）":
+            pd = max(0, pd - 1)
+        elif ch in "。！？" and qd == 0 and pd == 0:
+            out.append(chunk[start:i + 1])
+            start = i + 1
+    if start < len(chunk):
+        out.append(chunk[start:])
+    return out
+
+def _seg_parens_reader(s, base):
+    """Split （...） spans out as ("paren", span)."""
+    out, buf, i = [], "", 0
+    while i < len(s):
+        if s[i] == "\uff08":
+            j = s.find("\uff09", i)
+            if j == -1:
+                buf += s[i]; i += 1; continue
+            if buf:
+                out.append((base, buf)); buf = ""
+            out.append(("paren", s[i:j + 1]))
+            i = j + 1
+        else:
+            buf += s[i]; i += 1
+    if buf:
+        out.append((base, buf))
+    return out
+
+def seg_prose(s):
+    """Segment a free-prose string, " — "-split then sentence-first. A
+    sentence is READER iff it has Hangul or any Han char in KR_FORM, else
+    CORE. Inside a READER sentence: Han-runs -> CORE iff they contain a
+    known TC term, else READER; 「」 spans -> CORE unless Hangul; （）
+    spans -> CORE iff the content is a known TC term (the expl pattern
+    "KO word(TC term)", e.g. 유성우(流星雨)), else READER. Inside a CORE
+    sentence everything is CORE. The " — " split is structural: it
+    separates a TC head from a KO gloss — each side is then classified
+    on its own. Adjacent same-layer pieces merge (separators stay
+    attached).
+
+    '모범 답안：' prefix rule: the P8 writing model is a KO label
+    followed by a TC essay with no terminator between them, so the
+    sentence splitter would merge the label into the first TC sentence
+    and read the whole sentence READER. Split the label off as READER
+    and segment the rest normally. (Note: the expl parens in this
+    edition are HALFWIDTH, so they resolve via the Han-run rule, not
+    the paren rule; the paren rule is a guard for fullwidth parens.)"""
+    if s.startswith("\ubaa8\ubc94 \ub2f5\uc548\uff1a"):
+        _pre = "\ubaa8\ubc94 \ub2f5\uc548\uff1a"
+        return _join_marked([("reader", _pre)] + _seg_prose_list(s[len(_pre):]))
+    return _join_marked(_seg_prose_list(s))
+
+def _seg_prose_list(s):
+    out = []
+    chunks, start = [], 0
+    for m in _re.finditer(r" \u2014 ", s):
+        chunks.append(s[start:m.end()])
+        start = m.end()
+    chunks.append(s[start:])
+    for chunk in chunks:
+        for sent in _sentences(chunk):
+            out.extend(_seg_sentence(sent))
+    merged = []
+    for layer, t in out:
+        if merged and merged[-1][0] == layer:
+            merged[-1] = (layer, merged[-1][1] + t)
+        else:
+            merged.append((layer, t))
+    return merged
+
+def _seg_sentence(sent):
+    if not sent:
+        return []
+    sent_layer = "reader" if (_has_hangul(sent) or
+                              any(c in KR_FORM for c in sent if _han(c))) else "core"
+    if sent_layer == "core":
+        return [("core", sent)]
+    # READER sentence: split quotes/parens out, run-segment the rest.
+    segs = _seg_quotes(sent, "?")
+    _split = []
+    for layer, t in segs:
+        if layer == "quote":
+            _split.append((layer, t))
+        else:
+            _split.extend(_seg_parens_reader(t, "?"))
+    segs = _split
+    out = []
+    for layer, t in segs:
+        if layer == "quote":
+            probe = t[1:-1]
+            out.append(("reader" if _has_hangul(probe) else "core", t))
+        elif layer == "paren":
+            probe = t[1:-1]
+            # KO deviation from zh-tw-ja (reader-by-context): the expl
+            # pattern "KO word(TC term)" puts a TC term in parens inside
+            # a READER sentence. A paren whose stripped content IS a
+            # known TC term is CORE; anything else stays READER.
+            if probe.strip() in TC_TERMS:
+                verdict = "core"
+            else:
+                verdict = "reader"
+            out.append((verdict, t))
+        else:
+            for is_han, piece in _han_runs(t):
+                if not is_han:
+                    layer2 = out[-1][0] if out else "reader"
+                    out.append((layer2, piece))
+                else:
+                    verdict = "core" if any(term in piece for term in TC_TERMS) else "reader"
+                    out.append((verdict, piece))
+    return out
+
+
 # ---------------- images ----------------
 def img_uri(path):
     ext = "png" if path.lower().endswith(".png") else "jpeg"
@@ -37,7 +360,9 @@ def image(p, fname, x, y, w, h):
     return y + h
 
 def caption(p, x, y, w, fr, credit=""):
-    y = p.para(x, y + 24, fr, 19, "serif", False, GREY, w, 1.35)
+    # Method C: caption text is TC (seg_prose -> core, no-op); credit is
+    # Latin-only and stays unmarked.
+    y = p.para(x, y + 24, seg_prose(fr), 19, "serif", False, GREY, w, 1.35)
     if credit:
         y = p.para(x, y + 2, credit, 15.5, "sans", False, GREY, w, 1.3)
     return y
@@ -55,17 +380,20 @@ class BSPage4(Page):
         self.add(f'<rect width="{PW}" height="{PH}" fill="{PAPER}"/>')
 
     def band(self, title_left, title_right, sub=""):
+        # Method C: band titles are TC + KO gloss pairs -> seg_title.
         self.rect(88, 72, PW - 176, 110, fill=CLOTH)
-        self.text(118, 142, title_left, 46, "sans", True, ONCLOTH)
+        self.text(118, 142, seg_title(title_left), 46, "sans", True, ONCLOTH)
         self.text(PW - 118, 142, title_right, 46, "serif", True, ONCLOTH, anchor="end")
         if sub:
-            self.text(PW - 118, 168, sub, 18, "sans", False, GOOSE, anchor="end")
+            self.text(PW - 118, 168, seg_title(sub), 18, "sans", False, GOOSE, anchor="end")
         return 210
 
     def foot(self, n, total=8):
         self.hline(MX, RIGHT, 2596, LINE, 1.2)
-        self.text(MX, 2624, "Lucerna　繁體中文週報 VOL.8　繁體中文正文　한국어 설명", 17, "sans", False, GREY)
-        self.text(RIGHT, 2624, f"제{n}면／전체 {total}면", 17, "sans", False, GREY, anchor="end")
+        # Method C: paper name + 正文 CORE, "한국어 설명" READER; the
+        # page marker is Korean (READER, no Han).
+        self.text(MX, 2624, _join_marked([("core", "Lucerna　繁體中文週報 VOL.8　繁體中文正文　"), ("reader", "한국어 설명")]), 17, "sans", False, GREY)
+        self.text(RIGHT, 2624, mark_reader(f"제{n}면／전체 {total}면"), 17, "sans", False, GREY, anchor="end")
 
     def shead(self, x, y, s, w, size=29, color=OLIVE):
         self.text(x, y, s, size, "sans", True, color)
@@ -117,6 +445,13 @@ class Flow:
         return len(wrap(s, kind, bold, size, w, italic)) * size * lh
 
     def para(self, s, size=24, kind="serif", bold=False, fill=INK, lh=1.52, gap=10, split=True, italic=False):
+        # Method C choke point: P8 answer keys -> seg_key, everything
+        # else -> seg_prose. Titles/bylines/expl route through here
+        # (census records them as prose). Keys match ^N. + " — "/" ✓ ".
+        if _re.match(r"^\d+\. ", s) and (" \u2014 " in s or " \u2713 " in s):
+            s = seg_key(s)
+        else:
+            s = seg_prose(s)
         if not split:
             h = self._ph(s, size, kind, bold, self.w, lh, italic)
             self._fit(h + gap)
@@ -152,6 +487,8 @@ class Flow:
         return self.para(s, size, "sans", False, fill, 1.45, gap)
 
     def head(self, s, size=30, fill=OLIVE, gap=13):
+        # Method C: section heads are TC + KO gloss pairs -> seg_title.
+        s = seg_title(s)
         if text_w(s, "sans", True, size) > self.w:
             print(f"  !! HEAD TOO WIDE [{self.tag}]: {s[:40]}")
         h = size + 14 + gap
@@ -173,6 +510,12 @@ class Flow:
 
     def box(self, title, paras, fill=BOX, bsize=22, tsize=23, pad=18, gap=12):
         """paras: list of (text, kind, bold, fill, size, lh). Height pre-measured."""
+        # Method C: box title is a TC + KO pair -> seg_title; paras are
+        # prose (covers f.gloss, which routes through box). Segment
+        # BEFORE measuring so _ph matches the drawn lines.
+        if title:
+            title = seg_title(title)
+        paras = [(seg_prose(_t), _k, _b, _f, _s, _lh) for (_t, _k, _b, _f, _s, _lh) in paras]
         iw = self.w - 2 * pad
         total = pad + (tsize + 10 if title else 0)
         for (t, k, b, f, s, lh) in paras:
@@ -195,6 +538,14 @@ class Flow:
 
     def ex(self, level, typ, key, note, body, opts=None, instr=None, size=23, gap=11):
         n = reg_ex(level, typ, key, note)
+        # Method C: body/opts are TC prose (seg_prose -> core, no-op);
+        # instr is a KO instruction line -> reader. Segment BEFORE
+        # measuring so _ph matches the drawn lines.
+        body = seg_prose(body)
+        if opts:
+            opts = [seg_prose(o) for o in opts]
+        if instr:
+            instr = mark_reader(instr)
         hh = 36
         bh = self._ph(body, size, "serif", False, self.w, 1.45)
         oh = 0
@@ -217,6 +568,13 @@ class Flow:
     def match_set(self, level, typ, lefts, rights, keys, notes, instr=None, gap=14):
         """lefts numbered (each registered), rights lettered a/b/c... printed once."""
         nums = [reg_ex(level, typ, k, nt) for k, nt in zip(keys, notes)]
+        # Method C: lefts/rights are TC (seg_prose -> core, no-op);
+        # instr is a KO instruction line -> reader. Segment BEFORE
+        # measuring so wrap() matches the drawn lines.
+        lefts = [seg_prose(l) for l in lefts]
+        rights = [seg_prose(r) for r in rights]
+        if instr:
+            instr = mark_reader(instr)
         # measure with the same math used to draw (explicit baselines)
         total = 40 + len(lefts) * 37 + 8
         for r in rights:

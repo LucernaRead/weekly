@@ -89,7 +89,7 @@ by = caption(p, rx, 208 + 300 + 6, CW, "一百多年前的維多利亞港（資�
         "Photo: Unknown author — Public domain (Wikimedia Commons)") + 18
 p.rect(rx, by, CW, 470, fill=BOX)
 yy = by + 18
-p.text(rx + 22, yy + 26, "年度回顧小檔　연말 결산 파일", 25, "sans", True, OLIVE); yy += 56
+p.text(rx + 22, yy + 26, seg_title("年度回顧小檔　연말 결산 파일"), 25, "sans", True, OLIVE); yy += 56
 for t in [
 "上線：12月2日到3日",
 "本地榜單：周杰倫、MrBeast稱霸",
@@ -97,16 +97,16 @@ for t in [
 "藍莓文：超過6萬讚，ETtoday熱門第1",
 "平價替代：秋刀魚、葡萄、青花菜",
 ]:
-    yy = p.para(rx + 22, yy + 24, t, 22.5, "serif", False, INK, CW - 44, 1.32) + 8
+    yy = p.para(rx + 22, yy + 24, seg_prose(t), 22.5, "serif", False, INK, CW - 44, 1.32) + 8
 p.rect(rx, by + 488, CW, 250, fill=BOX)
 yy = by + 488 + 18
-p.text(rx + 22, yy + 26, "你呢？　여러분은요?", 25, "sans", True, OLIVE); yy += 54
-yy = p.para(rx + 22, yy + 24, "你的年度回顧第一名是誰？藍莓實測，你敢試一個月嗎？", 22.5, "serif", False, INK, CW - 44, 1.36) + 4
-p.para(rx + 22, yy + 21, "연말 결산 1위는 누구인가? 블루베리 실험, 한 달 동안 해 볼 용기가 있나?", 20, "sans", False, GREY, CW - 44, 1.3)
+p.text(rx + 22, yy + 26, seg_title("你呢？　여러분은요?"), 25, "sans", True, OLIVE); yy += 54
+yy = p.para(rx + 22, yy + 24, seg_prose("你的年度回顧第一名是誰？藍莓實測，你敢試一個月嗎？"), 22.5, "serif", False, INK, CW - 44, 1.36) + 4
+p.para(rx + 22, yy + 21, seg_title("연말 결산 1위는 누구인가? 블루베리 실험, 한 달 동안 해 볼 용기가 있나?"), 20, "sans", False, GREY, CW - 44, 1.3)
 by3 = by + 488 + 250 + 18
 p.rect(rx, by3, CW, 418, fill=BOX)
 yy = by3 + 18
-p.text(rx + 22, yy + 26, "動漫展小檔　애니메이션 파일", 25, "sans", True, OLIVE); yy += 56
+p.text(rx + 22, yy + 26, seg_title("動漫展小檔　애니메이션 파일"), 25, "sans", True, OLIVE); yy += 56
 for t in [
 "芙莉蓮：11月24日到2027年1月3日",
 "地點：旺角創興廣場，5大展區",
@@ -114,11 +114,11 @@ for t in [
 "孤獨搖滾：11月13日起，啟德雙子匯",
 "工展會：12月12日到2027年1月4日",
 ]:
-    yy = p.para(rx + 22, yy + 24, t, 22.5, "serif", False, INK, CW - 44, 1.32) + 8
+    yy = p.para(rx + 22, yy + 24, seg_prose(t), 22.5, "serif", False, INK, CW - 44, 1.32) + 8
 by4 = by3 + 436
 p.rect(rx, by4, CW, 570, fill=BOX)
 yy = by4 + 18
-p.text(rx + 22, yy + 26, "福袋小檔　럭키백 파일", 25, "sans", True, OLIVE); yy += 56
+p.text(rx + 22, yy + 26, seg_title("福袋小檔　럭키백 파일"), 25, "sans", True, OLIVE); yy += 56
 for t in [
 "開賣：12月1日，一袋249元",
 "限量：10萬袋",
@@ -127,8 +127,8 @@ for t in [
 "二獎：台積電10股，300名，開卡立即抽",
 "登錄抽開獎：2027年2月19日",
 ]:
-    yy = p.para(rx + 22, yy + 24, t, 22.5, "serif", False, INK, CW - 44, 1.32) + 8
-yy = p.para(rx + 22, yy + 21, "럭키백: NT$249, 10만 봉지. 1등: TSMC 주식 1주(2명). 추첨은 2027년 2월 19일.", 20, "sans", False, GREY, CW - 44, 1.3)
+    yy = p.para(rx + 22, yy + 24, seg_prose(t), 22.5, "serif", False, INK, CW - 44, 1.32) + 8
+yy = p.para(rx + 22, yy + 21, seg_title("럭키백: NT$249, 10만 봉지. 1등: TSMC 주식 1주(2명). 추첨은 2027년 2월 19일."), 20, "sans", False, GREY, CW - 44, 1.3)
 p.foot(5)
 p.save(f"{OUT}/p5-youth.svg")
 print("P5 saved, exercises so far:", len(REG))
@@ -153,7 +153,7 @@ f.end_report()
 # ---- chart: Dec 14-20 timeline (7 days, 6 intervals) ----
 chy = 900
 p.hline(MX, COLX[0] + 3 * CW + 2 * GUT, chy - 18, OLIVE, 2)
-p.text(MX, chy + 28, "12月14日到20日時間軸　일주일을 타임라인에 — 모든 큰 날짜를 한 줄로", 27, "sans", True, OLIVE)
+p.text(MX, chy + 28, seg_title("12月14日到20日時間軸　일주일을 타임라인에 — 모든 큰 날짜를 한 줄로"), 27, "sans", True, OLIVE)
 X0, X1 = MX + 100, COLX[0] + 3 * CW + 2 * GUT - 40
 DAY = (X1 - X0) / 6.0
 AXIS = chy + 96
@@ -161,15 +161,15 @@ p.hline(X0, X1, AXIS, INK, 2)
 for i, d in enumerate(["12/14", "12/15", "12/16", "12/17", "12/18", "12/19", "12/20"]):
     x = X0 + i * DAY
     p.add(f'<line x1="{x}" y1="{AXIS - 8}" x2="{x}" y2="{AXIS + 8}" stroke="{INK}" stroke-width="2"/>')
-    p.text(x, AXIS + 38, d, 20, "serif", False, INK, anchor="middle")
+    p.text(x, AXIS + 38, seg_prose(d), 20, "serif", False, INK, anchor="middle")
 EVENTS = [(0, "流星雨"), (1, "沙丘"), (2, "復聯5"), (4, "劉德華"), (6, "馬拉松")]
 for idx, name in EVENTS:
     x = X0 + idx * DAY
     p.add(f'<circle cx="{x}" cy="{AXIS}" r="9" fill="{OLIVE}" stroke="{INK}" stroke-width="1.5"/>')
-    p.text(x, AXIS - 22, name, 21, "serif", True, INK, anchor="middle")
+    p.text(x, AXIS - 22, seg_prose(name), 21, "serif", True, INK, anchor="middle")
 chart_end = AXIS + 62
-p.text(MX, chart_end + 24, "12/14 流星雨極大 · 12/15 沙丘上映 · 12/16 復聯5上映 · 12/18 劉德華、德國市集桃園場 · 12/20 馬拉松。", 21, "serif", False, GREY)
-p.text(MX, chart_end + 56, "이번 주 큰일: 유성우, 듄, 어벤져스 5, 류더화, 독일 마켓 타오위안 회장, 마라톤.", 20, "sans", False, GREY)
+p.text(MX, chart_end + 24, seg_prose("12/14 流星雨極大 · 12/15 沙丘上映 · 12/16 復聯5上映 · 12/18 劉德華、德國市集桃園場 · 12/20 馬拉松。"), 21, "serif", False, GREY)
+p.text(MX, chart_end + 56, seg_title("이번 주 큰일: 유성우, 듄, 어벤져스 5, 류더화, 독일 마켓 타오위안 회장, 마라톤."), 20, "sans", False, GREY)
 
 e = Flow(p, [(COLX[i], CW) for i in range(3)], int(chart_end) + 96, 2560, tag="P6-ex")
 e.head("看圖答題　타임라인을 읽고 답하기", 25)
@@ -222,7 +222,7 @@ rx = COLX[3]
 by = 208
 p.rect(rx, by, CW, 760, fill=BOX)
 yy = by + 18
-p.text(rx + 22, yy + 26, "數字一覽　숫자로 보기", 25, "sans", True, OLIVE); yy += 56
+p.text(rx + 22, yy + 26, seg_title("數字一覽　숫자로 보기"), 25, "sans", True, OLIVE); yy += 56
 for t in [
 "流星雨：12月14日22:00極大，每小時150顆",
 "沙丘：12月15日上映，復聯5：12月16日",
@@ -234,13 +234,13 @@ for t in [
 "工展會：超過900攤，門票10元",
 "莫內展：57件真跡、53位藝術家",
 ]:
-    yy = p.para(rx + 22, yy + 24, t, 22.5, "serif", False, INK, CW - 44, 1.32) + 8
+    yy = p.para(rx + 22, yy + 24, seg_prose(t), 22.5, "serif", False, INK, CW - 44, 1.32) + 8
 by2 = by + 760 + 18
 p.rect(rx, by2, CW, 504, fill=BOX)
 yy = by2 + 18
-p.text(rx + 22, yy + 26, "看流星雨三問　세 가지 질문", 25, "sans", True, OLIVE); yy += 56
-yy = p.para(rx + 22, yy + 24, "第一，時間幾點？極大期是晚上10點，凌晨2時前後最多。第二，地點在哪裡？河濱公園、合歡山、墾丁、鹿野高台。第三，穿什麼？晚上冷，厚外套不能少。三個問題問完，再出門。", 22, "serif", False, INK, CW - 44, 1.36) + 6
-p.para(rx + 22, yy + 21, "유성우를 보러 가기 전 세 가지를 물어보자: 몇 시? 어디서? 무엇을 입을까? 밤은 추우니 두꺼운 외투는 필수다.", 19.5, "sans", False, GREY, CW - 44, 1.35)
+p.text(rx + 22, yy + 26, seg_title("看流星雨三問　세 가지 질문"), 25, "sans", True, OLIVE); yy += 56
+yy = p.para(rx + 22, yy + 24, seg_prose("第一，時間幾點？極大期是晚上10點，凌晨2時前後最多。第二，地點在哪裡？河濱公園、合歡山、墾丁、鹿野高台。第三，穿什麼？晚上冷，厚外套不能少。三個問題問完，再出門。"), 22, "serif", False, INK, CW - 44, 1.36) + 6
+p.para(rx + 22, yy + 21, seg_title("유성우를 보러 가기 전 세 가지를 물어보자: 몇 시? 어디서? 무엇을 입을까? 밤은 추우니 두꺼운 외투는 필수다."), 19.5, "sans", False, GREY, CW - 44, 1.35)
 p.foot(6)
 p.save(f"{OUT}/p6-deep.svg")
 print("P6 saved, exercises so far:", len(REG))

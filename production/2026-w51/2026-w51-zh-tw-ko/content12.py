@@ -19,20 +19,20 @@ os.makedirs(OUT, exist_ok=True)
 CURPAGE[0] = 1
 p = BSPage4()
 # top strip (SOP 1.1): VOL left, region centre, dates right, full-width spaces
-p.text(MX, 92, "VOL.8　繁體中文版", 17, "sans", True, OLIVE, spacing=1.7)
-p.text(975, 92, "台灣　香港　타이완과 홍콩", 17, "sans", False, GREY, anchor="middle", spacing=1.7)
-p.text(RIGHT, 92, "2026年12月14日至12月20日", 17, "sans", False, GREY, anchor="end", spacing=1.7)
+p.text(MX, 92, seg_title("VOL.8　繁體中文版"), 17, "sans", True, OLIVE, spacing=1.7)
+p.text(975, 92, seg_title("台灣　香港　타이완과 홍콩"), 17, "sans", False, GREY, anchor="middle", spacing=1.7)
+p.text(RIGHT, 92, seg_title("2026年12月14日至12月20日"), 17, "sans", False, GREY, anchor="end", spacing=1.7)
 p.text(975, 262, "Lucerna", 196, "serif", True, INK, anchor="middle", family="UnifrakturMaguntia")
-p.text(975, 330, "繁體中文週報　VOL.8　流星雨　雙片對決　馬拉松", 36, "serif", True, OLIVE, anchor="middle", spacing=11.5)
-p.text(975, 372, "繁體中文正文　한국어 설명", 16, "sans", False, GREY, anchor="middle")
+p.text(975, 330, seg_prose("繁體中文週報　VOL.8　流星雨　雙片對決　馬拉松"), 36, "serif", True, OLIVE, anchor="middle", spacing=11.5)
+p.text(975, 372, seg_title("繁體中文正文　한국어 설명"), 16, "sans", False, GREY, anchor="middle")
 p.hline(MX, RIGHT, 420, OLIVE, 2)
 moth(p, 975, 420)
-p.text(MX, 490, "頭條　톱 기사", 17, "sans", True, OLIVE)
+p.text(MX, 490, seg_title("頭條　톱 기사"), 17, "sans", True, OLIVE)
 hl = "今晚流星雨，抬頭就能看"
-p.text(975, 570, hl, 60, "serif", True, INK, anchor="middle", spacing=-0.7)
+p.text(975, 570, seg_prose(hl), 60, "serif", True, INK, anchor="middle", spacing=-0.7)
 if text_w(hl, "serif", True, 60) > RIGHT - MX:
     print("P1 HEADLINE TOO WIDE", text_w(hl, "serif", True, 60))
-p.text(975, 618, "12月14日晚上10點極大　每小時上看150顆　月亮提早下山", 27, "serif", False, GREY, anchor="middle")
+p.text(975, 618, seg_prose("12月14日晚上10點極大　每小時上看150顆　月亮提早下山"), 27, "serif", False, GREY, anchor="middle")
 
 f = Flow(p, [(COLX[0], 3 * CW + 2 * GUT)], 660, 1935, tag="P1-lead")
 f.title("今晚抬頭，看流星雨", 32)
@@ -51,7 +51,7 @@ rx = COLX[3]
 by = 660
 p.rect(rx, by, CW, 470, fill=BOX)
 yy = by + 18
-p.text(rx + 22, yy + 26, "流星雨小表　유성우 파일", 25, "sans", True, OLIVE); yy += 56
+p.text(rx + 22, yy + 26, seg_title("流星雨小表　유성우 파일"), 25, "sans", True, OLIVE); yy += 56
 for t in [
 "極大：12月14日（一）22:00左右",
 "數量：每小時上看150顆",
@@ -60,11 +60,11 @@ for t in [
 "母體：小行星3200法厄同",
 "地點：河濱公園、合歡山、墾丁",
 ]:
-    yy = p.para(rx + 22, yy + 24, t, 22.5, "serif", False, INK, CW - 44, 1.32) + 8
+    yy = p.para(rx + 22, yy + 24, seg_prose(t), 22.5, "serif", False, INK, CW - 44, 1.32) + 8
 by2 = by + 488
 p.rect(rx, by2, CW, 580, fill=BOX)
 yy = by2 + 18
-p.text(rx + 22, yy + 26, "本週大事　이번 주 소식", 25, "sans", True, OLIVE); yy += 58
+p.text(rx + 22, yy + 26, seg_title("本週大事　이번 주 소식"), 25, "sans", True, OLIVE); yy += 58
 for t in [
 "週一 12/14 雙子座流星雨極大22:00",
 "週二 12/15 《沙丘：第三部》上映",
@@ -73,12 +73,12 @@ for t in [
 "週六 12/19 勇士主場、耶誕早餐跑",
 "週日 12/20 臺北馬拉松06:30、張杰啟德",
 ]:
-    yy = p.para(rx + 22, yy + 24, t, 22.5, "serif", False, INK, CW - 44, 1.3) + 9
+    yy = p.para(rx + 22, yy + 24, seg_prose(t), 22.5, "serif", False, INK, CW - 44, 1.3) + 9
 by3 = by2 + 598
 p.rect(rx, by3, CW, 250, fill=BOX)
 yy = by3 + 18
-p.text(rx + 22, yy + 26, "本週一詞　이번 주 단어", 25, "sans", True, OLIVE); yy += 56
-p.para(rx + 22, yy + 21, "「極大期」 — 유성우가 가장 많이 떨어지는 때. 쌍둥이자리 유성우는 12월 14일 밤 10시에 극대기에 이른다.", 20, "sans", False, GREY, CW - 44, 1.35)
+p.text(rx + 22, yy + 26, seg_title("本週一詞　이번 주 단어"), 25, "sans", True, OLIVE); yy += 56
+p.para(rx + 22, yy + 21, seg_title("「極大期」 — 유성우가 가장 많이 떨어지는 때. 쌍둥이자리 유성우는 12월 14일 밤 10시에 극대기에 이른다."), 20, "sans", False, GREY, CW - 44, 1.35)
 
 q = Flow(p, [(COLX[i], CW) for i in range(4)], 2035, 2560, tag="P1-quiz")
 q.head("快速測驗　빠른 퀴즈", 25)
@@ -185,7 +185,7 @@ caption(p, rx, 208 + 300 + 6, CW, "冷空氣一波波，早晚溫差大，出門
 by = 208 + 300 + 96
 p.rect(rx, by, CW, 540, fill=BOX)
 yy = by + 18
-p.text(rx + 22, yy + 26, "事實框　이번 주 사실", 24, "sans", True, OLIVE); yy += 56
+p.text(rx + 22, yy + 26, seg_title("事實框　이번 주 사실"), 24, "sans", True, OLIVE); yy += 56
 for t in [
 "暖冬：12月初白天31到32°C",
 "冷氣團：台北最低溫14°C以下才算",
@@ -193,18 +193,18 @@ for t in [
 "LINE：12月31日23:59前綁電話",
 "健康幣：滿1,000幣，逾1.5萬處兌換",
 ]:
-    yy = p.para(rx + 22, yy + 24, t, 22.5, "serif", False, INK, CW - 44, 1.32) + 8
+    yy = p.para(rx + 22, yy + 24, seg_prose(t), 22.5, "serif", False, INK, CW - 44, 1.32) + 8
 p.rect(rx, by + 558, CW, 250, fill=BOX)
 yy = by + 558 + 18
-p.text(rx + 22, yy + 26, "你呢？　여러분은요?", 25, "sans", True, OLIVE); yy += 54
-yy = p.para(rx + 22, yy + 24, "12月還穿短袖，你覺得暖冬好還是不好？LINE帳號綁電話了嗎？寫信告訴我們，來信請見第7版讀者園地。", 22.5, "serif", False, INK, CW - 44, 1.36) + 4
-p.para(rx + 22, yy + 21, "따뜻한 겨울이 좋나, 나쁘나? LINE 전화번호 연결했나? 적어서 보내 줘.", 20, "sans", False, GREY, CW - 44, 1.3)
+p.text(rx + 22, yy + 26, seg_title("你呢？　여러분은요?"), 25, "sans", True, OLIVE); yy += 54
+yy = p.para(rx + 22, yy + 24, seg_prose("12月還穿短袖，你覺得暖冬好還是不好？LINE帳號綁電話了嗎？寫信告訴我們，來信請見第7版讀者園地。"), 22.5, "serif", False, INK, CW - 44, 1.36) + 4
+p.para(rx + 22, yy + 21, seg_title("따뜻한 겨울이 좋나, 나쁘나? LINE 전화번호 연결했나? 적어서 보내 줘."), 20, "sans", False, GREY, CW - 44, 1.3)
 by3 = by + 558 + 250 + 18
 p.rect(rx, by3, CW, 480, fill=BOX)
 yy = by3 + 18
-p.text(rx + 22, yy + 26, "本週天氣　이번 주 날씨（待補）", 25, "sans", True, OLIVE); yy += 56
-yy = p.para(rx + 22, yy + 24, "截至12月7日，台北還沒有首波大陸冷氣團。預報說12月14日前後有降溫訊號，但強度未必達到冷氣團標準。12月14日到20日逐日氣溫，待中央氣象署一週預報公布後補上。", 22.5, "serif", False, INK, CW - 44, 1.36) + 4
-p.para(rx + 22, yy + 21, "No cold air mass yet as of Dec 7. A cooling signal is expected around Dec 14. Daily temperatures Dec 14-20: TO-FILL after the CWA weekly forecast.", 20, "sans", False, GREY, CW - 44, 1.3)
+p.text(rx + 22, yy + 26, seg_title("本週天氣　이번 주 날씨（待補）"), 25, "sans", True, OLIVE); yy += 56
+yy = p.para(rx + 22, yy + 24, seg_prose("截至12月7日，台北還沒有首波大陸冷氣團。預報說12月14日前後有降溫訊號，但強度未必達到冷氣團標準。12月14日到20日逐日氣溫，待中央氣象署一週預報公布後補上。"), 22.5, "serif", False, INK, CW - 44, 1.36) + 4
+p.para(rx + 22, yy + 21, seg_title("No cold air mass yet as of Dec 7. A cooling signal is expected around Dec 14. Daily temperatures Dec 14-20: TO-FILL after the CWA weekly forecast."), 20, "sans", False, GREY, CW - 44, 1.3)
 p.foot(2)
 p.save(f"{OUT}/p2-life.svg")
 print("P2 saved, exercises so far:", len(REG))
