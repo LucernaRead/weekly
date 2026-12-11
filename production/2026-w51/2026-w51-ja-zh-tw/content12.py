@@ -12,7 +12,7 @@ p = BSPage4()
 
 # top strip
 p.text(MX, 92, "VOL.8　第8号", 23, "sans", True, OLIVE)
-p.text(975, 92, "毎週、日本語で　每週一期　日本人が読んでいる日本語を読む", 21, "sans", False, GREY, anchor="middle")
+p.text(975, 92, seg_title("毎週、日本語で　每週一期　日本人が読んでいる日本語を読む"), 21, "sans", False, GREY, anchor="middle")
 p.text(RIGHT, 92, "2026年12月14日（月）〜12月20日（日）", 23, "sans", False, GREY, anchor="end")
 p.hline(MX, RIGHT, 112, OLIVE, 1.6)
 p.text(975, 262, "Lucerna", 196, family="UnifrakturMaguntia", anchor="middle")
@@ -30,7 +30,7 @@ p.text(RIGHT - 30, 568, "極大は14日（月）23時ごろ", 21, "sans", False,
 
 # ---- headline (span cols 0-2) ----
 hy = 590
-p.text(MX, hy + 26, "トップニュース　頭條", 22, "sans", True, OLIVE)
+p.text(MX, hy + 26, seg_title("トップニュース　頭條"), 22, "sans", True, OLIVE)
 hy = p.para(MX, hy + 92, "『VIVANT』、公開3日で58億円", 56, "serif", True, INK, 1388, 1.06)
 p.text(MX, hy + 30, "日本で公開された映画の史上最高の記録です", 25, "serif", False, GREY)
 hy += 46
@@ -84,12 +84,12 @@ for i, t in enumerate(topics):
 yy_n = p.para(gx + 22, byy + 24, "興収の記録は、興行通信社の調べです。", 19, "serif", False, GREY, gw - 44, 1.35)
 yy_n2 = p.para(gx + 22, yy_n + 24, "流星群の見頃は、国立天文台の発表です。", 19, "serif", False, GREY, gw - 44, 1.35)
 p.text(gx + 22, gy + 636, "出典：各発表・予報の日付は記事の中にあります", 17, "sans", False, GREY)
-p.text(gx + 22, gy + 664, "來源與日期見各篇文章", 19, "sans", False, GREY)
+p.text(gx + 22, gy + 664, mark_reader("來源與日期見各篇文章"), 19, "sans", False, GREY)
 
 # ---- contents (col 3) ----
 sy = 1306
 p.rect(gx, sy, gw, 330, fill=BOX)
-p.text(gx + 22, sy + 40, "この号の内容　本期目錄", 24, "sans", True, OLIVE)
+p.text(gx + 22, sy + 40, seg_title("この号の内容　本期目錄"), 24, "sans", True, OLIVE)
 som = [
     ("2面", "年末のお金と宝くじ", "A2"),
     ("3面", "今年の漢字と紅白", "A2→B1"),
@@ -108,10 +108,10 @@ for pg, t, lv in som:
 
 # ---- word of the week (col 3) ----
 my = 1646
-p.text(gx, my + 24, "今週のことば　本週單詞", 22, "sans", True, OLIVE)
+p.text(gx, my + 24, seg_title("今週のことば　本週單詞"), 22, "sans", True, OLIVE)
 p.hline(gx, gx + gw, my + 38, OLIVE, 2)
 y2 = p.para(gx, my + 76, "「興行収入（こうぎょうしゅうにゅう）」 — 映画のチケットの売り上げです。『VIVANT』は、公開3日で58億円の興行収入でした。", 21.5, "serif", False, INK, gw, 1.4)
-p.para(gx, y2 + 28, "興行收入＝ 電影票房收入。", 19, "sans", False, GREY, gw, 1.35)
+p.para(gx, y2 + 28, mark_reader("興行收入＝ 電影票房收入。"), 19, "sans", False, GREY, gw, 1.35)
 
 # ---- row B ----
 p.hline(MX, RIGHT, 1884, LINE, 1.2)
@@ -130,7 +130,7 @@ f2.end_report()
 # col 3 brief box
 bx = COLX[3]
 p.rect(bx, 1908, CW, 430, fill=BOX)
-p.text(bx + 22, 1938, "短いニュース　快訊", 24, "sans", True, OLIVE)
+p.text(bx + 22, 1938, seg_title("短いニュース　快訊"), 24, "sans", True, OLIVE)
 brefs = [
     ("ちいかわ", "興収193.6億円を突破しました。200億円を目指します。（3面）"),
     ("日銀", "17日（木）・18日（金）に決定会合。利上げへ。（6面）"),
@@ -144,8 +144,8 @@ for h, b in brefs:
 # ---- lightning quiz ----
 qy = 2346
 p.hline(MX, RIGHT, qy, OLIVE, 2)
-p.text(MX, qy + 36, "クイズ　閃電問答", 26, "sans", True, OLIVE)
-p.text(RIGHT, qy + 36, "讀頭版，選出正確答案　答案見第 8 版", 20, "sans", False, GREY, anchor="end")
+p.text(MX, qy + 36, seg_title("クイズ　閃電問答"), 26, "sans", True, OLIVE)
+p.text(RIGHT, qy + 36, mark_reader("讀頭版，選出正確答案　答案見第 8 版"), 20, "sans", False, GREY, anchor="end")
 qf = Flow(p, [(COLX[i], CW) for i in range(4)], qy + 54, 2540, tag="P1-quiz")
 qf.ex("A2", "單選", "A", "VIVANT在12月4日上映",
       "『VIVANT』はいつ公開されましたか。 A. 12月4日　B. 12月1日　C. 12月14日", size=21)
@@ -212,17 +212,17 @@ etvous = "あなたは？年末ジャンボを、買いますか。買ったら�
 eh = 62 + len(wrap(etvous, "serif", False, 21.5, CW - 44)) * 30.5 + 12 + len(wrap("你呢？會買年末巨獎嗎？如果中了，打算用來做什麼？寫兩句日語寄來。", "sans", False, 20, CW - 44)) * 29 + 20
 p.rect(ix, ey3, CW, eh, fill=BOX)
 yy3 = ey3 + 16
-p.text(ix + 22, yy3 + 26, "あなたは？　說說你自己", 24, "sans", True, OLIVE)
+p.text(ix + 22, yy3 + 26, seg_title("あなたは？　說說你自己"), 24, "sans", True, OLIVE)
 yy3 += 52
 yy3 = p.para(ix + 22, yy3 + 21, etvous, 21.5, "serif", False, INK, CW - 44, 1.42) + 10
-p.para(ix + 22, yy3 + 20, "你呢？會買年末巨獎嗎？如果中了，打算用來做什麼？寫兩句日語寄來。", 20, "sans", False, GREY, CW - 44, 1.42)
+p.para(ix + 22, yy3 + 20, mark_reader("你呢？會買年末巨獎嗎？如果中了，打算用來做什麼？寫兩句日語寄來。"), 20, "sans", False, GREY, CW - 44, 1.42)
 print("P2 col3 ends", ey3 + eh)
 
 # ---- season words strip ----
 dy = 1566
 p.hline(MX, RIGHT, dy - 12, OLIVE, 2)
-p.text(MX, dy + 28, "12月のことば　12月詞語", 28, "sans", True, OLIVE)
-p.text(RIGHT, dy + 28, "年末のお金の4つの言葉　關於年末錢的四個詞", 20, "sans", False, GREY, anchor="end")
+p.text(MX, dy + 28, seg_title("12月のことば　12月詞語"), 28, "sans", True, OLIVE)
+p.text(RIGHT, dy + 28, seg_title("年末のお金の4つの言葉　關於年末錢的四個詞"), 20, "sans", False, GREY, anchor="end")
 words = [
     ("給付金（きゅうふきん）", "国からもらうお金", "從國家領取的錢"),
     ("減税（げんぜい）", "税金が減ること", "稅金減少"),
@@ -234,14 +234,14 @@ for i, (t, lab, cn) in enumerate(words):
     p.rect(bx, dy + 52, CW, 150, fill=BOX)
     p.text(bx + 22, dy + 106, t, 28, "serif", True, OLIVE)
     yy = p.para(bx + 22, dy + 140, lab, 20.5, "serif", False, INK, CW - 44, 1.32)
-    p.para(bx + 22, yy + 19, cn, 19, "sans", False, GREY, CW - 44, 1.3)
+    p.para(bx + 22, yy + 19, mark_reader(cn), 19, "sans", False, GREY, CW - 44, 1.3)
 p.para(MX, dy + 234, "文で覚えましょう：『宝くじは、1枚300円です。』", 20.5, "serif", False, INK, RIGHT - MX, 1.42)
 
 # ---- P2 exercises ----
 ey = dy + 250
 p.hline(MX, RIGHT, ey - 12, OLIVE, 2)
-p.text(MX, ey + 28, "練習　第2版練習", 28, "sans", True, OLIVE)
-p.text(RIGHT, ey + 28, "答案見第 8 版　題目可跨級混排，按題號找答案", 20, "sans", False, GREY, anchor="end")
+p.text(MX, ey + 28, seg_title("練習　第2版練習"), 28, "sans", True, OLIVE)
+p.text(RIGHT, ey + 28, mark_reader("答案見第 8 版　題目可跨級混排，按題號找答案"), 20, "sans", False, GREY, anchor="end")
 e = Flow(p, [(COLX[i], CW) for i in range(4)], ey + 56, 2580, tag="P2-ex")
 e.head("A　理解", 25)
 e.bridge("第2版の文章を読んで、正しい答えを選んでください。")

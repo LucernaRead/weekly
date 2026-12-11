@@ -15,6 +15,180 @@ ASSETS = os.path.join(os.path.dirname(os.path.abspath(__file__)), "assets")
 
 LV_COLOR = {"A2": "#5c6e30", "B1": "#46581f", "B2": "#37402f"}
 
+# ---------------- Method C layer tagging (ja-zh-tw proof) ----------------
+# In-band markers (defined in svglib.py): LAYER_READER switches Han routing
+# to the TC face (TTC index 3); LAYER_CORE switches it back to the JP face
+# (index 0). svglib consumes the markers in _runs()/wrap(); they are never
+# emitted or measured, so a marked string lays out exactly like the raw one.
+# Segmentation rules are validated by census.py (v2) / CENSUS.md — do not
+# change them without re-running the census.
+# _CORE_HAN: the edition's unambiguous core (Japanese) Han vocabulary — the
+# phase-B core set from census.py (core_set_phaseB.txt, 478 chars). Used ONLY
+# by seg_note to tell a Japanese ＝-note term from a Chinese one (e.g. 流星群
+# vs 加息 / 物價上行風險). It is a heuristic validated by enumeration on
+# THIS edition's 16 ＝ notes; for another edition, regenerate it from that
+# edition's census. Do NOT build it from the final census.json core_han
+# (497 chars — it also holds chars that entered core only via direct-sans /
+# pending resolutions).
+_CORE_HAN = frozenset("一万三上下世並中主久也予争事二五京人今付代以企休会伝伸位住佐佑体何作使例価信個倍値傘像億優元兄光入全公共典円再写冬出函刃分切初別利前剣劇加助勉動勝募化区午卓南原参収取受古台史号司合同名告味和品員唯商問回団図国園土在地均城堂報場堺増士声売変外多夜大天央奈奪女妹始子字季学孫宅安完定宝実客宮家容寄寒審寺対小少届屋山島崎川布帯幕平年府度座延式引張強当形律後得御復必志忘忙応快悪意愛成戦戸所手才投抽持指挑振採援撲支放政敗数整數文料新方族日明星映昼時景智暑暗曲更書最會月朝期木未末本来杯東枚果柏校株格案植検楚極楽横欽歌正歴段比毘民気水決沈沙油法注活流浜浦浩浪深混清減準滅演漢漫火点無版物特状狙率王現球理璃生用田由申男町画番発白皇監目直相県真着督知破確社神票福秀私科称程税種稲穂穎空突立章笑第等筋答策節系約紅納紙累終組経結給続維総締編練繁美群義習翻者聖聞聴背自興舘般良芦若莎菜葉融行街表袋裁補要覇見視覚覧観解言計討記訳詞試詩詰話詳語説読調請講議象豪買賀賞赤走超躍載輪込近返追送通連週進道選還部都配酷野金針鈴銀録長門開間関阪降限院際雄雅集雨電面頃題顔風飾館首駅高鬼魚鹿龍")
+
+def _han(ch):
+    return ("一" <= ch <= "鿿" or "㐀" <= ch <= "䶿"
+            or "𠀀" <= ch <= "𪛟" or "豈" <= ch <= "﫿")
+
+def _kana(ch):
+    return "぀" <= ch <= "ヿ"
+
+def _has_kana(s):
+    return any(_kana(c) for c in s)
+
+def _join_marked(segs, start="core"):
+    """Join (layer, text) segments into one marked string. A marker is
+    inserted at each layer switch; the first segment takes no marker when
+    it matches  (svglib's default layer is core). Empty segments
+    are skipped."""
+    out, cur = [], start
+    for layer, t in segs:
+        if not t:
+            continue
+        if layer != cur:
+            out.append(LAYER_READER if layer == "reader" else LAYER_CORE)
+            cur = layer
+        out.append(t)
+    return "".join(out)
+
+def mark_reader(s):
+    """Whole string is reader-layer (Traditional Chinese)."""
+    return _join_marked([("reader", s)], start="core")
+
+def _is_jp_word(s):
+    if _re.fullmatch(r"[A-H][12]?", s):
+        return False          # level codes (A, A2, B1, ...)
+    if _re.fullmatch(r"第\d+面", s):
+        return False          # page markers
+    if _re.fullmatch(r"[A-Za-z0-9.\- ]+", s):
+        return False          # Latin/digits
+    if _re.search(r"[A-Za-z]", s):
+        return False          # mixed proper noun (e.g. Lucerna編集部)
+    return True
+
+def _seg_title_list(s):
+    # Separators are PRESERVED: the U+3000 after each segment except the
+    # last stays attached to that segment (its layer). Dropping it loses
+    # 12+ ideographic spaces per page and merges e.g. "B1" + "M-1".
+    parts = s.split("　")
+    out = []
+    for i, seg in enumerate(parts):
+        if _has_kana(seg):
+            layer = "core"                                  # T1: kana -> CORE
+        elif i > 0 and len(parts) == 2 and _is_jp_word(parts[0]):
+            layer = "reader"                                # T2: JP word + translation
+        elif i > 0 and _has_kana(parts[i - 1]):
+            layer = "reader"                                # T3: follows a kana segment
+        else:
+            layer = "core"                                  # T4: else CORE
+        if i < len(parts) - 1:
+            seg = seg + "　"
+        out.append((layer, seg))
+    return out
+
+def seg_title(s):
+    """Mixed title: 'JP　TC' -> JP core + TC reader (see _seg_title_list).
+    NOTE (ja-zh-tw): the next-week title '來週　下期預告 (VOL.9)' is wholly
+    TC — do NOT route it through seg_title (T4 would leave 來週 CORE);
+    mark it whole-reader at the call site."""
+    return _join_marked(_seg_title_list(s), start="core")
+
+def _seg_pairs_list(s):
+    """Gloss pairs: 'JPhead TCgloss　...' -> head CORE, gloss READER
+    unless it has kana (then CORE). A pair without an ASCII space is a
+    bare headword (whole-pair CORE). Separators are PRESERVED: the ASCII
+    space stays with the head, and the U+3000 after each pair except the
+    last stays attached to that pair's gloss. Dropping them loses the
+    head/gloss gap and the inter-pair gap."""
+    out = []
+    pairs = s.split("　")
+    for j, pair in enumerate(pairs):
+        sep = "　" if j < len(pairs) - 1 else ""
+        if " " in pair:
+            head, gloss = pair.split(" ", 1)
+            out.append(("core", head + " "))
+            out.append(("core" if _has_kana(gloss) else "reader", gloss + sep))
+        else:
+            out.append(("core", pair + sep))
+    return out
+
+def seg_pairs(s):
+    """Gloss-pair string -> marked string (see _seg_pairs_list)."""
+    return _join_marked(_seg_pairs_list(s), start="core")
+
+def _seg_quotes_list(s, base):
+    """Within a base-layer string, 「...」 spans go to CORE when they hold
+    kana (Japanese terms — 「見に行く」, 「何時に始まりますか」) and to the
+    BASE layer otherwise (a no-kana quote in a reader string is a Chinese
+    term — 「下週」 in a TC instruction). Validated against all 47 pending
+    quote resolutions in census.py v2."""
+    out, buf, i = [], "", 0
+    while i < len(s):
+        if s[i] == "「":
+            j = s.find("」", i)
+            if j == -1:
+                buf += s[i]
+                i += 1
+                continue
+            if buf:
+                out.append((base, buf))
+                buf = ""
+            span = s[i:j + 1]
+            out.append(("core" if _has_kana(span) else base, span))
+            i = j + 1
+        else:
+            buf += s[i]
+            i += 1
+    if buf:
+        out.append((base, buf))
+    return out
+
+def _seg_note_list(s):
+    """ex/match note: 'JPterm＝TCgloss' -> left classified by the core-set
+    test (kana, or every Han char in _CORE_HAN, -> CORE; else READER —
+    this is what routes 加息 / 物價上行風險 to READER and the 14 Japanese
+    terms to CORE); right side READER (+ 「」 quotes per _seg_quotes_list)."""
+    if "＝" in s:
+        left, right = s.split("＝", 1)
+        ll = ("core" if (_has_kana(left)
+                         or all(c in _CORE_HAN for c in left if _han(c)))
+              else "reader")
+        return [(ll, left + "＝")] + _seg_quotes_list(right, "reader")
+    return _seg_quotes_list(s, "reader")
+
+def seg_note(s):
+    """ex/match note -> marked string (see _seg_note_list). Standalone: the
+    string starts in svglib's default (core) layer, so start="core" — a
+    leading reader segment takes an explicit LAYER_READER marker."""
+    return _join_marked(_seg_note_list(s), start="core")
+
+def _seg_key_list(txt, typ):
+    """P8 key line: 'n. KEY — NOTE' -> key CORE except typ == 翻譯/翻译
+    (READER — this edition registers the TC type name 翻譯); note via
+    _seg_note_list. Writing-exercise variant 'n. ✓ NOTE' has a reader note."""
+    if " — " in txt:
+        head, note = txt.split(" — ", 1)
+        m = _re.match(r"^(\d+)\. (.*)$", head)
+        n, key = m.group(1), m.group(2)
+        key_layer = "reader" if typ in ("翻译", "翻譯") else "core"
+        return [("core", n + ". "), (key_layer, key),
+                ("core", " — ")] + _seg_note_list(note)
+    if " ✓ " in txt:
+        head, note = txt.split(" ✓ ", 1)
+        return [("core", head + " ✓ ")] + _seg_note_list(note)
+    return [("core", txt)]
+
+def seg_key(txt, typ):
+    """P8 key line -> marked string (see _seg_key_list)."""
+    return _join_marked(_seg_key_list(txt, typ), start="core")
+
+
 # ---------------- exercise registry (keys on P8 are generated from this) ----------------
 REG = []
 CURPAGE = [0]
@@ -101,15 +275,20 @@ class BSPage4(Page):
 
     def band(self, title_left, title_right, sub=""):
         self.rect(88, 72, PW - 176, 110, fill=CLOTH)
-        self.text(118, 142, title_left, 46, "sans", True, ONCLOTH)
+        self.text(118, 142, seg_title(title_left), 46, "sans", True, ONCLOTH)
         self.text(PW - 118, 142, title_right, 46, "serif", True, ONCLOTH, anchor="end")
         if sub:
-            self.text(PW - 118, 168, sub, 18, "sans", False, GOOSE, anchor="end")
+            self.text(PW - 118, 168, seg_title(sub), 18, "sans", False, GOOSE, anchor="end")
         return 210
 
     def foot(self, n, total=8):
         self.hline(MX, RIGHT, 2596, LINE, 1.2)
-        self.text(MX, 2624, "Lucerna　日語週報 VOL.8　正文日語　講解繁體中文", 17, "sans", False, GREY)
+        # Footer left is Traditional Chinese throughout (paper name 日語週報
+        # + "正文日語 講解繁體中文" descriptors) -> READER; the page marker
+        # (right) stays CORE by the core-JP footer convention.
+        self.text(MX, 2624, _join_marked(
+            [("core", "Lucerna　"), ("reader", "日語週報 VOL.8　正文日語　講解繁體中文")],
+            start="core"), 17, "sans", False, GREY)
         self.text(RIGHT, 2624, f"第 {n} 版 / 共 {total} 版", 17, "sans", False, GREY, anchor="end")
 
     def shead(self, x, y, s, w, size=29, color=OLIVE):
@@ -194,14 +373,21 @@ class Flow:
         return self.y
 
     def bridge(self, s, size=20.5, gap=9, fill=GREY):
+        # Gloss-pair bridges (U+3000) are segmented; all other bridges are
+        # Japanese instructions and pass through unmarked (core). The one
+        # Chinese bridge (content8's writing bridge) is marked explicitly
+        # at its call site, not here.
+        if "　" in s:
+            return self.para(seg_pairs(s), size, "sans", False, fill, 1.45, gap)
         return self.para(s, size, "sans", False, fill, 1.45, gap)
 
     def head(self, s, size=30, fill=OLIVE, gap=13):
-        if text_w(s, "sans", True, size) > self.w:
+        ms = seg_title(s)
+        if text_w(ms, "sans", True, size) > self.w:
             print(f"  !! HEAD TOO WIDE [{self.tag}]: {s[:40]}")
         h = size + 14 + gap
         self._fit(h + 30)
-        self.y = self.p.shead(self.x, self.y + size, s, self.w, size, fill) + gap
+        self.y = self.p.shead(self.x, self.y + size, ms, self.w, size, fill) + gap
         return self.y
 
     def title(self, s, size=38, gap=9, fill=INK):
@@ -228,7 +414,7 @@ class Flow:
         self.p.rect(x, y0, self.w, total, fill=fill)
         yy = y0 + pad
         if title:
-            self.p.text(x + pad, yy + tsize - 4, title, tsize, "sans", True, OLIVE)
+            self.p.text(x + pad, yy + tsize - 4, seg_title(title), tsize, "sans", True, OLIVE)
             yy += tsize + 10
         for (t, k, b, f, s, lh) in paras:
             yy = self.p.para(x + pad, yy + s, t, s, k, b, f, iw, lh) + 5
@@ -236,7 +422,9 @@ class Flow:
         return self.y
 
     def gloss(self, s, gap=12):
-        return self.box("", [("譯註｜" + s, "sans", False, GREY, 20.5, 1.45)], fill="#f0eee5", gap=gap)
+        # "譯註｜" is reader; the pairs are segmented (head CORE, gloss READER).
+        marked = _join_marked([("reader", "譯註｜")] + _seg_pairs_list(s), start="core")
+        return self.box("", [(marked, "sans", False, GREY, 20.5, 1.45)], fill="#f0eee5", gap=gap)
 
     def ex(self, level, typ, key, note, body, opts=None, instr=None, size=24, gap=11):
         n = reg_ex(level, typ, key, note)
@@ -275,7 +463,7 @@ class Flow:
         chip(self.p, x, y, level)
         self.p.text(x + 72, y + 23, f"{n}.", 24, "sans", True, OLIVE)
         if instr:
-            self.p.text(x + 142, y + 23, instr, 19.5, "sans", False, GREY)
+            self.p.text(x + 142, y + 23, mark_reader(instr), 19.5, "sans", False, GREY)
         yy = y + hh + size - 4
         for i, ln in enumerate(stem_lines):
             self.p.text(x, yy + i * size * 1.45, ln, size, "serif", False, INK)
@@ -304,7 +492,7 @@ class Flow:
         chip(self.p, x, y, level)
         self.p.text(x + 72, y + 23, f"{nums[0]}–{nums[-1]}.", 24, "sans", True, OLIVE)
         if instr:
-            self.p.text(x + 196, y + 23, instr, 19.5, "sans", False, GREY)
+            self.p.text(x + 196, y + 23, mark_reader(instr), 19.5, "sans", False, GREY)
         yy = y + 40 + 24
         for num, l in zip(nums, lefts):
             self.p.text(x, yy, f"{num}. {l}", 24, "serif", False, INK)

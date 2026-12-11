@@ -105,7 +105,7 @@ MODELO = ("私の今年の漢字は、「星」です。"
           "漢字一字で、一年を表すのは楽しいです。"
           "今年は、楽しいことが多い一年でした。")
 NCHARS = len(MODELO.replace(" ", ""))
-f.bridge(f"寫作題（無唯一答案）；範文（{NCHARS} 字）見下。")
+f.bridge(mark_reader(f"寫作題（無唯一答案）；範文（{NCHARS} 字）見下。"))
 f.ex("B1", "寫作", "（開放題，範文如下）", f"範文見本版 H 區（{NCHARS} 字）",
      "『私の今年の漢字』について、150〜200字で書いてください。自分の今年の漢字を一字選んで、理由を書いてください。", instr="寫作", size=13.8, gap=0)
 f.para("例： " + MODELO, 14.5, lh=1.3, split=False)
@@ -120,18 +120,18 @@ caption(p, ix8, 1000, CW,
 
 # ================= 答え =================
 p.hline(MX, RIGHT, 1264, OLIVE, 2)
-p.text(MX, 1302, "答え　參考答案 — 按版面分頁排列，找到題號即可", 25, "sans", True, OLIVE)
-p.text(RIGHT, 1302, "每題附一句中文簡析　帶 ✓ 的為範文題", 19.5, "sans", False, GREY, anchor="end")
+p.text(MX, 1302, seg_title("答え　參考答案 — 按版面分頁排列，找到題號即可"), 25, "sans", True, OLIVE)
+p.text(RIGHT, 1302, mark_reader("每題附一句中文簡析　帶 ✓ 的為範文題"), 19.5, "sans", False, GREY, anchor="end")
 by_page = {}
 for e_ in REG:
     by_page.setdefault(e_["page"], []).append(e_)
 af = Flow(p, [(COLX[i], CW) for i in range(4)], 1328, 2540, tag="P8-keys")
 for pg in sorted(by_page):
-    af.para(f"— 第{pg}面 —", 13.3, "sans", True, OLIVE, lh=1.16, gap=2, split=False)
+    af.para(mark_reader(f"— 第{pg}面 —"), 13.3, "sans", True, OLIVE, lh=1.16, gap=2, split=False)
     for e_ in by_page[pg]:
-        txt = f"{e_['n']}. {e_['key']} — {e_['note']}"
+        txt = seg_key(f"{e_['n']}. {e_['key']} — {e_['note']}", e_['type'])
         if e_["type"] == "寫作":
-            txt = f"{e_['n']}. ✓ {e_['note']}"
+            txt = seg_key(f"{e_['n']}. ✓ {e_['note']}", e_['type'])
         af.para(txt, 13.3, lh=1.16, gap=0.5, split=False)
 af.end_report()
 p.foot(8)
