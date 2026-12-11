@@ -46,36 +46,36 @@ sy3 = cy3 + 24
 sh = 62 + sum(len(wrap(t, "serif", False, 21.5, CW - 44)) * 30.5 + 33 for t in facts) + 32
 p.rect(ix, sy3, CW, sh, fill=BOX)
 yy3 = sy3 + 16
-p.text(ix + 22, yy3 + 26, "考试小日历　시험 일정", 24, "sans", True, OLIVE)
+p.text(ix + 22, yy3 + 26, seg_title("考试小日历　시험 일정"), 24, "sans", True, OLIVE)
 yy3 += 52
 for t in facts:
-    yy3 = p.para(ix + 22, yy3 + 21, t, 21.5, "serif", False, INK, CW - 44, 1.42) + 12
+    yy3 = p.para(ix + 22, yy3 + 21, seg_prose(t), 21.5, "serif", False, INK, CW - 44, 1.42) + 12
 ay3 = sy3 + sh + 26
 tfbox = ["考研初试12月20日结束：考场外第一反应与考后安排，截稿前补填，不得预写。",
     "TO-FILL: 시험 후 반응, 인쇄 전에 채워 넣는다. 지어내지 말 것."]
 th = 62 + sum(len(wrap(t, "serif", False, 21.5, CW - 44)) * 30.5 + 14 for t in tfbox) + 30
 p.rect(ix, ay3, CW, th, fill=BOX)
 yy3 = ay3 + 16
-p.text(ix + 22, yy3 + 26, "截稿前补填　TO-FILL", 24, "sans", True, OLIVE)
+p.text(ix + 22, yy3 + 26, seg_title("截稿前补填　TO-FILL"), 24, "sans", True, OLIVE)
 yy3 += 52
 for t in tfbox:
-    yy3 = p.para(ix + 22, yy3 + 21, t, 21.5, "serif", False, INK, CW - 44, 1.42) + 8
+    yy3 = p.para(ix + 22, yy3 + 21, seg_prose(t), 21.5, "serif", False, INK, CW - 44, 1.42) + 8
 ey3 = ay3 + th + 26
 etvous = "你呢？你考过研吗？考试前一天晚上，你睡得着吗？写两句中文寄来。"
 eh = 62 + len(wrap(etvous, "serif", False, 21.5, CW - 44)) * 30.5 + 12 + len(wrap("너는? 대학원 입시를 본 적 있니? 시험 전날 밤에 잠이 왔니? 중국어로 두 문장 써 보자.", "sans", False, 20, CW - 44)) * 29 + 20
 p.rect(ix, ey3, CW, eh, fill=BOX)
 yy3 = ey3 + 16
-p.text(ix + 22, yy3 + 26, "说说你自己　당신은?", 24, "sans", True, OLIVE)
+p.text(ix + 22, yy3 + 26, seg_title("说说你自己　당신은?"), 24, "sans", True, OLIVE)
 yy3 += 52
-yy3 = p.para(ix + 22, yy3 + 21, etvous, 21.5, "serif", False, INK, CW - 44, 1.42) + 10
-p.para(ix + 22, yy3 + 20, "너는? 대학원 입시를 본 적 있니? 시험 전날 밤에 잠이 왔니? 중국어로 두 문장 써 보자.", 20, "sans", False, GREY, CW - 44, 1.42)
+yy3 = p.para(ix + 22, yy3 + 21, seg_prose(etvous), 21.5, "serif", False, INK, CW - 44, 1.42) + 10
+p.para(ix + 22, yy3 + 20, seg_title("너는? 대학원 입시를 본 적 있니? 시험 전날 밤에 잠이 왔니? 중국어로 두 문장 써 보자."), 20, "sans", False, GREY, CW - 44, 1.42)
 print("P5 col3 ends", ey3 + eh)
 
 # ---- P5 exercises ----
 ey = 1620
 p.hline(MX, RIGHT, ey - 12, OLIVE, 2)
-p.text(MX, ey + 28, "练习　연습", 28, "sans", True, OLIVE)
-p.text(RIGHT, ey + 28, "정답은 8쪽　答案见第8版", 20, "sans", False, GREY, anchor="end")
+p.text(MX, ey + 28, seg_title("练习　연습"), 28, "sans", True, OLIVE)
+p.text(RIGHT, ey + 28, seg_title("정답은 8쪽　答案见第8版"), 20, "sans", False, GREY, anchor="end")
 e = Flow(p, [(COLX[i], CW) for i in range(4)], ey + 56, 2560, tag="P5-ex")
 e.head("A　读一读选一选　읽고 고르기", 25)
 e.glossline("5쪽을 읽고 가장 좋은 답을 고르라.")
@@ -146,7 +146,7 @@ f.end_report()
 
 # ---- applicants chart (cols 0-2, horizontal bars) ----
 ly = 1210
-p.text(MX, ly + 26, "考研报名人数（万人）　대학원 입시 지원자 (만 명)", 26, "sans", True, OLIVE)
+p.text(MX, ly + 26, seg_title("考研报名人数（万人）　대학원 입시 지원자 (만 명)"), 26, "sans", True, OLIVE)
 p.hline(MX, COLX[2] + CW, ly + 40, OLIVE, 2)
 rows = [("2023年", 474, "474万"),
         ("2024年", 438, "438万"),
@@ -158,11 +158,11 @@ BARX0 = MX + 180
 by0 = ly + 60
 for i, (name, val, lab) in enumerate(rows):
     yy = by0 + i * 46
-    p.text(MX, yy + 28, name, 23, "sans", True, INK)
+    p.text(MX, yy + 28, seg_title(name), 23, "sans", True, INK)
     bw_ = val * SCALE
     p.rect(BARX0, yy + 4, bw_, 28, fill=OLIVE if i == 4 else CLOTH)
-    p.text(BARX0 + bw_ + 14, yy + 28, lab, 23, "serif", True, INK)
-p.para(MX, by0 + 5 * 46 + 12, "柱子按报名人数画，标签写的是人数。数据来源：教育部（2026年11月13日公布）。报名人数不是录取人数，只供练习读图。자료: 교육부, 2026년 11월 13일 발표. 지원자 수이지 합격자 수가 아니다. 읽기 연습용이다.", 20.5, "serif", False, GREY, 1323, 1.4)
+    p.text(BARX0 + bw_ + 14, yy + 28, seg_prose(lab), 23, "serif", True, INK)
+p.para(MX, by0 + 5 * 46 + 12, seg_prose("柱子按报名人数画，标签写的是人数。数据来源：教育部（2026年11月13日公布）。报名人数不是录取人数，只供练习读图。자료: 교육부, 2026년 11월 13일 발표. 지원자 수이지 합격자 수가 아니다. 읽기 연습용이다."), 20.5, "serif", False, GREY, 1323, 1.4)
 
 # col 3: key points + three questions + 你呢
 ix = COLX[3]
@@ -174,10 +174,10 @@ sy3 = 200
 sh = 62 + sum(len(wrap(t, "serif", False, 21.5, CW - 44)) * 30.5 + 33 for t in facts) + 32
 p.rect(ix, sy3, CW, sh, fill=BOX)
 yy3 = sy3 + 16
-p.text(ix + 22, yy3 + 26, "深读要点　핵심", 24, "sans", True, OLIVE)
+p.text(ix + 22, yy3 + 26, seg_title("深读要点　핵심"), 24, "sans", True, OLIVE)
 yy3 += 52
 for t in facts:
-    yy3 = p.para(ix + 22, yy3 + 21, t, 21.5, "serif", False, INK, CW - 44, 1.42) + 12
+    yy3 = p.para(ix + 22, yy3 + 21, seg_prose(t), 21.5, "serif", False, INK, CW - 44, 1.42) + 12
 ay3 = sy3 + sh + 26
 qs = ["1. 这是说法，还是数据？",
       "2. 数据是谁公布的？哪一年？",
@@ -185,26 +185,26 @@ qs = ["1. 这是说法，还是数据？",
 qh = 62 + sum(len(wrap(t, "serif", False, 21.5, CW - 44)) * 30.5 + 14 for t in qs) + 30
 p.rect(ix, ay3, CW, qh, fill=BOX)
 yy3 = ay3 + 16
-p.text(ix + 22, yy3 + 26, "读新闻三问　세 가지 질문", 24, "sans", True, OLIVE)
+p.text(ix + 22, yy3 + 26, seg_title("读新闻三问　세 가지 질문"), 24, "sans", True, OLIVE)
 yy3 += 52
 for t in qs:
-    yy3 = p.para(ix + 22, yy3 + 21, t, 21.5, "serif", False, INK, CW - 44, 1.42) + 8
+    yy3 = p.para(ix + 22, yy3 + 21, seg_prose(t), 21.5, "serif", False, INK, CW - 44, 1.42) + 8
 ey3 = ay3 + qh + 26
 etvous = "你呢？你觉得考研人数还会涨吗？写两句中文寄来。"
 eh = 62 + len(wrap(etvous, "serif", False, 21.5, CW - 44)) * 30.5 + 12 + len(wrap("너는? 지원자 수가 계속 늘어날 것 같니? 중국어로 두 문장 써 보자.", "sans", False, 20, CW - 44)) * 29 + 20
 p.rect(ix, ey3, CW, eh, fill=BOX)
 yy3 = ey3 + 16
-p.text(ix + 22, yy3 + 26, "说说你自己　당신은?", 24, "sans", True, OLIVE)
+p.text(ix + 22, yy3 + 26, seg_title("说说你自己　당신은?"), 24, "sans", True, OLIVE)
 yy3 += 52
-yy3 = p.para(ix + 22, yy3 + 21, etvous, 21.5, "serif", False, INK, CW - 44, 1.42) + 10
-p.para(ix + 22, yy3 + 20, "너는? 지원자 수가 계속 늘어날 것 같니? 중국어로 두 문장 써 보자.", 20, "sans", False, GREY, CW - 44, 1.42)
+yy3 = p.para(ix + 22, yy3 + 21, seg_prose(etvous), 21.5, "serif", False, INK, CW - 44, 1.42) + 10
+p.para(ix + 22, yy3 + 20, seg_title("너는? 지원자 수가 계속 늘어날 것 같니? 중국어로 두 문장 써 보자."), 20, "sans", False, GREY, CW - 44, 1.42)
 print("P6 col3 ends", ey3 + eh)
 
 # ---- P6 exercises ----
 ey = 1620
 p.hline(MX, RIGHT, ey - 12, OLIVE, 2)
-p.text(MX, ey + 28, "练习　연습", 28, "sans", True, OLIVE)
-p.text(RIGHT, ey + 28, "정답은 8쪽　答案见第8版", 20, "sans", False, GREY, anchor="end")
+p.text(MX, ey + 28, seg_title("练习　연습"), 28, "sans", True, OLIVE)
+p.text(RIGHT, ey + 28, seg_title("정답은 8쪽　答案见第8版"), 20, "sans", False, GREY, anchor="end")
 e = Flow(p, [(COLX[i], CW) for i in range(4)], ey + 56, 2560, tag="P6-ex")
 e.head("A　读一读选一选　읽고 고르기", 25)
 e.glossline("6쪽을 읽고 가장 좋은 답을 고르라.")

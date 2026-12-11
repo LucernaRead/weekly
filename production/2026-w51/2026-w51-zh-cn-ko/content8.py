@@ -112,8 +112,8 @@ print("P8 image ends", round(cy8, 1))
 
 # ================= keys =================
 p.hline(MX, RIGHT, 1320, OLIVE, 2)
-p.text(MX, 1358, "答案　정답 — 쪽별, 모든 답에 설명 포함", 25, "sans", True, OLIVE)
-p.text(RIGHT, 1358, "모든 설명은 한국어로　✓ = 작문 과제", 19.5, "sans", False, GREY, anchor="end")
+p.text(MX, 1358, seg_title("答案　정답 — 쪽별, 모든 답에 설명 포함"), 25, "sans", True, OLIVE)
+p.text(RIGHT, 1358, seg_title("모든 설명은 한국어로　✓ = 작문 과제"), 19.5, "sans", False, GREY, anchor="end")
 by_page = {}
 for e_ in REG:
     by_page.setdefault(e_["page"], []).append(e_)

@@ -70,32 +70,32 @@ errs = [
 eh = 74 + sum(72 + len(wrap(r[0], "serif", True, 21.5, CW - 44)) * 29.24 + len(wrap(r[1], "serif", False, 20.5, CW - 44)) * 27.88 + len(wrap(r[2], "sans", False, 19.5, CW - 44)) * 26.52 for r in errs)
 p.rect(bx, 200, CW, eh, fill=BOX)
 yy3 = 216
-p.text(bx + 22, yy3 + 26, "易错诊所　오류 클리닉", 23, "sans", True, OLIVE)
+p.text(bx + 22, yy3 + 26, seg_title("易错诊所　오류 클리닉"), 23, "sans", True, OLIVE)
 yy3 += 54
 for wrong, right, en in errs:
-    yy3 = p.para(bx + 22, yy3 + 21, wrong, 21.5, "serif", True, OLIVE, CW - 44, 1.36)
-    yy3 = p.para(bx + 22, yy3 + 21, right, 20.5, "serif", False, INK, CW - 44, 1.36)
-    yy3 = p.para(bx + 22, yy3 + 20, en, 19.5, "sans", False, GREY, CW - 44, 1.36) + 10
+    yy3 = p.para(bx + 22, yy3 + 21, seg_prose(wrong), 21.5, "serif", True, OLIVE, CW - 44, 1.36)
+    yy3 = p.para(bx + 22, yy3 + 21, seg_prose(right), 20.5, "serif", False, INK, CW - 44, 1.36)
+    yy3 = p.para(bx + 22, yy3 + 20, seg_title(en), 19.5, "sans", False, GREY, CW - 44, 1.36) + 10
 wy = 200 + eh + 12
 wt = "「这不是一道菜，而是一整套知识和实践。」不是…而是…：先说不是什么，再说是什么。"
 wcn = "틀: 不是 … 而是 … — X가 아니라 Y다."
 wh = 62 + len(wrap(wt, "serif", False, 21.5, CW - 44)) * 30.5 + 12 + len(wrap(wcn, "sans", False, 20, CW - 44)) * 29 + 28
 p.rect(bx, wy, CW, wh, fill=BOX)
 yy3 = wy + 16
-p.text(bx + 22, yy3 + 26, "本周句式　문장 틀", 23, "sans", True, OLIVE)
+p.text(bx + 22, yy3 + 26, seg_title("本周句式　문장 틀"), 23, "sans", True, OLIVE)
 yy3 += 52
-yy3 = p.para(bx + 22, yy3 + 21, wt, 21.5, "serif", False, INK, CW - 44, 1.42) + 10
-p.para(bx + 22, yy3 + 20, wcn, 20, "sans", False, GREY, CW - 44, 1.42)
+yy3 = p.para(bx + 22, yy3 + 21, seg_prose(wt), 21.5, "serif", False, INK, CW - 44, 1.42) + 10
+p.para(bx + 22, yy3 + 20, seg_title(wcn), 20, "sans", False, GREY, CW - 44, 1.42)
 ly = wy + wh + 12
 lt = "「你好！我是小林。12月16日，我想去看《复仇者联盟5》。12月19日，我哥哥要考考研，我给他加油。12月20日，我想去哈尔滨看冰雪大世界。你们呢？」"
 lcn = "编辑部示例信，不是真实来信。VOL.6曾预告VOL.7刊登真实来信和最佳作文；截至12月7日，仍未收到，顺延至VOL.9。延期不是取消。편집부 메모: 12월 7일까지 진짜 편지가 오지 않았다. VOL.9로 연기되며, 취소된 것이 아니다."
 lh = 62 + len(wrap(lt, "serif", False, 21.5, CW - 44)) * 30.5 + 12 + len(wrap(lcn, "sans", False, 20, CW - 44)) * 29 + 26
 p.rect(bx, ly, CW, lh, fill=BOX)
 yy3 = ly + 16
-p.text(bx + 22, yy3 + 26, "读者园地　독자 마당", 23, "sans", True, OLIVE)
+p.text(bx + 22, yy3 + 26, seg_title("读者园地　독자 마당"), 23, "sans", True, OLIVE)
 yy3 += 52
-yy3 = p.para(bx + 22, yy3 + 21, lt, 21.5, "serif", False, INK, CW - 44, 1.42) + 10
-p.para(bx + 22, yy3 + 20, lcn, 20, "sans", False, GREY, CW - 44, 1.42)
+yy3 = p.para(bx + 22, yy3 + 21, seg_prose(lt), 21.5, "serif", False, INK, CW - 44, 1.42) + 10
+p.para(bx + 22, yy3 + 20, seg_title(lcn), 20, "sans", False, GREY, CW - 44, 1.42)
 col3_end = ly + lh
 print("P7 col3 ends", col3_end)
 
@@ -110,7 +110,7 @@ print("P7 image ends", img_end)
 # ---- phrases of the week (verbatim from this issue) ----
 fy = max(1712, img_end + 44)
 p.hline(MX, RIGHT, fy - 14, OLIVE, 2)
-p.text(MX, fy + 24, "本周金句　이번 주 문장 (이번 호 기사에서 그대로)", 27, "sans", True, OLIVE)
+p.text(MX, fy + 24, seg_title("本周金句　이번 주 문장 (이번 호 기사에서 그대로)"), 27, "sans", True, OLIVE)
 quotes = [
     ("「预售破亿」", "예매가 1억 위안을 돌파했다.", "p. 1"),
     ("「去之前，先看公告」", "가기 전에 공지를 확인하라.", "p. 2"),
@@ -125,14 +125,14 @@ colw = (RIGHT - MX - GUT) // 2
 for i, (q, en, pg) in enumerate(quotes):
     cx = MX + (i // 4) * (colw + GUT)
     cyq = fy + 66 + (i % 4) * 110
-    yyq = p.para(cx, cyq + 21, q, 21.5, "serif", False, INK, colw, 1.38)
-    p.para(cx, yyq + 20, en + " (" + pg + ")", 19.5, "sans", False, GREY, colw, 1.35)
+    yyq = p.para(cx, cyq + 21, seg_prose(q), 21.5, "serif", False, INK, colw, 1.38)
+    p.para(cx, yyq + 20, seg_title(en + " (" + pg + ")"), 19.5, "sans", False, GREY, colw, 1.35)
 
 # ---- next week ----
 py = fy + 66 + 4 * 110 + 18
 p.rect(MX, py, RIGHT - MX, 118, fill=CLOTH)
-p.text(MX + 28, py + 44, "下期预告　다음 주 (VOL.9)", 24, "sans", True, GOOSE)
-p.para(MX + 28, py + 84, "下期是VOL.9：冬至到了，跨年夜《沙丘3》来了，还有你们的来信和第8版最佳作文。下周见！", 21, "serif", False, ONCLOTH, RIGHT - MX - 56, 1.36)
+p.text(MX + 28, py + 44, seg_title("下期预告　다음 주 (VOL.9)"), 24, "sans", True, GOOSE)
+p.para(MX + 28, py + 84, seg_prose("下期是VOL.9：冬至到了，跨年夜《沙丘3》来了，还有你们的来信和第8版最佳作文。下周见！"), 21, "serif", False, ONCLOTH, RIGHT - MX - 56, 1.36)
 print("P7 teaser ends", py + 118)
 p.foot(7)
 p.save(f"{OUT}/p7-ciyu.svg")

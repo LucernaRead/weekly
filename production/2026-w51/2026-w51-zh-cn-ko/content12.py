@@ -11,30 +11,30 @@ CURPAGE[0] = 1
 p = BSPage4()
 
 # top strip
-p.text(MX, 92, "VOL. 8　第8号", 17, "sans", True, OLIVE, spacing=1.7)
-p.text(975, 92, "每周读中文　진짜 중국어를 매주 읽는다", 17, "sans", False, GREY, anchor="middle", spacing=1.7)
-p.text(RIGHT, 92, "2026年12月14日—12月20日", 17, "sans", False, GREY, anchor="end", spacing=1.7)
+p.text(MX, 92, seg_title("VOL. 8　第8号"), 17, "sans", True, OLIVE, spacing=1.7)
+p.text(975, 92, seg_title("每周读中文　진짜 중국어를 매주 읽는다"), 17, "sans", False, GREY, anchor="middle", spacing=1.7)
+p.text(RIGHT, 92, seg_title("2026年12月14日—12月20日"), 17, "sans", False, GREY, anchor="end", spacing=1.7)
 p.text(975, 262, "Lucerna", 196, family="UnifrakturMaguntia", anchor="middle")
-p.text(975, 330, "简体中文版　VOL.8　复联5上映　考研初试　冰雪大世界", 36, "serif", True, OLIVE, anchor="middle", spacing=11.5)
-p.text(975, 372, "给学中文的人的周报 — 진짜 중국을 중국어로 읽는다", 16, "sans", False, GREY, anchor="middle")
+p.text(975, 330, seg_prose("简体中文版　VOL.8　复联5上映　考研初试　冰雪大世界"), 36, "serif", True, OLIVE, anchor="middle", spacing=11.5)
+p.text(975, 372, seg_title("给学中文的人的周报 — 진짜 중국을 중국어로 읽는다"), 16, "sans", False, GREY, anchor="middle")
 p.hline(MX, RIGHT, 420, OLIVE, 2)
 moth(p, 975, 420)
 # pairing badge: which text, which explanation language, which reader
 # (left-aligned so it clears the moth centred on the masthead rule)
-p.text(MX, 434, "중국어 간체 텍스트　한국어 해설 — 한국어 독자를 위한 판", 14, "sans", True, OLIVE)
+p.text(MX, 434, seg_title("중국어 간체 텍스트　한국어 해설 — 한국어 독자를 위한 판"), 14, "sans", True, OLIVE)
 
 # band
 p.rect(MX, 470, RIGHT - MX, 118, fill=CLOTH)
-p.text(MX + 30, 524, "复联5来了", 46, "sans", True, ONCLOTH)
-p.text(MX + 30, 568, "12月16日星期三，内地首映，领先全球两天。", 25, "serif", False, "#cac8ba")
-p.text(RIGHT - 30, 524, "贺岁档×考研×冰雪", 27, "sans", True, GOOSE, anchor="end")
-p.text(RIGHT - 30, 568, "어벤져스, 시험, 얼음　2, 3, 5쪽 보기", 18, "sans", False, GOOSE, anchor="end")
+p.text(MX + 30, 524, seg_title("复联5来了"), 46, "sans", True, ONCLOTH)
+p.text(MX + 30, 568, seg_prose("12月16日星期三，内地首映，领先全球两天。"), 25, "serif", False, "#cac8ba")
+p.text(RIGHT - 30, 524, seg_title("贺岁档×考研×冰雪"), 27, "sans", True, GOOSE, anchor="end")
+p.text(RIGHT - 30, 568, seg_title("어벤져스, 시험, 얼음　2, 3, 5쪽 보기"), 18, "sans", False, GOOSE, anchor="end")
 
 # ---- headline (span cols 0-2) ----
 hy = 590
-p.text(MX, hy + 26, "头条　톱 기사", 17, "sans", True, OLIVE)
-hy = p.para(MX, hy + 92, "复联5来了，预售破亿", 53, "serif", True, INK, 1323, 1.06)
-p.text(MX, hy + 28, "Lucerna 편집부　읽기 수준 A2", 17, "sans", False, GREY)
+p.text(MX, hy + 26, seg_title("头条　톱 기사"), 17, "sans", True, OLIVE)
+hy = p.para(MX, hy + 92, seg_prose("复联5来了，预售破亿"), 53, "serif", True, INK, 1323, 1.06)
+p.text(MX, hy + 28, seg_title("Lucerna 편집부　읽기 수준 A2"), 17, "sans", False, GREY)
 hy += 48
 f = Flow(p, [(COLX[0], CW), (COLX[1], CW), (COLX[2], CW)], hy, 1828, tag="P1-headline")
 f.para("《复仇者联盟5：毁灭之日》12月16日星期三，在内地上映，比北美早两天。这一天，全国的电影院都要热闹起来了。")
@@ -77,9 +77,9 @@ f.end_report()
 gx, gw = COLX[3], CW
 gy = 588
 p.rect(gx, gy, gw, 770, fill=BOX)
-p.text(gx + 22, gy + 40, "本周日历　이번 주", 25, "sans", True, OLIVE)
-p.text(gx + 22, gy + 76, "12月14日—12月20日　12월 14~20일", 22, "sans", True, OLIVE)
-p.text(gx + 22, gy + 106, "이번 주에 일어나는 일", 19, "sans", False, GREY)
+p.text(gx + 22, gy + 40, seg_title("本周日历　이번 주"), 25, "sans", True, OLIVE)
+p.text(gx + 22, gy + 76, seg_title("12月14日—12月20日　12월 14~20일"), 22, "sans", True, OLIVE)
+p.text(gx + 22, gy + 106, seg_title("이번 주에 일어나는 일"), 19, "sans", False, GREY)
 topics = [
     "周一 12月14日 — 雪橇世界杯开赛（延庆）；CBA一周七赛日开始",
     "周二 12月15日 — CBA：第二阶段继续，每天都有比赛",
@@ -91,14 +91,14 @@ topics = [
 ]
 byy = gy + 150
 for i, t in enumerate(topics):
-    yy_t = p.para(gx + 22, byy + 22, f"{i+1}. {t}", 20, "serif", True, INK, gw - 44, 1.32)
+    yy_t = p.para(gx + 22, byy + 22, seg_prose(f"{i+1}. {t}"), 20, "serif", True, INK, gw - 44, 1.32)
     byy = yy_t + 10
-p.para(gx + 22, byy + 12, "인쇄 시점: 12월 7일. e스포츠 결승은 12월 13일에 끝나고, 빙설대세계 개장일은 미정 — 결과는 인쇄 전에 채워 넣는다. 모든 시간은 베이징 시간이다.", 18.5, "sans", False, GREY, gw - 44, 1.35)
+p.para(gx + 22, byy + 12, seg_title("인쇄 시점: 12월 7일. e스포츠 결승은 12월 13일에 끝나고, 빙설대세계 개장일은 미정 — 결과는 인쇄 전에 채워 넣는다. 모든 시간은 베이징 시간이다."), 18.5, "sans", False, GREY, gw - 44, 1.35)
 
 # ---- contents (col 3) ----
 sy = 1370
 p.rect(gx, sy, gw, 340, fill=BOX)
-p.text(gx + 22, sy + 40, "本期目录　목차", 24, "sans", True, OLIVE)
+p.text(gx + 22, sy + 40, seg_title("本期目录　목차"), 24, "sans", True, OLIVE)
 som = [
     ("2版", "冰雪大世界开园在即，AI手机", "A2→B1"),
     ("3版", "中餐申遗成功，星光大赏来了", "A2→B1"),
@@ -110,16 +110,16 @@ som = [
 ]
 yy = sy + 84
 for pg, t, lv in som:
-    p.text(gx + 22, yy, pg, 21, "sans", True, OLIVE)
-    p.text(gx + 72, yy, t, 18, "serif", False, INK)
-    p.text(gx + gw - 22, yy, lv, 18, "sans", True, OLIVE, anchor="end")
+    p.text(gx + 22, yy, seg_title(pg), 21, "sans", True, OLIVE)
+    p.text(gx + 72, yy, seg_prose(t), 18, "serif", False, INK)
+    p.text(gx + gw - 22, yy, seg_title(lv), 18, "sans", True, OLIVE, anchor="end")
     yy += 40
 
 # ---- word of the week (col 3) ----
 my = 1710
-p.text(gx, my + 24, "本周词　이번 주 단어", 22, "sans", True, OLIVE)
+p.text(gx, my + 24, seg_title("本周词　이번 주 단어"), 22, "sans", True, OLIVE)
 p.hline(gx, gx + gw, my + 38, OLIVE, 2)
-p.para(gx, my + 76, "「预售」 yùshòu — 예매. 电影还没上映，先买票，叫预售。", 21.5, "serif", False, INK, gw, 1.4)
+p.para(gx, my + 76, seg_prose("「预售」 yùshòu — 예매. 电影还没上映，先买票，叫预售。"), 21.5, "serif", False, INK, gw, 1.4)
 
 # ---- row B ----
 p.hline(MX, RIGHT, 1844, LINE, 1.2)
@@ -137,7 +137,7 @@ f2.end_report()
 # col 3 brief box
 bx = COLX[3]
 p.rect(bx, 1874, CW, 416, fill=BOX)
-p.text(bx + 22, 1914, "快讯　단신", 24, "sans", True, OLIVE)
+p.text(bx + 22, 1914, seg_title("快讯　단신"), 24, "sans", True, OLIVE)
 brefs = [
     ("电影", "12月12日，《偷偷藏不住》正在热映。（第3版）"),
     ("考研", "347万人报名，比去年多4万。（第5、6版）"),
@@ -145,14 +145,14 @@ brefs = [
 ]
 byy = 1944
 for h, b in brefs:
-    p.text(bx + 22, byy + 22, h, 20, "sans", True, OLIVE)
-    byy = p.para(bx + 22, byy + 50, b, 20, "serif", False, INK, CW - 44, 1.36) + 8
+    p.text(bx + 22, byy + 22, seg_title(h), 20, "sans", True, OLIVE)
+    byy = p.para(bx + 22, byy + 50, seg_prose(b), 20, "serif", False, INK, CW - 44, 1.36) + 8
 
 # ---- lightning quiz ----
 qy = 2312
 p.hline(MX, RIGHT, qy, OLIVE, 2)
-p.text(MX, qy + 36, "闪电问答　빠른 퀴즈", 26, "sans", True, OLIVE)
-p.text(RIGHT, qy + 36, "1쪽을 읽고 고르라　答案见第8版", 20, "sans", False, GREY, anchor="end")
+p.text(MX, qy + 36, seg_title("闪电问答　빠른 퀴즈"), 26, "sans", True, OLIVE)
+p.text(RIGHT, qy + 36, seg_title("1쪽을 읽고 고르라　答案见第8版"), 20, "sans", False, GREY, anchor="end")
 qf = Flow(p, [(COLX[i], CW) for i in range(4)], qy + 54, 2560, tag="P1-quiz")
 qf.ex("A2", "单选", "C", "어벤져스 5는 12월 16일 중국 본토에서 개봉한다.",
       "《复联5》内地哪天上映？ A. 12月14日 · B. 12月20日 · C. 12月16日", size=21)
@@ -204,26 +204,26 @@ sy3 = cy3 + 24
 sh = 62 + sum(len(wrap(t, "serif", False, 21.5, CW - 44)) * 30.5 + 33 for t in facts) + 32
 p.rect(ix, sy3, CW, sh, fill=BOX)
 yy3 = sy3 + 16
-p.text(ix + 22, yy3 + 26, "你知道吗　알고 있나?", 24, "sans", True, OLIVE)
+p.text(ix + 22, yy3 + 26, seg_title("你知道吗　알고 있나?"), 24, "sans", True, OLIVE)
 yy3 += 52
 for t in facts:
-    yy3 = p.para(ix + 22, yy3 + 21, t, 21.5, "serif", False, INK, CW - 44, 1.42) + 12
+    yy3 = p.para(ix + 22, yy3 + 21, seg_prose(t), 21.5, "serif", False, INK, CW - 44, 1.42) + 12
 ey3 = sy3 + sh + 26
 etvous = "你呢？你去过哈尔滨吗？冬天，你最想去哪里玩？写两句中文寄来。来信持续征集，收到就登。"
 eh = 62 + len(wrap(etvous, "serif", False, 21.5, CW - 44)) * 30.5 + 12 + len(wrap("너는? 하얼빈에 가 본 적 있니? 겨울에 가장 가고 싶은 곳은 어디니? 중국어로 두 문장 써 보자 — 편지 환영, 진짜 편지를 싣는다.", "sans", False, 20, CW - 44)) * 29 + 20
 p.rect(ix, ey3, CW, eh, fill=BOX)
 yy3 = ey3 + 16
-p.text(ix + 22, yy3 + 26, "说说你自己　당신은?", 24, "sans", True, OLIVE)
+p.text(ix + 22, yy3 + 26, seg_title("说说你自己　당신은?"), 24, "sans", True, OLIVE)
 yy3 += 52
-yy3 = p.para(ix + 22, yy3 + 21, etvous, 21.5, "serif", False, INK, CW - 44, 1.42) + 10
-p.para(ix + 22, yy3 + 20, "너는? 하얼빈에 가 본 적 있니? 겨울에 가장 가고 싶은 곳은 어디니? 중국어로 두 문장 써 보자 — 편지 환영, 진짜 편지를 싣는다.", 20, "sans", False, GREY, CW - 44, 1.42)
+yy3 = p.para(ix + 22, yy3 + 21, seg_prose(etvous), 21.5, "serif", False, INK, CW - 44, 1.42) + 10
+p.para(ix + 22, yy3 + 20, seg_title("너는? 하얼빈에 가 본 적 있니? 겨울에 가장 가고 싶은 곳은 어디니? 중국어로 두 문장 써 보자 — 편지 환영, 진짜 편지를 싣는다."), 20, "sans", False, GREY, CW - 44, 1.42)
 print("P2 col3 ends", ey3 + eh)
 
 # ---- word strip ----
 dy = 1566
 p.hline(MX, RIGHT, dy - 12, OLIVE, 2)
-p.text(MX, dy + 28, "冰雪词语卡　얼음과 눈 단어", 28, "sans", True, OLIVE)
-p.text(RIGHT, dy + 28, "얼음 시즌 단어 네 개", 20, "sans", False, GREY, anchor="end")
+p.text(MX, dy + 28, seg_title("冰雪词语卡　얼음과 눈 단어"), 28, "sans", True, OLIVE)
+p.text(RIGHT, dy + 28, seg_title("얼음 시즌 단어 네 개"), 20, "sans", False, GREY, anchor="end")
 words = [
     ("开园", "kāiyuán · 공원이 문을 연다", "공원이 곧 문을 연다"),
     ("预售", "yùshòu · 예매", "개장 전 예매"),
@@ -233,16 +233,16 @@ words = [
 for i, (t, lab, en) in enumerate(words):
     bx = COLX[i]
     p.rect(bx, dy + 52, CW, 150, fill=BOX)
-    p.text(bx + 22, dy + 106, t, 34, "serif", True, OLIVE)
-    yy = p.para(bx + 22, dy + 140, lab, 20.5, "serif", False, INK, CW - 44, 1.32)
-    p.para(bx + 22, yy + 19, en, 19, "sans", False, GREY, CW - 44, 1.3)
-p.para(MX, dy + 222, "이 문장을 기억하라: 「去之前，先看公告。」", 20.5, "serif", False, INK, RIGHT - MX, 1.42)
+    p.text(bx + 22, dy + 106, seg_prose(t), 34, "serif", True, OLIVE)
+    yy = p.para(bx + 22, dy + 140, seg_prose(lab), 20.5, "serif", False, INK, CW - 44, 1.32)
+    p.para(bx + 22, yy + 19, seg_title(en), 19, "sans", False, GREY, CW - 44, 1.3)
+p.para(MX, dy + 222, seg_prose("이 문장을 기억하라: 「去之前，先看公告。」"), 20.5, "serif", False, INK, RIGHT - MX, 1.42)
 
 # ---- P2 exercises ----
 ey = dy + 250
 p.hline(MX, RIGHT, ey - 12, OLIVE, 2)
-p.text(MX, ey + 28, "练习　연습", 28, "sans", True, OLIVE)
-p.text(RIGHT, ey + 28, "정답은 8쪽　答案见第8版", 20, "sans", False, GREY, anchor="end")
+p.text(MX, ey + 28, seg_title("练习　연습"), 28, "sans", True, OLIVE)
+p.text(RIGHT, ey + 28, seg_title("정답은 8쪽　答案见第8版"), 20, "sans", False, GREY, anchor="end")
 e = Flow(p, [(COLX[i], CW) for i in range(4)], ey + 56, 2560, tag="P2-ex")
 e.head("A　读一读选一选　읽고 고르기", 25)
 e.glossline("2쪽을 읽고 가장 좋은 답을 고르라.")

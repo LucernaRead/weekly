@@ -39,36 +39,36 @@ sy3 = cy3 + 24
 sh = 62 + sum(len(wrap(t, "serif", False, 21.5, CW - 44)) * 30.5 + 33 for t in facts) + 32
 p.rect(ix, sy3, CW, sh, fill=BOX)
 yy3 = sy3 + 16
-p.text(ix + 22, yy3 + 26, "文化小日历　문화 날짜", 24, "sans", True, OLIVE)
+p.text(ix + 22, yy3 + 26, seg_title("文化小日历　문화 날짜"), 24, "sans", True, OLIVE)
 yy3 += 52
 for t in facts:
-    yy3 = p.para(ix + 22, yy3 + 21, t, 21.5, "serif", False, INK, CW - 44, 1.42) + 12
+    yy3 = p.para(ix + 22, yy3 + 21, seg_prose(t), 21.5, "serif", False, INK, CW - 44, 1.42) + 12
 ay3 = sy3 + sh + 26
 tfbox = ["星光大赏12月20日晚举行：获奖名单与红毯看点，截稿前补填，不得预写。",
     "TO-FILL: 스타 시상식 결과, 인쇄 전에 채워 넣는다. 지어내지 말 것."]
 th = 62 + sum(len(wrap(t, "serif", False, 21.5, CW - 44)) * 30.5 + 14 for t in tfbox) + 30
 p.rect(ix, ay3, CW, th, fill=BOX)
 yy3 = ay3 + 16
-p.text(ix + 22, yy3 + 26, "截稿前补填　TO-FILL", 24, "sans", True, OLIVE)
+p.text(ix + 22, yy3 + 26, seg_title("截稿前补填　TO-FILL"), 24, "sans", True, OLIVE)
 yy3 += 52
 for t in tfbox:
-    yy3 = p.para(ix + 22, yy3 + 21, t, 21.5, "serif", False, INK, CW - 44, 1.42) + 8
+    yy3 = p.para(ix + 22, yy3 + 21, seg_prose(t), 21.5, "serif", False, INK, CW - 44, 1.42) + 8
 ey3 = ay3 + th + 26
 etvous = "你呢？你家餐桌上，什么菜最有“中餐”的味道？写两句中文寄来。"
 eh = 62 + len(wrap(etvous, "serif", False, 21.5, CW - 44)) * 30.5 + 12 + len(wrap("너는? 너희 집 밥상에서 어떤 요리가 가장 '중국 음식' 같니? 중국어로 두 문장 써 보자.", "sans", False, 20, CW - 44)) * 29 + 20
 p.rect(ix, ey3, CW, eh, fill=BOX)
 yy3 = ey3 + 16
-p.text(ix + 22, yy3 + 26, "说说你自己　당신은?", 24, "sans", True, OLIVE)
+p.text(ix + 22, yy3 + 26, seg_title("说说你自己　당신은?"), 24, "sans", True, OLIVE)
 yy3 += 52
-yy3 = p.para(ix + 22, yy3 + 21, etvous, 21.5, "serif", False, INK, CW - 44, 1.42) + 10
-p.para(ix + 22, yy3 + 20, "너는? 너희 집 밥상에서 어떤 요리가 가장 '중국 음식' 같니? 중국어로 두 문장 써 보자.", 20, "sans", False, GREY, CW - 44, 1.42)
+yy3 = p.para(ix + 22, yy3 + 21, seg_prose(etvous), 21.5, "serif", False, INK, CW - 44, 1.42) + 10
+p.para(ix + 22, yy3 + 20, seg_title("너는? 너희 집 밥상에서 어떤 요리가 가장 '중국 음식' 같니? 중국어로 두 문장 써 보자."), 20, "sans", False, GREY, CW - 44, 1.42)
 print("P3 col3 ends", ey3 + eh)
 
 # ---- P3 exercises ----
 ey = 1620
 p.hline(MX, RIGHT, ey - 12, OLIVE, 2)
-p.text(MX, ey + 28, "练习　연습", 28, "sans", True, OLIVE)
-p.text(RIGHT, ey + 28, "정답은 8쪽　答案见第8版", 20, "sans", False, GREY, anchor="end")
+p.text(MX, ey + 28, seg_title("练习　연습"), 28, "sans", True, OLIVE)
+p.text(RIGHT, ey + 28, seg_title("정답은 8쪽　答案见第8版"), 20, "sans", False, GREY, anchor="end")
 e = Flow(p, [(COLX[i], CW) for i in range(4)], ey + 56, 2560, tag="P3-ex")
 e.head("A　读一读选一选　읽고 고르기", 25)
 e.glossline("3쪽을 읽고 가장 좋은 답을 고르라.")
@@ -138,7 +138,7 @@ f.end_report()
 
 # ---- schedule (cols 0-2) ----
 ly = 1210
-p.text(MX, ly + 26, "CBA 赛程　CBA 일정 (베이징 시간)", 26, "sans", True, OLIVE)
+p.text(MX, ly + 26, seg_title("CBA 赛程　CBA 일정 (베이징 시간)"), 26, "sans", True, OLIVE)
 p.hline(MX, COLX[2] + CW, ly + 40, OLIVE, 2)
 sched = [
     "12月14日星期一：广州–北控，吉林–广厦，广东–四川，北京–福建，辽宁–天津，江苏–浙江稠州",
@@ -151,8 +151,8 @@ sched = [
 ]
 syy = ly + 72
 for s_ in sched:
-    syy = p.para(MX, syy + 22, s_, 22, "serif", False, INK, 1323, 1.4) + 6
-p.para(MX, syy + 14, "일정: CBA 일정. e스포츠 결승(12월 11~13일)은 일요일에 끝났다. 우승자는 인쇄 전에 채워 넣는다.", 20.5, "serif", False, GREY, 1323, 1.4)
+    syy = p.para(MX, syy + 22, seg_prose(s_), 22, "serif", False, INK, 1323, 1.4) + 6
+p.para(MX, syy + 14, seg_prose("일정: CBA 일정. e스포츠 결승(12월 11~13일)은 일요일에 끝났다. 우승자는 인쇄 전에 채워 넣는다."), 20.5, "serif", False, GREY, 1323, 1.4)
 
 # col 3: luge image + facts + TO-FILL + match words + 你呢
 ix = COLX[3]
@@ -167,20 +167,20 @@ sy3 = cy3 + 24
 sh = 62 + sum(len(wrap(t, "serif", False, 21.5, CW - 44)) * 30.5 + 33 for t in facts) + 32
 p.rect(ix, sy3, CW, sh, fill=BOX)
 yy3 = sy3 + 16
-p.text(ix + 22, yy3 + 26, "体育小日历　스포츠 날짜", 24, "sans", True, OLIVE)
+p.text(ix + 22, yy3 + 26, seg_title("体育小日历　스포츠 날짜"), 24, "sans", True, OLIVE)
 yy3 += 52
 for t in facts:
-    yy3 = p.para(ix + 22, yy3 + 21, t, 21.5, "serif", False, INK, CW - 44, 1.42) + 12
+    yy3 = p.para(ix + 22, yy3 + 21, seg_prose(t), 21.5, "serif", False, INK, CW - 44, 1.42) + 12
 ay3 = sy3 + sh + 26
 tfbox = ["电竞总决赛12月13日结束：PMGC与PGC冠军、中国战队最终名次，截稿前补填，不得预写。",
     "TO-FILL: PMGC/PGC 우승자, 인쇄 전에 채워 넣는다."]
 th = 62 + sum(len(wrap(t, "serif", False, 21.5, CW - 44)) * 30.5 + 14 for t in tfbox) + 30
 p.rect(ix, ay3, CW, th, fill=BOX)
 yy3 = ay3 + 16
-p.text(ix + 22, yy3 + 26, "截稿前补填　TO-FILL", 24, "sans", True, OLIVE)
+p.text(ix + 22, yy3 + 26, seg_title("截稿前补填　TO-FILL"), 24, "sans", True, OLIVE)
 yy3 += 52
 for t in tfbox:
-    yy3 = p.para(ix + 22, yy3 + 21, t, 21.5, "serif", False, INK, CW - 44, 1.42) + 8
+    yy3 = p.para(ix + 22, yy3 + 21, seg_prose(t), 21.5, "serif", False, INK, CW - 44, 1.42) + 8
 my3 = ay3 + th + 26
 mwords = [("焦点战", "jiāodiǎnzhàn — 초점 경기, 이번 라운드의 빅 매치."),
     ("德比", "débǐ — 더비, 같은 도시 팀끼리의 경기."),
@@ -188,26 +188,26 @@ mwords = [("焦点战", "jiāodiǎnzhàn — 초점 경기, 이번 라운드의 
 mh = 62 + sum(len(wrap(m[0] + " " + m[1], "serif", False, 21.5, CW - 44)) * 30.5 + 14 for m in mwords) + 30
 p.rect(ix, my3, CW, mh, fill=BOX)
 yy3 = my3 + 16
-p.text(ix + 22, yy3 + 26, "看比赛的中文　경기 단어", 24, "sans", True, OLIVE)
+p.text(ix + 22, yy3 + 26, seg_title("看比赛的中文　경기 단어"), 24, "sans", True, OLIVE)
 yy3 += 52
 for w_, d_ in mwords:
-    yy3 = p.para(ix + 22, yy3 + 21, w_ + " " + d_, 21.5, "serif", False, INK, CW - 44, 1.42) + 8
+    yy3 = p.para(ix + 22, yy3 + 21, seg_prose(w_ + " " + d_), 21.5, "serif", False, INK, CW - 44, 1.42) + 8
 ey3 = my3 + mh + 26
 etvous = "你呢？你看CBA吗？你滑过雪橇吗？写两句中文寄来。"
 eh = 62 + len(wrap(etvous, "serif", False, 21.5, CW - 44)) * 30.5 + 12 + len(wrap("너는? CBA를 보나? 루지를 타 본 적 있니? 중국어로 두 문장 써 보자.", "sans", False, 20, CW - 44)) * 29 + 20
 p.rect(ix, ey3, CW, eh, fill=BOX)
 yy3 = ey3 + 16
-p.text(ix + 22, yy3 + 26, "说说你自己　당신은?", 24, "sans", True, OLIVE)
+p.text(ix + 22, yy3 + 26, seg_title("说说你自己　당신은?"), 24, "sans", True, OLIVE)
 yy3 += 52
-yy3 = p.para(ix + 22, yy3 + 21, etvous, 21.5, "serif", False, INK, CW - 44, 1.42) + 10
-p.para(ix + 22, yy3 + 20, "너는? CBA를 보나? 루지를 타 본 적 있니? 중국어로 두 문장 써 보자.", 20, "sans", False, GREY, CW - 44, 1.42)
+yy3 = p.para(ix + 22, yy3 + 21, seg_prose(etvous), 21.5, "serif", False, INK, CW - 44, 1.42) + 10
+p.para(ix + 22, yy3 + 20, seg_title("너는? CBA를 보나? 루지를 타 본 적 있니? 중국어로 두 문장 써 보자."), 20, "sans", False, GREY, CW - 44, 1.42)
 print("P4 col3 ends", ey3 + eh)
 
 # ---- P4 exercises ----
 ey = 1780
 p.hline(MX, RIGHT, ey - 12, OLIVE, 2)
-p.text(MX, ey + 28, "练习　연습", 28, "sans", True, OLIVE)
-p.text(RIGHT, ey + 28, "정답은 8쪽　答案见第8版", 20, "sans", False, GREY, anchor="end")
+p.text(MX, ey + 28, seg_title("练习　연습"), 28, "sans", True, OLIVE)
+p.text(RIGHT, ey + 28, seg_title("정답은 8쪽　答案见第8版"), 20, "sans", False, GREY, anchor="end")
 e = Flow(p, [(COLX[i], CW) for i in range(4)], ey + 56, 2560, tag="P4-ex")
 e.head("A　读一读选一选　읽고 고르기", 25)
 e.glossline("4쪽을 읽고 가장 좋은 답을 고르라.")
