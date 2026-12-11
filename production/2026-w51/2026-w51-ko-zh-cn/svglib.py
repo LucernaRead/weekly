@@ -32,11 +32,26 @@ def _kr_index(path):
             break
     return 0
 
+def _sc_index(path):
+    for i in range(12):
+        try:
+            f = ImageFont.truetype(path, 40, index=i)
+            if f.getname()[0].endswith("SC"):
+                return i
+        except Exception:
+            break
+    return 2
+
 _SERIF = os.path.join(FONTS_DIR, "NotoSerifCJK-Regular.ttc")
 _SERIF_B = os.path.join(FONTS_DIR, "NotoSerifCJK-Bold.ttc")
 _SANS = os.path.join(FONTS_DIR, "NotoSansCJK-Regular.ttc")
 _SANS_B = os.path.join(FONTS_DIR, "NotoSansCJK-Bold.ttc")
 _IDX = {p: _kr_index(p) for p in (_SERIF, _SERIF_B, _SANS, _SANS_B)}
+# Phase 2 (2026-12-10, ko-zh-cn fix, adapted from the ko-ja proof): per-layer
+# CJK assignment. The reader (Simplified Chinese) layer's Han ideographs
+# render in the SC TTC face (index 2); everything else keeps the KR face
+# (index 1). _SC mirrors _IDX.
+_SC = {p: _sc_index(p) for p in (_SERIF, _SERIF_B, _SANS, _SANS_B)}
 _NEWS = os.path.join(NEWS_DIR, "Newsreader-Regular.ttf")
 _NEWS_B = os.path.join(NEWS_DIR, "Newsreader-SemiBold.ttf")
 _NEWS_I = os.path.join(NEWS_DIR, "Newsreader-Italic.ttf")
@@ -80,28 +95,45 @@ def _cmap(path, index=0):
 _CMAP = {
     "news": _cmap(_NEWS), "news_b": _cmap(_NEWS_B), "news_i": _cmap(_NEWS_I),
     "serif": _cmap(_SERIF, _IDX[_SERIF]), "serif_b": _cmap(_SERIF_B, _IDX[_SERIF_B]),
+    "serif_sc": _cmap(_SERIF, _SC[_SERIF]), "serif_sc_b": _cmap(_SERIF_B, _SC[_SERIF_B]),
     "sans": _cmap(_SANS, _IDX[_SANS]), "sans_b": _cmap(_SANS_B, _IDX[_SANS_B]),
+    "sans_sc": _cmap(_SANS, _SC[_SANS]), "sans_sc_b": _cmap(_SANS_B, _SC[_SANS_B]),
     "sans_noto": _cmap(_SANS_NOTO), "sans_noto_b": _cmap(_SANS_NOTO_B),
     "sans_noto_i": _cmap(_SANS_NOTO_I),
     "deja": _cmap(_DEJA), "deja_b": _cmap(_DEJA_B),
 }
+# Phase 2: Han ideographs (U+3400–U+4DBF, U+4E00–U+9FFF, U+20000–U+2A6DF).
+# Every Han char in this edition is Simplified Chinese (census: 2,439
+# occurrences / 504 distinct, all in Chinese reader strings or Chinese
+# glosses; Korean core text is pure Hangul + Latin + digits, 0 Han).
+# Routing is per character, not per kind: 1,346 of the 2,439 Han occurrences
+# render in serif kind (P8 answer keys), so a kind-based split would miss
+# more than half. Hangul/Latin routing is unchanged (Hangul renders
+# pixel-identical in SC vs KR faces; verified by sample; 0 kana rendered).
+def _is_han(cp):
+    return (0x3400 <= cp <= 0x4DBF or 0x4E00 <= cp <= 0x9FFF
+            or 0x20000 <= cp <= 0x2A6DF)
 _CYR = range(0x0400, 0x0530)  # Cyrillic + Cyrillic Supplement
 _FAMILY = {"news": "Newsreader", "news_i": "Newsreader",
-           "serif": "Noto Serif CJK KR",
-           "sans": "Noto Sans CJK KR", "sans_noto": "Noto Sans",
+           "serif": "Noto Serif CJK KR", "serif_sc": "Noto Serif CJK SC",
+           "sans": "Noto Sans CJK KR", "sans_sc": "Noto Sans CJK SC", "sans_noto": "Noto Sans",
            "sans_noto_i": "Noto Sans", "deja": "DejaVu Sans"}
 _PATH = {
     ("serif", False, "news"): _NEWS, ("serif", True, "news"): _NEWS_B,
     ("serif", False, "news_i"): _NEWS_I, ("serif", True, "news_i"): _NEWS_I,
     ("serif", False, "serif"): _SERIF, ("serif", True, "serif"): _SERIF_B,
+    ("serif", False, "serif_sc"): _SERIF, ("serif", True, "serif_sc"): _SERIF_B,
     ("serif", False, "deja"): _DEJA, ("serif", True, "deja"): _DEJA_B,
     ("sans", False, "sans"): _SANS, ("sans", True, "sans"): _SANS_B,
+    ("sans", False, "sans_sc"): _SANS, ("sans", True, "sans_sc"): _SANS_B,
     ("sans", False, "sans_noto"): _SANS_NOTO_M, ("sans", True, "sans_noto"): _SANS_NOTO_B,
     ("sans", False, "sans_noto_i"): _SANS_NOTO_MI, ("sans", True, "sans_noto_i"): _SANS_NOTO_BI,
     ("sans", False, "deja"): _DEJA, ("sans", True, "deja"): _DEJA_B,
 }
 _IDX2 = {("serif", False, "serif"): _IDX[_SERIF], ("serif", True, "serif"): _IDX[_SERIF_B],
-         ("sans", False, "sans"): _IDX[_SANS], ("sans", True, "sans"): _IDX[_SANS_B]}
+         ("serif", False, "serif_sc"): _SC[_SERIF], ("serif", True, "serif_sc"): _SC[_SERIF_B],
+         ("sans", False, "sans"): _IDX[_SANS], ("sans", True, "sans"): _IDX[_SANS_B],
+         ("sans", False, "sans_sc"): _SC[_SANS], ("sans", True, "sans_sc"): _SC[_SANS_B]}
 
 # --- D5 reader routing (SOP 1.1, 2026-11-11) ------------------------------
 # _D5_READER is rewritten by the shared variant installer
@@ -128,6 +160,8 @@ def _char_font(ch, kind, bold, italic=False):
             return "news_i"
         if cp in _CMAP["news_b" if bold else "news"]:
             return "news"
+        if _is_han(cp) and cp in _CMAP["serif_sc_b" if bold else "serif_sc"]:
+            return "serif_sc"
         if cp in _CMAP["serif_b" if bold else "serif"]:
             return "serif"
         return "deja"
@@ -179,6 +213,8 @@ def _char_font(ch, kind, bold, italic=False):
             return "news"
         if cp in _CYR and cp in _CMAP["sans_noto_b" if bold else "sans_noto"]:
             return "sans_noto"
+    if _is_han(cp) and cp in _CMAP["sans_sc_b" if bold else "sans_sc"]:
+        return "sans_sc"
     if cp in _CMAP["sans_b" if bold else "sans"]:
         return "sans"
     return "deja"
