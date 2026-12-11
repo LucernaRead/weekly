@@ -114,21 +114,21 @@ wy = 1050 + 30  # full-width strip below the test flow (bottom 1050)
 # crossed straight through it (R3 D11). Keys separator below stays full-width.
 p.hline(MX, COLX[2] + CW, wy - 16, OLIVE, 2)
 wx, ww = span_x(0, 3)
-p.text(wx, wy + 26, "F　寫一寫　書いてみよう", 25, "sans", True, OLIVE)
+p.text(wx, wy + 26, seg_title("F　寫一寫　書いてみよう"), 25, "sans", True, OLIVE)
 n = reg_ex("B2", "寫作", "(開放題，範文如下)", f"自由課題。模範解答は上のFセクションにある（{NCHARS}文字）")
 chip(p, wx, wy + 48, "B2")
-p.text(wx + 72, wy + 48 + 23, f"{n}.", 24, "sans", True, OLIVE)
-p.text(wx + 142, wy + 48 + 23, "作文", 19.5, "sans", False, GREY)
-ly = p.para(wx, wy + 48 + 36 + 20, "寫一寫《今晚看流星雨》：12月14日晚上你打算去哪裡看流星雨？要帶什麼？寫 120～180 字。", 20, "serif", False, INK, ww, 1.45) + 6
-ly = p.para(wx, ly + 18, "モデル解答：" + MODELO, 16, "serif", False, INK, ww, 1.35)
+p.text(wx + 72, wy + 48 + 23, seg_title(f"{n}."), 24, "sans", True, OLIVE)
+p.text(wx + 142, wy + 48 + 23, seg_title("作文"), 19.5, "sans", False, GREY)
+ly = p.para(wx, wy + 48 + 36 + 20, seg_prose("寫一寫《今晚看流星雨》：12月14日晚上你打算去哪裡看流星雨？要帶什麼？寫 120～180 字。"), 20, "serif", False, INK, ww, 1.45) + 6
+ly = p.para(wx, ly + 18, seg_prose("モデル解答：" + MODELO), 16, "serif", False, INK, ww, 1.35)
 strip_end = ly
 print("P8 writing strip ends", strip_end, "(flow ended", f.y, ")")
 
 # ================= keys =================
 ky = strip_end + 30
 p.hline(MX, RIGHT, ky - 14, OLIVE, 2)
-p.text(MX, ky + 26, "答案　解答一覧——ページ順、各問に短い日本語の注釈つき", 25, "sans", True, OLIVE)
-p.text(RIGHT, ky + 26, "注釈はすべて日本語　✓　= 作文のモデル", 19.5, "sans", False, GREY, anchor="end")
+p.text(MX, ky + 26, seg_title("答案　解答一覧——ページ順、各問に短い日本語の注釈つき"), 25, "sans", True, OLIVE)
+p.text(RIGHT, ky + 26, seg_title("注釈はすべて日本語　✓　= 作文のモデル"), 19.5, "sans", False, GREY, anchor="end")
 by_page = {}
 for e_ in REG:
     by_page.setdefault(e_["page"], []).append(e_)

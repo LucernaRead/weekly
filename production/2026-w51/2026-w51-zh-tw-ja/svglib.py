@@ -18,11 +18,27 @@ def _jp_index(path):
             break
     return 0
 
+# Method C (2026-12-11, zh-tw-ja proof): the core of this edition is
+# Traditional Chinese, but the edition shipped with a JP-based _IDX, so
+# core TC text rendered in the JP face. _tc_index finds the TC face
+# (TTC index 3, verified by probe) and _IDX is repointed to it; the
+# reader (Japanese) keeps the JP face via _JP.
+def _tc_index(path):
+    for i in range(12):
+        try:
+            f = ImageFont.truetype(path, 40, index=i)
+            if f.getname()[0].endswith("TC"):
+                return i
+        except Exception:
+            break
+    return 3
+
 _SERIF = os.path.join(FONTS_DIR, "NotoSerifCJK-Regular.ttc")
 _SERIF_B = os.path.join(FONTS_DIR, "NotoSerifCJK-Bold.ttc")
 _SANS = os.path.join(FONTS_DIR, "NotoSansCJK-Regular.ttc")
 _SANS_B = os.path.join(FONTS_DIR, "NotoSansCJK-Bold.ttc")
-_IDX = {p: _jp_index(p) for p in (_SERIF, _SERIF_B, _SANS, _SANS_B)}
+_IDX = {p: _tc_index(p) for p in (_SERIF, _SERIF_B, _SANS, _SANS_B)}
+_JP = {p: _jp_index(p) for p in (_SERIF, _SERIF_B, _SANS, _SANS_B)}
 _NEWS = os.path.join(NEWS_DIR, "Newsreader-Regular.ttf")
 _NEWS_B = os.path.join(NEWS_DIR, "Newsreader-SemiBold.ttf")
 _NEWS_I = os.path.join(NEWS_DIR, "Newsreader-Italic.ttf")
@@ -66,28 +82,51 @@ def _cmap(path, index=0):
 _CMAP = {
     "news": _cmap(_NEWS), "news_b": _cmap(_NEWS_B), "news_i": _cmap(_NEWS_I),
     "serif": _cmap(_SERIF, _IDX[_SERIF]), "serif_b": _cmap(_SERIF_B, _IDX[_SERIF_B]),
+    "serif_jp": _cmap(_SERIF, _JP[_SERIF]), "serif_jp_b": _cmap(_SERIF_B, _JP[_SERIF_B]),
     "sans": _cmap(_SANS, _IDX[_SANS]), "sans_b": _cmap(_SANS_B, _IDX[_SANS_B]),
+    "sans_jp": _cmap(_SANS, _JP[_SANS]), "sans_jp_b": _cmap(_SANS_B, _JP[_SANS_B]),
     "sans_noto": _cmap(_SANS_NOTO), "sans_noto_b": _cmap(_SANS_NOTO_B),
     "sans_noto_i": _cmap(_SANS_NOTO_I),
     "deja": _cmap(_DEJA), "deja_b": _cmap(_DEJA_B),
 }
 _CYR = range(0x0400, 0x0530)  # Cyrillic + Cyrillic Supplement
+
+def _is_han(cp):
+    return (0x3400 <= cp <= 0x4DBF or 0x4E00 <= cp <= 0x9FFF
+            or 0x20000 <= cp <= 0x2A6DF or 0xF900 <= cp <= 0xFAFF)
+
+# --- Method C layer tagging (2026-12-11, zh-tw-ja proof) --------------------
+# In-band layer markers (Private Use Area; census verified no PUA chars in
+# any source string). LAYER_READER switches Han routing to the JP face
+# (TTC index 0); LAYER_CORE switches it back to the TC face (index 3).
+# Markers are zero-width: _runs() consumes them (never emitted, never
+# measured) and wrap() keeps each marker attached to the token that follows
+# it, then re-stamps the active layer at the head of every wrapped line.
+# Call sites insert markers via the bslib4 helpers (seg_title / seg_note /
+# seg_key / seg_prose / mark_reader); strings without markers render
+# exactly as before (default layer = core, now the TC face).
+LAYER_READER = "\ue000"
+LAYER_CORE = "\ue001"
 _FAMILY = {"news": "Newsreader", "news_i": "Newsreader",
-           "serif": "Noto Serif CJK JP",
-           "sans": "Noto Sans CJK JP", "sans_noto": "Noto Sans",
+           "serif": "Noto Serif CJK TC", "serif_jp": "Noto Serif CJK JP",
+           "sans": "Noto Sans CJK TC", "sans_jp": "Noto Sans CJK JP", "sans_noto": "Noto Sans",
            "sans_noto_i": "Noto Sans", "deja": "DejaVu Sans"}
 _PATH = {
     ("serif", False, "news"): _NEWS, ("serif", True, "news"): _NEWS_B,
     ("serif", False, "news_i"): _NEWS_I, ("serif", True, "news_i"): _NEWS_I,
     ("serif", False, "serif"): _SERIF, ("serif", True, "serif"): _SERIF_B,
+    ("serif", False, "serif_jp"): _SERIF, ("serif", True, "serif_jp"): _SERIF_B,
     ("serif", False, "deja"): _DEJA, ("serif", True, "deja"): _DEJA_B,
     ("sans", False, "sans"): _SANS, ("sans", True, "sans"): _SANS_B,
+    ("sans", False, "sans_jp"): _SANS, ("sans", True, "sans_jp"): _SANS_B,
     ("sans", False, "sans_noto"): _SANS_NOTO_M, ("sans", True, "sans_noto"): _SANS_NOTO_B,
     ("sans", False, "sans_noto_i"): _SANS_NOTO_MI, ("sans", True, "sans_noto_i"): _SANS_NOTO_BI,
     ("sans", False, "deja"): _DEJA, ("sans", True, "deja"): _DEJA_B,
 }
 _IDX2 = {("serif", False, "serif"): _IDX[_SERIF], ("serif", True, "serif"): _IDX[_SERIF_B],
-         ("sans", False, "sans"): _IDX[_SANS], ("sans", True, "sans"): _IDX[_SANS_B]}
+         ("serif", False, "serif_jp"): _JP[_SERIF], ("serif", True, "serif_jp"): _JP[_SERIF_B],
+         ("sans", False, "sans"): _IDX[_SANS], ("sans", True, "sans"): _IDX[_SANS_B],
+         ("sans", False, "sans_jp"): _JP[_SANS], ("sans", True, "sans_jp"): _JP[_SANS_B]}
 
 # --- D5 reader routing (SOP 1.1, 2026-11-11) ------------------------------
 # _D5_READER is rewritten by this installer (mechanism/apply_variant.py)
@@ -99,13 +138,19 @@ _IDX2 = {("serif", False, "serif"): _IDX[_SERIF], ("serif", True, "serif"): _IDX
 # branches on reader language.
 _D5_READER = "cjk"
 
-def _char_font(ch, kind, bold, italic=False):
+def _char_font(ch, kind, bold, italic=False, layer="core"):
     cp = ord(ch)
     if kind == "serif":
         if italic and cp in _CMAP["news_i"]:
             return "news_i"
         if cp in _CMAP["news_b" if bold else "news"]:
             return "news"
+        # Method C: reader-layer Han goes to the JP face (TTC index 0);
+        # core-layer Han keeps the TC face. Only Han ideographs are
+        # rerouted — kana, Latin and symbols keep their existing routing.
+        # Fail-safe: a Han char missing from the JP cmap falls through to TC.
+        if layer == "reader" and _is_han(cp) and cp in _CMAP["serif_jp_b" if bold else "serif_jp"]:
+            return "serif_jp"
         if cp in _CMAP["serif_b" if bold else "serif"]:
             return "serif"
         return "deja"
@@ -128,7 +173,7 @@ def _char_font(ch, kind, bold, italic=False):
     if ch in ("\u201c", "\u201d", "\u2019"):
         # italic=False on purpose: the serif branch with italic would pick
         # the "news_i" class, which has no ("sans", ...) _PATH row.
-        return _char_font(ch, "serif", bold)
+        return _char_font(ch, "serif", bold, layer=layer)
     # D5 (2026-11-11, SOP 1.1; base: pt-fr pilot patch): the sans layer is
     # the explanation layer. Pilot rules, verbatim in the else-branch:
     # Latin/digits/punct in the Newsreader cmap -> "news"; Cyrillic in
@@ -157,6 +202,9 @@ def _char_font(ch, kind, bold, italic=False):
             return "news"
         if cp in _CYR and cp in _CMAP["sans_noto_b" if bold else "sans_noto"]:
             return "sans_noto"
+    # Method C (sans branch): reader-layer Han -> JP face, as in serif.
+    if layer == "reader" and _is_han(cp) and cp in _CMAP["sans_jp_b" if bold else "sans_jp"]:
+        return "sans_jp"
     if cp in _CMAP["sans_b" if bold else "sans"]:
         return "sans"
     return "deja"
@@ -178,8 +226,15 @@ def _pil(kind, bold, cls, size):
 def _runs(s, kind, bold, italic=False):
     """Split s into maximal runs sharing one font. Returns [(text, cls)]."""
     runs, cur, curcls = [], "", None
+    layer = "core"  # Method C: in-band layer markers switch Han routing.
     for ch in s:
-        cls = _char_font(ch, kind, bold, italic)
+        if ch == LAYER_READER:
+            layer = "reader"
+            continue
+        if ch == LAYER_CORE:
+            layer = "core"
+            continue
+        cls = _char_font(ch, kind, bold, italic, layer)
         if cls == curcls:
             cur += ch
         else:
@@ -212,6 +267,16 @@ def wrap(text, kind, bold, size, max_w, italic=False):
             tokens.append(ch)
     if buf:
         tokens.append(buf)
+    # Method C: merge each layer marker with the following token so a
+    # marker never starts a line on its own (a trailing marker is dropped).
+    _merged, _pend = [], ""
+    for _t in tokens:
+        if _t in (LAYER_READER, LAYER_CORE):
+            _pend += _t
+            continue
+        _merged.append(_pend + _t)
+        _pend = ""
+    tokens = _merged
     for tok in tokens:
         trial = cur + tok
         if text_w(trial, kind, bold, size, italic) <= max_w or not cur.strip():
@@ -364,6 +429,31 @@ def wrap(text, kind, bold, size, max_w, italic=False):
                 _i += 1
             else:
                 _i += 1
+    # Method C post-pass (must run LAST: the kinsoku / seam / word /
+    # space passes above move glyphs and rebuild lines from input slices,
+    # which can strand a layer marker at the end of a line, separated
+    # from the token it tags). Walk the lines carrying the active layer
+    # (default core): a bare trailing marker moves to the head of the
+    # next line (dropped on the last line); a line not starting with a
+    # marker gets the active-layer marker prepended, so every line's
+    # starting layer is explicit. Line count is unchanged.
+    _out, _active = [], "core"
+    for _idx, _ln in enumerate(lines):
+        while _ln and _ln[-1] in (LAYER_READER, LAYER_CORE):
+            _m = _ln[-1]
+            _ln = _ln[:-1]
+            _active = "reader" if _m == LAYER_READER else "core"
+            if _idx + 1 < len(lines):
+                lines[_idx + 1] = _m + lines[_idx + 1]
+        if _ln and _ln[0] not in (LAYER_READER, LAYER_CORE):
+            _ln = (LAYER_READER if _active == "reader" else LAYER_CORE) + _ln
+        for _ch in _ln:
+            if _ch == LAYER_READER:
+                _active = "reader"
+            elif _ch == LAYER_CORE:
+                _active = "core"
+        _out.append(_ln)
+    lines = _out
     return lines
 
 # --- three-colour moth (brand mark) on the masthead rule ----------------------
@@ -411,7 +501,9 @@ class Page:
         # PIL (CairoSVG mis-measures text-anchor on multi-font <tspan> runs).
         runs = _runs(s, kind, bold, italic)
         sp = spacing or 0
-        total = sum(_pil(kind, bold, cls, size).getlength(t) for t, cls in runs) + sp * (len(s) - 1)
+        # Method C: count only emitted run characters for letter-spacing —
+        # layer markers are consumed by _runs and take no spacing units.
+        total = sum(_pil(kind, bold, cls, size).getlength(t) for t, cls in runs) + sp * (sum(len(t) for t, cls in runs) - 1)
         if anchor == "middle":
             cur = x - total / 2.0
         elif anchor == "end":

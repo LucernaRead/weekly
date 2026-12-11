@@ -97,7 +97,7 @@ by = caption(p, rx, 208 + 300 + 6, CW, "莫內《睡蓮》，1906年，美國芝
         "Claude Monet, Water Lilies (1906), Art Institute of Chicago — Public domain (Wikimedia Commons)") + 18
 p.rect(rx, by, CW, 470, fill=BOX)
 yy = by + 18
-p.text(rx + 22, yy + 26, "雙片小檔　映画一覧", 25, "sans", True, OLIVE); yy += 56
+p.text(rx + 22, yy + 26, seg_title("雙片小檔　映画一覧"), 25, "sans", True, OLIVE); yy += 56
 for t in [
 "沙丘：12月15日（二）台灣上映",
 "復聯5：12月16日（三）上映",
@@ -106,16 +106,16 @@ for t in [
 "復聯5：INFINITY VISION，系列第一次",
 "導演：維勒納夫說對決讓人失望",
 ]:
-    yy = p.para(rx + 22, yy + 24, t, 22.5, "serif", False, INK, CW - 44, 1.32) + 8
+    yy = p.para(rx + 22, yy + 24, seg_prose(t), 22.5, "serif", False, INK, CW - 44, 1.32) + 8
 p.rect(rx, by + 488, CW, 250, fill=BOX)
 yy = by + 488 + 18
-p.text(rx + 22, yy + 26, "你呢？　あなたは？", 25, "sans", True, OLIVE); yy += 54
-yy = p.para(rx + 22, yy + 24, "《沙丘》和《復聯5》，你先看哪一部？莫內《睡蓮》真跡，你想去看嗎？", 22.5, "serif", False, INK, CW - 44, 1.36) + 4
-p.para(rx + 22, yy + 21, "《沙丘》と《復聯5》、どちらを先に見る？モネの真筆、見に行きたい？", 20, "sans", False, GREY, CW - 44, 1.3)
+p.text(rx + 22, yy + 26, seg_title("你呢？　あなたは？"), 25, "sans", True, OLIVE); yy += 54
+yy = p.para(rx + 22, yy + 24, seg_prose("《沙丘》和《復聯5》，你先看哪一部？莫內《睡蓮》真跡，你想去看嗎？"), 22.5, "serif", False, INK, CW - 44, 1.36) + 4
+p.para(rx + 22, yy + 21, seg_title("《沙丘》と《復聯5》、どちらを先に見る？モネの真筆、見に行きたい？"), 20, "sans", False, GREY, CW - 44, 1.3)
 by3 = by + 488 + 250 + 18
 p.rect(rx, by3, CW, 450, fill=BOX)
 yy = by3 + 18
-p.text(rx + 22, yy + 26, "莫內展小檔　モネ展一覧", 25, "sans", True, OLIVE); yy += 56
+p.text(rx + 22, yy + 26, seg_title("莫內展小檔　モネ展一覧"), 25, "sans", True, OLIVE); yy += 56
 for t in [
 "日期：12月12日到2027年4月13日",
 "地點：富邦美術館",
@@ -123,11 +123,11 @@ for t in [
 "代表：莫內《睡蓮》、梵谷《麥田與收割者》",
 "票價：預售400元，全票500元，可用文化幣",
 ]:
-    yy = p.para(rx + 22, yy + 24, t, 22.5, "serif", False, INK, CW - 44, 1.32) + 8
+    yy = p.para(rx + 22, yy + 24, seg_prose(t), 22.5, "serif", False, INK, CW - 44, 1.32) + 8
 by4 = by3 + 468
 p.rect(rx, by4, CW, 430, fill=BOX)
 yy = by4 + 18
-p.text(rx + 22, yy + 26, "演唱會小檔　コンサート一覧", 25, "sans", True, OLIVE); yy += 56
+p.text(rx + 22, yy + 26, seg_title("演唱會小檔　コンサート一覧"), 25, "sans", True, OLIVE); yy += 56
 for t in [
 "劉德華：12月18日起紅館20場",
 "MIRROR：12月11到26日亞博14場",
@@ -135,7 +135,7 @@ for t in [
 "陳奕迅：12月12日起演藝學院26場",
 "台中嘉年華：12月14日到明年1月3日",
 ]:
-    yy = p.para(rx + 22, yy + 24, t, 22.5, "serif", False, INK, CW - 44, 1.32) + 8
+    yy = p.para(rx + 22, yy + 24, seg_prose(t), 22.5, "serif", False, INK, CW - 44, 1.32) + 8
 p.foot(3)
 p.save(f"{OUT}/p3-culture.svg")
 print("P3 saved, exercises so far:", len(REG))
@@ -166,7 +166,7 @@ f.end_report()
 # ---- chart: Dec 16-20 basketball + marathon timeline (5 days, 4 intervals) ----
 chy = 1070
 p.hline(MX, COLX[0] + 3 * CW + 2 * GUT, chy - 18, OLIVE, 2)
-p.text(MX, chy + 28, "12月16日到20日賽程　バスケットボールの週とマラソン——5日間で6試合", 27, "sans", True, OLIVE)
+p.text(MX, chy + 28, seg_title("12月16日到20日賽程　バスケットボールの週とマラソン——5日間で6試合"), 27, "sans", True, OLIVE)
 X0, X1 = MX + 100, COLX[0] + 3 * CW + 2 * GUT - 40
 DAY = (X1 - X0) / 4.0
 AXIS = chy + 96
@@ -174,15 +174,15 @@ p.hline(X0, X1, AXIS, INK, 2)
 for d in range(16, 21):
     x = X0 + (d - 16) * DAY
     p.add(f'<line x1="{x}" y1="{AXIS - 8}" x2="{x}" y2="{AXIS + 8}" stroke="{INK}" stroke-width="2"/>')
-    p.text(x, AXIS + 38, f"12/{d}", 20, "serif", False, INK, anchor="middle")
+    p.text(x, AXIS + 38, seg_prose(f"12/{d}"), 20, "serif", False, INK, anchor="middle")
 EVENTS = [(16, "16日勇士"), (17, "17日TPBL"), (19, "19日三場"), (20, "20日馬拉松")]
 for t, name in EVENTS:
     x = X0 + (t - 16) * DAY
     p.add(f'<circle cx="{x}" cy="{AXIS}" r="9" fill="{OLIVE}" stroke="{INK}" stroke-width="1.5"/>')
-    p.text(x, AXIS - 22, name, 21, "serif", True, INK, anchor="middle")
+    p.text(x, AXIS - 22, seg_prose(name), 21, "serif", True, INK, anchor="middle")
 chart_end = AXIS + 62
-p.text(MX, chart_end + 24, "12/16 勇士－洋基工程 · 12/17 特攻－戰神 · 12/19 勇士－領航猿、國王－海神 · 12/20 馬拉松、勇士－獵鷹、國王－攻城獅。", 21, "serif", False, GREY)
-p.text(MX, chart_end + 56, "12月16日は勇士のホームゲーム。17日はTPBL。19日はバスケ2試合。20日はマラソンとバスケ2試合。", 20, "sans", False, GREY)
+p.text(MX, chart_end + 24, seg_prose("12/16 勇士－洋基工程 · 12/17 特攻－戰神 · 12/19 勇士－領航猿、國王－海神 · 12/20 馬拉松、勇士－獵鷹、國王－攻城獅。"), 21, "serif", False, GREY)
+p.text(MX, chart_end + 56, seg_title("12月16日は勇士のホームゲーム。17日はTPBL。19日はバスケ2試合。20日はマラソンとバスケ2試合。"), 20, "sans", False, GREY)
 
 e = Flow(p, [(COLX[i], CW) for i in range(3)], int(chart_end) + 64, 2560, tag="P4-ex")
 e.head("讀懂了嗎？　分かったかな？", 25)
@@ -239,7 +239,7 @@ caption(p, rx, 208 + 300 + 6, CW, "一百多年前，騎馬打籃球（資料照
 by = 208 + 300 + 132
 p.rect(rx, by, CW, 540, fill=BOX)
 yy = by + 18
-p.text(rx + 22, yy + 26, "馬拉松小檔　マラソン一覧", 25, "sans", True, OLIVE); yy += 56
+p.text(rx + 22, yy + 26, seg_title("馬拉松小檔　マラソン一覧"), 25, "sans", True, OLIVE); yy += 56
 for t in [
 "起跑：12月20日（日）06:30",
 "起點：臺北市政府前廣場",
@@ -247,10 +247,10 @@ for t in [
 "人數：全馬9,000、半馬19,000人",
 "規格：世界田徑總會金標籤",
 ]:
-    yy = p.para(rx + 22, yy + 24, t, 22.5, "serif", False, INK, CW - 44, 1.32) + 8
+    yy = p.para(rx + 22, yy + 24, seg_prose(t), 22.5, "serif", False, INK, CW - 44, 1.32) + 8
 p.rect(rx, by + 558, CW, 932, fill=BOX)
 yy = by + 558 + 18
-p.text(rx + 22, yy + 26, "本週賽程　今週の試合", 25, "sans", True, OLIVE); yy += 56
+p.text(rx + 22, yy + 26, seg_title("本週賽程　今週の試合"), 25, "sans", True, OLIVE); yy += 56
 for t in [
 "12月16日 19:00 勇士－洋基工程",
 "12月17日 特攻－戰神（新莊）",
@@ -265,13 +265,13 @@ for t in [
 "WTT總決賽：12月9到13日啟德",
 "賽果：WTT決賽結果請見下期",
 ]:
-    yy = p.para(rx + 22, yy + 24, t, 22.5, "serif", False, INK, CW - 44, 1.32) + 8
-yy = p.para(rx + 22, yy + 21, "勇士はホームで3試合（12月16・19・20日）。TPBLは17・19・20日。マラソンは日曜12月20日、06:30。", 20, "sans", False, GREY, CW - 44, 1.3)
+    yy = p.para(rx + 22, yy + 24, seg_prose(t), 22.5, "serif", False, INK, CW - 44, 1.32) + 8
+yy = p.para(rx + 22, yy + 21, seg_title("勇士はホームで3試合（12月16・19・20日）。TPBLは17・19・20日。マラソンは日曜12月20日、06:30。"), 20, "sans", False, GREY, CW - 44, 1.3)
 p.rect(rx, by + 558 + 950, CW, 250, fill=BOX)
 yy = by + 558 + 950 + 18
-p.text(rx + 22, yy + 26, "你呢？　あなたは？", 25, "sans", True, OLIVE); yy += 54
-yy = p.para(rx + 22, yy + 24, "馬拉松當天，你會去加油還是去跑步？職籃週六場比賽，你最想看哪一場？", 22.5, "serif", False, INK, CW - 44, 1.36) + 4
-p.para(rx + 22, yy + 21, "マラソンの日、応援に行く？それとも走る？バスケはどの試合が見たい？", 20, "sans", False, GREY, CW - 44, 1.3)
+p.text(rx + 22, yy + 26, seg_title("你呢？　あなたは？"), 25, "sans", True, OLIVE); yy += 54
+yy = p.para(rx + 22, yy + 24, seg_prose("馬拉松當天，你會去加油還是去跑步？職籃週六場比賽，你最想看哪一場？"), 22.5, "serif", False, INK, CW - 44, 1.36) + 4
+p.para(rx + 22, yy + 21, seg_title("マラソンの日、応援に行く？それとも走る？バスケはどの試合が見たい？"), 20, "sans", False, GREY, CW - 44, 1.3)
 p.foot(4)
 p.save(f"{OUT}/p4-sport.svg")
 print("P4 saved, exercises so far:", len(REG))

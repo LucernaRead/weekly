@@ -79,22 +79,22 @@ errs = [
 eh = 74 + sum(72 + len(wrap("✗ " + r[0], "serif", True, 21.5, CW - 44)) * 29.24 + len(wrap(r[1], "serif", False, 20.5, CW - 44)) * 27.88 + len(wrap(r[2], "sans", False, 19.5, CW - 44)) * 26.52 for r in errs)
 p.rect(bx, 200, CW, eh, fill=BOX)
 yy3 = 216
-p.text(bx + 22, yy3 + 26, "易錯診所　まちがい診療所", 23, "sans", True, OLIVE)
+p.text(bx + 22, yy3 + 26, seg_title("易錯診所　まちがい診療所"), 23, "sans", True, OLIVE)
 yy3 += 54
 for wrong, right, en in errs:
-    yy3 = p.para(bx + 22, yy3 + 21, "✗ " + wrong, 21.5, "serif", True, INK, CW - 44, 1.36)
-    yy3 = p.para(bx + 22, yy3 + 21, right, 20.5, "serif", False, INK, CW - 44, 1.36)
-    yy3 = p.para(bx + 22, yy3 + 20, en, 19.5, "sans", False, GREY, CW - 44, 1.36) + 10
+    yy3 = p.para(bx + 22, yy3 + 21, seg_prose("✗ " + wrong), 21.5, "serif", True, INK, CW - 44, 1.36)
+    yy3 = p.para(bx + 22, yy3 + 21, seg_prose(right), 20.5, "serif", False, INK, CW - 44, 1.36)
+    yy3 = p.para(bx + 22, yy3 + 20, seg_title(en), 19.5, "sans", False, GREY, CW - 44, 1.36) + 10
 wy = 200 + eh + 12
 wt = "「越晚，流星越多。」句式「越……越……」は「～すればするほど、～になる」という意味。自分で文を作ってみよう。___越___，___越___。"
 wcn = "構文：越……越……。自分で文を作ってみよう。"
 wh = 62 + len(wrap(wt, "serif", False, 21.5, CW - 44)) * 30.5 + 12 + len(wrap(wcn, "sans", False, 20, CW - 44)) * 29 + 28
 p.rect(bx, wy, CW, wh, fill=BOX)
 yy3 = wy + 16
-p.text(bx + 22, yy3 + 26, "本週句式　今週の構文", 23, "sans", True, OLIVE)
+p.text(bx + 22, yy3 + 26, seg_title("本週句式　今週の構文"), 23, "sans", True, OLIVE)
 yy3 += 52
-yy3 = p.para(bx + 22, yy3 + 21, wt, 21.5, "serif", False, INK, CW - 44, 1.42) + 10
-p.para(bx + 22, yy3 + 20, wcn, 20, "sans", False, GREY, CW - 44, 1.42)
+yy3 = p.para(bx + 22, yy3 + 21, seg_prose(wt), 21.5, "serif", False, INK, CW - 44, 1.42) + 10
+p.para(bx + 22, yy3 + 20, seg_title(wcn), 20, "sans", False, GREY, CW - 44, 1.42)
 ly = wy + wh + 12
 lt = "「編輯好：12月14日晚上，我想和爸爸去圓山河濱公園看雙子座流星雨，聽說每小時有150顆。12月20日早上，我想去市政府前廣場看臺北馬拉松起跑，幫跑者加油。——台北小讀者（編輯範例）」"
 lcn = "編集部の見本の手紙であり、本物の手紙ではない。約束はVOL.9に持ち越す。"
@@ -105,18 +105,18 @@ lh = 164 + (len(wrap(lt, "serif", False, 21.5, CW - 44)) + len(wrap(lt2, "serif"
 # the lead-in and inter-para gaps by ~20px (caught by occlusion audit, build 10).
 p.rect(bx, ly, CW, lh, fill=BOX)
 yy3 = ly + 16
-p.text(bx + 22, yy3 + 26, "讀者園地　読者の広場", 23, "sans", True, OLIVE)
+p.text(bx + 22, yy3 + 26, seg_title("讀者園地　読者の広場"), 23, "sans", True, OLIVE)
 yy3 += 52
-yy3 = p.para(bx + 22, yy3 + 21, lt, 21.5, "serif", False, INK, CW - 44, 1.42) + 10
-yy3 = p.para(bx + 22, yy3 + 21, lt2, 21.5, "serif", False, INK, CW - 44, 1.42) + 10
-p.para(bx + 22, yy3 + 20, lcn, 20, "sans", False, GREY, CW - 44, 1.42)
+yy3 = p.para(bx + 22, yy3 + 21, seg_prose(lt), 21.5, "serif", False, INK, CW - 44, 1.42) + 10
+yy3 = p.para(bx + 22, yy3 + 21, seg_prose(lt2), 21.5, "serif", False, INK, CW - 44, 1.42) + 10
+p.para(bx + 22, yy3 + 20, seg_title(lcn), 20, "sans", False, GREY, CW - 44, 1.42)
 col3_end = ly + lh
 print("P7 col3 ends", col3_end)
 
 # ---- phrases of the week (verbatim from this issue) ----
 fy = max(1712, col3_end + 24)
 p.hline(MX, RIGHT, fy - 14, OLIVE, 2)
-p.text(MX, fy + 24, "本週金句　今週の金句——今号の記事から一字一句そのまま", 27, "sans", True, OLIVE)
+p.text(MX, fy + 24, seg_title("本週金句　今週の金句——今号の記事から一字一句そのまま"), 27, "sans", True, OLIVE)
 quotes = [
     ("「雙子座流星雨今晚到極大」", "双子座流星群は今夜が極大。", "1ページ"),
     ("「《沙丘》星期二先上，《復聯》星期三接著來」", "2本の映画が2日続けて公開される。", "3ページ"),
@@ -131,14 +131,14 @@ colw = (RIGHT - MX - GUT) // 2
 for i, (q, en, pg) in enumerate(quotes):
     cx = MX + (i // 4) * (colw + GUT)
     cyq = fy + 66 + (i % 4) * 128
-    yyq = p.para(cx, cyq + 21, q, 21.5, "serif", False, INK, colw, 1.38)
-    p.para(cx, yyq + 20, en + " (" + pg + ")", 19.5, "sans", False, GREY, colw, 1.35)
+    yyq = p.para(cx, cyq + 21, seg_prose(q), 21.5, "serif", False, INK, colw, 1.38)
+    p.para(cx, yyq + 20, seg_title(en + " (" + pg + ")"), 19.5, "sans", False, GREY, colw, 1.35)
 
 # ---- next week ----
 py = fy + 66 + 4 * 128 + 18
 p.rect(MX, py, RIGHT - MX, 118, fill=CLOTH)
-p.text(MX + 28, py + 44, "下期預告　来週（VOL.9）", 24, "sans", True, ONCLOTH)
-p.para(MX + 28, py + 84, "下週：冬至12月22日、平安夜8年最大滿月12月24日、HBL複賽後續，還有你們的來信和第8版最佳作文。下週見！", 21, "serif", False, ONCLOTH, RIGHT - MX - 56, 1.36)
+p.text(MX + 28, py + 44, seg_title("下期預告　来週（VOL.9）"), 24, "sans", True, ONCLOTH)
+p.para(MX + 28, py + 84, seg_prose("下週：冬至12月22日、平安夜8年最大滿月12月24日、HBL複賽後續，還有你們的來信和第8版最佳作文。下週見！"), 21, "serif", False, ONCLOTH, RIGHT - MX - 56, 1.36)
 print("P7 teaser ends", py + 118)
 p.foot(7)
 p.save(f"{OUT}/p7-lang.svg")

@@ -17,8 +17,8 @@ nativeLabel: "日本語"
 exercises: 150
 pages: 8
 pdf: 2026-w51-zh-tw-ja.pdf
-pdfBytes: 2596140
-pdfSha256: d16483d5c17cd9d9965100780666b36d51cdafdc65784a968089d89d50e79bb6
+pdfBytes: 2327555
+pdfSha256: 424c3039c0b954dbfc675d88fda9a9d4a8040de3f521c9c4363f4517f9f5934d
 discordThread: "1562312921759875144"
 draft: false
 ---
