@@ -52,17 +52,17 @@ etvous = "あなたは？今年の漢字を、一字選ぶとしたら、どの�
 eh = 62 + len(wrap(etvous, "serif", False, 21.5, CW - 44)) * 30.5 + 12 + len(wrap("你呢？如果选一个字作为你的今年汉字，会选哪个字？写两句日语寄来。", "sans", False, 20, CW - 44)) * 29 + 20
 p.rect(ix, ey3, CW, eh, fill=BOX)
 yy3 = ey3 + 16
-p.text(ix + 22, yy3 + 26, "あなたは？　说说你自己", 24, "sans", True, OLIVE)
+p.text(ix + 22, yy3 + 26, seg_title("あなたは？　说说你自己"), 24, "sans", True, OLIVE)
 yy3 += 52
 yy3 = p.para(ix + 22, yy3 + 21, etvous, 21.5, "serif", False, INK, CW - 44, 1.42) + 10
-p.para(ix + 22, yy3 + 20, "你呢？如果选一个字作为你的今年汉字，会选哪个字？写两句日语寄来。", 20, "sans", False, GREY, CW - 44, 1.42)
+p.para(ix + 22, yy3 + 20, mark_reader("你呢？如果选一个字作为你的今年汉字，会选哪个字？写两句日语寄来。"), 20, "sans", False, GREY, CW - 44, 1.42)
 print("P3 col3 ends", ey3 + eh)
 
 # ---- P3 exercises ----
 ey = 1580
 p.hline(MX, RIGHT, ey - 12, OLIVE, 2)
-p.text(MX, ey + 28, "練習　第3版练习", 28, "sans", True, OLIVE)
-p.text(RIGHT, ey + 28, "答案见第8版　题目可跨级混排，按题号找答案", 20, "sans", False, GREY, anchor="end")
+p.text(MX, ey + 28, seg_title("練習　第3版练习"), 28, "sans", True, OLIVE)
+p.text(RIGHT, ey + 28, mark_reader("答案见第8版　题目可跨级混排，按题号找答案"), 20, "sans", False, GREY, anchor="end")
 e = Flow(p, [(COLX[i], CW) for i in range(4)], ey + 56, 2580, tag="P3-ex")
 e.head("A　理解", 25)
 e.bridge("第3版の文章を読んで、正しい答えを選んでください。")
@@ -185,8 +185,8 @@ p.para(MX, ty + 198, "卓球の混合団体は、2028年ロサンゼルス五輪
 # ---- P4 exercises ----
 ey = 1840
 p.hline(MX, RIGHT, ey - 12, OLIVE, 2)
-p.text(MX, ey + 28, "練習　第4版练习", 28, "sans", True, OLIVE)
-p.text(RIGHT, ey + 28, "答案见第8版　题目可跨级混排，按题号找答案", 20, "sans", False, GREY, anchor="end")
+p.text(MX, ey + 28, seg_title("練習　第4版练习"), 28, "sans", True, OLIVE)
+p.text(RIGHT, ey + 28, mark_reader("答案见第8版　题目可跨级混排，按题号找答案"), 20, "sans", False, GREY, anchor="end")
 e = Flow(p, [(COLX[i], CW) for i in range(4)], ey + 56, 2580, tag="P4-ex")
 e.head("A　理解", 25)
 e.bridge("第4版の文章を読んで、正しい答えを選んでください。")

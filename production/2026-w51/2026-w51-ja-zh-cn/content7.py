@@ -69,22 +69,22 @@ errs = [
 eh = 74 + sum(72 + len(wrap(r[0], "serif", True, 21.5, CW - 44)) * 29.24 + len(wrap(r[1], "serif", False, 20.5, CW - 44)) * 27.88 + len(wrap(r[2], "sans", False, 19.5, CW - 44)) * 26.52 for r in errs)
 p.rect(bx, 200, CW, eh, fill=BOX)
 yy3 = 216
-p.text(bx + 22, yy3 + 26, "まちがい診療所　易错诊所", 23, "sans", True, OLIVE)
+p.text(bx + 22, yy3 + 26, seg_title("まちがい診療所　易错诊所"), 23, "sans", True, OLIVE)
 yy3 += 54
 for wrong, right, cn in errs:
     yy3 = p.para(bx + 22, yy3 + 21, wrong, 21.5, "serif", True, OLIVE, CW - 44, 1.36)
     yy3 = p.para(bx + 22, yy3 + 21, right, 20.5, "serif", False, INK, CW - 44, 1.36)
-    yy3 = p.para(bx + 22, yy3 + 20, cn, 19.5, "sans", False, GREY, CW - 44, 1.36) + 10
+    yy3 = p.para(bx + 22, yy3 + 20, mark_reader(cn), 19.5, "sans", False, GREY, CW - 44, 1.36) + 10
 wy = 200 + eh + 12
 wt = "『〜を見に行きます』 — 流星群を見に行きます。M-1の決勝を見に行きます。"
 wcn = "句式拆解：去看……。"
 wh = 62 + len(wrap(wt, "serif", False, 21.5, CW - 44)) * 30.5 + 12 + len(wrap(wcn, "sans", False, 20, CW - 44)) * 29 + 28
 p.rect(bx, wy, CW, wh, fill=BOX)
 yy3 = wy + 16
-p.text(bx + 22, yy3 + 26, "今週のフレーム　本周句式", 23, "sans", True, OLIVE)
+p.text(bx + 22, yy3 + 26, seg_title("今週のフレーム　本周句式"), 23, "sans", True, OLIVE)
 yy3 += 52
 yy3 = p.para(bx + 22, yy3 + 21, wt, 21.5, "serif", False, INK, CW - 44, 1.42) + 10
-p.para(bx + 22, yy3 + 20, wcn, 20, "sans", False, GREY, CW - 44, 1.42)
+p.para(bx + 22, yy3 + 20, mark_reader(wcn), 20, "sans", False, GREY, CW - 44, 1.42)
 ly = wy + wh + 12
 lt = "「こんにちは。私は中学生です。私の今年の漢字は、「星」です。14日の夜、家族とふたご座流星群を見ます。」— 読者の手紙の例"
 ld = "※この手紙は編集部の例です。本当の読者の手紙と前号の作文の優秀作は、届きませんでした。VOL.9に載せます。新しいテーマは、『私の今年の漢字』です。"
@@ -92,11 +92,11 @@ lcn = "编辑部示例信，非真实来信；上期最佳作文未收到，VOL.
 lh = 62 + len(wrap(lt, "serif", False, 21.5, CW - 44)) * 30.5 + 12 + len(wrap(ld, "serif", False, 20.5, CW - 44)) * 29 + 12 + len(wrap(lcn, "sans", False, 20, CW - 44)) * 29 + 26 + 16
 p.rect(bx, ly, CW, lh, fill=BOX)
 yy3 = ly + 16
-p.text(bx + 22, yy3 + 26, "読者の手紙　读者园地", 23, "sans", True, OLIVE)
+p.text(bx + 22, yy3 + 26, seg_title("読者の手紙　读者园地"), 23, "sans", True, OLIVE)
 yy3 += 52
 yy3 = p.para(bx + 22, yy3 + 21, lt, 21.5, "serif", False, INK, CW - 44, 1.42) + 10
 yy3 = p.para(bx + 22, yy3 + 20, ld, 20.5, "serif", False, GREY, CW - 44, 1.42) + 10
-p.para(bx + 22, yy3 + 20, lcn, 20, "sans", False, GREY, CW - 44, 1.42)
+p.para(bx + 22, yy3 + 20, mark_reader(lcn), 20, "sans", False, GREY, CW - 44, 1.42)
 col3_end = ly + lh
 print("P7 col3 ends", col3_end)
 
@@ -111,7 +111,7 @@ print("P7 kanji box ends", kb_y + kb_h)
 # ---- phrases of the week (verbatim from this issue) ----
 fy = max(1712, col3_end + 44)
 p.hline(MX, RIGHT, fy - 14, OLIVE, 2)
-p.text(MX, fy + 24, "今週のフレーズ　本周金句（逐字摘自本期文章）", 27, "sans", True, OLIVE)
+p.text(MX, fy + 24, seg_title("今週のフレーズ　本周金句（逐字摘自本期文章）"), 27, "sans", True, OLIVE)
 quotes = [
     ("「『VIVANT』は、公開3日で58億円を超えました。」", "VIVANT上映3天票房超过58亿日元。", "第1面"),
     ("「ふたご座流星群は、14日（月よう日）の夜に極大になります。」", "双子座流星雨在12月14日星期一夜里达到极大。", "第1面"),
@@ -127,12 +127,12 @@ for i, (q, cn, pg) in enumerate(quotes):
     cx = MX + (i // 4) * (colw + GUT)
     cyq = fy + 66 + (i % 4) * 118
     yyq = p.para(cx, cyq + 21, q, 21.5, "serif", False, INK, colw, 1.38)
-    p.para(cx, yyq + 20, cn + " (" + pg + ")", 19.5, "sans", False, GREY, colw, 1.35)
+    p.para(cx, yyq + 20, mark_reader(cn + " (" + pg + ")"), 19.5, "sans", False, GREY, colw, 1.35)
 
 # ---- next week ----
 py = fy + 66 + 4 * 118 + 18
 p.rect(MX, py, RIGHT - MX, 160, fill=CLOTH)
-p.text(MX + 28, py + 44, "来週　下期预告 (VOL.9)", 24, "sans", True, ONCLOTH)
+p.text(MX + 28, py + 44, seg_title("来週　下期预告 (VOL.9)"), 24, "sans", True, ONCLOTH)
 p.para(MX + 28, py + 84, "天皇杯準々決勝（12月23日）、全日本フィギュア（12月24〜27日）、スーパームーン（12月24日）、紅白歌合戦（12月31日）をお知らせします。読者の手紙と第8版の作文の優秀作も載せます。お楽しみに！", 21, "serif", False, ONCLOTH, RIGHT - MX - 56, 1.36)
 print("P7 teaser ends", py + 160)
 p.foot(7)

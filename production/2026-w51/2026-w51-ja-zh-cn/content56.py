@@ -58,17 +58,17 @@ etvous = "あなたは？M-1の決勝で、どのコンビを応援しますか�
 eh = 62 + len(wrap(etvous, "serif", False, 21.5, CW - 44)) * 30.5 + 12 + len(wrap("你呢？M-1决赛支持哪一组？写两句日语寄来。", "sans", False, 20, CW - 44)) * 29 + 20
 p.rect(ix, ey3, CW, eh, fill=BOX)
 yy3 = ey3 + 16
-p.text(ix + 22, yy3 + 26, "あなたは？　说说你自己", 24, "sans", True, OLIVE)
+p.text(ix + 22, yy3 + 26, seg_title("あなたは？　说说你自己"), 24, "sans", True, OLIVE)
 yy3 += 52
 yy3 = p.para(ix + 22, yy3 + 21, etvous, 21.5, "serif", False, INK, CW - 44, 1.42) + 10
-p.para(ix + 22, yy3 + 20, "你呢？M-1决赛支持哪一组？写两句日语寄来。", 20, "sans", False, GREY, CW - 44, 1.42)
+p.para(ix + 22, yy3 + 20, mark_reader("你呢？M-1决赛支持哪一组？写两句日语寄来。"), 20, "sans", False, GREY, CW - 44, 1.42)
 print("P5 col3 ends", ey3 + eh)
 
 # ---- P5 exercises ----
 ey = 1580
 p.hline(MX, RIGHT, ey - 12, OLIVE, 2)
-p.text(MX, ey + 28, "練習　第5版练习", 28, "sans", True, OLIVE)
-p.text(RIGHT, ey + 28, "答案见第8版　题目可跨级混排，按题号找答案", 20, "sans", False, GREY, anchor="end")
+p.text(MX, ey + 28, seg_title("練習　第5版练习"), 28, "sans", True, OLIVE)
+p.text(RIGHT, ey + 28, mark_reader("答案见第8版　题目可跨级混排，按题号找答案"), 20, "sans", False, GREY, anchor="end")
 e = Flow(p, [(COLX[i], CW) for i in range(4)], ey + 56, 2580, tag="P5-ex")
 e.head("A　理解", 25)
 e.bridge("第5版の文章を読んで、正しい答えを選んでください。")
@@ -166,8 +166,8 @@ print("P6 col3 ends", wy3 + wh)
 
 # ---- real-data chart (full width): 3-day box office ----
 chy = 1440
-p.text(MX, chy + 26, "グラフを読もう　读图表", 26, "sans", True, OLIVE)
-p.text(RIGHT, chy + 26, "公開3日間の興収　上映3天票房", 21, "sans", True, OLIVE, anchor="end")
+p.text(MX, chy + 26, seg_title("グラフを読もう　读图表"), 26, "sans", True, OLIVE)
+p.text(RIGHT, chy + 26, seg_title("公開3日間の興収　上映3天票房"), 21, "sans", True, OLIVE, anchor="end")
 p.hline(MX, RIGHT, chy + 40, OLIVE, 2)
 p.text(MX, chy + 78, "公開3日間の興収は、何億円ですか", 22, "serif", True, INK)
 chart = [("『VIVANT』", 58), ("『鬼滅の刃』無限城編", 55.2)]
@@ -182,8 +182,8 @@ p.para(MX, byy + 22, "このグラフは、公開3日間の興収です。『VIV
 # ---- P6 exercises ----
 ey = 1900
 p.hline(MX, RIGHT, ey - 12, OLIVE, 2)
-p.text(MX, ey + 28, "練習　第6版练习", 28, "sans", True, OLIVE)
-p.text(RIGHT, ey + 28, "答案见第8版　题目可跨级混排，按题号找答案", 20, "sans", False, GREY, anchor="end")
+p.text(MX, ey + 28, seg_title("練習　第6版练习"), 28, "sans", True, OLIVE)
+p.text(RIGHT, ey + 28, mark_reader("答案见第8版　题目可跨级混排，按题号找答案"), 20, "sans", False, GREY, anchor="end")
 e = Flow(p, [(COLX[i], CW) for i in range(4)], ey + 56, 2580, tag="P6-ex")
 e.head("A　理解", 25)
 e.bridge("第6版の文章を読んで、正しい答えを選んでください。")
