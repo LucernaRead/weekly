@@ -19,9 +19,9 @@ f.para("香港音樂節Clockenflap 2026在12月4日（週五）到6日（週日�
 f.para("Kim Gordon是Sonic Youth的聯合創始人，這次是第一次在Clockenflap演出。喜歡音樂的人，這個週末可以在香港聽三天。")
 f.gloss("O festival Clockenflap de Hong Kong é de 4 a 6 de dez., com Hayley Williams, Queens of the Stone Age, keshi e Slowdive como cabeças de cartaz. Na sexta-feira chegam Kim Gordon (cofundadora dos Sonic Youth, a sua estreia no Clockenflap) e Sofi Tukker; no sábado, Cheer Chen; no domingo, DOMi & JD BECK, Turnstile, The Jesus and Mary Chain, Wutiaoren, HYUKOH e Digable Planets.")
 f.title("12月5日，台港同夜開唱", 32)
-f.para("12月5日（週六）晚上，台北和香港同一晚有四場大秀：劉若英《飛行日》巡演最終回，晚上6點30分在台北小巨蛋；韓國獨立搖滾JANNABI亞巡最終站，晚上6點在台北流行音樂中心；Stray Kids在香港啟德主場館；RubberBand《沐光公園》音樂會，晚上7點30分在西九文化區安盛竹翠公園。")
-f.para("四場演出的現場情況，請見右邊的待補框。想去的人，要先查票價和交通：JANNABI票價1,980元到4,980元，Stray Kids座位799港元到2,299港元，RubberBand票價580、780、980港元。")
-f.gloss("No sábado, 5 de dez., Taipei e Hong Kong cantam na mesma noite: o final da digressão 《飛行日》 de Rene Liu na Taipei Arena (18:30), o final da digressão asiática de JANNABI no Taipei Music Center (18:00), Stray Kids no Kai Tak Stadium em Hong Kong e o concerto 《沐光公園》 de RubberBand em West Kowloon (19:30). As reportagens ao vivo, após os espetáculos, estão no quadro à direita.")
+f.para("12月5日（週六）晚上，台北和香港同一晚有四場大秀：劉若英《飛行日》台北場，晚上6點30分在台北小巨蛋；韓國獨立搖滾JANNABI亞巡最終站，晚上6點在台北流行音樂中心；Stray Kids在香港啟德主場館；RubberBand《沐光公園》音樂會，晚上7點30分在西九文化區安盛竹翠公園。")
+f.para("四場演出的現場情況，請見右邊的現場框。想去的人，要先查票價和交通：JANNABI票價1,980元到4,980元，Stray Kids座位799港元到2,299港元，RubberBand票價580、780、980港元。")
+f.gloss("No sábado, 5 de dez., Taipei e Hong Kong cantam na mesma noite: o concerto 《飛行日》 de Rene Liu na Taipei Arena (18:30), o final da digressão asiática de JANNABI no Taipei Music Center (18:00), Stray Kids no Kai Tak Stadium em Hong Kong e o concerto 《沐光公園》 de RubberBand em West Kowloon (19:30). As reportagens ao vivo estão no quadro à direita.")
 f.title("阿信12月6日小巨蛋，廣播電台中山堂開唱", 32)
 f.para("阿信個人演唱會12月6日（週日）晚上7點在台北小巨蛋，門票11月25日中午12點06分開賣，票價800元到4,500元。同一個週日下午3點到5點，台北廣播電台在中山堂辦歲末演唱會「邁向116－幸福滿滿演唱會」，卡司有許景淳、林俊逸、方宥心、傅薇和凃佩岑。")
 f.gloss("O concerto a solo de Ashin é no domingo, 6 de dez., às 19:00, na Taipei Arena (bilhetes a partir de 25 de nov., NT$800–4.500). Na mesma tarde de domingo, a Taipei Broadcasting Station dá o seu concerto de fim de ano no Zhongshan Hall (15:00–17:00) com Hsu Ching-chun, Lin Chun-yi, Fang Yu-hsin, Fu Wei e Tu Pei-tsen.")
@@ -50,8 +50,8 @@ if f.bottom - f.y < 420 and f.ci < len(f.cols) - 1:
 f.head("填一填　Completar", 25)
 f.ex("B1", "完成句子", "陳綺貞", "Cheer Chen atua no sábado.",
      "Clockenflap星期六，___要上台唱歌。", instr="Completar", size=22.5, gap=8)
-f.ex("B1", "完成句子", "飛行日", "O final da digressão 《飛行日》 de Rene Liu.",
-     "劉若英《___》巡演最終回在小巨蛋。", instr="Completar", size=22.5, gap=8)
+f.ex("B1", "完成句子", "飛行日", "O concerto 《飛行日》 de Rene Liu em Taipei.",
+     "劉若英《___》台北場在小巨蛋。", instr="Completar", size=22.5, gap=8)
 f.ex("B1", "完成句子", "亞巡", "O final da digressão asiática de JANNABI.",
      "JANNABI這次是___最終站。", instr="Completar", size=22.5, gap=8)
 f.ex("B1", "完成句子", "沐光公園", "O concerto 《沐光公園》 de RubberBand.",
@@ -67,7 +67,7 @@ f.ex("B1", "單選", "C", "4,980 − 1,980 = 3,000.",
      "JANNABI最高票價4,980元，最低1,980元，相差多少？", opts=["A. NT$2,000", "B. NT$4,000", "C. NT$3,000"], size=22.5, gap=8)
 f.match_set("B1", "配對",
             ["劉若英", "JANNABI", "Stray Kids", "RubberBand"],
-            ["小巨蛋18:30，巡演最終回", "北流18:00，亞巡最終站", "啟德主場館，香港開唱", "西九19:30，《沐光公園》"],
+            ["小巨蛋18:30，台北場開唱", "北流18:00，亞巡最終站", "啟德主場館，香港開唱", "西九19:30，《沐光公園》"],
             ["a", "b", "c", "d"],
             ["劉若英 — Rene Liu, Taipei Arena 18:30.",
              "JANNABI — Taipei Music Center 18:00.",
@@ -101,7 +101,7 @@ p.rect(rx, by3, CW, 418, fill=BOX)
 yy = by3 + 18
 p.text(rx + 22, yy + 26, "12月5日開唱夜一覽　Concertos", 25, "sans", True, OLIVE); yy += 56
 for t in [
-    "劉若英：小巨蛋18:30，巡演最終回",
+    "劉若英：小巨蛋18:30，台北場",
     "JANNABI：北流18:00，亞巡最終站",
     "Stray Kids：啟德主場館",
     "RubberBand：西九19:30，《沐光公園》",
@@ -111,9 +111,9 @@ for t in [
 by4 = by3 + 436
 p.rect(rx, by4, CW, 300, fill=BOX)
 yy = by4 + 18
-p.text(rx + 22, yy + 26, "現場情況（待補）　Reportagens", 25, "sans", True, OLIVE); yy += 56
-yy = p.para(rx + 22, yy + 24, "12月5日四場演出的現場情況，演出結束後補。", 22.5, "serif", False, INK, CW - 44, 1.36) + 4
-p.para(rx + 22, yy + 21, "TO-FILL: reportagens ao vivo dos quatro espetáculos de 5 de dez. — completar após os concertos.", 20, "sans", False, GREY, CW - 44, 1.3)
+p.text(rx + 22, yy + 26, "現場情況　Reportagens", 25, "sans", True, OLIVE); yy += 56
+yy = p.para(rx + 22, yy + 24, "劉若英小巨蛋1.2萬人滿座，唱到泛淚；JANNABI北流唱〈淚橋〉，兩度安可；Stray Kids啟德首演，花車繞場；RubberBand西九29首，兩度安可。", 22.5, "serif", False, INK, CW - 44, 1.36) + 4
+p.para(rx + 22, yy + 21, "Rene Liu lotou a Arena e chorou; JANNABI: 〈淚橋〉, dois encores; Stray Kids estreou-se em Kai Tak; RubberBand: 29 canções, dois encores.", 20, "sans", False, GREY, CW - 44, 1.3)
 p.foot(5)
 p.save(f"{OUT}/p5-youth.svg")
 print("P5 saved, exercises so far:", len(REG))
@@ -125,9 +125,9 @@ p.band("深讀　Leitura aprofundada", "Lucerna", "第6版　12月5日深讀　�
 f = Flow(p, [(COLX[i], CW) for i in range(3)], 208, 860, tag="P6-main")
 f.title("12月5日星期六，一天八件大事", 32)
 f.byline("Redação　Fonte: anúncios de eventos recolhidos a 23 de nov.")
-f.para("12月5日（週六）是本週最密的一天，一天有八件大事：臺灣閱讀節在中正紀念堂開幕；劉若英在小巨蛋唱《飛行日》最終回；JANNABI在北流唱亞巡最終站；Stray Kids在香港啟德開唱；RubberBand在西九唱《沐光公園》；迪士尼聖誕音樂會在城堡前登場；德國聖誕市集新北場開幕；公館聖誕季開幕。")
+f.para("12月5日（週六）是本週最密的一天，一天有八件大事：臺灣閱讀節在中正紀念堂開幕；劉若英在小巨蛋唱《飛行日》台北場；JANNABI在北流唱亞巡最終站；Stray Kids在香港啟德開唱；RubberBand在西九唱《沐光公園》；迪士尼聖誕音樂會在城堡前登場；德國聖誕市集新北場開幕；公館聖誕季開幕。")
 f.para("怎麼辦？先選一件，其他的留到下次。去現場之前，先查時間、地點和票價；去不了的，看轉播、聽歌、留到下次。同一天看不完八件大事，先選最想看的一件。")
-f.gloss("O sábado, 5 de dez., é o dia mais cheio da semana: oito grandes eventos num dia — o Festival de Leitura de Taiwan, o final de Rene Liu, o final de JANNABI, Stray Kids em Hong Kong, RubberBand em West Kowloon, o concerto de Natal da Disneyland, o mercado de Natal alemão em New Taipei e a época de Natal de Gongguan. Uma pessoa não consegue ver os oito. Escolhe um e deixa o resto para a próxima vez.")
+f.gloss("O sábado, 5 de dez., é o dia mais cheio da semana: oito grandes eventos num dia — o Festival de Leitura de Taiwan, Rene Liu na Arena, o final de JANNABI, Stray Kids em Hong Kong, RubberBand em West Kowloon, o concerto de Natal da Disneyland, o mercado de Natal alemão em New Taipei e a época de Natal de Gongguan. Uma pessoa não consegue ver os oito. Escolhe um e deixa o resto para a próxima vez.")
 f.end_report()
 
 # ---- chart: Nov 30-Dec 6 timeline (7 days, 6 intervals) ----
