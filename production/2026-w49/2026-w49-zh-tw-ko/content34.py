@@ -2,7 +2,7 @@
 # W49 zh-tw core, VOL.6: P3 culture, P4 sport.
 # P3: Golden Horse winning films in cinemas + Taiwan Reading Festival (15th)
 #     + Hong Kong Disneyland Christmas concerts + WinterFest.
-# P4: TPBL four games this week (results TO-FILL) + football + basketball words.
+# P4: TPBL four games this week (results filled 2026-12-13) + football + basketball words.
 import sys, os
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from bslib4 import *
@@ -141,13 +141,13 @@ f = Flow(p, [(COLX[i], CW) for i in range(3)], 208, 1020, tag="P4-main")
 f.title("TPBL本週四場，國王主場雙戰", 32)
 f.byline("편집부　출처: TPBL 일정표, 2026–27 시즌.")
 f.para("2026–27年TPBL例行賽正在打，7隊參賽，每隊打36場。本週有四場比賽：12月2日（週三）晚上7點，新北國王對台北台新戰神，在新莊體育館；12月4日（週五）晚上7點，新北國王對新北中信特攻，也在新莊體育館。")
-f.para("12月5日（週六）下午5點，新竹御嵿攻城獅對台北台新戰神，在新竹縣體育館；12月6日（週日）下午5點，攻城獅對新北中信特攻，也在新竹縣體育館。四場比賽的賽果，請見右邊的待補框。")
+f.para("12月5日（週六）下午5點，新竹御嵿攻城獅對台北台新戰神，在新竹縣體育館；12月6日（週日）下午5點，攻城獅對新北中信特攻，也在新竹縣體育館。四場比賽的賽果，請見右邊的賽果框。")
 f.gloss("TPBL 2026–27 정규 시즌이 진행 중이다. 7개 팀, 각 36경기. 이번 주 4경기: 신베이 킹스는 타이베이 타이신 마스를 12월 2일 수요일 19:00에, 신베이 CTBC DEA를 12월 4일 금요일에 맞는다. 두 경기 모두 신좡 체육관. 신주 라이오니어스는 마스를 12월 5일 토요일에, DEA를 12월 6일 일요일에 맞는다. 두 경기 모두 17:00, 신주현 체육관.")
 f.title("足球：12月6日輔大主場", 32)
 f.para("2026/27年台灣企業甲級足球聯賽12月6日（週日）下午4點有主場賽事：新北航源對大同石虎，地點在輔仁大學足球場。喜歡足球的人，週日下午可以去輔大看球。")
 f.gloss("대만 축구 프리미어리그 2026/27은 12월 6일 일요일 16:00에 홈 경기를 치른다. 신베이 항위안 대 다퉁, 푸런 대학 스타디움.")
 f.title("籃球詞卡　농구 단어", 32)
-f.para("主場：在自己的場地打球，叫主場；客場：去別人的場地打球，叫客場。例行賽：每一隊都要打36場的常規賽，叫例行賽。賽果：比賽的結果，叫賽果——本週四場的賽果，截稿後補。")
+f.para("主場：在自己的場地打球，叫主場；客場：去別人的場地打球，叫客場。例行賽：每一隊都要打36場的常規賽，叫例行賽。賽果：比賽的結果，叫賽果——本週四場的賽果，見右邊框。")
 f.gloss("4개 단어: 主場(홈 경기), 客場(원정 경기), 例行賽(정규 시즌), 賽果(경기 결과).")
 f.end_report()
 
@@ -238,9 +238,9 @@ for t in [
     yy = p.para(rx + 22, yy + 24, t, 22.5, "serif", False, INK, CW - 44, 1.32) + 8
 p.rect(rx, by + 558, CW, 300, fill=BOX)
 yy = by + 558 + 18
-p.text(rx + 22, yy + 26, "本週賽果（待補）　이번 주 결과", 25, "sans", True, OLIVE); yy += 56
-yy = p.para(rx + 22, yy + 24, "12月2日、12月4日、12月5日、12月6日四場比賽的賽果，截稿後補。", 22.5, "serif", False, INK, CW - 44, 1.36) + 4
-p.para(rx + 22, yy + 21, "TO-FILL: 4경기 결과(12월 2·4·5·6일) — 경기가 끝난 뒤 채울 것.", 20, "sans", False, GREY, CW - 44, 1.3)
+p.text(rx + 22, yy + 26, "本週賽果　이번 주 결과", 25, "sans", True, OLIVE); yy += 56
+yy = p.para(rx + 22, yy + 24, "12月2日國王104比99勝戰神；4日國王98比79勝特攻；5日攻城獅延長96比92勝戰神；6日攻城獅87比78勝特攻。", 22.5, "serif", False, INK, CW - 44, 1.36) + 4
+p.para(rx + 22, yy + 21, "12월 2일 킹스 104대99 마스, 4일 킹스 98대79 DEA, 5일 라이오니어스 연장 96대92 마스, 6일 라이오니어스 87대78 DEA.", 20, "sans", False, GREY, CW - 44, 1.3)
 p.rect(rx, by + 558 + 318, CW, 250, fill=BOX)
 yy = by + 558 + 318 + 18
 p.text(rx + 22, yy + 26, "你呢？　여러분은요?", 25, "sans", True, OLIVE); yy += 54

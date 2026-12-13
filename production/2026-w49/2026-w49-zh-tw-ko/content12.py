@@ -4,7 +4,7 @@
 # W48 promises honoured: full Golden Horse 63 winners' list (P1 lead + P3),
 # winners' films in cinemas (P3), Christmas markets and concerts (P2/P5),
 # readers' letters disclosure (rolls to VOL.7).
-# TO-FILL slots (never invented): Dec 5 concert-night live reports (P5),
+# Filled 2026-12-13: Dec 5 concert-night live reports (P5),
 # TPBL Dec 2/4/5-6 results (P4), early-December weather forecast (P2).
 # No international politics; no Chinese domestic politics.
 import sys, os
@@ -114,7 +114,7 @@ p.band("生活　생활", "Lucerna", "第2版　冬天來了　德國市集　�
 f = Flow(p, [(COLX[i], CW) for i in range(3)], 208, 2560, tag="P2-main")
 f.title("冬天真的來了", 32)
 f.para("11月22日（週日）清晨，平地最低溫6.6°C，出現在新竹縣關西鎮；高山上更冷，台中武陵只有0.1°C，南投奇萊稜線0.2°C。11月23日到29日那一週，又有兩波東北季風，先濕冷，後轉乾冷，低溫大約16到21°C。")
-f.para("天氣越來越冷，保暖要先做好：頭、脖子和腳最重要。晚上可以用溫熱水泡腳10到15分鐘，讓身體暖起來，也比較好睡覺。早晚溫差大，外套要隨身帶，出門也要記得帶傘。12月初的天氣，氣象署的最新預報還沒出來，請見右邊的待補框。")
+f.para("天氣越來越冷，保暖要先做好：頭、脖子和腳最重要。晚上可以用溫熱水泡腳10到15分鐘，讓身體暖起來，也比較好睡覺。早晚溫差大，外套要隨身帶，出門也要記得帶傘。12月初的天氣，氣象署11月28日已發布預報，請見右邊的回顧框。")
 f.gloss("겨울이 왔다. 11월 22일 일요일 아침, 평지 최저 기온은 신주 관시에서 6.6°C였다. 고산에서는 우링에서 0.1°C까지 떨어졌다. 11월 23~29일 주에는 북동 몬순이 두 번 더 몰려와 최저 기온이 16~21°C 안팎이었다. 머리, 목, 발을 따뜻하게. 10~15분 따뜻한 족욕이 잠드는 데 도움이 된다.")
 f.title("德國聖誕市集新北場，12月4日開幕", 32)
 f.para("德國聖誕市集連續第七年在台舉辦，新北場12月4日（週五）到6日（週日）在市民廣場，4日、5日上午11點到晚上10點，6日上午11點到晚上9點。有德國香腸、豬腳、聖誕史多倫、德國啤酒和熱紅酒，還有德國商品和舞台活動。台北場12月11日到13日在圓山花博公園，桃園場12月18日到20日。")
@@ -200,9 +200,9 @@ p.para(rx + 22, yy + 21, "날씨가 추워지면 어떻게 몸을 따뜻하게 �
 by3 = by + 558 + 250 + 18
 p.rect(rx, by3, CW, 300, fill=BOX)
 yy = by3 + 18
-p.text(rx + 22, yy + 26, "12月初天氣（待補）　날씨, 미정", 25, "sans", True, OLIVE); yy += 56
-yy = p.para(rx + 22, yy + 24, "氣象署一週預報目前只到11月29日。12月初的天氣，請等最新預報，截稿後補。", 22.5, "serif", False, INK, CW - 44, 1.36) + 4
-p.para(rx + 22, yy + 21, "TO-FILL: 중앙기상서의 주간 예보는 11월 29일까지만 나와 있다. 12월 초 예보는 발표되는 대로 채울 것.", 20, "sans", False, GREY, CW - 44, 1.3)
+p.text(rx + 22, yy + 26, "12月初天氣　날씨 돌아보기", 25, "sans", True, OLIVE); yy += 56
+yy = p.para(rx + 22, yy + 24, "氣象署11月28日預報：11月29日到12月5日大多多雲到晴，台東、恆春零星雨；30日起回暖，12月2日後白天26到29度。", 22.5, "serif", False, INK, CW - 44, 1.36) + 4
+p.para(rx + 22, yy + 21, "11월 28일 예보: 11월 29일~12월 5일 구름 많고 맑음, 비는 타이둥·헝춘만. 30일부터 따뜻해져 12월 2일 이후 낮 26~29도.", 20, "sans", False, GREY, CW - 44, 1.3)
 p.foot(2)
 p.save(f"{OUT}/p2-life.svg")
 print("P2 saved, exercises so far:", len(REG))
