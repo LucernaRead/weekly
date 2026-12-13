@@ -39,7 +39,7 @@ f.ex("B1", "multiple choice", "A", "Civil-servant bonus on 10 December",
 f.ex("B1", "multiple choice", "A", "FNS Music Festival, Night 1: 2 December",
      "FNS歌謡祭の第1夜はいつですか。 A. 12月2日　B. 12月9日　C. 12月31日", size=13.8, gap=0)
 f.ex("B1", "multiple choice", "A", "30 acts in the M-1 semi-final",
-     "M-1の準決勝に進んだのは何組ですか。 A. 30組　B. 9組　C. 42組", size=13.8, gap=0)
+     "M-1の準決勝に進んだのは何組ですか。 A. 31組　B. 9組　C. 42組", size=13.8, gap=0)
 f.ex("B2", "multiple choice", "A", "The J1 season ends on 7 June 2027",
      "J1のシーズンはいつ終わりますか。 A. 2027年6月7日　B. 2026年12月6日　C. 2027年1月1日", size=13.8, gap=0)
 f.ex("B2", "multiple choice", "A", "Emperor’s Cup final on 1 January 2027",
