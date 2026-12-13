@@ -4,7 +4,7 @@
 # W48 promises honoured: full Golden Horse 63 winners' list (P1 lead + P3),
 # winners' films in cinemas (P3), Christmas markets and concerts (P2/P5),
 # readers' letters disclosure (rolls to VOL.7).
-# TO-FILL slots (never invented): Dec 5 concert-night live reports (P5),
+# Filled 2026-12-13: Dec 5 concert-night live reports (P5),
 # TPBL Dec 2/4/5-6 results (P4), early-December weather forecast (P2).
 # No international politics; no Chinese domestic politics.
 import sys, os
@@ -114,7 +114,7 @@ p.band("生活　Leven", "Lucerna", "第2版　冬天來了　德國市集　台
 f = Flow(p, [(COLX[i], CW) for i in range(3)], 208, 2560, tag="P2-main")
 f.title("冬天真的來了", 32)
 f.para("11月22日（週日）清晨，平地最低溫6.6°C，出現在新竹縣關西鎮；高山上更冷，台中武陵只有0.1°C，南投奇萊稜線0.2°C。11月23日到29日那一週，又有兩波東北季風，先濕冷，後轉乾冷，低溫大約16到21°C。")
-f.para("天氣越來越冷，保暖要先做好：頭、脖子和腳最重要。晚上可以用溫熱水泡腳10到15分鐘，讓身體暖起來，也比較好睡覺。早晚溫差大，外套要隨身帶，出門也要記得帶傘。12月初的天氣，氣象署的最新預報還沒出來，請見右邊的待補框。")
+f.para("天氣越來越冷，保暖要先做好：頭、脖子和腳最重要。晚上可以用溫熱水泡腳10到15分鐘，讓身體暖起來，也比較好睡覺。早晚溫差大，外套要隨身帶，出門也要記得帶傘。12月初的天氣，氣象署11月28日已發布預報，請見右邊的回顧框。")
 f.gloss("De winter is aangebroken: op de ochtend van zondag 22 nov. was de laagste temperatuur in het laagland 6,6 °C in Guanxi in Hsinchu; in de hooggebergten daalde hij tot 0,1 °C in Wuling. In de week van 23 tot 29 nov. volgden nog twee noordoostmoessonstoten, met minima rond 16–21 °C. Houd hoofd, nek en voeten warm; een warm voetenbad van 10 tot 15 minuten helpt bij het inslapen.")
 f.title("德國聖誕市集新北場，12月4日開幕", 32)
 f.para("德國聖誕市集連續第七年在台舉辦，新北場12月4日（週五）到6日（週日）在市民廣場，4日、5日上午11點到晚上10點，6日上午11點到晚上9點。有德國香腸、豬腳、聖誕史多倫、德國啤酒和熱紅酒，還有德國商品和舞台活動。台北場12月11日到13日在圓山花博公園，桃園場12月18日到20日。")
@@ -200,9 +200,9 @@ p.para(rx + 22, yy + 21, "Hoe blijf je warm als het kouder wordt? Wat zou je het
 by3 = by + 558 + 250 + 18
 p.rect(rx, by3, CW, 300, fill=BOX)
 yy = by3 + 18
-p.text(rx + 22, yy + 26, "12月初天氣（待補）　Weer", 25, "sans", True, OLIVE); yy += 56
-yy = p.para(rx + 22, yy + 24, "氣象署一週預報目前只到11月29日。12月初的天氣，請等最新預報，截稿後補。", 22.5, "serif", False, INK, CW - 44, 1.36) + 4
-p.para(rx + 22, yy + 21, "TO-FILL: de weekverwachting van de Centrale Weerdienst reikt maar tot 29 nov. Vul de verwachting voor begin december aan zodra die verschijnt.", 20, "sans", False, GREY, CW - 44, 1.3)
+p.text(rx + 22, yy + 26, "12月初天氣　Weer", 25, "sans", True, OLIVE); yy += 56
+yy = p.para(rx + 22, yy + 24, "氣象署11月28日預報：11月29日到12月5日大多多雲到晴，台東、恆春零星雨；30日起回暖，12月2日後白天26到29度。", 22.5, "serif", False, INK, CW - 44, 1.36) + 4
+p.para(rx + 22, yy + 21, "Verwachting 28 nov.: 29 nov.–5 dec. bewolkt tot zonnig, buien alleen in Taitung/Hengchun; vanaf 30 nov. warmer, vanaf 2 dec. overdag 26–29 °C.", 20, "sans", False, GREY, CW - 44, 1.3)
 p.foot(2)
 p.save(f"{OUT}/p2-life.svg")
 print("P2 saved, exercises so far:", len(REG))

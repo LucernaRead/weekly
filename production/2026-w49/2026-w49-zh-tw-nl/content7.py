@@ -46,7 +46,7 @@ b.ex("B1", "完成句子", "首封", "Voor het eerst winnen is 首封.",
 b.ex("B1", "單選", "C", "《善男信女》 won de beste film en het beste originele scenario.",
      "《善男信女》得了哪兩個獎？", opts=["A. 最佳導演、最佳剪輯", "B. 最佳動畫片、最佳改編劇本", "C. 最佳劇情片、最佳原著劇本"], size=22, gap=10)
 b.ex("B1", "完成句子", "最終回", "De tourfinale is 最終回.",
-     "劉若英《飛行日》巡演的___在台北小巨蛋。", instr="Invullen", size=22, gap=10)
+     "巡演最後一場，叫___。", instr="Invullen", size=22, gap=10)
 b.ex("B1", "單選", "C", "JANNABI begint om 18:00.",
      "JANNABI台北場幾點開始？", opts=["A. 19:30", "B. 19:00", "C. 18:00"], size=22, gap=10)
 b.para("Geheugensteuntje: leer eerst 首封, dan 最終回, dan 開唱.", 22)
