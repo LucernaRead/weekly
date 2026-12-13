@@ -14,10 +14,10 @@ p.band("若者・エンタメ　青年", "Lucerna", "レベル B1　M-1準決勝
 f = Flow(p, [(COLX[0], CW), (COLX[1], CW), (COLX[2], CW)], 200, 1500, tag="P5-feature")
 f.title("M-1、準決勝は3日", 37)
 f.byline("Lucerna編集部　読むレベル：B1")
-f.para("M-1の準決勝は、3日（木よう日）です。2026年のM-1グランプリです。16時から、東京のNEW PIER HALLで開かれます。全国98館のイオンシネマでライブビューイングもあります。")
-f.para("今年は、史上最多の12,663組が参加しました。準決勝には、30組が進みました。真空ジェシカ、ヤーレンズ、オズワルド、ミキ、ダブルヒガシ、豪快キャプテン、十九人、ちゃんぴおんずなどです。決勝は、12月20日（日よう日）です。")
-f.para("準決勝の結果は、3日の夜に決まります。決勝に進む9組と、敗者復活の1組は、___ です。")
-f.bridge("TO-FILL：12月3日以後の結果を入れます。決勝に進む9組と敗者復活の1組の名前を、ここに書きます。")
+f.para("M-1の準決勝は、3日（木よう日）です。2026年のM-1グランプリです。16時から、東京のNEW PIER HALLで開かれました。全国98館のイオンシネマでライブビューイングもありました。")
+f.para("今年は、史上最多の12,663組が参加しました。準決勝には、31組が進みました。真空ジェシカ、ヤーレンズ、オズワルド、ミキ、ダブルヒガシ、豪快キャプテン、十九人、ちゃんぴおんずなどです。決勝は、12月20日（日よう日）です。")
+f.para("準決勝の結果は、3日の夜に決まりました。決勝に進む9組は、真空ジェシカ、ヤーレンズ、豪快キャプテン、しんみ、ダンビラムーチョ、ミキ、ジョックロック、空前メテオ、アインシュタインです。残りの1組は、12月20日の敗者復活戦で決まります。")
+f.bridge("しんみ、空前メテオ、アインシュタインは、初めての決勝です。")
 f.para("若者のことばも、流行語のノミネートに入っています。『ちいかわ（現象）』は、大ヒットした漫画です。7月に映画も公開されました。『好きすぎて滅！』は、M!LKの楽曲です。モナキは、歌のグループです。紅白に初めて出ます。『ホビ垢』や『フレネミー』、『ドパガキ』も、若者のことばです。")
 f.para("『ベストアーティスト2026』は、11月28日（土よう日）に放送されました。16時から17時と、19時から22時54分まで、日テレ系で生放送です。テーマは、「音楽の旅」です。総司会は、櫻井翔さんで、18年連続です。出演は42組です。12月2日のFNS歌謡祭と合わせて、年末は歌の番組が続きます。")
 f.gloss("準決勝 la semifinale　敗者復活 il ripescaggio　ライブビューイング la diretta al cinema　総司会 il conduttore principale.")
@@ -43,7 +43,7 @@ yy3 += 52
 for t in words5:
     yy3 = p.para(ix + 22, yy3 + 21, t, 21.5, "serif", False, INK, CW - 44, 1.42) + 12
 nums5 = ["12,663 — M-1に参加した組の数",
-         "30 — 準決勝に進んだ組の数",
+         "31 — 準決勝に進んだ組の数",
          "42 — ベストアーティストの出演組数"]
 ny3 = sy3 + sh + 26
 nh = 62 + sum(len(wrap(t, "serif", False, 21.5, CW - 44)) * 30.5 + 33 for t in nums5) + 32
@@ -76,8 +76,8 @@ e.ex("B1", "scelta multipla", "A", "Semifinale M-1 il 3 dicembre (gio)",
      "M-1の準決勝はいつですか。 A. 12月3日　B. 12月20日　C. 11月28日", size=19, gap=6)
 e.ex("B1", "scelta multipla", "A", "M-1: 12.663 iscritti, record",
      "M-1に参加したのは何組ですか。 A. 12,663組　B. 30組　C. 42組", size=19, gap=6)
-e.ex("B1", "scelta multipla", "A", "30 gruppi in semifinale",
-     "準決勝に進んだのは何組ですか。 A. 30組　B. 9組　C. 98組", size=19, gap=6)
+e.ex("B1", "scelta multipla", "A", "31 gruppi in semifinale",
+     "準決勝に進んだのは何組ですか。 A. 31組　B. 9組　C. 98組", size=19, gap=6)
 e.ex("B1", "scelta multipla", "A", "Chiikawa è un manga di grande successo",
      "「ちいかわ」は、何ですか。 A. 大ヒットした漫画　B. 相撲の技　C. お酒の名前", size=19, gap=6)
 e.ex("B1", "scelta multipla", "A", "Best Artist è condotto da Sakurai Shō",
@@ -86,7 +86,7 @@ e.head("B　数字", 25)
 e.bridge("第5版の数字を入れてください。")
 e.ex("B1", "completamento", "3", "Semifinale M-1 il 3 dicembre",
      "M-1の準決勝は12月 ___ 日です。", instr="completamento", size=19, gap=6)
-e.ex("B1", "completamento", "30", "30 gruppi in semifinale",
+e.ex("B1", "completamento", "31", "31 gruppi in semifinale",
      "準決勝に進んだのは ___ 組です。", instr="completamento", size=19, gap=6)
 e.ex("B1", "completamento", "20", "Finale M-1 il 20 dicembre",
      "M-1の決勝は12月 ___ 日です。", instr="completamento", size=19, gap=6)
@@ -176,7 +176,7 @@ for name, val in chart:
     p.rect(MX + 250, byy, val * 22, 28, fill=OLIVE)
     p.text(MX + 250 + val * 22 + 16, byy + 26, f"{val}点", 22, "sans", True, INK)
     byy += 44
-p.para(MX, byy + 22, "このグラフは、J1の15節が終わった後の勝ち点です。12月4日から6日の第18節の結果は、まだ入っていません。", 19.5, "serif", False, GREY, RIGHT - MX, 1.4)
+p.para(MX, byy + 22, "このグラフは、J1の15節が終わった後の勝ち点です。12月4日から6日の第18節の結果は、入っていません。", 19.5, "serif", False, GREY, RIGHT - MX, 1.4)
 
 # ---- P6 exercises ----
 ey = 1900
