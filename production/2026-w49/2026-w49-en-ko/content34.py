@@ -18,9 +18,9 @@ f.para("On Thursday, November 19, a painting sold for $190.4 million — £145 m
 f.para("That night, Sotheby's sold impressionist and modern art for $777.8 million — £591 million — in one evening. It is the highest single-evening total in the auction house's history. A painting can cost £145 million — and still be a tree in spring.")
 f.para("At the cinema, the witches are still winning. “Wicked: For Good” opened on Saturday, November 21, and took £17.8 million in its first three days in Britain and Ireland — the biggest opening since “Barbie” took £18.5 million in 2023. With previews, the total is £18.9 million. The opening is 30% bigger than the first film's.")
 f.para("The fox opens this week. “Zootropolis 2” opens on Thursday, November 26, in 618 cinemas. Judy Hopps, the rabbit police officer, and Nick Wilde, the fox, are back — and they chase a snake, Gary De'Snake, voiced by Ke Huy Quan. The first film, in 2016, took more than $1 billion around the world and won the Oscar for Best Animated Feature.")
-f.box("OPENING NUMBERS — TO FILL IN", [
-("“Zootropolis 2” opens on Thursday, November 26. The first weekend is November 27–29, after this issue goes to press. The opening numbers will be filled in here before printing. 【TO-FILL T5】", "serif", False, INK, 20.5, 1.35),
-("“주토피아 2”는 11월 26일 목요일에 개봉합니다. 첫 주말은 11월 27~29일로, 이번 호 마감 뒤입니다. 개봉 수치는 인쇄 전에 추가합니다.", "sans", False, GREY, 20.5, 1.35),
+f.box("OPENING NUMBERS", [
+("“Zootropolis 2” opened on Thursday, November 26, with £6 million in Britain and Ireland — number two, behind “Wicked: For Good”. Worldwide, about $556 million in five days: the biggest animated opening ever.", "serif", False, INK, 20.5, 1.35),
+("11월 26일 개봉: 영국·아일랜드에서 600만 파운드로 2위, 전 세계 5일 동안 약 5억 5600만 달러로 애니메이션 사상 최대 오프닝입니다.", "sans", False, GREY, 20.5, 1.35),
 ], tsize=20.5)
 f.para("The Christmas Number One is not a song. It is a race. The counting week is Friday, December 18, to Thursday, December 24. The result comes out on Christmas Day, Friday, December 25, on BBC Radio 1's Official Chart show. The runners are already in: Sam Fender, with his cover of the Rolling Stones' “You Can't Always Get What You Want” — the song from this year's John Lewis Christmas advert; Olivia Rodrigo, with her first Christmas single, “take me home (4 christmas)”, out on November 6; Wham!, with “Last Christmas” — Number One in 2023 and 2024; Elton John and CMAT, with “Step Into Christmas”; and Queen, with “Thank God It's Christmas… Again!”")
 f.para("Who will win? Nobody knows — and this paper does not print betting odds. The odds change every day, and they are not the story. The story is the songs — and the race is still open.")
@@ -106,9 +106,9 @@ f.title("Final Weekend at Twickenham — and Two Derbies", 32)
 f.byline("By The Lucerna newsroom　Reading level: B1")
 f.para("Sunday, November 29, is final day. At 4:40 p.m., France play South Africa in the first Nations Championship final, at Twickenham. France finished first in the north, South Africa first in the south. The final weekend has six games, and all six are at Twickenham.")
 f.para("Friday, November 27: Italy play Fiji, and Ireland play Australia. Saturday, November 28: England play New Zealand for third place, at 4:40 p.m., and Wales play Japan. Sunday, November 29: Scotland play Argentina at 1:10 p.m. for seventh place — and then, at 4:40 p.m., the final.")
-f.box("THE FINAL — TO BE FILLED IN", [
-("The final is played on Sunday, November 29, after this issue goes to press. The score and the first champion will be filled in here before printing. 【TO-FILL T1】", "serif", False, INK, 20.5, 1.35),
-("결승은 11월 29일 일요일, 이번 호 마감 뒤에 열립니다. 점수와 우승자는 인쇄 전에 추가합니다.", "sans", False, GREY, 20.5, 1.35),
+f.box("THE FINAL", [
+("France beat South Africa 40–34 on Sunday, November 29, to become the first Nations Championship champions. Théo Attissogbe scored the winning try at the end.", "serif", False, INK, 20.5, 1.35),
+("프랑스가 남아프리카공화국을 40–34로 꺾고 첫 우승자가 됐습니다. 아티소그베가 마지막에 결승 트라이를 기록했습니다.", "sans", False, GREY, 20.5, 1.35),
 ], tsize=20.5)
 f.para("The league does not stop. The Premier League's thirteenth week is Tuesday, December 1, to Thursday, December 3: on Tuesday, Coventry play Ipswich; on Wednesday, Newcastle play Manchester United, Brentford play Arsenal, Manchester City play Leeds, Liverpool play Sunderland, and Chelsea play Crystal Palace; on Thursday, Tottenham play Fulham.")
 f.para("Then comes the fourteenth week — and two derbies. On Saturday, December 5, Chelsea play Liverpool at 12:30, Nottingham Forest play Brighton at 5:30, and Brentford play Manchester City at 8 p.m. On Sunday, December 6, Newcastle play Sunderland at 2 p.m. — the Tyne–Wear derby — and at 4:30, Tottenham play Arsenal, the North London derby. Sunday, December 6, is derby day — twice. The results will be in VOL.7.")
