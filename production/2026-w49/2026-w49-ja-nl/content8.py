@@ -39,7 +39,7 @@ f.ex("B1", "meerkeuze", "A", "Ambtenarenbonus op 10 december",
 f.ex("B1", "meerkeuze", "A", "FNS Kayōsai, nacht 1: 2 december",
      "FNS歌謡祭の第1夜はいつですか。 A. 12月2日　B. 12月9日　C. 12月31日", size=13.8, gap=0)
 f.ex("B1", "meerkeuze", "A", "30 groepen in de M-1-halve finale",
-     "M-1の準決勝に進んだのは何組ですか。 A. 30組　B. 9組　C. 42組", size=13.8, gap=0)
+     "M-1の準決勝に進んだのは何組ですか。 A. 31組　B. 9組　C. 42組", size=13.8, gap=0)
 f.ex("B2", "meerkeuze", "A", "Het J1-seizoen eindigt op 7 juni 2027",
      "J1のシーズンはいつ終わりますか。 A. 2027年6月7日　B. 2026年12月6日　C. 2027年1月1日", size=13.8, gap=0)
 f.ex("B2", "meerkeuze", "A", "Finale Keizersbeker op 1 januari 2027",
