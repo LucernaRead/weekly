@@ -605,9 +605,17 @@ Winter is here, the German market and Taipei Christmas
 
 月初的天氣，氣象
 
-署的最新預報還沒出來，請見右邊的待
+署
 
-補框。
+11
+
+月
+
+28
+
+日已發布預報，請見右邊的回
+
+顧框。
 
 Notes
 
@@ -1441,11 +1449,19 @@ German market?
 
 12
 
-月初天氣（待補）
+月初天氣
 
 Weather
 
-氣象署一週預報目前只到
+氣象署
+
+11
+
+月
+
+28
+
+日預報：
 
 11
 
@@ -1453,23 +1469,45 @@ Weather
 
 29
 
-日。
+日到
 
 12
 
-月初的天氣，請等最新預報，截稿
+月
 
-後補。
+5
 
-TO-FILL: the Central Weather
+日大多多雲到晴，台東、恆春零
 
-Administration weekly forecast only
+星雨；
 
-covers to Nov 29. Fill in the
+30
 
-early-December forecast when it is
+日起回暖，
 
-published.
+12
+
+月
+
+2
+
+日後白天
+
+26
+
+到
+
+29
+
+度。
+
+CWA, Nov 28: Nov 29–Dec 5 mostly
+
+cloudy to sunny, brief rain only in
+
+Taitung/Hengchun; warmer from Nov
+
+30, 26–29°C by day from Dec 2.
 
 繁體中文週報
 
@@ -2425,7 +2463,7 @@ TPBL
 
 新北中信特攻，也在新竹縣體育館。四
 
-場比賽的賽果，請見右邊的待補框。
+場比賽的賽果，請見右邊的賽果框。
 
 Notes
 
@@ -2515,7 +2553,7 @@ words
 
 本
 
-週四場的賽果，截稿後補。
+週四場的賽果，見右邊框。
 
 Notes
 
@@ -3103,9 +3141,9 @@ Games
 
 日
 
-本週賽果（待補）
+本週賽果
 
-Results to fill
+Results
 
 12
 
@@ -3113,37 +3151,61 @@ Results to fill
 
 2
 
-日、
+日國王
 
-12
+104
 
-月
+比
+
+99
+
+勝戰神；
 
 4
 
-日、
+日國
 
-12
+王
 
-月
+98
+
+比
+
+79
+
+勝特攻；
 
 5
 
-日、
+日攻城獅延長
 
-12
+96
 
-月
+比
+
+92
+
+勝戰神；
 
 6
 
-日四場比賽的賽果，截稿後補。
+日攻城獅
 
-TO-FILL: results of the four games (Dec
+87
 
-2, Dec 4, Dec 5, Dec 6) — fill in after the
+比
 
-games.
+78
+
+勝特
+
+攻。
+
+Dec 2 Kings 104–99 Mars; Dec 4 Kings
+
+98–79 DEA; Dec 5 Lioneers 96–92 Mars
+
+(OT); Dec 6 Lioneers 87–78 DEA.
 
 你呢？
 
@@ -3354,9 +3416,9 @@ Digable Planets.
 
 日（週六）晚上，台北和香港同
 
-一晚有四場大秀：劉若英《飛行日》巡
+一晚有四場大秀：劉若英《飛行日》台
 
-演最終回，晚上
+北場，晚上
 
 6
 
@@ -3364,29 +3426,29 @@ Digable Planets.
 
 30
 
-分在台北小巨
+分在台北小巨蛋；韓
 
-蛋；韓國獨立搖滾
+國獨立搖滾
 
 JANNABI
 
-亞巡最終
+亞巡最終站，晚
 
-站，晚上
+上
 
 6
 
 點在台北流行音樂中心；
 
-Stray
-
-Kids
+Stray Kids
 
 在香港啟德主場館；
 
 RubberBand
 
-《沐光公園》音樂會，晚上
+《沐
+
+光公園》音樂會，晚上
 
 7
 
@@ -3394,11 +3456,11 @@ RubberBand
 
 30
 
-分在
+分在西九
 
-西九文化區安盛竹翠公園。
+文化區安盛竹翠公園。
 
-四場演出的現場情況，請見右邊的待補
+四場演出的現場情況，請見右邊的現場
 
 框。想去的人，要先查票價和交通：
 
@@ -3456,21 +3518,21 @@ Kong sing on the same night: Rene Liu's
 
 行日》
 
-tour finale at the Taipei Arena (18:30),
+Taipei show at the Taipei Arena
 
-JANNABI's Asia tour finale at the Taipei
+(18:30), JANNABI's Asia tour finale at the
 
-Music Center (18:00), Stray Kids at Kai Tak
+Taipei Music Center (18:00), Stray Kids at Kai
 
-Stadium in Hong Kong, and RubberBand's
+Tak Stadium in Hong Kong, and RubberBand's
 
 《沐光公園》
 
-concert at West Kowloon (19:30).
+concert at West Kowloon
 
-See the box on the right for live reports after
+(19:30). Live reports are in the box on the
 
-the shows.
+right.
 
 阿信
 
@@ -3796,7 +3858,7 @@ Fill in
 
 ___
 
-》巡演最終回在小巨蛋。
+》台北場在小巨蛋。
 
 B1
 
@@ -3922,7 +3984,7 @@ a.
 
 18:30
 
-，巡演最終回
+，台北場開唱
 
 b.
 
@@ -4048,7 +4110,7 @@ Concerts
 
 18:30
 
-，巡演最終回
+，台北場
 
 JANNABI
 
@@ -4082,23 +4144,47 @@ JANNABI 1,980
 
 元
 
-現場情況（待補）
+現場情況
 
 Live reports
 
-12
+劉若英小巨蛋
 
-月
+1.2
 
-5
+萬人滿座，唱到泛
 
-日四場演出的現場情況，演出結
+淚；
 
-束後補。
+JANNABI
 
-TO-FILL: live reports from the four Dec
+北流唱〈淚橋〉，兩度安
 
-5 shows — fill in after the concerts.
+可；
+
+Stray Kids
+
+啟德首演，花車繞場；
+
+RubberBand
+
+西九
+
+29
+
+首，兩度安可。
+
+Rene Liu sold out Taipei Arena, in tears;
+
+JANNABI sang
+
+〈淚橋〉
+
+, two encores;
+
+Stray Kids' Kai Tak debut, flower-car lap;
+
+RubberBand: 29 songs, two encores.
 
 繁體中文週報
 
@@ -4167,7 +4253,7 @@ compiled Nov 23
 
 念堂開幕；劉若英在小巨蛋唱《飛行
 
-日》最終回；
+日》台北場；
 
 JANNABI
 
@@ -4207,21 +4293,21 @@ Saturday, Dec 5 is the busiest day of
 
 the week: eight big events in one day — the
 
-Taiwan Reading Festival, Rene Liu's finale,
+Taiwan Reading Festival, Rene Liu at the
 
-JANNABI's finale, Stray Kids in Hong Kong,
+Arena, JANNABI's finale, Stray Kids in Hong
 
-RubberBand at West Kowloon, the Disneyland
+Kong, RubberBand at West Kowloon, the
 
-Christmas concert, the German Christmas
+Disneyland Christmas concert, the German
 
-Market in New Taipei, and the Gongguan
+Christmas Market in New Taipei, and the
 
-Christmas Season. One person cannot see all
+Gongguan Christmas Season. One person
 
-eight. Pick one, and leave the rest for next
+cannot see all eight. Pick one, and leave the
 
-time.
+rest for next time.
 
 11
 
@@ -5098,13 +5184,11 @@ B1
 
 Fill in
 
-劉若英《飛行日》巡演的
+巡演最後一場，叫
 
 ___
 
-在台北小巨
-
-蛋。
+。
 
 B1
 
@@ -6773,7 +6857,7 @@ has been on LINE TV since May 2026.
 
 《飛行日》
 
-tour finale.
+Taipei show.
 
 73.
 
