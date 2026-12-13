@@ -35,7 +35,7 @@ p.text(MX, hy + 28, "Da redação da A Lucerna　Nível de leitura: A2", 17, "sa
 hy += 48
 f = Flow(p, [(COLX[0], CW), (COLX[1], CW), (COLX[2], CW)], hy, 1828, tag="P1-headline")
 f.para("No sábado, 21 de novembro, o Flamengo empatou com o Palmeiras por 1 a 1, no Nubank Parque, em São Paulo — e é o campeão brasileiro de 2026. Com 80 pontos contra 74 do Palmeiras, o time não pode mais ser alcançado. É o décimo título nacional do Flamengo — e o terceiro bicampeonato da história do clube.", size=24)
-f.para("E a semana é das finais: no sábado, 28, às 17h, o Palmeiras joga a final da Libertadores contra o Estudiantes, no Centenário, em Montevidéu. O Palmeiras busca o quarto título; o Estudiantes, o quinto. [TO-FILL: resultado da final, 28 de novembro]", size=24)
+f.para("E a semana é das finais: no sábado, 28, às 17h, o Palmeiras joga a final da Libertadores contra o Estudiantes, no Centenário, em Montevidéu. O Palmeiras busca o quarto título; o Estudiantes, o quinto. O Palmeiras venceu por 1 a 0, com gol de Ramón Sosa no segundo tempo, e conquistou o quarto título; o Estudiantes ficou com o vice.", size=24)
 f.para("Na terça, 17, o Brasil venceu Singapura por 7 a 0, no Estádio Nacional de Singapura. Vini Jr. marcou três vezes — aos 9, 15 e 21 minutos — e Endrick, Estêvão e Rayan completaram; o sétimo foi contra, de Suhaimi. É o último jogo da Seleção em 2026.", size=24)
 f.para("Na segunda, 30, cai a primeira parcela do 13º salário — e é também a Cyber Monday, o dia das ofertas na internet. O 13º é o salário extra de dezembro: a primeira parcela é metade do salário, sem desconto. E o Natal já chega: no sábado, 5, acende-se a árvore do Ibirapuera, a maior de São Paulo.", size=24)
 f.para("A semana fecha no domingo, 6: a final da Copa é no domingo, 6 de dezembro, no Mané Garrincha, em Brasília — Grêmio × Palmeiras, a primeira final em jogo único da história da Copa. No mesmo dia, é o segundo domingo do Advento — e a segunda fase da Fuvest. Boa leitura — e boa final!", size=24)
@@ -121,7 +121,7 @@ caption(p, ix, iy + 320, iw,
 # col 2 mini feature
 f2 = Flow(p, [(COLX[2], CW)], 1874, 2300, tag="P1-tv")
 f2.head("A SEMANA EM DOIS TEMPOS", 25)
-f2.para("Sábado, 28: a final da Libertadores, Palmeiras × Estudiantes, às 17h, em Montevidéu. O resultado sai na revisão final desta edição.", 21.5)
+f2.para("Sábado, 28: Palmeiras 1 × 0 Estudiantes, em Montevidéu — gol de Ramón Sosa; o Palmeiras é tetracampeão da Libertadores.", 21.5)
 f2.para("Domingo, 6: a final da Copa, Grêmio × Palmeiras, às 17h, no Mané Garrincha — e a segunda fase da Fuvest, no mesmo dia.", 21.5)
 f2.end_report()
 # col 3 EM POUCAS PALAVRAS
