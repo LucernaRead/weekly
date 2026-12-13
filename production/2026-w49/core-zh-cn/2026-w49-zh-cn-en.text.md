@@ -124,7 +124,7 @@ What happens this week
 
 5. 周日 12月6日 — CBA：辽宁对广东
 
-Press time: Nov 23. CBA results (Dec 4–6) and the film response (Dec 5) are TO-FILL, added before the Nov 30 deadline. All times Beijing time.
+Press time: Nov 23; CBA results (Dec 4–6) and the film response (Dec 5) added after Dec 6. All times Beijing time.
 
 本期目录　Contents
 
@@ -514,11 +514,11 @@ Photo: Based5290 — Public domain (Wikimedia Commons)
 
 12月12日 — 偷偷藏不住
 
-截稿前补填　TO-FILL
+上映以后　After release
 
-《西游记之真假美猴王》12月5日上映后反响（票房与观众评价），待截稿前补填，不得预写。
+12月5日上映，首日票房574.2万元（猫眼），到12月7日约1028.5万元；暂未开分。米粒影业发告别信：票房不好、回本很难，公司要关门。
 
-TO-FILL: post-release response, to be filled before the Nov 30 deadline. Do not invent.
+Opening day 574.2万 yuan (Maoyan), about 1028.5万 by Dec 7; no score yet. Mili Pictures' farewell letter: poor sales, closing.
 
 说说你自己　And you?
 
@@ -710,9 +710,9 @@ CBA 赛程　CBA fixtures (Beijing time)
 
 第10轮 — 12月6日星期日 19:35：辽宁–广东（焦点战），江苏–宁波，广厦–同曦，山东–吉林
 
-【TO-FILL：12月4–6日赛果，比赛打完后补填，不得预写比分。】
+赛果（12月）：4日 江苏87–73四川、吉林114–106辽宁、宁波106–110同曦（加时）、广厦99–78山东、广东82–78深圳、新疆99–87上海；5日 北控89–92北京（加时）、福建102–107山西、青岛93–72广州、浙江85–81天津；6日 辽宁81–74广东、江苏95–80宁波、广厦95–93同曦、山东101–99吉林。
 
-Fixtures: CBA schedule. Results TO-FILL before the Nov 30 deadline.
+Fixtures and results: CBA, Dec 4–6 (Beijing time).
 
 雪山和雪道（资料图）。雪季来了，先看雪场开板时间，再出门。
 
