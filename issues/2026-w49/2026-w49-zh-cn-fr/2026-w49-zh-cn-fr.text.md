@@ -124,7 +124,7 @@ Ce qui se passe cette semaine
 
 5. 周日 12月6日 — CBA：辽宁对广东
 
-Bouclage : 23 nov. Les résultats de la CBA (4–6 déc.) et la réaction au film (5 déc.) sont TO-FILL, ajoutés avant le 30 nov. Toutes les heures sont à l'heure de Beijing.
+Bouclage : 23 nov. Les résultats de la CBA (4–6 déc.) et la réaction au film (5 déc.) ajoutés après le 6 déc. Toutes les heures sont à l'heure de Beijing.
 
 本期目录　Sommaire
 
@@ -514,11 +514,11 @@ Photo: Based5290 — Public domain (Wikimedia Commons)
 
 12月12日 — 偷偷藏不住
 
-截稿前补填　TO-FILL
+上映以后　Après la sortie
 
-《西游记之真假美猴王》12月5日上映后反响（票房与观众评价），待截稿前补填，不得预写。
+12月5日上映，首日票房574.2万元（猫眼），到12月7日约1028.5万元；暂未开分。米粒影业发告别信：票房不好、回本很难，公司要关门。
 
-TO-FILL : réaction après la sortie, à compléter avant le 30 nov. Ne pas inventer.
+Premier jour : 574.2万 yuans (Maoyan) ; environ 1028.5万 au 7 déc. ; pas encore de note. Lettre d'adieu de Mili Pictures : mauvais chiffres, fermeture.
 
 说说你自己　Et toi ?
 
@@ -710,9 +710,9 @@ CBA 赛程　Calendrier de la CBA (heure de Beijing)
 
 第10轮 — 12月6日星期日 19:35：辽宁–广东（焦点战），江苏–宁波，广厦–同曦，山东–吉林
 
-【TO-FILL：12月4–6日赛果，比赛打完后补填，不得预写比分。】
+赛果（12月）：4日 江苏87–73四川、吉林114–106辽宁、宁波106–110同曦（加时）、广厦99–78山东、广东82–78深圳、新疆99–87上海；5日 北控89–92北京（加时）、福建102–107山西、青岛93–72广州、浙江85–81天津；6日 辽宁81–74广东、江苏95–80宁波、广厦95–93同曦、山东101–99吉林。
 
-Calendrier : matchs de la CBA. Résultats TO-FILL avant le 30 nov.
+Calendrier et résultats : CBA, 4–6 déc. (heure de Beijing).
 
 雪山和雪道（资料图）。雪季来了，先看雪场开板时间，再出门。
 
