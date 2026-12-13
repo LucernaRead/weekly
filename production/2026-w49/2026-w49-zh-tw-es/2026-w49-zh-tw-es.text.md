@@ -597,9 +597,17 @@ Ha llegado el invierno, el mercado alemán y la Navidad de Taipei
 
 月初的天氣，氣象
 
-署的最新預報還沒出來，請見右邊的待
+署
 
-補框。
+11
+
+月
+
+28
+
+日已發布預報，請見右邊的回
+
+顧框。
 
 Notas
 
@@ -1447,11 +1455,19 @@ comer en el mercado alemán?
 
 12
 
-月初天氣（待補）
+月初天氣
 
 El tiempo
 
-氣象署一週預報目前只到
+氣象署
+
+11
+
+月
+
+28
+
+日預報：
 
 11
 
@@ -1459,23 +1475,45 @@ El tiempo
 
 29
 
-日。
+日到
 
 12
 
-月初的天氣，請等最新預報，截稿
+月
 
-後補。
+5
 
-TO-FILL: el pronóstico semanal de la
+日大多多雲到晴，台東、恆春零
 
-Administración Central de Meteorología
+星雨；
 
-solo cubre hasta el 29 de nov. Completar
+30
 
-el pronóstico de principios de diciembre
+日起回暖，
 
-cuando se publique.
+12
+
+月
+
+2
+
+日後白天
+
+26
+
+到
+
+29
+
+度。
+
+Pronóstico del 28 nov.: 29 nov.–5 dic.
+
+nublado a soleado, lluvia breve solo en
+
+Taitung/Hengchun; más cálido desde el
+
+30, 26–29 °C de día desde el 2.
 
 繁體中文週報
 
@@ -2425,7 +2463,7 @@ TPBL
 
 新北中信特攻，也在新竹縣體育館。四
 
-場比賽的賽果，請見右邊的待補框。
+場比賽的賽果，請見右邊的賽果框。
 
 Notas
 
@@ -2519,7 +2557,7 @@ baloncesto
 
 本
 
-週四場的賽果，截稿後補。
+週四場的賽果，見右邊框。
 
 Notas
 
@@ -3111,7 +3149,7 @@ Calendario
 
 日
 
-本週賽果（待補）
+本週賽果
 
 Resultados
 
@@ -3121,37 +3159,61 @@ Resultados
 
 2
 
-日、
+日國王
 
-12
+104
 
-月
+比
+
+99
+
+勝戰神；
 
 4
 
-日、
+日國
 
-12
+王
 
-月
+98
+
+比
+
+79
+
+勝特攻；
 
 5
 
-日、
+日攻城獅延長
 
-12
+96
 
-月
+比
+
+92
+
+勝戰神；
 
 6
 
-日四場比賽的賽果，截稿後補。
+日攻城獅
 
-TO-FILL: resultados de los cuatro
+87
 
-partidos (2, 4, 5 y 6 de dic.) — completar
+比
 
-tras los partidos.
+78
+
+勝特
+
+攻。
+
+2 dic. Kings 104–99 Mars; 4 dic. Kings
+
+98–79 DEA; 5 dic. Lioneers 96–92 Mars
+
+(prórroga); 6 dic. Lioneers 87–78 DEA.
 
 你呢？
 
@@ -3354,9 +3416,9 @@ Wutiaoren, HYUKOH y Digable Planets.
 
 日（週六）晚上，台北和香港同
 
-一晚有四場大秀：劉若英《飛行日》巡
+一晚有四場大秀：劉若英《飛行日》台
 
-演最終回，晚上
+北場，晚上
 
 6
 
@@ -3364,29 +3426,29 @@ Wutiaoren, HYUKOH y Digable Planets.
 
 30
 
-分在台北小巨
+分在台北小巨蛋；韓
 
-蛋；韓國獨立搖滾
+國獨立搖滾
 
 JANNABI
 
-亞巡最終
+亞巡最終站，晚
 
-站，晚上
+上
 
 6
 
 點在台北流行音樂中心；
 
-Stray
-
-Kids
+Stray Kids
 
 在香港啟德主場館；
 
 RubberBand
 
-《沐光公園》音樂會，晚上
+《沐
+
+光公園》音樂會，晚上
 
 7
 
@@ -3394,11 +3456,11 @@ RubberBand
 
 30
 
-分在
+分在西九
 
-西九文化區安盛竹翠公園。
+文化區安盛竹翠公園。
 
-四場演出的現場情況，請見右邊的待補
+四場演出的現場情況，請見右邊的現場
 
 框。想去的人，要先查票價和交通：
 
@@ -3450,29 +3512,27 @@ Notas
 
 El sábado 5 de dic., Taipei y Hong
 
-Kong cantan la misma noche: el final de la gira
+Kong cantan la misma noche: el concierto
 
-《飛行日》
+《飛
 
-de Rene Liu en el Taipei Arena
+行日》
 
-(18:30), el final de la gira asiática de JANNABI
+de Rene Liu en el Taipei Arena (18:30),
 
-en el Taipei Music Center (18:00), Stray Kids
+el final de la gira asiática de JANNABI en el
 
-en el Kai Tak Stadium de Hong Kong y el
+Taipei Music Center (18:00), Stray Kids en el
 
-concierto
+Kai Tak Stadium de Hong Kong y el concierto
 
 《沐光公園》
 
-de RubberBand en
+de RubberBand en West
 
-West Kowloon (19:30). Los reportajes en vivo,
+Kowloon (19:30). Los reportajes en vivo están
 
-tras los espectáculos, están en el recuadro de la
-
-derecha.
+en el recuadro de la derecha.
 
 阿信
 
@@ -3798,7 +3858,7 @@ Completar
 
 ___
 
-》巡演最終回在小巨蛋。
+》台北場在小巨蛋。
 
 B1
 
@@ -3924,7 +3984,7 @@ a.
 
 18:30
 
-，巡演最終回
+，台北場開唱
 
 b.
 
@@ -4050,7 +4110,7 @@ Conciertos
 
 18:30
 
-，巡演最終回
+，台北場
 
 JANNABI
 
@@ -4084,25 +4144,47 @@ JANNABI 1,980
 
 元
 
-現場情況（待補）
+現場情況
 
 Reportajes
 
-12
+劉若英小巨蛋
 
-月
+1.2
 
-5
+萬人滿座，唱到泛
 
-日四場演出的現場情況，演出結
+淚；
 
-束後補。
+JANNABI
 
-TO-FILL: reportajes en vivo de los
+北流唱〈淚橋〉，兩度安
 
-cuatro espectáculos del 5 de dic. —
+可；
 
-completar tras los conciertos.
+Stray Kids
+
+啟德首演，花車繞場；
+
+RubberBand
+
+西九
+
+29
+
+首，兩度安可。
+
+Rene Liu llenó la Arena y lloró;
+
+JANNABI:
+
+〈淚橋〉
+
+, dos bises; Stray
+
+Kids debutó en Kai Tak, coche de flores;
+
+RubberBand: 29 canciones, dos bises.
 
 繁體中文週報
 
@@ -4163,7 +4245,7 @@ el 23 de nov.
 
 念堂開幕；劉若英在小巨蛋唱《飛行
 
-日》最終回；
+日》台北場；
 
 JANNABI
 
@@ -4203,13 +4285,13 @@ El sábado 5 de dic. es el día más
 
 ocupado de la semana: ocho grandes eventos
 
-en un día — el Festival de Lectura de Taiwán, el
+en un día — el Festival de Lectura de Taiwán,
 
-final de Rene Liu, el final de JANNABI, Stray
+Rene Liu en la Arena, el final de JANNABI,
 
-Kids en Hong Kong, RubberBand en West
+Stray Kids en Hong Kong, RubberBand en
 
-Kowloon, el concierto navideño de
+West Kowloon, el concierto navideño de
 
 Disneyland, el mercado navideño alemán en
 
@@ -5094,13 +5176,11 @@ B1
 
 Completar
 
-劉若英《飛行日》巡演的
+巡演最後一場，叫
 
 ___
 
-在台北小巨
-
-蛋。
+。
 
 B1
 
@@ -6763,11 +6843,11 @@ pendiente.
 
 飛行日
 
-— El final de la gira
+— El concierto
 
 《飛行日》
 
-de Rene Liu.
+de Rene Liu en Taipei.
 
 73.
 
