@@ -24,7 +24,7 @@ France against South Africa, Sunday, November 29, 4:40 p.m., Twickenham — the 
 
 11月29日首届决赛　法国对南非
 
-决赛结果待补填，详见第4版
+法国 40–34 获胜，详见第4版
 
 THE BIG STORY　头条
 
@@ -38,11 +38,11 @@ France topped the north: five wins, one loss, 26 points. South Africa finished f
 
 The final weekend has six games, all at Twickenham. On Friday, November 27, Italy play Fiji and Ireland play Australia. On Saturday, England play New Zealand for third place. On Sunday, Scotland play Argentina at 1:10 p.m. — and then, at 4:40 p.m., the final.
 
-THE RESULT — TO BE FILLED IN
+THE RESULT
 
-The final is played on Sunday, November 29, after this issue goes to press. The score and the first champion will be filled in here before printing. 【TO-FILL T1】 决赛于 11 月 29 日星期日举行，在本期截稿之后。比分与首届冠军将在付印前补填。
+France beat South Africa 40–34 on Sunday, November 29, to become the first Nations Championship champions. Théo Attissogbe scored the winning try at the end. 法国以 40–34 击败南非，成为首届冠军；阿蒂索格贝在最后时刻达阵致胜。
 
-Also today, Monday, November 23, FIFA votes in Zurich on the 2035 Women's World Cup. England, Scotland, Wales and Northern Ireland bid together as “All Together”. The tournament would have 48 teams, 104 games and 39 days, in 19 stadiums. The four nations are the only bidders, so the vote is expected to be a formality. The result will be filled in here before printing. 【TO-FILL T2】
+On Monday, November 23, FIFA voted in Zurich on the 2035 Women's World Cup. England, Scotland, Wales and Northern Ireland bid together as “All Together”. The tournament will have 48 teams, 104 games and 39 days. The four nations were the only bidders, and FIFA appointed them by acclamation: they will host the 2035 Women's World Cup.
 
 And on Monday, November 30, two things happen on the same day: Cyber Monday, the last day of the sales, and St Andrew's Day, a bank holiday in Scotland. Welcome to VOL.6 — and to the first week of December.
 
@@ -58,7 +58,7 @@ Nov 30 — Cyber Monday（网络星期一）
 
 48 — teams at the World Cup（48 队）
 
-19 — stadiums in the UK bid（19 座）
+104 — games at the 2035 World Cup (104 场)
 
 TRY IT NOW　即学即练
 
@@ -162,11 +162,11 @@ IN BRIEF　快讯
 
 FIFA
 
-Today, Nov 23: FIFA votes in Zurich on the 2035 Women's World Cup. The result will be filled in before printing. (p. 1)
+Nov 23: FIFA confirmed England, Northern Ireland, Scotland and Wales as 2035 Women's World Cup hosts. (p. 1)
 
 JUNGLE
 
-Sun, Dec 6, 9 p.m.: I'm a Celebrity, ep. 21 — final this week or next. (p. 5)
+Mon, Dec 7, 9 p.m.: I'm a Celebrity final on ITV1 — Wayne Rooney won. (p. 5)
 
 STRICTLY
 
@@ -352,11 +352,11 @@ At the cinema, the witches are still winning. “Wicked: For Good” opened on S
 
 The fox opens this week. “Zootropolis 2” opens on Thursday, November 26, in 618 cinemas. Judy Hopps, the rabbit police officer, and Nick Wilde, the fox, are back — and they chase a snake, Gary De'Snake, voiced by Ke Huy Quan. The first film, in 2016, took more than $1 billion around the world and won the Oscar for Best Animated Feature.
 
-OPENING NUMBERS — TO FILL IN
+OPENING NUMBERS
 
-“Zootropolis 2” opens on Thursday, November 26. The first weekend is November 27–29, after this issue goes to press. The opening numbers will be filled in here before printing. 【TO-FILL T5】
+“Zootropolis 2” opened on Thursday, November 26, with £6 million in Britain and Ireland — number two, behind “Wicked: For Good”. Worldwide, about $556 million in five days: the biggest animated opening ever.
 
-《疯狂动物城 2》11 月 26 日周四上映，首周末为 11 月 27–29 日，在本期截稿之后。开画数字将在付印前补填。
+11 月 26 日上映：英国与爱尔兰票房 600 万英镑，排名第二；全球五天约 5.56 亿美元，为动画片史上最大开画。
 
 The Christmas Number One is not a song. It is a race. The counting week is Friday, December 18, to Thursday, December 24. The result comes out on Christmas Day, Friday, December 25, on BBC Radio 1's Official Chart show. The runners are already in: Sam Fender, with his cover of the Rolling Stones' “You Can't Always Get What You Want” — the song from this year's John Lewis Christmas advert; Olivia Rodrigo, with her first Christmas single, “take me home (4 christmas)”, out on November 6; Wham!, with “Last Christmas” — Number One in 2023 and 2024; Elton John and CMAT, with “Step Into Christmas”; and Queen, with “Thank God It's Christmas… Again!”
 
@@ -466,11 +466,11 @@ Sunday, November 29, is final day. At 4:40 p.m., France play South Africa in the
 
 Friday, November 27: Italy play Fiji, and Ireland play Australia. Saturday, November 28: England play New Zealand for third place, at 4:40 p.m., and Wales play Japan. Sunday, November 29: Scotland play Argentina at 1:10 p.m. for seventh place — and then, at 4:40 p.m., the final.
 
-THE FINAL — TO BE FILLED IN
+THE FINAL
 
-The final is played on Sunday, November 29, after this issue goes to press. The score and the first champion will be filled in here before printing. 【TO-FILL T1】
+France beat South Africa 40–34 on Sunday, November 29, to become the first Nations Championship champions. Théo Attissogbe scored the winning try at the end.
 
-决赛于 11 月 29 日星期日举行，在本期截稿之后。比分与冠军将在付印前补填。
+法国以 40–34 击败南非，成为首届冠军；阿蒂索格贝在最后时刻达阵致胜。
 
 The league does not stop. The Premier League's thirteenth week is Tuesday, December 1, to Thursday, December 3: on Tuesday, Coventry play Ipswich; on Wednesday, Newcastle play Manchester United, Brentford play Arsenal, Manchester City play Leeds, Liverpool play Sunderland, and Chelsea play Crystal Palace; on Thursday, Tottenham play Fulham.
 
@@ -580,21 +580,21 @@ By The Lucerna newsroom　Reading level: B1
 
 On Saturday, December 5, at 7:05 p.m., Strictly Come Dancing has Musicals Week. The couples dance to songs from the musicals — and on Sunday, December 6, at 7:15 p.m., the results show decides who goes through to the semi-final.
 
-SEMI-FINAL LIST — TO BE FILLED IN
+SEMI-FINAL LIST
 
-Musicals Week ends on Sunday, December 6, after this issue goes to press. The names of the semi-finalists will be filled in here before printing. The semi-final is on Saturday, December 12 — in VOL.7. 【TO-FILL T3】
+Cach Mercer & Maddie Ingoldsby went home on December 6. Through to the semi-final went Dani Dyer & Nikita Kuzmin, John Nellis & Katya Jones, Delta Goodrem & Kai Widdrington, Lacey Turner & Vito Coppola, and Tabby Stoecker & Mark Karmalita. Lacey later withdrew injured on December 12.
 
-音乐剧之周于 12 月 6 日星期日结束，在本期截稿之后。半决赛名单于付印前补填。半决赛本身在 12 月 12 日星期六，属 VOL.7。
+12 月 6 日五组晋级半决赛，卡什·默瑟与麦迪·英戈尔兹比被淘汰；莱西·特纳于 12 月 12 日因伤退出。
 
 Last week, the dancers were in Blackpool. On Saturday, November 21, eight couples danced in the Tower Ballroom. At the top of the leaderboard — shared with two other couples — are Cach Mercer and Maddie Ingoldsby, with 39 points out of 40 for their Jive to “Mambo No. 5”.
 
-In the jungle, the last week is the hardest week. “I'm a Celebrity... Get Me Out of Here!” started on Monday, November 16, at 9 p.m., on ITV1. Eleven campmates went into the camp near Murwillumbah, in New South Wales, Australia. A twelfth, Leigh Francis, joined in episode 3, on Wednesday, November 18. Ant and Dec present the show. Episode 21 is on Sunday, December 6, at 9 p.m. — and the final is this week or next.
+In the jungle, the last week is the hardest week. “I'm a Celebrity... Get Me Out of Here!” started on Monday, November 16, at 9 p.m., on ITV1. Eleven campmates went into the camp near Murwillumbah, in New South Wales, Australia. A twelfth, Leigh Francis, joined in episode 3, on Wednesday, November 18. Ant and Dec present the show. Episode 21 was on Sunday, December 6, at 9 p.m. — and the final followed on Monday, December 7.
 
-THE FINAL DATE — TO BE FILLED IN
+THE FINAL DATE
 
-ITV has not yet confirmed the final date: Sunday, December 6, or Monday, December 7. The date will be filled in here before printing. The winner will be announced in VOL.7. 【TO-FILL T4】
+The final was on Monday, December 7, at 9 p.m. on ITV1. Wayne Rooney won and is King of the Jungle; Chloe Burrows was second and Leigh Francis third.
 
-ITV 尚未确认决赛日期：12 月 6 日星期日或 12 月 7 日星期一。日期在付印前补填。冠军将在 VOL.7 揭晓。
+决赛于 12 月 7 日星期一晚上 9 时在 ITV1 播出，韦恩·鲁尼获胜，成为“丛林之王”。
 
 What do they do in the final week? They live together, cook together, and take Bushtucker Trials — the challenges that win food for the camp. Each star is a meal: win ten stars, and the camp eats ten meals. The public votes, and the last one standing is the King or Queen of the Jungle.
 
@@ -706,13 +706,13 @@ There is good news in the laboratories. The NHS has started the world's largest 
 
 What does the trial test? Today, two specialists check every mammogram — the X-ray picture used in breast screening. The trial tests whether AI can help specialists detect cancers earlier, so that most pictures need only one specialist. The trial will run for about three years. The NHS says it will change how screening works only if the evidence shows AI is as safe as the care women get now.
 
-A note on numbers in this issue: this paper prints the figures as they were published in November 2026, and says so. The Nations Championship final (November 29), the FIFA vote (November 23), the Strictly semi-final list (December 6) and the I'm a Celebrity final date are filled in before printing. VOL.7 will carry what changed.
+A note on numbers in this issue: this paper prints the figures as they were published in November 2026, and says so. The Nations Championship final (November 29), the FIFA vote (November 23), the Strictly semi-final list (December 6), the I'm a Celebrity final and the Zootropolis 2 opening numbers are now filled in above.
 
 A PRACTICE BILL　模拟账单
 
 Your winter bill: electricity £80 a month · gas £63 a month — £143 a month, or about £1,716 a year. A 26% rise adds about £37 a month, to £180 a month. The numbers are practice numbers — they teach how to read a bill, not what you will pay.
 
-This issue went to press on Monday, November 23, 2026. The results that come after press time will be in VOL.7.
+This issue first went to press on Monday, November 23, 2026; the results above were added after press time.
 
 讲解｜inflation 通货膨胀 · a bill 账单 · debt 债务 · screening 筛查。
 
