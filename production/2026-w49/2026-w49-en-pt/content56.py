@@ -15,15 +15,15 @@ f = Flow(p, [(COLX[0], CW), (COLX[1], CW), (COLX[2], CW)], 200, 2560, tag="P5-ma
 f.title("Musicals Week — and the Jungle Final", 32)
 f.byline("By The Lucerna newsroom　Reading level: B1")
 f.para("On Saturday, December 5, at 7:05 p.m., Strictly Come Dancing has Musicals Week. The couples dance to songs from the musicals — and on Sunday, December 6, at 7:15 p.m., the results show decides who goes through to the semi-final.")
-f.box("SEMI-FINAL LIST — TO BE FILLED IN", [
-("Musicals Week ends on Sunday, December 6, after this issue goes to press. The names of the semi-finalists will be filled in here before printing. The semi-final is on Saturday, December 12 — in VOL.7. 【TO-FILL T3】", "serif", False, INK, 20.5, 1.35),
-("A semana dos musicais termina no domingo, 6 de dezembro, após o fechamento. A lista dos semifinalistas será incluída antes da impressão. A semifinal é no sábado, 12 de dezembro, no VOL.7.", "sans", False, GREY, 20.5, 1.35),
+f.box("SEMI-FINAL LIST", [
+("Cach Mercer & Maddie Ingoldsby went home on December 6. Through to the semi-final went Dani Dyer & Nikita Kuzmin, John Nellis & Katya Jones, Delta Goodrem & Kai Widdrington, Lacey Turner & Vito Coppola, and Tabby Stoecker & Mark Karmalita. Lacey later withdrew injured on December 12.", "serif", False, INK, 20.5, 1.35),
+("Em 6 de dezembro passaram cinco pares; Cach Mercer e Maddie Ingoldsby saíram. Lacey Turner retirou-se lesionada em 12 de dezembro.", "sans", False, GREY, 20.5, 1.35),
 ], tsize=20.5)
 f.para("Last week, the dancers were in Blackpool. On Saturday, November 21, eight couples danced in the Tower Ballroom. At the top of the leaderboard — shared with two other couples — are Cach Mercer and Maddie Ingoldsby, with 39 points out of 40 for their Jive to “Mambo No. 5”.")
-f.para("In the jungle, the last week is the hardest week. “I'm a Celebrity... Get Me Out of Here!” started on Monday, November 16, at 9 p.m., on ITV1. Eleven campmates went into the camp near Murwillumbah, in New South Wales, Australia. A twelfth, Leigh Francis, joined in episode 3, on Wednesday, November 18. Ant and Dec present the show. Episode 21 is on Sunday, December 6, at 9 p.m. — and the final is this week or next.")
-f.box("THE FINAL DATE — TO BE FILLED IN", [
-("ITV has not yet confirmed the final date: Sunday, December 6, or Monday, December 7. The date will be filled in here before printing. The winner will be announced in VOL.7. 【TO-FILL T4】", "serif", False, INK, 20.5, 1.35),
-("A ITV ainda não confirmou a data da final: domingo, 6 de dezembro, ou segunda-feira, 7 de dezembro. A data será incluída antes da impressão. O vencedor ou a vencedora estará no VOL.7.", "sans", False, GREY, 20.5, 1.35),
+f.para("In the jungle, the last week is the hardest week. “I'm a Celebrity... Get Me Out of Here!” started on Monday, November 16, at 9 p.m., on ITV1. Eleven campmates went into the camp near Murwillumbah, in New South Wales, Australia. A twelfth, Leigh Francis, joined in episode 3, on Wednesday, November 18. Ant and Dec present the show. Episode 21 was on Sunday, December 6, at 9 p.m. — and the final followed on Monday, December 7.")
+f.box("THE FINAL DATE", [
+("The final was on Monday, December 7, at 9 p.m. on ITV1. Wayne Rooney won and is King of the Jungle; Chloe Burrows was second and Leigh Francis third.", "serif", False, INK, 20.5, 1.35),
+("A final foi na segunda-feira, 7 de dezembro, às 21h, na ITV1. Wayne Rooney venceu e é o “King of the Jungle”.", "sans", False, GREY, 20.5, 1.35),
 ], tsize=20.5)
 f.para("What do they do in the final week? They live together, cook together, and take Bushtucker Trials — the challenges that win food for the camp. Each star is a meal: win ten stars, and the camp eats ten meals. The public votes, and the last one standing is the King or Queen of the Jungle.")
 f.para("And the songs go on. This year's John Lewis Christmas advert uses Sam Fender's cover of the Rolling Stones' “You Can't Always Get What You Want” — and the song is now in the race for Christmas Number One. The M&S Christmas advert is sung by Katherine Jenkins. The adverts are on television every night — and the songs are in the charts.")
@@ -110,11 +110,11 @@ f.para("Energy is not only a bill. It is heat, light, and winter. The boss of Ce
 f.para("The government's books tell the same story. In October, the public sector borrowed £17 billion. The interest on the debt was £11.2 billion — the highest October figure on record. The net debt is £3.1 trillion, or 95.8% of GDP. A bill is a number — until you have to pay it.")
 f.para("There is good news in the laboratories. The NHS has started the world's largest trial of AI in breast screening. The trial is called EDITH — Early Detection using Information Technology in Health. Nearly 700,000 women will take part, at 30 sites across the UK. The trial is funded with £10 million from the NIHR, the National Institute for Health and Care Research, and led by the University of Warwick, the University of Cambridge and Cambridge University Hospitals. Recruitment has started at Addenbrooke's Hospital in Cambridge, the first site.")
 f.para("What does the trial test? Today, two specialists check every mammogram — the X-ray picture used in breast screening. The trial tests whether AI can help specialists detect cancers earlier, so that most pictures need only one specialist. The trial will run for about three years. The NHS says it will change how screening works only if the evidence shows AI is as safe as the care women get now.")
-f.para("A note on numbers in this issue: this paper prints the figures as they were published in November 2026, and says so. The Nations Championship final (November 29), the FIFA vote (November 23), the Strictly semi-final list (December 6) and the I'm a Celebrity final date are filled in before printing. VOL.7 will carry what changed.")
+f.para("A note on numbers in this issue: this paper prints the figures as they were published in November 2026, and says so. The Nations Championship final (November 29), the FIFA vote (November 23), the Strictly semi-final list (December 6), the I'm a Celebrity final and the Zootropolis 2 opening numbers are now filled in above.")
 f.box("A PRACTICE BILL　Uma conta", [
 ("Your winter bill: electricity £80 a month · gas £63 a month — £143 a month, or about £1,716 a year. A 26% rise adds about £37 a month, to £180 a month. The numbers are practice numbers — they teach how to read a bill, not what you will pay.", "serif", False, INK, 21.5, 1.4),
 ])
-f.para("This issue went to press on Monday, November 23, 2026. The results that come after press time will be in VOL.7.", 23.5)
+f.para("This issue first went to press on Monday, November 23, 2026; the results above were added after press time.", 23.5)
 f.gloss("inflation = inflação · a bill = conta · debt = dívida · screening = rastreamento.")
 # practice chart
 f.head("READ THE CHART　Gráfico", 25)
