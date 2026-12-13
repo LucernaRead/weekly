@@ -22,7 +22,7 @@ Sábado, 28: a Libertadores. Domingo, 6: a final da Copa — e o Flamengo já é
 
 No sábado, 21 de novembro, o Flamengo empatou com o Palmeiras por 1 a 1, no Nubank Parque, em São Paulo — e é o campeão brasileiro de 2026. Com 80 pontos contra 74 do Palmeiras, o time não pode mais ser alcançado. É o décimo título nacional do Flamengo — e o terceiro bicampeonato da história do clube.
 
-E a semana é das finais: no sábado, 28, às 17h, o Palmeiras joga a final da Libertadores contra o Estudiantes, no Centenário, em Montevidéu. O Palmeiras busca o quarto título; o Estudiantes, o quinto. [TO-FILL: resultado da final, 28 de novembro]
+E a semana é das finais: no sábado, 28, às 17h, o Palmeiras joga a final da Libertadores contra o Estudiantes, no Centenário, em Montevidéu. O Palmeiras busca o quarto título; o Estudiantes, o quinto. O Palmeiras venceu por 1 a 0, com gol de Ramón Sosa no segundo tempo, e conquistou o quarto título; o Estudiantes ficou com o vice.
 
 Na terça, 17, o Brasil venceu Singapura por 7 a 0, no Estádio Nacional de Singapura. Vini Jr. marcou três vezes — aos 9, 15 e 21 minutos — e Endrick, Estêvão e Rayan completaram; o sétimo foi contra, de Suhaimi. É o último jogo da Seleção em 2026.
 
@@ -55,7 +55,7 @@ Pág. 2 Cyber Monday e o 13º (A2) · Pág. 3 O Dia Nacional do Samba (A2→B1) 
 
 ### A semana em dois tempos
 
-Sábado, 28: a final da Libertadores, Palmeiras × Estudiantes, às 17h, em Montevidéu. O resultado sai na revisão final desta edição.
+Sábado, 28: Palmeiras 1 × 0 Estudiantes, em Montevidéu — gol de Ramón Sosa; o Palmeiras é tetracampeão da Libertadores.
 
 Domingo, 6: a final da Copa, Grêmio × Palmeiras, às 17h, no Mané Garrincha — e a segunda fase da Fuvest, no mesmo dia.
 
@@ -208,9 +208,9 @@ No sábado, 21, o Boca Juniors venceu o Atlético-MG por 2 a 0, em Barranquilla,
 
 Para o Atlético-MG, é o segundo vice seguido: em 2025, o time perdeu a final para o Lanús, nos pênaltis, por 5 a 4. O técnico do Boca comemorou o fim de 18 anos sem título internacional — e o Galo volta para casa com mais uma derrota numa final.
 
-E o Brasileirão tem campeão: no sábado, 21, Palmeiras e Flamengo empataram por 1 a 1 — e o Flamengo é o campeão, com 80 pontos. O técnico é Leonardo Jardim. O time recebe a taça na quarta, 2, no Maracanã, depois do jogo contra a Chapecoense, na última rodada. A rodada 35 teve 10 jogos; a rodada 36 termina na quinta, 26.
+E o Brasileirão tem campeão: no sábado, 21, Palmeiras e Flamengo empataram por 1 a 1 — e o Flamengo é o campeão, com 80 pontos. O técnico é Leonardo Jardim. O time recebe a taça na quarta, 2, no Maracanã, depois do jogo contra a Chapecoense, na última rodada. A rodada 35 teve 10 jogos; a rodada 36 terminou na quarta, 25.
 
-E a semana é das finais: no sábado, 28, às 17h, Palmeiras × Estudiantes decidem a Libertadores, em Montevidéu. O Palmeiras busca o quarto título; o Estudiantes, o quinto. O resultado sai na revisão final desta edição — TO-FILL. E no domingo, 6, Grêmio × Palmeiras decidem a Copa do Brasil, em Brasília.
+E a semana é das finais: no sábado, 28, às 17h, Palmeiras × Estudiantes decidem a Libertadores, em Montevidéu. O Palmeiras busca o quarto título; o Estudiantes, o quinto. O Palmeiras venceu por 1 a 0, com gol de Ramón Sosa no segundo tempo, e é tetracampeão. E no domingo, 6, Grêmio × Palmeiras decidem a Copa do Brasil, em Brasília.
 
 E a Seleção fecha 2026 com o 7 a 0 em Singapura: a próxima data Fifa é só no fim de março de 2027.
 
@@ -231,13 +231,13 @@ E você? O Boca mereceu o título — ou o Galo merecia mais? Escreva duas frase
 - Ter 17.11 · Seleção · Singapura 0 × 7 Brasil — Vini Jr. marca três vezes
 - Sáb 21.11 · Brasileirão · Palmeiras 1 × 1 Flamengo — o jogo do título
 - Sáb 21.11 · Sul-Americana · Atlético-MG 0 × 2 Boca — a final, em Barranquilla
-- 23–26.11 · Brasileirão · Os últimos jogos da rodada 36 (seg 23 a qui 26) — TO-FILL: resultados
-- Sáb 28.11 · Libertadores · Palmeiras × Estudiantes, às 17h — TO-FILL: resultado
-- Dom 29.11 · Brasileirão · Coritiba × Flamengo, às 16h (rodada 37) — TO-FILL: resultado
+- 23–25.11 · Brasileirão · Últimos jogos da rodada 36: Internacional 2 × 5 Vitória, Botafogo 1 × 1 São Paulo, Santos 0 × 2 Grêmio, Atlético-MG 1 × 1 Corinthians
+- Sáb 28.11 · Libertadores · Palmeiras 1 × 0 Estudiantes — gol de Ramón Sosa; tetracampeonato do Palmeiras
+- Dom 29.11 · Brasileirão · Coritiba 2 × 2 Flamengo (rodada 37) — empate no Couto Pereira
 - Qua 02.12 · Brasileirão · Rodada 38: dez jogos às 21h30 — a festa do título no Maracanã
 - Dom 06.12 · Copa do Brasil · Grêmio × Palmeiras, às 17h — a final, em Brasília
 
-Nota: esta edição fechou em 23 de novembro. Os jogos de 23 a 29 ainda não tinham acontecido — os resultados entram na revisão final desta edição.
+Nota: esta edição fechou em 23 de novembro; os resultados de 23 a 29 de novembro foram inseridos na revisão final.
 
 ### Exercícios da página 4
 
