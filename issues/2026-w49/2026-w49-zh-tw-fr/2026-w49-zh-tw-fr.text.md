@@ -597,9 +597,17 @@ L'hiver est là, le marché allemand et le Noël de Taipei
 
 月初的天氣，氣象
 
-署的最新預報還沒出來，請見右邊的待
+署
 
-補框。
+11
+
+月
+
+28
+
+日已發布預報，請見右邊的回
+
+顧框。
 
 Notes
 
@@ -1447,11 +1455,19 @@ manger au marché allemand ?
 
 12
 
-月初天氣（待補）
+月初天氣
 
 Météo
 
-氣象署一週預報目前只到
+氣象署
+
+11
+
+月
+
+28
+
+日預報：
 
 11
 
@@ -1459,23 +1475,45 @@ Météo
 
 29
 
-日。
+日到
 
 12
 
-月初的天氣，請等最新預報，截稿
+月
 
-後補。
+5
 
-TO-FILL : les prévisions hebdomadaires
+日大多多雲到晴，台東、恆春零
 
-de l'Administration centrale de
+星雨；
 
-météorologie ne couvrent que jusqu'au
+30
 
-29 nov. Compléter les prévisions de
+日起回暖，
 
-début décembre dès leur publication.
+12
+
+月
+
+2
+
+日後白天
+
+26
+
+到
+
+29
+
+度。
+
+Prévisions du 28 nov. : 29 nov.–5 déc.
+
+nuageux à ensoleillé, averses seulement à
+
+Taitung/Hengchun ; redoux dès le 30,
+
+26–29 °C le jour dès le 2.
 
 繁體中文週報
 
@@ -2425,7 +2463,7 @@ TPBL
 
 新北中信特攻，也在新竹縣體育館。四
 
-場比賽的賽果，請見右邊的待補框。
+場比賽的賽果，請見右邊的賽果框。
 
 Notes
 
@@ -2515,7 +2553,7 @@ Mots du basket
 
 本
 
-週四場的賽果，截稿後補。
+週四場的賽果，見右邊框。
 
 Notes
 
@@ -3105,7 +3143,7 @@ Calendrier
 
 日
 
-本週賽果（待補）
+本週賽果
 
 Résultats
 
@@ -3115,37 +3153,61 @@ Résultats
 
 2
 
-日、
+日國王
 
-12
+104
 
-月
+比
+
+99
+
+勝戰神；
 
 4
 
-日、
+日國
 
-12
+王
 
-月
+98
+
+比
+
+79
+
+勝特攻；
 
 5
 
-日、
+日攻城獅延長
 
-12
+96
 
-月
+比
+
+92
+
+勝戰神；
 
 6
 
-日四場比賽的賽果，截稿後補。
+日攻城獅
 
-TO-FILL : résultats des quatre matches
+87
 
-(2, 4, 5 et 6 déc.) — à compléter après les
+比
 
-matches.
+78
+
+勝特
+
+攻。
+
+2 déc. Kings 104–99 Mars ; 4 déc. Kings
+
+98–79 DEA ; 5 déc. Lioneers 96–92 Mars
+
+(prol.) ; 6 déc. Lioneers 87–78 DEA.
 
 你呢？
 
@@ -3348,9 +3410,9 @@ Wutiaoren, HYUKOH et Digable Planets.
 
 日（週六）晚上，台北和香港同
 
-一晚有四場大秀：劉若英《飛行日》巡
+一晚有四場大秀：劉若英《飛行日》台
 
-演最終回，晚上
+北場，晚上
 
 6
 
@@ -3358,29 +3420,29 @@ Wutiaoren, HYUKOH et Digable Planets.
 
 30
 
-分在台北小巨
+分在台北小巨蛋；韓
 
-蛋；韓國獨立搖滾
+國獨立搖滾
 
 JANNABI
 
-亞巡最終
+亞巡最終站，晚
 
-站，晚上
+上
 
 6
 
 點在台北流行音樂中心；
 
-Stray
-
-Kids
+Stray Kids
 
 在香港啟德主場館；
 
 RubberBand
 
-《沐光公園》音樂會，晚上
+《沐
+
+光公園》音樂會，晚上
 
 7
 
@@ -3388,11 +3450,11 @@ RubberBand
 
 30
 
-分在
+分在西九
 
-西九文化區安盛竹翠公園。
+文化區安盛竹翠公園。
 
-四場演出的現場情況，請見右邊的待補
+四場演出的現場情況，請見右邊的現場
 
 框。想去的人，要先查票價和交通：
 
@@ -3444,29 +3506,27 @@ Notes
 
 Samedi 5 déc., Taipei et Hong Kong
 
-chantent la même nuit : la finale de la tournée
+chantent la même nuit : le concert
 
 《飛行日》
 
-de Rene Liu au Taipei Arena (18 h
+de Rene Liu au Taipei Arena (18 h 30), la finale
 
-30), la finale de la tournée asiatique de
+de la tournée asiatique de JANNABI au Taipei
 
-JANNABI au Taipei Music Center (18 h 00),
+Music Center (18 h 00), Stray Kids au Kai Tak
 
-Stray Kids au Kai Tak Stadium à Hong Kong
+Stadium à Hong Kong et le concert
 
-et le concert
+《沐光公
 
-《沐光公園》
+園》
 
-de RubberBand à
+de RubberBand à West Kowloon (19 h 30).
 
-West Kowloon (19 h 30). Les reportages en
+Les reportages en direct sont dans l'encadré de
 
-direct, après les spectacles, sont dans l'encadré
-
-de droite.
+droite.
 
 阿信
 
@@ -3790,7 +3850,7 @@ Compléter
 
 ___
 
-》巡演最終回在小巨蛋。
+》台北場在小巨蛋。
 
 B1
 
@@ -3916,7 +3976,7 @@ a.
 
 18:30
 
-，巡演最終回
+，台北場開唱
 
 b.
 
@@ -4042,7 +4102,7 @@ Concerts
 
 18:30
 
-，巡演最終回
+，台北場
 
 JANNABI
 
@@ -4076,25 +4136,47 @@ JANNABI 1,980
 
 元
 
-現場情況（待補）
+現場情況
 
 Reportages
 
-12
+劉若英小巨蛋
 
-月
+1.2
 
-5
+萬人滿座，唱到泛
 
-日四場演出的現場情況，演出結
+淚；
 
-束後補。
+JANNABI
 
-TO-FILL : reportages en direct des
+北流唱〈淚橋〉，兩度安
 
-quatre spectacles du 5 déc. — à compléter
+可；
 
-après les concerts.
+Stray Kids
+
+啟德首演，花車繞場；
+
+RubberBand
+
+西九
+
+29
+
+首，兩度安可。
+
+Rene Liu : Arena plein, larmes ;
+
+JANNABI :
+
+〈淚橋〉
+
+, deux rappels ;
+
+Stray Kids : débuts à Kai Tak ;
+
+RubberBand : 29 chansons, deux rappels.
 
 繁體中文週報
 
@@ -4155,7 +4237,7 @@ compilées le 23 nov.
 
 念堂開幕；劉若英在小巨蛋唱《飛行
 
-日》最終回；
+日》台北場；
 
 JANNABI
 
@@ -4195,9 +4277,9 @@ Samedi 5 déc. est le jour le plus chargé
 
 de la semaine : huit grands événements en un
 
-jour — le Festival de lecture de Taïwan, la finale
+jour — le Festival de lecture de Taïwan, Rene
 
-de Rene Liu, la finale de JANNABI, Stray Kids
+Liu à l'Arena, la finale de JANNABI, Stray Kids
 
 à Hong Kong, RubberBand à West Kowloon, le
 
@@ -5082,13 +5164,11 @@ B1
 
 Compléter
 
-劉若英《飛行日》巡演的
+巡演最後一場，叫
 
 ___
 
-在台北小巨
-
-蛋。
+。
 
 B1
 
@@ -6753,11 +6833,11 @@ est sur LINE TV depuis mai 2026.
 
 飛行日
 
-— La finale de la tournée
+— Le concert
 
 《飛行日》
 
-de Rene Liu.
+de Rene Liu à Taipei.
 
 73.
 

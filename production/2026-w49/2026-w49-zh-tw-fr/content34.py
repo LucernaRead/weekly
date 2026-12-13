@@ -2,7 +2,7 @@
 # W49 zh-tw core, VOL.6: P3 culture, P4 sport.
 # P3: Golden Horse winning films in cinemas + Taiwan Reading Festival (15th)
 #     + Hong Kong Disneyland Christmas concerts + WinterFest.
-# P4: TPBL four games this week (results TO-FILL) + football + basketball words.
+# P4: TPBL four games this week (results filled 2026-12-13) + football + basketball words.
 import sys, os
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from bslib4 import *
@@ -141,13 +141,13 @@ f = Flow(p, [(COLX[i], CW) for i in range(3)], 208, 1020, tag="P4-main")
 f.title("TPBL本週四場，國王主場雙戰", 32)
 f.byline("Rédaction　Source : calendrier de la TPBL, saison 2026–27")
 f.para("2026–27年TPBL例行賽正在打，7隊參賽，每隊打36場。本週有四場比賽：12月2日（週三）晚上7點，新北國王對台北台新戰神，在新莊體育館；12月4日（週五）晚上7點，新北國王對新北中信特攻，也在新莊體育館。")
-f.para("12月5日（週六）下午5點，新竹御嵿攻城獅對台北台新戰神，在新竹縣體育館；12月6日（週日）下午5點，攻城獅對新北中信特攻，也在新竹縣體育館。四場比賽的賽果，請見右邊的待補框。")
+f.para("12月5日（週六）下午5點，新竹御嵿攻城獅對台北台新戰神，在新竹縣體育館；12月6日（週日）下午5點，攻城獅對新北中信特攻，也在新竹縣體育館。四場比賽的賽果，請見右邊的賽果框。")
 f.gloss("La saison régulière 2026–27 de la TPBL est en cours : 7 équipes, 36 matches chacune. Quatre matches cette semaine : les New Taipei Kings reçoivent les Taipei Taishin Mars mercredi 2 déc. à 19 h 00 et les New Taipei CTBC DEA vendredi 4 déc., tous deux au Xinzhuang Gymnasium ; les Hsinchu Lioneers reçoivent les Mars samedi 5 déc. et les DEA dimanche 6 déc., tous deux à 17 h 00 au Hsinchu County Stadium.")
 f.title("足球：12月6日輔大主場", 32)
 f.para("2026/27年台灣企業甲級足球聯賽12月6日（週日）下午4點有主場賽事：新北航源對大同石虎，地點在輔仁大學足球場。喜歡足球的人，週日下午可以去輔大看球。")
 f.gloss("La Taiwan Football Premier League 2026/27 joue à domicile dimanche 6 déc. à 16 h 00 : New Taipei Hang Yuen contre Tatung au Fu Jen University Stadium.")
 f.title("籃球詞卡　Mots du basket", 32)
-f.para("主場：在自己的場地打球，叫主場；客場：去別人的場地打球，叫客場。例行賽：每一隊都要打36場的常規賽，叫例行賽。賽果：比賽的結果，叫賽果——本週四場的賽果，截稿後補。")
+f.para("主場：在自己的場地打球，叫主場；客場：去別人的場地打球，叫客場。例行賽：每一隊都要打36場的常規賽，叫例行賽。賽果：比賽的結果，叫賽果——本週四場的賽果，見右邊框。")
 f.gloss("Quatre mots : 主場 (match à domicile), 客場 (match à l'extérieur), 例行賽 (saison régulière), 賽果 (résultat).")
 f.end_report()
 
@@ -238,9 +238,9 @@ for t in [
     yy = p.para(rx + 22, yy + 24, t, 22.5, "serif", False, INK, CW - 44, 1.32) + 8
 p.rect(rx, by + 558, CW, 300, fill=BOX)
 yy = by + 558 + 18
-p.text(rx + 22, yy + 26, "本週賽果（待補）　Résultats", 25, "sans", True, OLIVE); yy += 56
-yy = p.para(rx + 22, yy + 24, "12月2日、12月4日、12月5日、12月6日四場比賽的賽果，截稿後補。", 22.5, "serif", False, INK, CW - 44, 1.36) + 4
-p.para(rx + 22, yy + 21, "TO-FILL : résultats des quatre matches (2, 4, 5 et 6 déc.) — à compléter après les matches.", 20, "sans", False, GREY, CW - 44, 1.3)
+p.text(rx + 22, yy + 26, "本週賽果　Résultats", 25, "sans", True, OLIVE); yy += 56
+yy = p.para(rx + 22, yy + 24, "12月2日國王104比99勝戰神；4日國王98比79勝特攻；5日攻城獅延長96比92勝戰神；6日攻城獅87比78勝特攻。", 22.5, "serif", False, INK, CW - 44, 1.36) + 4
+p.para(rx + 22, yy + 21, "2 déc. Kings 104–99 Mars ; 4 déc. Kings 98–79 DEA ; 5 déc. Lioneers 96–92 Mars (prol.) ; 6 déc. Lioneers 87–78 DEA.", 20, "sans", False, GREY, CW - 44, 1.3)
 p.rect(rx, by + 558 + 318, CW, 250, fill=BOX)
 yy = by + 558 + 318 + 18
 p.text(rx + 22, yy + 26, "你呢？　Et toi ?", 25, "sans", True, OLIVE); yy += 54
