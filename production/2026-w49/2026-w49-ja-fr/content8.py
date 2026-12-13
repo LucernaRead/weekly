@@ -39,7 +39,7 @@ f.ex("B1", "Choix multiple", "A", "Prime des fonctionnaires le 10 décembre",
 f.ex("B1", "Choix multiple", "A", "FNS Kayōsai, 1re soirée : 2 décembre",
      "FNS歌謡祭の第1夜はいつですか。 A. 12月2日　B. 12月9日　C. 12月31日", size=13.8, gap=0)
 f.ex("B1", "Choix multiple", "A", "30 groupes en demi-finale du M-1",
-     "M-1の準決勝に進んだのは何組ですか。 A. 30組　B. 9組　C. 42組", size=13.8, gap=0)
+     "M-1の準決勝に進んだのは何組ですか。 A. 31組　B. 9組　C. 42組", size=13.8, gap=0)
 f.ex("B2", "Choix multiple", "A", "La saison de J1 finit le 7 juin 2027",
      "J1のシーズンはいつ終わりますか。 A. 2027年6月7日　B. 2026年12月6日　C. 2027年1月1日", size=13.8, gap=0)
 f.ex("B2", "Choix multiple", "A", "Finale de la Coupe de l’Empereur le 1er janvier 2027",
