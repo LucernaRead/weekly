@@ -597,9 +597,17 @@ Vita
 
 月初的天氣，氣象
 
-署的最新預報還沒出來，請見右邊的待
+署
 
-補框。
+11
+
+月
+
+28
+
+日已發布預報，請見右邊的回
+
+顧框。
 
 Note
 
@@ -1441,11 +1449,19 @@ mangiare al mercatino tedesco?
 
 12
 
-月初天氣（待補）
+月初天氣
 
 Meteo
 
-氣象署一週預報目前只到
+氣象署
+
+11
+
+月
+
+28
+
+日預報：
 
 11
 
@@ -1453,23 +1469,45 @@ Meteo
 
 29
 
-日。
+日到
 
 12
 
-月初的天氣，請等最新預報，截稿
+月
 
-後補。
+5
 
-TO-FILL: le previsioni settimanali
+日大多多雲到晴，台東、恆春零
 
-dell'Amministrazione centrale di
+星雨；
 
-meteorologia coprono solo fino al 29
+30
 
-nov. Completare le previsioni di inizio
+日起回暖，
 
-dicembre quando saranno pubblicate.
+12
+
+月
+
+2
+
+日後白天
+
+26
+
+到
+
+29
+
+度。
+
+Previsioni del 28 nov.: 29 nov.–5 dic.
+
+nuvoloso o sereno, pioggia breve solo a
+
+Taitung/Hengchun; più caldo dal 30,
+
+26–29 °C di giorno dal 2.
 
 繁體中文週報
 
@@ -2419,7 +2457,7 @@ TPBL
 
 新北中信特攻，也在新竹縣體育館。四
 
-場比賽的賽果，請見右邊的待補框。
+場比賽的賽果，請見右邊的賽果框。
 
 Note
 
@@ -2509,7 +2547,7 @@ Parole di basket
 
 本
 
-週四場的賽果，截稿後補。
+週四場的賽果，見右邊框。
 
 Note
 
@@ -3101,7 +3139,7 @@ Calendario
 
 日
 
-本週賽果（待補）
+本週賽果
 
 Risultati
 
@@ -3111,37 +3149,61 @@ Risultati
 
 2
 
-日、
+日國王
 
-12
+104
 
-月
+比
+
+99
+
+勝戰神；
 
 4
 
-日、
+日國
 
-12
+王
 
-月
+98
+
+比
+
+79
+
+勝特攻；
 
 5
 
-日、
+日攻城獅延長
 
-12
+96
 
-月
+比
+
+92
+
+勝戰神；
 
 6
 
-日四場比賽的賽果，截稿後補。
+日攻城獅
 
-TO-FILL: risultati delle quattro partite
+87
 
-(2, 4, 5 e 6 dic.) — da completare dopo le
+比
 
-partite.
+78
+
+勝特
+
+攻。
+
+2 dic. Kings 104–99 Mars; 4 dic. Kings
+
+98–79 DEA; 5 dic. Lioneers 96–92 Mars
+
+(suppl.); 6 dic. Lioneers 87–78 DEA.
 
 你呢？
 
@@ -3344,9 +3406,9 @@ HYUKOH e Digable Planets.
 
 日（週六）晚上，台北和香港同
 
-一晚有四場大秀：劉若英《飛行日》巡
+一晚有四場大秀：劉若英《飛行日》台
 
-演最終回，晚上
+北場，晚上
 
 6
 
@@ -3354,29 +3416,29 @@ HYUKOH e Digable Planets.
 
 30
 
-分在台北小巨
+分在台北小巨蛋；韓
 
-蛋；韓國獨立搖滾
+國獨立搖滾
 
 JANNABI
 
-亞巡最終
+亞巡最終站，晚
 
-站，晚上
+上
 
 6
 
 點在台北流行音樂中心；
 
-Stray
-
-Kids
+Stray Kids
 
 在香港啟德主場館；
 
 RubberBand
 
-《沐光公園》音樂會，晚上
+《沐
+
+光公園》音樂會，晚上
 
 7
 
@@ -3384,11 +3446,11 @@ RubberBand
 
 30
 
-分在
+分在西九
 
-西九文化區安盛竹翠公園。
+文化區安盛竹翠公園。
 
-四場演出的現場情況，請見右邊的待補
+四場演出的現場情況，請見右邊的現場
 
 框。想去的人，要先查票價和交通：
 
@@ -3440,17 +3502,15 @@ Note
 
 Sabato 5 dic., Taipei e Hong Kong
 
-cantano la stessa notte: il finale del tour
+cantano la stessa notte: il concerto
 
-《飛行
+《飛行日》
 
-日》
+di Rene Liu alla Taipei Arena (18:30), il finale
 
-di Rene Liu alla Taipei Arena (18:30), il
+del tour asiatico di JANNABI al Taipei Music
 
-finale del tour asiatico di JANNABI al Taipei
-
-Music Center (18:00), gli Stray Kids al Kai Tak
+Center (18:00), gli Stray Kids al Kai Tak
 
 Stadium di Hong Kong e il concerto
 
@@ -3460,9 +3520,9 @@ Stadium di Hong Kong e il concerto
 
 dei RubberBand a West Kowloon (19:30).
 
-I reportage in diretta, dopo gli spettacoli, sono
+I reportage in diretta sono nel riquadro a
 
-nel riquadro a destra.
+destra.
 
 阿信
 
@@ -3788,7 +3848,7 @@ Completare
 
 ___
 
-》巡演最終回在小巨蛋。
+》台北場在小巨蛋。
 
 B1
 
@@ -3914,7 +3974,7 @@ a.
 
 18:30
 
-，巡演最終回
+，台北場開唱
 
 b.
 
@@ -4040,7 +4100,7 @@ Concerti
 
 18:30
 
-，巡演最終回
+，台北場
 
 JANNABI
 
@@ -4074,25 +4134,47 @@ JANNABI 1,980
 
 元
 
-現場情況（待補）
+現場情況
 
 Reportage
 
-12
+劉若英小巨蛋
 
-月
+1.2
 
-5
+萬人滿座，唱到泛
 
-日四場演出的現場情況，演出結
+淚；
 
-束後補。
+JANNABI
 
-TO-FILL: reportage in diretta dei
+北流唱〈淚橋〉，兩度安
 
-quattro spettacoli del 5 dic. — da
+可；
 
-completare dopo i concerti.
+Stray Kids
+
+啟德首演，花車繞場；
+
+RubberBand
+
+西九
+
+29
+
+首，兩度安可。
+
+Rene Liu: Arena piena, lacrime;
+
+JANNABI ha cantato
+
+〈淚橋〉
+
+, due bis;
+
+Stray Kids: debutto a Kai Tak, auto
+
+fiorita; RubberBand: 29 canzoni, due bis.
 
 繁體中文週報
 
@@ -4153,7 +4235,7 @@ nov.
 
 念堂開幕；劉若英在小巨蛋唱《飛行
 
-日》最終回；
+日》台北場；
 
 JANNABI
 
@@ -4193,9 +4275,9 @@ Sabato 5 dic. è il giorno più pieno della
 
 settimana: otto grandi eventi in un giorno — il
 
-Festival della lettura di Taiwan, il finale di
+Festival della lettura di Taiwan, Rene Liu
 
-Rene Liu, il finale di JANNABI, gli Stray Kids a
+all'Arena, il finale di JANNABI, gli Stray Kids a
 
 Hong Kong, i RubberBand a West Kowloon, il
 
@@ -5074,13 +5156,11 @@ B1
 
 Completare
 
-劉若英《飛行日》巡演的
+巡演最後一場，叫
 
 ___
 
-在台北小巨
-
-蛋。
+。
 
 B1
 
@@ -6741,11 +6821,11 @@ originale.
 
 飛行日
 
-— Il finale del tour
+— Il concerto
 
 《飛行日》
 
-di Rene Liu.
+di Rene Liu a Taipei.
 
 73.
 
