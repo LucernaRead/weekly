@@ -25,7 +25,7 @@ f.para("12月12日星期六，《偷偷藏不住》即将上映。这部电影�
 f.para("档期表上还列着：12月4日《沙丘2》重映、《蔓延》上映；12月16日《复仇者联盟5》；12月31日《沙丘3》。这些片子在刊期内只能写「即将上映」，具体排片以影院为准。")
 f.end_report()
 
-# col 3: popcorn + facts + TO-FILL + 你呢
+# col 3: popcorn + facts + 上映以后 + 你呢
 ix = COLX[3]
 image(p, "popcorn.jpg", ix, 200, CW, 185)
 cy3 = caption(p, ix, 385, CW, "电影院的爆米花（资料图）。12月5日，大圣来了，先买票，再进场。",
@@ -43,12 +43,12 @@ yy3 += 52
 for t in facts:
     yy3 = p.para(ix + 22, yy3 + 21, t, 21.5, "serif", False, INK, CW - 44, 1.42) + 12
 ay3 = sy3 + sh + 26
-tfbox = ["《西游记之真假美猴王》12月5日上映后反响（票房与观众评价），待截稿前补填，不得预写。",
-    "TO-FILL: reação após a estreia, a preencher antes de 30 nov. Não inventar."]
+tfbox = ["12月5日上映，首日票房574.2万元（猫眼），到12月7日约1028.5万元；暂未开分。米粒影业发告别信：票房不好、回本很难，公司要关门。",
+    "Primeiro dia: 574.2万 yuans (Maoyan); até 7 dez., cerca de 1028.5万; ainda sem nota. Carta de despedida da Mili Pictures: bilheteira fraca, fecha."]
 th = 62 + sum(len(wrap(t, "serif", False, 21.5, CW - 44)) * 30.5 + 14 for t in tfbox) + 30
 p.rect(ix, ay3, CW, th, fill=BOX)
 yy3 = ay3 + 16
-p.text(ix + 22, yy3 + 26, "截稿前补填　TO-FILL", 24, "sans", True, OLIVE)
+p.text(ix + 22, yy3 + 26, "上映以后　Após a estreia", 24, "sans", True, OLIVE)
 yy3 += 52
 for t in tfbox:
     yy3 = p.para(ix + 22, yy3 + 21, t, 21.5, "serif", False, INK, CW - 44, 1.42) + 8
@@ -144,12 +144,12 @@ sched = [
     "第9轮 — 12月4日星期五：江苏–四川，吉林–辽宁，宁波–同曦，广厦–山东，广东–深圳 20:00，新疆–上海 20:00",
     "第9轮 — 12月5日星期六 19:35：北控–北京（京城德比），福建–山西，青岛–广州，浙江–天津",
     "第10轮 — 12月6日星期日 19:35：辽宁–广东（焦点战），江苏–宁波，广厦–同曦，山东–吉林",
-    "【TO-FILL：12月4–6日赛果，比赛打完后补填，不得预写比分。】",
+    "赛果（12月）：4日 江苏87–73四川、吉林114–106辽宁、宁波106–110同曦（加时）、广厦99–78山东、广东82–78深圳、新疆99–87上海；5日 北控89–92北京（加时）、福建102–107山西、青岛93–72广州、浙江85–81天津；6日 辽宁81–74广东、江苏95–80宁波、广厦95–93同曦、山东101–99吉林。",
     ]
 syy = ly + 72
 for s_ in sched:
     syy = p.para(MX, syy + 22, s_, 22, "serif", False, INK, 1323, 1.4) + 6
-p.para(MX, syy + 14, "Calendário: jogos da CBA. Resultados TO-FILL antes de 30 nov.", 20.5, "serif", False, GREY, 1323, 1.4)
+p.para(MX, syy + 14, "Calendário e resultados: CBA, 4–6 dez. (hora de Beijing).", 20.5, "serif", False, GREY, 1323, 1.4)
 
 # col 3: ski image + facts + match words + 你呢
 ix = COLX[3]
