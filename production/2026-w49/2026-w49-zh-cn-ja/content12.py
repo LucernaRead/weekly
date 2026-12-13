@@ -85,7 +85,7 @@ byy = gy + 150
 for i, t in enumerate(topics):
     yy_t = p.para(gx + 22, byy + 22, f"{i+1}. {t}", 20, "serif", True, INK, gw - 44, 1.32)
     byy = yy_t + 10
-p.para(gx + 22, byy + 12, "締切：11月23日。CBAの結果（12月4〜6日）と映画の反響（12月5日）はTO-FILLで、11月30日までに入れる。時刻はすべて北京時間。", 18.5, "sans", False, GREY, gw - 44, 1.35)
+p.para(gx + 22, byy + 12, "締切：11月23日。CBAの結果（12月4〜6日）と映画の反響（12月5日）は12月6日の後に追加。時刻はすべて北京時間。", 18.5, "sans", False, GREY, gw - 44, 1.35)
 
 # ---- contents (col 3) ----
 sy = 1312
