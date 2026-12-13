@@ -19,8 +19,8 @@ f.para("L'apertura è stata lunedì 23 novembre, alle 20, al Teatro Dal Verme, c
 f.para("La settimana è stata piena: martedì 24 novembre Daniel Pennac, mercoledì 25 novembre l'astronauta Samantha Cristoforetti, giovedì 26 novembre Milena Gabanelli e Fabio Volo al Castello Sforzesco. Mercoledì 25 novembre, per la Giornata contro la violenza sulle donne, BookCity ha proposto un palinsesto speciale. Ogni incontro è una lezione di lingua viva.")
 f.para("La chiusura era domenica 29 novembre, alle 20, al Teatro Franco Parenti: Samantha Harvey, vincitrice del Booker Prize 2024, e Paolo Giordano, «Dallo spazio profondo al cuore della Terra». E giovedì 3 dicembre arriva al cinema «Novembre 1963», di Roland Joffé, con John Travolta: il film d'apertura del Torino Film Festival.")
 f.gloss("la chiusura, clausura · il bilancio, balance / cuentas · il palinsesto, programación · il protagonista, protagonista / invitado · il curatore, comisario.")
-f.head("LA CHIUSURA (TO-FILL)", 25)
-f.para("Il bilancio ufficiale della chiusura sarà inserito prima della stampa: numeri e parole di Samantha Harvey e Paolo Giordano. TO-FILL.", 23.5)
+f.head("LA CHIUSURA", 25)
+f.para("Domenica 29 novembre, al Teatro Franco Parenti, Samantha Harvey e Paolo Giordano hanno chiuso BookCity. Il programma: 537 appuntamenti curati da BookCity, 439 eventi promossi dalla città e 241 nella Città metropolitana. Prossima edizione: dal 22 al 28 novembre 2027.", 23.5)
 f.head("IL SENNO SULLA LUNA", 25)
 f.para("Nell'Orlando furioso, Astolfo vola sulla Luna per recuperare il senno perduto di Orlando, custodito in un'ampolla. La Luna, per Ariosto, è il luogo dove finiscono le cose perdute sulla Terra: il senno, il tempo, le speranze. BookCity prende questa immagine e la fa diventare una settimana di libri: leggere è un modo per ritrovare il senno.", 23.5)
 f.end_report()
@@ -82,7 +82,7 @@ e.ex("B1", "Completa la frase", "curatore", "curatore = comisario",
 e.ex("A2", "Completa la frase", "palinsesto", "palinsesto = programación",
      "Mercoledì 25 novembre BookCity propone un ___ speciale.", instr="Completa", size=20, gap=8)
 e.ex("B1", "Completa la frase", "bilancio", "bilancio = balance",
-     "Il ___ della chiusura sarà inserito prima della stampa.", instr="Completa", size=20, gap=8)
+     "Il ___ della chiusura: 537 appuntamenti curati da BookCity.", instr="Completa", size=20, gap=8)
 e.ex("A2", "Completa la frase", "incontro", "incontro = encuentro",
      "Ogni ___ è una lezione di lingua viva.", instr="Completa", size=20, gap=8)
 e.head("C　IL PASSATO PROSSIMO", 25)
@@ -118,9 +118,9 @@ f.title("La 12ª giornata: gol, rimonte e la Lazio in vetta", 37)
 f.byline("Dalla redazione sportiva de La Lucerna　Livello di lettura: B1")
 f.para("La 12ª giornata regala gol e spettacolo: nove partite giocate, tanti gol. La Lazio vince 3–0 con il Lecce, con due gol di Noslin e uno di Frattesi, e resta capolista con 32 punti. La Roma vince 5–1 a Parma: Malen segna quattro gol in una sera.")
 f.para("La partita più bella è Atalanta–Inter, domenica sera a Bergamo: finisce 4–4. Pio Esposito segna tre gol, De Ketelaere due; al 90' + 1' Kessié segna il rigore del pareggio. Il Milan vince 5–1 con il Frosinone, la Juventus 4–0 con il Venezia, il Napoli 1–0 con il Torino, con il gol di McTominay al 73'.")
-f.para("Manca una partita: Monza–Fiorentina, lunedì 23 novembre alle 20.45, chiude la giornata. Il risultato e la classifica aggiornata saranno inseriti prima della stampa (TO-FILL); la classifica qui sotto è quella prima di Monza–Fiorentina.")
-f.para("E adesso? Venerdì 27 novembre comincia la 13ª giornata con Venezia–Bologna; sabato 28 Torino–Lazio e Inter–Genoa; domenica 29 Como–Juventus. I risultati della 13ª giornata saranno inseriti prima della stampa (TO-FILL). Venerdì 4 dicembre, poi, comincia la 14ª giornata con Bologna–Roma.")
-f.para("E in Europa? Martedì 24 novembre il Napoli gioca a Manchester con il City e il Como riceve l'AEK Atene; mercoledì 25 novembre l'Inter riceve lo Stoccarda e la Roma gioca a Parigi. Dopo quattro giornate, il Como ha 9 punti, l'Inter 6, la Roma 4, il Napoli 3. I risultati saranno inseriti prima della stampa (TO-FILL). E in Coppa Italia? Martedì 1º dicembre Inter–Genoa, mercoledì 2 Como–Cremonese, giovedì 3 Juventus–Sassuolo: gara secca, chi vince va ai quarti. I risultati saranno inseriti prima della stampa (TO-FILL).")
+f.para("Lunedì 23 novembre, Monza–Fiorentina ha chiuso la giornata: 3–0 per il Monza, con due gol di Varela e uno di Robinson. Il Monza sale a 10 punti, quattordicesimo; la Fiorentina resta a 9, sedicesima. La classifica qui sotto è dopo 12 giornate.")
+f.para("E adesso? La 13ª giornata (27–30 novembre): la Lazio vince 2–1 a Torino e sale a 35 punti, la Roma batte il Monza 4–0 (33 punti), l'Inter il Genoa 4–0 (32); poi Milan 30, Como 29. Venerdì 4 dicembre comincia la 14ª giornata con Bologna–Roma.")
+f.para("E in Europa? In Champions League, quinta giornata: Como–AEK Atene 1–0 (Milla), Manchester City–Napoli 2–2 (il Napoli due volte in vantaggio), Inter–Stoccarda 2–0 (Sučić, Lautaro), Paris Saint-Germain–Roma 2–2 (Malen pareggia su rigore). Punti: Como 12, Inter 9, Roma 5, Napoli 4. E in Coppa Italia, ottavi di finale: Inter–Genoa 1–0, Como–Cremonese 0–2, Juventus–Sassuolo 2–1: Inter, Cremonese e Juventus vanno ai quarti di finale.")
 f.gloss("la capolista, líder · il rigore, penalti · il pareggio, empate · la rimonta, remontada · il girone, grupo.")
 f.end_report()
 
@@ -138,12 +138,12 @@ classifica = [
     "3. Inter — 29 punti",
     "4. Milan — 27 punti",
     "5. Como — 26 punti",
-    "19. Venezia — 6 punti",
+    "20. Venezia — 6 punti",
 ]
 yy3 = cb + 78
 for t in classifica:
     yy3 = p.para(bx + 22, yy3 + 21, t, 21, "serif", False, INK, CW - 44, 1.4) + 4
-p.para(bx + 22, yy3 + 14, "Prima di Monza–Fiorentina (TO-FILL).", 19, "sans", False, GREY, CW - 44, 1.35)
+p.para(bx + 22, yy3 + 14, "Monza quattordicesimo (10 punti), Fiorentina sedicesima (9).", 19, "sans", False, GREY, CW - 44, 1.35)
 ey3 = cb + 470 + 26
 etvous = "E tu? Quale partita guardi domenica 6 dicembre? Scrivi due frasi in italiano."
 eh = 62 + len(wrap(etvous, "serif", False, 21.5, CW - 44)) * 30.5 + 12 + len(wrap("¿Qué partido verás el domingo 6 de diciembre? Dos frases en italiano.", "sans", False, 20, CW - 44)) * 29 + 20
@@ -174,7 +174,7 @@ for i, (d, m1, m2) in enumerate(rows):
     if m2:
         p.text(MX + 700, yy + 38, m2, 21, "serif", False, INK)
     yy += 58
-p.para(MX, yy + 26, "I risultati della 13ª giornata (27–30 novembre) saranno inseriti prima della stampa — TO-FILL. La 14ª giornata comincia venerdì 4 dicembre con Bologna–Roma.", 20.5, "serif", False, INK, RIGHT - MX, 1.42)
+p.para(MX, yy + 26, "I risultati: Venezia–Bologna 0–0, Frosinone–Parma 3–0, Torino–Lazio 1–2, Inter–Genoa 4–0, Udinese–Fiorentina 1–0, Sassuolo–Napoli 0–0, Roma–Monza 4–0, Como–Juventus 3–0, Lecce–Atalanta 1–2, Cagliari–Milan 0–1.", 20.5, "serif", False, INK, RIGHT - MX, 1.42)
 
 # ---- P4 exercises ----
 ey = 1580
