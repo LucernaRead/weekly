@@ -595,9 +595,17 @@ Der Winter ist da, der deutsche Markt und Taipei Christmas
 
 月初的天氣，氣象
 
-署的最新預報還沒出來，請見右邊的待
+署
 
-補框。
+11
+
+月
+
+28
+
+日已發布預報，請見右邊的回
+
+顧框。
 
 Hinweise
 
@@ -1439,11 +1447,19 @@ deutschen Markt am liebsten essen?
 
 12
 
-月初天氣（待補）
+月初天氣
 
 Wetter
 
-氣象署一週預報目前只到
+氣象署
+
+11
+
+月
+
+28
+
+日預報：
 
 11
 
@@ -1451,23 +1467,45 @@ Wetter
 
 29
 
-日。
+日到
 
 12
 
-月初的天氣，請等最新預報，截稿
+月
 
-後補。
+5
 
-TO-FILL: Die Wochenvorhersage der
+日大多多雲到晴，台東、恆春零
 
-Zentralen Wetterbehörde reicht nur bis
+星雨；
 
-zum 29. Nov. Die Vorhersage für Anfang
+30
 
-Dezember ergänzen, sobald sie
+日起回暖，
 
-veröffentlicht ist.
+12
+
+月
+
+2
+
+日後白天
+
+26
+
+到
+
+29
+
+度。
+
+CWA, 28. Nov.: 29. Nov.–5. Dez. meist
+
+bewölkt bis sonnig, Schauer nur in
+
+Taitung/Hengchun; ab 30. Nov. wärmer,
+
+ab 2. Dez. tags 26–29 °C.
 
 繁體中文週報
 
@@ -2417,7 +2455,7 @@ TPBL
 
 新北中信特攻，也在新竹縣體育館。四
 
-場比賽的賽果，請見右邊的待補框。
+場比賽的賽果，請見右邊的賽果框。
 
 Hinweise
 
@@ -2507,7 +2545,7 @@ Basketballwörter
 
 本
 
-週四場的賽果，截稿後補。
+週四場的賽果，見右邊框。
 
 Hinweise
 
@@ -3095,7 +3133,7 @@ Spielplan
 
 日
 
-本週賽果（待補）
+本週賽果
 
 Ergebnisse
 
@@ -3105,37 +3143,61 @@ Ergebnisse
 
 2
 
-日、
+日國王
 
-12
+104
 
-月
+比
+
+99
+
+勝戰神；
 
 4
 
-日、
+日國
 
-12
+王
 
-月
+98
+
+比
+
+79
+
+勝特攻；
 
 5
 
-日、
+日攻城獅延長
 
-12
+96
 
-月
+比
+
+92
+
+勝戰神；
 
 6
 
-日四場比賽的賽果，截稿後補。
+日攻城獅
 
-TO-FILL: Ergebnisse der vier Spiele (2.,
+87
 
-4., 5. und 6. Dez.) — nach den Spielen
+比
 
-ergänzen.
+78
+
+勝特
+
+攻。
+
+2.12. Kings 104–99 Mars; 4.12. Kings
+
+98–79 DEA; 5.12. Lioneers 96–92 Mars
+
+(n. V.); 6.12. Lioneers 87–78 DEA.
 
 你呢？
 
@@ -3338,9 +3400,9 @@ Wutiaoren, HYUKOH und Digable Planets.
 
 日（週六）晚上，台北和香港同
 
-一晚有四場大秀：劉若英《飛行日》巡
+一晚有四場大秀：劉若英《飛行日》台
 
-演最終回，晚上
+北場，晚上
 
 6
 
@@ -3348,29 +3410,29 @@ Wutiaoren, HYUKOH und Digable Planets.
 
 30
 
-分在台北小巨
+分在台北小巨蛋；韓
 
-蛋；韓國獨立搖滾
+國獨立搖滾
 
 JANNABI
 
-亞巡最終
+亞巡最終站，晚
 
-站，晚上
+上
 
 6
 
 點在台北流行音樂中心；
 
-Stray
-
-Kids
+Stray Kids
 
 在香港啟德主場館；
 
 RubberBand
 
-《沐光公園》音樂會，晚上
+《沐
+
+光公園》音樂會，晚上
 
 7
 
@@ -3378,11 +3440,11 @@ RubberBand
 
 30
 
-分在
+分在西九
 
-西九文化區安盛竹翠公園。
+文化區安盛竹翠公園。
 
-四場演出的現場情況，請見右邊的待補
+四場演出的現場情況，請見右邊的現場
 
 框。想去的人，要先查票價和交通：
 
@@ -3438,23 +3500,19 @@ und Hongkong in derselben Nacht: Rene Lius
 
 《飛行日》
 
--Tourfinale in der Taipei Arena
+-Konzert in der Taipei Arena (18:30
 
-(18:30 Uhr), JANNABIs Asien-Tour-Finale im
+Uhr), JANNABIs Asien-Tour-Finale im Taipei
 
-Taipei Music Center (18:00 Uhr), Stray Kids
+Music Center (18:00 Uhr), Stray Kids im Kai
 
-im Kai Tak Stadium in Hongkong und
-
-RubberBands
+Tak Stadium in Hongkong und RubberBands
 
 《沐光公園》
 
--Konzert in West
+-Konzert in West Kowloon (19:30
 
-Kowloon (19:30 Uhr). Live-Berichte nach den
-
-Shows stehen im Kasten rechts.
+Uhr). Live-Berichte stehen im Kasten rechts.
 
 阿信
 
@@ -3778,7 +3836,7 @@ Lückentext
 
 ___
 
-》巡演最終回在小巨蛋。
+》台北場在小巨蛋。
 
 B1
 
@@ -3904,7 +3962,7 @@ a.
 
 18:30
 
-，巡演最終回
+，台北場開唱
 
 b.
 
@@ -4030,7 +4088,7 @@ Konzerte
 
 18:30
 
-，巡演最終回
+，台北場
 
 JANNABI
 
@@ -4064,25 +4122,47 @@ JANNABI 1,980
 
 元
 
-現場情況（待補）
+現場情況
 
 Berichte
 
-12
+劉若英小巨蛋
 
-月
+1.2
 
-5
+萬人滿座，唱到泛
 
-日四場演出的現場情況，演出結
+淚；
 
-束後補。
+JANNABI
 
-TO-FILL: Live-Berichte von den vier
+北流唱〈淚橋〉，兩度安
 
-Shows am 5. Dez. — nach den Konzerten
+可；
 
-ergänzen.
+Stray Kids
+
+啟德首演，花車繞場；
+
+RubberBand
+
+西九
+
+29
+
+首，兩度安可。
+
+Rene Liu: volle Arena, Tränen;
+
+JANNABI:
+
+〈淚橋〉
+
+, zwei Zugaben; Stray
+
+Kids: Kai-Tak-Debüt, Blumenwagen;
+
+RubberBand: 29 Songs, zwei Zugaben.
 
 繁體中文週報
 
@@ -4145,7 +4225,7 @@ Veranstaltungsankündigungen, zusammengestellt am
 
 念堂開幕；劉若英在小巨蛋唱《飛行
 
-日》最終回；
+日》台北場；
 
 JANNABI
 
@@ -4185,9 +4265,9 @@ Samstag, der 5. Dez., ist der vollste
 
 Tag der Woche: acht große Ereignisse an
 
-einem Tag — das Taiwan Lesefestival, Rene
+einem Tag — das Taiwan Lesefestival, Rene Liu
 
-Lius Finale, JANNABIs Finale, Stray Kids in
+in der Arena, JANNABIs Finale, Stray Kids in
 
 Hongkong, RubberBand in West Kowloon, das
 
@@ -5074,13 +5154,11 @@ B1
 
 Lückentext
 
-劉若英《飛行日》巡演的
+巡演最後一場，叫
 
 ___
 
-在台北小巨
-
-蛋。
+。
 
 B1
 
@@ -6739,7 +6817,7 @@ ist seit Mai 2026 auf LINE TV.
 
 《飛行日》
 
--Tourfinale.
+-Konzert in Taipei.
 
 73.
 
