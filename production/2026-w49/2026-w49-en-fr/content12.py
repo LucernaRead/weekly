@@ -25,7 +25,7 @@ p.rect(MX, 470, RIGHT - MX, 118, fill=CLOTH)
 p.text(MX + 30, 524, "THE FIRST NATIONS CHAMPIONSHIP FINAL!", 46, "sans", True, ONCLOTH)
 p.text(MX + 30, 568, "France against South Africa, Sunday, November 29, 4:40 p.m., Twickenham — the first final of a new tournament.", 25, "serif", False, "#cac8ba")
 p.text(RIGHT - 30, 524, "29 nov. : 1re finale, France–Afrique du Sud", 27, "sans", True, GOOSE, anchor="end")
-p.text(RIGHT - 30, 568, "Le résultat de la finale sera ajouté; voir page 4", 18, "sans", False, GOOSE, anchor="end")
+p.text(RIGHT - 30, 568, "La France gagne 40–34; voir page 4", 18, "sans", False, GOOSE, anchor="end")
 
 # ---- headline (span cols 0-2) ----
 hy = 590
@@ -37,10 +37,10 @@ f = Flow(p, [(COLX[0], CW), (COLX[1], CW), (COLX[2], CW)], hy, 1828, tag="P1-hea
 f.para("On Sunday, November 29, at 4:40 p.m., France play South Africa in the first final of the Nations Championship — rugby's new tournament. The game is at Twickenham, the home of English rugby, in London. Twelve teams played. Now only two are left.")
 f.para("France topped the north: five wins, one loss, 26 points. South Africa finished first in the south with 22 points. France against South Africa: the first final of a new tournament. A final is the last game — and the first one is history.")
 f.para("The final weekend has six games, all at Twickenham. On Friday, November 27, Italy play Fiji and Ireland play Australia. On Saturday, England play New Zealand for third place. On Sunday, Scotland play Argentina at 1:10 p.m. — and then, at 4:40 p.m., the final.")
-f.box("THE RESULT — TO BE FILLED IN", [
-("The final is played on Sunday, November 29, after this issue goes to press. The score and the first champion will be filled in here before printing. La finale se joue dimanche 29 novembre, après la clôture de ce numéro. Le score et le premier champion seront ajoutés avant l'impression.", "serif", False, INK, 20.5, 1.35),
+f.box("THE RESULT", [
+("France beat South Africa 40–34 on Sunday, November 29, to become the first Nations Championship champions. Théo Attissogbe scored the winning try at the end.La France a battu l'Afrique du Sud 40–34 et est le premier champion; Attissogbe a marqué l'essai décisif à la fin.", "serif", False, INK, 20.5, 1.35),
 ], tsize=20.5, gap=8)
-f.para("Also today, Monday, November 23, FIFA votes in Zurich on the 2035 Women's World Cup. England, Scotland, Wales and Northern Ireland bid together as “All Together”. The tournament would have 48 teams, 104 games and 39 days, in 19 stadiums. The four nations are the only bidders, so the vote is expected to be a formality. The result will be filled in here before printing. 【TO-FILL T2】")
+f.para("On Monday, November 23, FIFA voted in Zurich on the 2035 Women's World Cup. England, Scotland, Wales and Northern Ireland bid together as “All Together”. The tournament will have 48 teams, 104 games and 39 days. The four nations were the only bidders, and FIFA appointed them by acclamation: they will host the 2035 Women's World Cup.")
 f.para("And on Monday, November 30, two things happen on the same day: Cyber Monday, the last day of the sales, and St Andrew's Day, a bank holiday in Scotland. Welcome to VOL.6 — and to the first week of December.")
 f.bridge("Explication | a final = finale · a champion = champion · a bid = candidature.")
 f.box("THE WEEK IN NUMBERS　Chiffres", [
@@ -48,7 +48,7 @@ f.box("THE WEEK IN NUMBERS　Chiffres", [
 ("Nov 30 — Cyber Monday (Cyber Monday)", "serif", False, INK, 19, 1.3),
 ("12 — teams in the tournament (12 équipes)", "serif", False, INK, 19, 1.3),
 ("48 — teams at the World Cup (48 équipes)", "serif", False, INK, 19, 1.3),
-("19 — stadiums in the UK bid (19 stades)", "serif", False, INK, 19, 1.3),
+("104 — games at the 2035 World Cup (104 matchs)", "serif", False, INK, 19, 1.3),
 ], tsize=20.5, gap=8)
 f.head("TRY IT NOW　À vous de jouer", 25, gap=8)
 f.ex("A2", "Compléter", "Sunday", "dimanche",
@@ -135,8 +135,8 @@ bx = COLX[3]
 p.rect(bx, 1874, CW, 416, fill=BOX)
 p.text(bx + 22, 1914, "IN BRIEF　En bref", 24, "sans", True, OLIVE)
 brefs = [
-("FIFA", "Today, Nov 23: FIFA votes in Zurich on the 2035 Women's World Cup. The result will be filled in before printing. (p. 1)"),
-("JUNGLE", "Sun, Dec 6, 9 p.m.: I'm a Celebrity, ep. 21 — final this week or next. (p. 5)"),
+("FIFA", "Nov 23: FIFA confirmed England, Northern Ireland, Scotland and Wales as 2035 Women's World Cup hosts. (p. 1)"),
+("JUNGLE", "Mon, Dec 7, 9 p.m.: I'm a Celebrity final on ITV1 — Wayne Rooney won. (p. 5)"),
 ("STRICTLY", "Sat, Dec 5: Strictly Musicals Week. Semi-final list out Sunday night. (p. 5)"),
 ]
 byy = 1944
