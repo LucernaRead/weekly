@@ -132,7 +132,7 @@ for i, (q, cn, pg) in enumerate(quotes):
 py = 2404
 p.rect(MX, py, RIGHT - MX, 118, fill=CLOTH)
 p.text(MX + 28, py + 44, "A PRÓXIMA SEMANA　(VOL.8)", 24, "sans", True, ONCLOTH)
-p.para(MX + 28, py + 84, "Domingo, 20 de dezembro: a quarta vela do Advento — e o verão começa na segunda, 21, às 17h50. Terça, 15, e quarta, 16: a reaplicação do Enem. Quinta, 17: estreiam «Vingadores: Doutor Destino» e «Duna: Parte Três». Sábado, 26: o Encontro de Natal no Rio. E na sexta, 25: o Natal. Até segunda!", 21, "serif", False, "#cac8ba", RIGHT - MX - 56, 1.36)
+p.para(MX + 28, py + 84, "Domingo, 20 de dezembro: a quarta vela do Advento — e o verão começa na segunda, 21, às 17h50. Terça, 15, e quarta, 16: a reaplicação do Enem. Quarta, 16: estreia «Vingadores: Doutor Destino». Quinta, 17: estreia «Duna: Parte Três». Sábado, 26: o Encontro de Natal no Rio. E na sexta, 25: o Natal. Até segunda!", 21, "serif", False, "#cac8ba", RIGHT - MX - 56, 1.36)
 p.foot(7)
 p.save(f"{OUT}/p7-lingua.svg")
 print("P7 saved, exercises so far:", len(REG))

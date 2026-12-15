@@ -17,8 +17,8 @@ f.ex("B1", "Completa la frase", "A", "El lunes 7 es el segundo día de la Fuvest
      "Na segunda, 7, é o segundo dia ___ . (A. da Fuvest · B. do Enem)", size=14.5, gap=0)
 f.ex("B1", "Completa la frase", "A", "El 13.º se paga en dos cuotas: noviembre y diciembre.",
      "O 13º salário é pago em ___ parcelas. (A. duas · B. três)", size=14.5, gap=0)
-f.ex("B1", "Completa la frase", "B", "El Flamengo es el campeón con 81 puntos.",
-     "O Flamengo é o campeão brasileiro de 2026 com ___ pontos. (A. 74 · B. 81)", size=14.5, gap=0)
+f.ex("B1", "Completa la frase", "B", "El Flamengo es el campeón con 82 puntos.",
+     "O Flamengo é o campeão brasileiro de 2026 com ___ pontos. (A. 75 · B. 82)", size=14.5, gap=0)
 f.ex("B1", "Completa la frase", "A", "El Palmeiras es tetracampeón: 4 títulos de la Libertadores.",
      "O Palmeiras é o tetracampeão da Libertadores: ___ títulos. (A. 4 · B. 5)", size=14.5, gap=0)
 f.ex("B1", "Completa la frase", "B", "El árbol más grande de São Paulo mide 57 metros.",
@@ -38,7 +38,7 @@ f.ex("B1", "Opción múltiple", "B", "El proyecto prevé R$ 1.741; la cifra ofic
      "O salário mínimo previsto para 2027 é de... A. R$ 1.621 · B. R$ 1.741 · C. R$ 1.861", size=14.5, gap=0)
 f.ex("B1", "Opción múltiple", "A", "La final fue Palmeiras × Estudiantes, en Montevideo.",
      "A final da Libertadores foi entre... A. Palmeiras e Estudiantes · B. Flamengo e Boca · C. Grêmio e Palmeiras", size=14.5, gap=0)
-f.ex("B1", "Opción múltiple", "B", "Spotify aún no ha anunciado la fecha del Wrapped 2026.",
+f.ex("B1", "Opción múltiple", "A", "El Spotify Wrapped 2026 salió el 2 de diciembre.",
      "O Spotify Wrapped 2026... A. já tem data oficial · B. ainda não tem data oficial · C. saiu em novembro", size=14.5, gap=0)
 f.ex("A2", "Opción múltiple", "A", "La corona de Adviento tiene cuatro velas: tres moradas y una rosa.",
      "A coroa do Advento tem... A. quatro velas · B. duas velas · C. dez velas", size=14.5, gap=0)
