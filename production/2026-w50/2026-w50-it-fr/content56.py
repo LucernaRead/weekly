@@ -12,11 +12,11 @@ p = BSPage4()
 p.band("GIOVANI　JEUNESSE", "La Lucerna", "LIVELLO B1　Sarà Sanremo")
 
 f = Flow(p, [(COLX[0], CW), (COLX[1], CW), (COLX[2], CW)], 200, 1560, tag="P5-main")
-f.title("Sarà Sanremo: sei voci, un posto", 37)
+f.title("Sarà Sanremo: sei voci, due vincitori", 37)
 f.byline("Dalla redazione de La Lucerna　Livello di lettura: B1")
-f.para("Venerdì 11 dicembre, alle 21.30, su Rai 1, dal Teatro del Casinò di Sanremo, si gioca «Sarà Sanremo»: i sei finalisti cantano un brano inedito per l'unico posto tra i Campioni di Sanremo 2027. Vince chi sceglie la commissione musicale: non c'è il televoto.")
-f.para("I sei finalisti: Florinda con «Senza 'e te», Petit con «Sei tu», Santamarea con «Tutto questo mare dentro», Lens con «Che scemo», Nausica e l'Inganno con «Ancora», Primogenito con «Ho già le mie battaglie». Chi vince diventa il ventiquattresimo Campione di Sanremo 2027: gli altri ventitré li svela la stessa sera il direttore artistico Stefano De Martino.")
-f.para("Sanremo 2027 si tiene dal 16 al 20 febbraio, al Teatro Ariston. Il vincitore di venerdì e i 23 Big saranno inseriti prima della stampa (TO-FILL). E intanto gli italiani scommettono: al TotoFestival, il gioco dei pronostici, sono arrivate quasi 16.000 schedine in due settimane.")
+f.para("Venerdì 11 dicembre, alle 21.30, su Rai 1, dal Teatro del Casinò di Sanremo, si gioca «Sarà Sanremo»: i sei finalisti cantano un brano inedito per un posto tra i Campioni di Sanremo 2027. Decide la commissione musicale: non c'è il televoto. E la sorpresa: i vincitori sono stati due.")
+f.para("I sei finalisti: Florinda con «Senza 'e te», Petit con «Sei tu», Santamarea con «Tutto questo mare dentro», Lens con «Che scemo», Nausica e l'Inganno con «Ancora», Primogenito con «Ho già le mie battaglie». Hanno vinto ex aequo Primogenito e Santamarea, e il direttore artistico Stefano De Martino li ha ammessi entrambi: i Campioni di Sanremo 2027 saranno venticinque, non ventiquattro.")
+f.para("Sanremo 2027 si tiene dal 16 al 20 febbraio, al Teatro Ariston. A febbraio Primogenito canterà «Una carezza a mano chiusa» e Santamarea «Chiamami temporale». I 23 Big svelati da De Martino: Salmo, Emma, Loredana Bertè, Centomilacarie, Gaia, Tamango, Annalisa, FreshMula, Paola&Chiara, Alfa, Sarah Toscano, Ghali, California, Tananai, Emma Nolde, Settembre, Jalisse, Rose Villain, 22Simba, The Kolors, Diodato, Lumiero e Achille Lauro. E intanto gli italiani scommettono: al TotoFestival, il gioco dei pronostici, sono arrivate quasi 16.000 schedine in due settimane.")
 f.para("I più pronosticati? Emma Marrone, con il 30,7% delle schedine, poi Alfa con il 22,8% e i Jalisse con il 22,5%. Ma il verdetto vero arriva venerdì 11 dicembre.")
 f.box("IL PIANO DELLA SETTIMANA", [
     ("1. Lunedì: la Prima della Scala, «Otello»", "serif", False, INK, 21, 1.36),
@@ -33,7 +33,7 @@ ix = COLX[3]
 image(p, "mina1960.jpg", ix + 81, 200, 260, 330)
 cy3 = caption(p, ix + 81, 530, 260, "Mina al Festival di Sanremo del 1960: Sanremo è la storia della musica italiana.",
               "Foto: autore sconosciuto — Wikimedia Commons, dominio pubblico")
-facts = ["Sanremo Giovani: sei finalisti, un posto tra i Big di Sanremo 2027.",
+facts = ["Sanremo Giovani: sei finalisti, due vincitori ex aequo tra i Big.",
          "«Sarà Sanremo»: venerdì 11 dicembre, ore 21.30, Rai 1.",
          "Sanremo 2027: dal 16 al 20 febbraio, al Teatro Ariston."]
 sy3 = cy3 + 24
@@ -66,8 +66,8 @@ e.ex("B1", "Choix multiple", "B", "Il y a six finalistes à Sanremo Giovani",
      "I finalisti di Sanremo Giovani sono... A. quattro · B. sei · C. ventiquattro", size=20, gap=8)
 e.ex("B1", "Choix multiple", "B", "La finale est vendredi 11 décembre",
      "La finale «Sarà Sanremo» è... A. il 6 dicembre · B. l'11 dicembre · C. il 16 febbraio", size=20, gap=8)
-e.ex("B1", "Choix multiple", "C", "Le vainqueur est choisi par le jury musical, sans télévote",
-     "Il vincitore è scelto... A. dal televoto · B. dal pubblico · C. dalla commissione musicale", size=20, gap=8)
+e.ex("B1", "Choix multiple", "C", "Les vainqueurs sont choisis par le jury musical, sans télévote",
+     "I vincitori sono scelti... A. dal televoto · B. dal pubblico · C. dalla commissione musicale", size=20, gap=8)
 e.ex("B1", "Choix multiple", "A", "Sanremo 2027 a lieu du 16 au 20 février",
      "Sanremo 2027 si tiene... A. dal 16 al 20 febbraio · B. dal 6 al 10 dicembre · C. dal 24 al 28 novembre", size=20, gap=8)
 e.ex("B1", "Choix multiple", "A", "Emma Marrone est la favorite, avec 30,7 %",
@@ -75,26 +75,26 @@ e.ex("B1", "Choix multiple", "A", "Emma Marrone est la favorite, avec 30,7 %",
 e.keep_next(260)  # B head + bridge + word box + first ex must stay in one column
 e.head("B　LE PAROLE DEL TESTO", 25)
 e.bridge("Complète avec des mots du texte. Attention : certains mots vont au pluriel.")
-e.para("finalista · brano · commissione · vincitore · direttore · canzone", 20, "sans", True, OLIVE, 1.35, 6, split=False)
+e.para("finalista · brano · commissione · vincitori · direttore · canzone", 20, "sans", True, OLIVE, 1.35, 6, split=False)
 e.ex("B1", "Complète la phrase", "finalisti", "finalisti = finalistes (pluriel)",
      "I sei ___ di Sanremo Giovani aspettano la finale.", instr="Complète", size=20, gap=8)
 e.ex("B1", "Complète la phrase", "brano", "brano = la chanson en compétition",
      "Ogni finalista canta un ___ nuovo.", instr="Complète", size=20, gap=8)
 e.ex("B1", "Complète la phrase", "commissione", "commissione = jury",
-     "Il vincitore è scelto dalla ___ musicale.", instr="Complète", size=20, gap=8)
-e.ex("B1", "Complète la phrase", "vincitore", "vincitore = vainqueur",
-     "Il ___ diventa il 24º Campione di Sanremo 2027.", instr="Complète", size=20, gap=8)
+     "I vincitori sono scelti dalla ___ musicale.", instr="Complète", size=20, gap=8)
+e.ex("B1", "Complète la phrase", "vincitori", "vincitori = vainqueurs",
+     "I due ___ diventano Campioni di Sanremo 2027.", instr="Complète", size=20, gap=8)
 e.ex("B1", "Complète la phrase", "direttore", "direttore artistico = directeur artistique",
      "Stefano De Martino è il ___ artistico di Sanremo.", instr="Complète", size=20, gap=8)
 e.ex("B1", "Complète la phrase", "canzoni", "canzoni = chansons (pluriel)",
-     "Sei giovani, sei ___, un solo posto.", instr="Complète", size=20, gap=8)
+     "Sei giovani, sei ___, due vincitori.", instr="Complète", size=20, gap=8)
 e.keep_next(200)  # C head + bridge + first ex must stay in one column
 e.head("C　IL FUTURO", 25)
 e.bridge("Complète avec le futuro semplice.")
 e.ex("B1", "Complète la phrase", "vedremo", "vedere al futuro, noi: vedremo",
      "Venerdì 11 dicembre noi ___ (vedere) la finale in televisione.", instr="Complète", size=20, gap=8)
-e.ex("B2", "Complète la phrase", "ci sarà", "esserci al futuro: ci sarà un solo vincitore",
-     "A Sanremo ___ (esserci) un solo vincitore.", instr="Complète", size=20, gap=8)
+e.ex("B2", "Complète la phrase", "ci saranno", "esserci al futuro: ci saranno due vincitori",
+     "A Sanremo ___ (esserci) due vincitori.", instr="Complète", size=20, gap=8)
 e.ex("B1", "Complète la phrase", "canteranno", "cantare al futuro, loro: canteranno",
      "I sei finalisti ___ (cantare) dal Teatro del Casinò.", instr="Complète", size=20, gap=8)
 e.ex("B2", "Complète la phrase", "durerà", "durare al futuro: durerà cinque giorni",
@@ -102,8 +102,8 @@ e.ex("B2", "Complète la phrase", "durerà", "durare al futuro: durerà cinque g
 e.head("D　VERO O FALSO?", 25)
 e.ex("B1", "Vrai ou faux", "Vero", "Il y a six finalistes à Sanremo Giovani",
      "Il y a six finalistes à Sanremo Giovani. Vero o falso?", instr="Vrai ou faux", size=20, gap=8)
-e.ex("B1", "Vrai ou faux", "Falso", "Le vainqueur est choisi par le jury, pas par le télévote",
-     "Il vincitore è scelto dal televoto. Vero o falso?", instr="Vrai ou faux", size=20, gap=8)
+e.ex("B1", "Vrai ou faux", "Falso", "Les vainqueurs sont choisis par le jury, pas par le télévote",
+     "I vincitori sono scelti dal televoto. Vero o falso?", instr="Vrai ou faux", size=20, gap=8)
 e.ex("B2", "Vrai ou faux", "Falso", "Le Festival se termine le 2 décembre",
      "Il Torino Film Festival chiude il 24 novembre. Vero o falso?", instr="Vrai ou faux", size=20, gap=8)
 e.end_report()
@@ -160,8 +160,8 @@ p.text(MX, gy + 10, "LA CLASSIFICA DOPO 13 GIORNATE　LE CLASSEMENT APRÈS 13 JO
 dpb = [("Lazio", 35),
        ("Roma", 33),
        ("Inter", 32),
+       ("Milan", 30),
        ("Como", 29),
-       ("Milan", 27),
        ("Frosinone", 23),
        ("Juventus", 21)]
 bx1, bw_, bhh = MX, 2 * CW + GUT, 322
@@ -174,7 +174,7 @@ for lab, v in dpb:
     p.rect(bx1 + 40 + labw, yy + 6, v * 16, 22, fill=OLIVE)
     p.text(bx1 + 58 + labw + v * 16, yy + 24, f"{v}", 20.5, "serif", False, INK)
     yy += 29
-p.para(bx1 + 22, gy + bhh - 10, "Dopo 8 partite della 13ª giornata; Lecce–Atalanta e Cagliari–Milan si giocano lunedì 30 novembre.", 17.5, "sans", False, GREY, bw_ - 44, 1.3)
+p.para(bx1 + 22, gy + bhh - 10, "Classifica completa: lunedì 30 novembre Lecce–Atalanta 1–2 e Cagliari–Milan 0–1.", 17.5, "sans", False, GREY, bw_ - 44, 1.3)
 # right box: ranking UEFA
 bx2 = COLX[2]
 p.rect(bx2, gy + 28, bw_, bhh, fill=BOX)
