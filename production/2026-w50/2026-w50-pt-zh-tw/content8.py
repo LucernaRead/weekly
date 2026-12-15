@@ -17,8 +17,8 @@ f.ex("B1", "完成句子", "A", "12 月 7 日週一是 Fuvest 的第二天。",
      "Na segunda, 7, é o segundo dia ___ . (A. da Fuvest · B. do Enem)", size=14.5, gap=0)
 f.ex("B1", "完成句子", "A", "第十三薪分兩期發：11 月和 12 月。",
      "O 13º salário é pago em ___ parcelas. (A. duas · B. três)", size=14.5, gap=0)
-f.ex("B1", "完成句子", "B", "佛朗明哥以 81 分奪冠。",
-     "O Flamengo é o campeão brasileiro de 2026 com ___ pontos. (A. 74 · B. 81)", size=14.5, gap=0)
+f.ex("B1", "完成句子", "B", "佛朗明哥以 82 分奪冠。",
+     "O Flamengo é o campeão brasileiro de 2026 com ___ pontos. (A. 75 · B. 82)", size=14.5, gap=0)
 f.ex("B1", "完成句子", "A", "帕梅拉斯是四冠王：4 個解放者盃冠軍。",
      "O Palmeiras é o tetracampeão da Libertadores: ___ títulos. (A. 4 · B. 5)", size=14.5, gap=0)
 f.ex("B1", "完成句子", "B", "聖保羅最大的樹有 57 米。",
@@ -38,7 +38,7 @@ f.ex("B1", "單選", "B", "草案預計 1,741 雷亞爾，官方數字由政令�
      "O salário mínimo previsto para 2027 é de... A. R$ 1.621 · B. R$ 1.741 · C. R$ 1.861", size=14.5, gap=0)
 f.ex("B1", "單選", "A", "決賽在蒙特維多舉行：帕梅拉斯 × 拉普拉塔大學生隊。",
      "A final da Libertadores foi entre... A. Palmeiras e Estudiantes · B. Flamengo e Boca · C. Grêmio e Palmeiras", size=14.5, gap=0)
-f.ex("B1", "單選", "B", "Spotify 還沒有公布 Wrapped 2026 的日期。",
+f.ex("B1", "單選", "A", "Spotify Wrapped 2026 已於 12 月 2 日發布。",
      "O Spotify Wrapped 2026... A. já tem data oficial · B. ainda não tem data oficial · C. saiu em novembro", size=14.5, gap=0)
 f.ex("A2", "單選", "A", "將臨期花環有四支蠟燭：三支紫色，一支粉紅色。",
      "A coroa do Advento tem... A. quatro velas · B. duas velas · C. dez velas", size=14.5, gap=0)

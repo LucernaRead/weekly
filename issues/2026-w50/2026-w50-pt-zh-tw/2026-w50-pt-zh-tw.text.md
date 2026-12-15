@@ -24,13 +24,13 @@ Grêmio × Palmeiras: a final em jogo único
 
 Da redação da Lucerna Nível de leitura: A2
 
-No domingo, 6 de dezembro, às 16h, Grêmio e Palmeiras decidem a Copa do Brasil no Mané Garrincha, em Brasília. É a primeira final em jogo único em 38 edições da Copa: quem vencer levanta a taça; se empatar no tempo normal, a decisão vai para os pênaltis. O Grêmio busca o sexto título; o Palmeiras, o quinto.
+No domingo, 6 de dezembro, às 16h, Grêmio e Palmeiras decidiram a Copa do Brasil no Mané Garrincha, em Brasília. Foi a primeira final em jogo único em 38 edições da Copa: o Palmeiras venceu por 2 a 1 e levantou a taça. O Grêmio buscava o sexto título; o Palmeiras conquistou o quinto.
 
-O resultado da final — o placar e os autores dos gols — entra na revisão final desta edição. [TO-FILL: resultado da final da Copa, 6 de dezembro]
+O Palmeiras é o pentacampeão da Copa do Brasil: Flaco López, de pênalti, e Jhon Arias marcaram no primeiro tempo; Wallace descontou para o Grêmio no segundo tempo. A final teve 67 mil torcedores no Mané Garrincha.
 
 E a semana traz um campeão: no sábado, 28 de novembro, o Palmeiras venceu o Estudiantes por 1 a 0, no Centenário, em Montevidéu, e é o tetracampeão da Libertadores. Ramón Sosa marcou aos 52 minutos, no segundo tempo. É o quarto título do Palmeiras — depois de 1999, 2020 e 2021.
 
-A rodada 38 decide tudo na quarta, 2, às 21h30: dez jogos ao mesmo tempo. No Maracanã, Flamengo × Chapecoense — e a entrega da taça ao Flamengo, campeão com 81 pontos e o décimo título. Duas vagas no Z-4 ainda estão abertas: Internacional e Grêmio, com 41 pontos, Botafogo, com 43, e Mirassol, com 44. [TO-FILL: resultados da rodada 38, 2 de dezembro]
+A rodada 38 decidiu tudo na quarta, 2, às 21h30: dez jogos ao mesmo tempo. No Maracanã, Flamengo 0 × 0 Chapecoense — e a entrega da taça ao Flamengo, campeão com 82 pontos e o décimo título. Grêmio 1 × 0 Mirassol, Cruzeiro 3 × 2 Internacional, Santos 4 × 0 Botafogo: os dois últimos rebaixados são Internacional e Botafogo; Grêmio e Mirassol escaparam.
 
 E dezembro é o mês dos vestibulares: no domingo, 6, começa a segunda fase da Fuvest — português e redação; na segunda, 7, são as matérias específicas. Na segunda, 7, a Unesp divulga o resultado da primeira fase. E o Natal já acendeu: no sábado, 5, às 19h, acendeu-se a árvore do Ibirapuera, a maior de São Paulo. Boa leitura — e boa final!
 
@@ -40,7 +40,7 @@ A SEMANA EM NÚMEROS
 
 1–0 — Palmeiras × Estudiantes, a final da Libertadores
 
-81 — os pontos do Flamengo, o campeão brasileiro
+82 — os pontos do Flamengo, o campeão brasileiro
 
 57 — os metros da árvore do Ibirapuera
 
@@ -176,7 +176,7 @@ Em dezembro, o dinheiro tem data marcada: a segunda parcela do 13º chega na sex
 
 E 2026 traz uma novidade: o 13º de até R$ 5 mil por mês, em regra, não sofre retenção de Imposto de Renda. Aposentados e pensionistas do INSS já receberam o 13º de 2026 antecipado, de abril a junho; só quem começou a receber a partir de maio recebe entre 24 de novembro e 7 de dezembro.
 
-E a terça, 8, é feriado para muita gente: é o dia de Nossa Senhora da Conceição, feriado municipal em 13 capitais — Aracaju, Belo Horizonte, Boa Vista, Belém, Cuiabá, João Pessoa, Macapá, Maceió, Manaus, Recife, Salvador, São Luís e Teresina. Não é feriado nacional nem estadual: em São Paulo, na capital, em Brasília e em Campo Grande, o dia 8 é dia normal. Onde é feriado, os bancos fecham.
+E a terça, 8, é feriado para muita gente: é o dia de Nossa Senhora da Conceição, feriado municipal em 13 capitais — Aracaju, Belo Horizonte, Boa Vista, Belém, Cuiabá, João Pessoa, Macapá, Maceió, Manaus, Recife, Salvador, São Luís e Teresina. Não é feriado nacional, mas é feriado estadual no Amazonas e no Maranhão. Em São Paulo, na capital, em Brasília e em Campo Grande, o dia 8 é dia normal. Onde é feriado, os bancos fecham.
 
 E as férias chegam: na rede estadual de São Paulo, o último dia de aula é na sexta, 18; o recesso vai de 19 a 31 de dezembro e as aulas voltam em 11 de fevereiro de 2027. Na rede municipal da capital, o ano letivo vai até 22 de dezembro. E o verão começa na segunda, 21, às 17h50 — o dia mais longo do ano no Hemisfério Sul.
 
@@ -290,7 +290,7 @@ A árvore do Ibirapuera acendeu
 
 Da redação da Lucerna Nível de leitura: A2 → B1
 
-A árvore do Ibirapuera tem 57 metros e mais de 200 mil LEDs: é a maior árvore de São Paulo. No sábado, 5, às 19h, a árvore acendeu entre os portões 9 e 10, com fogos de artifício. O tema de 2026 é «Vingadores: Doutor Destino», da Marvel — com visitação interna e um espaço de super-heróis. O filme estreia em 17 de dezembro.
+A árvore do Ibirapuera tem 57 metros e mais de 200 mil LEDs: é a maior árvore de São Paulo. No sábado, 5, às 19h, a árvore acendeu entre os portões 9 e 10, com fogos de artifício. O tema de 2026 é «Vingadores: Doutor Destino», da Marvel — com visitação interna e um espaço de super-heróis. O filme estreia em 16 de dezembro.
 
 E a festa continua: tem espetáculo de luzes no lago e Papai Noel — e a temporada vai até 3 de janeiro de 2027. No Parque Villa-Lobos, a árvore tem 55 metros. E o Natal Iluminado da cidade abriu em 27 de novembro, na Praça da Sé, com uma árvore de 23 metros no Viaduto do Chá, uma pista de patinação na Praça do Patriarca e um túnel de luz no Viaduto Santa Ifigênia. A programação vai até 6 de janeiro de 2027.
 
@@ -380,21 +380,21 @@ Quarta, 2: dez jogos, uma taça e duas vagas no Z-4
 
 Da redação da Lucerna Nível de leitura: B1
 
-Na quarta, 2, às 21h30, dez jogos começam ao mesmo tempo — e a última rodada do Brasileirão decide quem cai. No Maracanã, Flamengo × Chapecoense: o campeão recebe a taça do décimo título, com 81 pontos. No Nubank Parque, Palmeiras × Coritiba. E a briga é feia: Chapecoense, com 24 pontos, e Remo, com 32, já caíram; duas vagas ainda estão abertas entre Internacional, com 41, Grêmio, com 41, Botafogo, com 43, e Mirassol, com 44.
+Na quarta, 2, às 21h30, dez jogos começaram ao mesmo tempo — e a última rodada do Brasileirão decidiu quem cai. No Maracanã, Flamengo 0 × 0 Chapecoense: o campeão recebeu a taça do décimo título, com 82 pontos. No Nubank Parque, Palmeiras 1 × 1 Coritiba. E a briga foi feia: Chapecoense, com 25 pontos, e Remo, com 32, já tinham caído — e duas vagas ainda estavam abertas.
 
-Os números do rebaixamento são projeções de modelos — e os modelos não concordam. O Valor Final dá 84,9% para o Internacional, 63,9% para o Grêmio, 39,2% para o Botafogo e 12,0% para o Mirassol; outro simulador dá 90,5% para o Internacional, 47,5% para o Botafogo e 45,3% para o Grêmio. Nenhum número é fato: é a conta de um modelo, antes da última rodada. Os últimos jogos: Grêmio × Mirassol e Internacional × Cruzeiro. [TO-FILL: resultados da rodada 38 e os dois últimos rebaixados, 2 de dezembro]
+A rodada decidiu nos minutos finais. O Grêmio venceu o Mirassol por 1 a 0, com gol de Gustavo Martins, e ficou na Série A, com 44 pontos — os mesmos do Mirassol, que também escapou. O Internacional perdeu de virada para o Cruzeiro por 3 a 2 e caiu, com 41 pontos; o Botafogo levou 4 a 0 do Santos e caiu, com 43. Os quatro rebaixados de 2026: Chapecoense, Remo, Botafogo e Internacional.
 
-E no domingo, 6, às 10h, a Fórmula 1 fecha a temporada em Abu Dhabi, no circuito de Yas Marina. O título já tem dono: Kimi Antonelli, da Mercedes, foi campeão no México e venceu o GP do Catar no domingo, 29. Dois brasileiros estão na pista: Gabriel Bortoleto, da Audi, 14º no campeonato, com 15 pontos, e Rafael Câmara, da Haas. Em jogo: o 7º lugar entre as equipes — Haas, com 31, contra Audi, com 29 — e o 3º lugar entre os pilotos. [TO-FILL: resultado do GP de Abu Dhabi, 6 de dezembro]
+E no domingo, 6, às 10h, a Fórmula 1 fechou a temporada em Abu Dhabi, no circuito de Yas Marina. O título já tinha dono: Kimi Antonelli, da Mercedes, foi campeão no México e venceu o GP do Catar no domingo, 29. O resultado: Max Verstappen, da Red Bull, venceu a corrida, com Oscar Piastri, da McLaren, em segundo e Kimi Antonelli em terceiro. Gabriel Bortoleto abandonou a prova. A Haas ficou com o 7º lugar, com 32 pontos contra 29 da Audi, e George Russell, da Mercedes, ficou com o 3º lugar entre os pilotos, com 294 pontos.
 
-E a semana é das decisões: no sábado, 28, o Palmeiras conquistou o tetra da Libertadores em Montevidéu, com o gol de Sosa aos 52 minutos. No domingo, 29, Flamengo e Coritiba empataram por 2 a 2, na rodada 37. E no domingo, 6, às 16h, Grêmio × Palmeiras decidem a Copa do Brasil, no Mané Garrincha. A final é em jogo único — a primeira da história da Copa.
+E a semana é das decisões: no sábado, 28, o Palmeiras conquistou o tetra da Libertadores em Montevidéu, com o gol de Sosa aos 52 minutos. No domingo, 29, Flamengo e Coritiba empataram por 2 a 2, na rodada 37. E no domingo, 6, às 16h, Grêmio × Palmeiras decidiram a Copa do Brasil, no Mané Garrincha. O Palmeiras venceu por 2 a 1 — Flaco López, de pênalti, e Jhon Arias — e é o pentacampeão.
 
 cair — 掉到乙級 · rebaixamento — 降到乙級 · rodada — 聯賽一週的比賽 · piloto — 開 F1 賽車的人 · taça — 冠軍獎盃。
 
 OS NÚMEROS
 
-Flamengo, 81 pontos — o campeão, com o décimo título. Palmeiras, 74 pontos — atrás do campeão. Palmeiras 1 × 0 Estudiantes — o tetra da Libertadores. Bortoleto, 15 pontos — 14º no campeonato. Haas 31 × Audi 29 — a briga pelo 7º lugar.
+Flamengo, 82 pontos — o campeão, com o décimo título. Palmeiras, 75 pontos — atrás do campeão. Palmeiras 1 × 0 Estudiantes — o tetra da Libertadores. Bortoleto, 15 pontos — 14º no campeonato. Haas 32 × Audi 29 — o 7º lugar é da Haas.
 
-E você? Quem cai para a Série B — Internacional, Grêmio, Botafogo ou Mirassol? Escreva duas frases em português e mande para a redação.
+E você? O que você achou da queda do Internacional e do Botafogo? Escreva duas frases em português e mande para a redação.
 
 誰會降級？寫兩句寄來。
 
@@ -416,13 +416,13 @@ Qua 02.12
 
 Brasileirão
 
-Rodada 38: dez jogos às 21h30 — TO-FILL: resultados
+Rodada 38: Grêmio 1 × 0 Mirassol; Cruzeiro 3 × 2 Internacional; Santos 4 × 0 Botafogo
 
 Qua 02.12
 
 Brasileirão
 
-A festa do título no Maracanã — TO-FILL
+A festa do título no Maracanã: Flamengo 0 × 0 Chapecoense — 82 pontos
 
 Sex 04.12
 
@@ -440,15 +440,15 @@ Dom 06.12
 
 Fórmula 1
 
-GP de Abu Dhabi, às 10h — TO-FILL: resultado
+GP de Abu Dhabi, às 10h — Verstappen vence; Piastri em 2º, Antonelli em 3º
 
 Dom 06.12
 
 Copa do Brasil
 
-Grêmio × Palmeiras, às 16h — TO-FILL: resultado
+Grêmio 1 × 2 Palmeiras — o penta, no Mané Garrincha
 
-Nota: esta edição fechou em 30 de novembro. Os jogos de 2 e 6 de dezembro ainda não tinham acontecido — os resultados entram na revisão final desta edição.
+Nota: esta edição fechou em 30 de novembro. Os jogos de 6 de dezembro já aconteceram — os resultados entraram na revisão final desta edição.
 
 A rodada 38 é... A. na quarta, 2 · B. no domingo, 6 · C. no domingo, 27
 
@@ -478,13 +478,13 @@ o troféu do campeão
 
 quem dirige o carro de Fórmula 1
 
-81 pontos são ___ do que 74 pontos. (mais / menos)
+82 pontos são ___ do que 75 pontos. (mais / menos)
 
-24 pontos são ___ do que 41 pontos. (mais / menos)
+25 pontos são ___ do que 41 pontos. (mais / menos)
 
 57 metros são ___ do que 55 metros. (mais / menos)
 
-15 pontos são ___ do que 31 pontos. (mais / menos)
+15 pontos são ___ do que 32 pontos. (mais / menos)
 
 D O PRETÉRITO PERFEITO
 
@@ -506,15 +506,15 @@ NÍVEL B1 · A Fuvest e a CCXP Fuvest 與 CCXP
 
 Fuvest: a segunda fase é no domingo e na segunda
 
-No domingo, 6, a final e a Fuvest no mesmo dia: a decisão da Copa do Brasil, no Mané Garrincha — e a segunda fase da Fuvest, o vestibular da USP. No domingo, 6, os candidatos fazem 10 questões discursivas de português e a redação, que valem 100 pontos; na segunda, 7, são 12 questões das matérias específicas, que também valem 100 pontos. Os portões abrem às 12h e fecham às 13h; a prova dura 4 horas. Os enunciados saem às 18h de cada dia. [TO-FILL: tema da redação da Fuvest, 2ª fase, 6 de dezembro]
+No domingo, 6, a final e a Fuvest no mesmo dia: a decisão da Copa do Brasil, no Mané Garrincha — e a segunda fase da Fuvest, o vestibular da USP. No domingo, 6, os candidatos fazem 10 questões discursivas de português e a redação, que valem 100 pontos; na segunda, 7, são 12 questões das matérias específicas, que também valem 100 pontos. Os portões abrem às 12h e fecham às 13h; a prova dura 4 horas. Os enunciados saem às 18h de cada dia. O tema da redação foi «O ser humano é mortal, mas suas criações, nem sempre» — ou, à escolha do candidato, uma narrativa em primeira pessoa sobre G.H., de «A paixão segundo G.H.», de Clarice Lispector.
 
 São cerca de 31,7 mil convocados para a segunda fase. A primeira fase foi no dia 1º de novembro, com 80 questões de múltipla escolha. Os locais saíram em 20 de novembro — e o local da segunda fase pode ser diferente do da primeira. As provas de competências específicas — Música, Artes Visuais e Artes Cênicas — são de 8 a 11 de dezembro. A primeira chamada sai em 26 de janeiro de 2027. E tem novidade: Fortaleza, no Ceará, é cidade de prova pela primeira vez.
 
-E a Unesp também decide a semana: na segunda, 7, sai o resultado da primeira fase e os locais da segunda fase. A segunda fase é no domingo, 13, e na segunda, 14, com 36 questões discursivas e a redação, nas mesmas 35 cidades da primeira fase. São 65.706 candidatos para 5.850 vagas — e Medicina foi ampliada de 90 para 105 vagas. O resultado final sai em 27 de janeiro de 2027. [TO-FILL: resultado da 1ª fase da Unesp e locais da 2ª fase, 7 de dezembro]
+E a Unesp também decide a semana: na segunda, 7, saiu o resultado da primeira fase e os locais da segunda fase — a consulta é individual, na Área do Candidato da Vunesp, com CPF e senha; não há lista pública. A segunda fase é no domingo, 13, e na segunda, 14, com 36 questões discursivas e a redação, nas mesmas 35 cidades da primeira fase. São 65.706 candidatos para 5.850 vagas — e Medicina foi ampliada de 90 para 105 vagas. O resultado final sai em 27 de janeiro de 2027.
 
-E o fim de semana foi geek: a CCXP26, o maior festival de cultura pop do Brasil, foi de quinta, 3, a domingo, 6, no São Paulo Expo. Teve Elijah Wood e Christopher Lloyd, o painel dos 25 anos de «O Senhor dos Anéis» na sexta, 4, Samuel L. Jackson e Sylvester Stallone no sábado, 5 — e Marta, com o painel da Copa do Mundo Feminina, no domingo, 6. O sábado teve ingressos esgotados. [TO-FILL: destaques do encerramento da CCXP26, domingo 6]
+E o fim de semana foi geek: a CCXP26, o maior festival de cultura pop do Brasil, foi de quinta, 3, a domingo, 6, no São Paulo Expo. Teve Elijah Wood e Christopher Lloyd, o painel dos 25 anos de «O Senhor dos Anéis» na sexta, 4, Samuel L. Jackson no sábado, 5 — Sylvester Stallone cancelou a viagem na véspera, por causa das gravações da quinta temporada de «Tulsa King», e mandou um recado em vídeo — e Marta, com o painel da Copa do Mundo Feminina, no domingo, 6. O sábado teve ingressos esgotados. No domingo, o encerramento trouxe o painel da nova série de «Harry Potter», da HBO Max, com Nick Frost e Daniel Rigby, a prévia da terceira temporada de «Percy Jackson e os Olimpianos» e o show de Emicida com a Crunchyroll. A CCXP26 reuniu 300 mil pessoas — e a edição de 2027 já tem data: de 2 a 5 de dezembro.
 
-E o Spotify Wrapped 2026? Ainda sem data oficial: o Spotify não anunciou a data até agora. A imprensa aposta na quarta, 2 de dezembro — é aposta, não anúncio. Desde 2021, o Wrapped sempre saiu numa quarta-feira, entre 29 de novembro e 4 de dezembro. A contagem cobre de 1º de janeiro a meados de novembro — o que você ouve depois disso não entra. [TO-FILL: data do Spotify Wrapped 2026, se o Spotify anunciar]
+E o Spotify Wrapped 2026? Saiu na quarta, 2 de dezembro — a data oficial, enfim. No mundo, o artista mais ouvido foi Bad Bunny, pela quinta vez; a música mais ouvida foi «End of Beginning», de Djo. No Brasil, o artista mais ouvido foi MC Ryan SP. A contagem cobre de 1º de janeiro a 15 de novembro — o que você ouve depois disso não entra.
 
 O PLANO DA FUVEST
 
@@ -538,7 +538,7 @@ A CCXP26 foi de quinta, 3, a domingo, 6.
 
 OS JOVENS EM NÚMEROS
 
-E você? Vai fazer a Fuvest no domingo — ou vai à CCXP? Escreva duas frases em português.
+E você? Você fez a Fuvest no domingo — ou foi à CCXP? Escreva duas frases em português.
 
 週日你去考 Fuvest，還是去 CCXP？寫兩句寄來。
 
@@ -578,7 +578,7 @@ Os candidatos ___ (fazer) a redação no domingo.
 
 A primeira chamada ___ (sair) no dia 26 de janeiro.
 
-O resultado da Unesp ___ (sair) na segunda, 7.
+O resultado final da Unesp ___ (sair) em 27 de janeiro de 2027.
 
 D VERDADEIRO OU FALSO?
 
@@ -844,7 +844,7 @@ Página 3
 
 A PRÓXIMA SEMANA (VOL.8)
 
-Domingo, 20 de dezembro: a quarta vela do Advento — e o verão começa na segunda, 21, às 17h50. Terça, 15, e quarta, 16: a reaplicação do Enem. Quinta, 17: estreiam «Vingadores: Doutor Destino» e «Duna: Parte Três». Sábado, 26: o Encontro de Natal no Rio. E na sexta, 25: o Natal. Até segunda!
+Domingo, 20 de dezembro: a quarta vela do Advento — e o verão começa na segunda, 21, às 17h50. Terça, 15, e quarta, 16: a reaplicação do Enem. Quarta, 16: estreia «Vingadores: Doutor Destino». Quinta, 17: estreia «Duna: Parte Três». Sábado, 26: o Encontro de Natal no Rio. E na sexta, 25: o Natal. Até segunda!
 
 ## Page 8
 
@@ -858,7 +858,7 @@ Na segunda, 7, é o segundo dia ___ . (A. da Fuvest · B. do Enem)
 
 O 13º salário é pago em ___ parcelas. (A. duas · B. três)
 
-O Flamengo é o campeão brasileiro de 2026 com ___ pontos. (A. 74 · B. 81)
+O Flamengo é o campeão brasileiro de 2026 com ___ pontos. (A. 75 · B. 82)
 
 O Palmeiras é o tetracampeão da Libertadores: ___ títulos. (A. 4 · B. 5)
 
@@ -962,7 +962,7 @@ RESPOSTAS 參考答案 — 按版面分頁排列，找到題號即可
 
 ## Answers
 
-**Página 1** — 1. quarta · 2. 52 · 3. 6 · 4. 2 · 5. 81 · 6. 57 · 7. A · 8. A · 9. A · 10. A
+**Página 1** — 1. quarta · 2. 52 · 3. 6 · 4. 2 · 5. 82 · 6. 57 · 7. A · 8. A · 9. A · 10. A
 
 **Página 2** — 11. A · 12. B · 13. B · 14. B · 15. A · 16. compara · 17. fecham · 18. recebemos · 19. começa · 20. cai · 21. 18 · 22. 7,5 · 23. 13 · 24. 2027 · 25. a · 26. b · 27. c · 28. d
 
@@ -970,10 +970,10 @@ RESPOSTAS 參考答案 — 按版面分頁排列，找到題號即可
 
 **Página 4** — 47. A · 48. A · 49. A · 50. A · 51. A · 52. b · 53. a · 54. d · 55. c · 56. mais · 57. menos · 58. mais · 59. menos · 60. venceu · 61. marcou · 62. empataram · 63. venceu · 64. terminou
 
-**Página 5** — 65. A · 66. B · 67. A · 68. A · 69. B · 70. vestibular · 71. redação · 72. convocados · 73. vagas · 74. chamada · 75. portões · 76. começará · 77. farão · 78. sairá · 79. sairá · 80. Verdadeiro · 81. Falso · 82. Falso
+**Página 5** — 65. A · 66. B · 67. A · 68. A · 69. A · 70. vestibular · 71. redação · 72. convocados · 73. vagas · 74. chamada · 75. portões · 76. começará · 77. farão · 78. sairá · 79. sairá · 80. Verdadeiro · 81. Verdadeiro · 82. Falso
 
 **Página 6** — 83. B · 84. B · 85. A · 86. B · 87. B · 88. A · 89. A · 90. A · 91. A · 92. A · 93. prevê · 94. sai · 95. acompanha · 96. decidem · 97. previsão · 98. mínimo · 99. decreto · 100. reajuste
 
 **Página 7** — 101. em · 102. na · 103. é · 104. B · 105. venceu · 106. marcou · 107. empataram · 108. B · 109. chegar · 110. ganhar · 111. tiver · 112. B
 
-**Página 8** — 113. A · 114. A · 115. B · 116. A · 117. B · 118. A · 119. A · 120. B · 121. A · 122. B · 123. B · 124. A · 125. B · 126. A · 127. B · 128. C · 129. B · 130. B · 131. A · 132. A · 133. O 13º cai na sexta. · 134. O Palmeiras venceu por 1 a 0. · 135. A árvore tem 57 metros. · 136. A final é no domingo, 6. · 137. O Flamengo foi o campeão brasileiro de 2026. · 138. A árvore vai acender no sábado. · 139. Os jogadores do Palmeiras venceram o Estudiantes. · 140. Em 2027, o mínimo será R$ 1.741. · 141. b · 142. a · 143. c · 144. d · 145. A · 146. A · 147. A · 148. A · 149. A · 150. ✓ 範文見本版 H 區（85 詞）
+**Página 8** — 113. A · 114. A · 115. B · 116. A · 117. B · 118. A · 119. A · 120. B · 121. A · 122. B · 123. B · 124. A · 125. A · 126. A · 127. B · 128. C · 129. B · 130. B · 131. A · 132. A · 133. O 13º cai na sexta. · 134. O Palmeiras venceu por 1 a 0. · 135. A árvore tem 57 metros. · 136. A final é no domingo, 6. · 137. O Flamengo foi o campeão brasileiro de 2026. · 138. A árvore vai acender no sábado. · 139. Os jogadores do Palmeiras venceram o Estudiantes. · 140. Em 2027, o mínimo será R$ 1.741. · 141. b · 142. a · 143. c · 144. d · 145. A · 146. A · 147. A · 148. A · 149. A · 150. ✓ 範文見本版 H 區（85 詞）

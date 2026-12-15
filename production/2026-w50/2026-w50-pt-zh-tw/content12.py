@@ -34,15 +34,15 @@ hy = p.para(MX, hy + 92, "Grêmio × Palmeiras: a final em jogo único", 53, "se
 p.text(MX, hy + 28, "Da redação da Lucerna　Nível de leitura: A2", 17, "sans", False, GREY)
 hy += 48
 f = Flow(p, [(COLX[0], CW), (COLX[1], CW), (COLX[2], CW)], hy, 1828, tag="P1-headline")
-f.para("No domingo, 6 de dezembro, às 16h, Grêmio e Palmeiras decidem a Copa do Brasil no Mané Garrincha, em Brasília. É a primeira final em jogo único em 38 edições da Copa: quem vencer levanta a taça; se empatar no tempo normal, a decisão vai para os pênaltis. O Grêmio busca o sexto título; o Palmeiras, o quinto.")
-f.para("O resultado da final — o placar e os autores dos gols — entra na revisão final desta edição. [TO-FILL: resultado da final da Copa, 6 de dezembro]")
+f.para("No domingo, 6 de dezembro, às 16h, Grêmio e Palmeiras decidiram a Copa do Brasil no Mané Garrincha, em Brasília. Foi a primeira final em jogo único em 38 edições da Copa: o Palmeiras venceu por 2 a 1 e levantou a taça. O Grêmio buscava o sexto título; o Palmeiras conquistou o quinto.")
+f.para("O Palmeiras é o pentacampeão da Copa do Brasil: Flaco López, de pênalti, e Jhon Arias marcaram no primeiro tempo; Wallace descontou para o Grêmio no segundo tempo. A final teve 67 mil torcedores no Mané Garrincha.")
 f.para("E a semana traz um campeão: no sábado, 28 de novembro, o Palmeiras venceu o Estudiantes por 1 a 0, no Centenário, em Montevidéu, e é o tetracampeão da Libertadores. Ramón Sosa marcou aos 52 minutos, no segundo tempo. É o quarto título do Palmeiras — depois de 1999, 2020 e 2021.")
-f.para("A rodada 38 decide tudo na quarta, 2, às 21h30: dez jogos ao mesmo tempo. No Maracanã, Flamengo × Chapecoense — e a entrega da taça ao Flamengo, campeão com 81 pontos e o décimo título. Duas vagas no Z-4 ainda estão abertas: Internacional e Grêmio, com 41 pontos, Botafogo, com 43, e Mirassol, com 44. [TO-FILL: resultados da rodada 38, 2 de dezembro]")
+f.para("A rodada 38 decidiu tudo na quarta, 2, às 21h30: dez jogos ao mesmo tempo. No Maracanã, Flamengo 0 × 0 Chapecoense — e a entrega da taça ao Flamengo, campeão com 82 pontos e o décimo título. Grêmio 1 × 0 Mirassol, Cruzeiro 3 × 2 Internacional, Santos 4 × 0 Botafogo: os dois últimos rebaixados são Internacional e Botafogo; Grêmio e Mirassol escaparam.")
 f.para("E dezembro é o mês dos vestibulares: no domingo, 6, começa a segunda fase da Fuvest — português e redação; na segunda, 7, são as matérias específicas. Na segunda, 7, a Unesp divulga o resultado da primeira fase. E o Natal já acendeu: no sábado, 5, às 19h, acendeu-se a árvore do Ibirapuera, a maior de São Paulo. Boa leitura — e boa final!")
 f.bridge("título — 冠軍的獎賞 · taça — 冠軍獎盃 · pênalti — 十二碼 · jogo único — 單場決出冠軍。")
 f.box("A SEMANA EM NÚMEROS", [
     ("1–0 — Palmeiras × Estudiantes, a final da Libertadores", "serif", False, INK, 20, 1.35),
-    ("81 — os pontos do Flamengo, o campeão brasileiro", "serif", False, INK, 20, 1.35),
+    ("82 — os pontos do Flamengo, o campeão brasileiro", "serif", False, INK, 20, 1.35),
     ("57 — os metros da árvore do Ibirapuera", "serif", False, INK, 20, 1.35),
     ("1.741 — o salário mínimo previsto para 2027, em reais", "serif", False, INK, 20, 1.35),
 ])
@@ -55,7 +55,7 @@ f.ex("A2", "完成句子", "6", "決賽在 12 月 6 日週日。",
      "A final da Copa é no dia ___ de dezembro.", size=19, gap=4)
 f.ex("A2", "完成句子", "2", "第 38 輪在 12 月 2 日週三 21 點 30 分。",
      "A rodada 38 é na quarta, ___ de dezembro.", size=19, gap=4)
-f.ex("A2", "完成句子", "81", "佛朗明哥以 81 分奪冠。",
+f.ex("A2", "完成句子", "82", "佛朗明哥以 82 分奪冠。",
      "O Flamengo é o campeão com ___ pontos.", size=19, gap=4)
 f.ex("B1", "完成句子", "57", "聖保羅最大的樹有 57 米。",
      "A árvore do Ibirapuera tem ___ metros.", size=19, gap=4)
@@ -166,7 +166,7 @@ f.title("A segunda parcela do 13º: o dinheiro de dezembro", 32)
 f.byline("Da redação da Lucerna　Nível de leitura: A2")
 f.para("Em dezembro, o dinheiro tem data marcada: a segunda parcela do 13º chega na sexta, 18 — o mesmo dia do último dia de aula da rede estadual de São Paulo. A primeira parcela, metade do salário e sem desconto, venceu na segunda, 30 de novembro. É na segunda parcela que caem os descontos: o INSS, de 7,5% a 14%, e o Imposto de Renda sobre o 13º integral.")
 f.para("E 2026 traz uma novidade: o 13º de até R$ 5 mil por mês, em regra, não sofre retenção de Imposto de Renda. Aposentados e pensionistas do INSS já receberam o 13º de 2026 antecipado, de abril a junho; só quem começou a receber a partir de maio recebe entre 24 de novembro e 7 de dezembro.")
-f.para("E a terça, 8, é feriado para muita gente: é o dia de Nossa Senhora da Conceição, feriado municipal em 13 capitais — Aracaju, Belo Horizonte, Boa Vista, Belém, Cuiabá, João Pessoa, Macapá, Maceió, Manaus, Recife, Salvador, São Luís e Teresina. Não é feriado nacional nem estadual: em São Paulo, na capital, em Brasília e em Campo Grande, o dia 8 é dia normal. Onde é feriado, os bancos fecham.")
+f.para("E a terça, 8, é feriado para muita gente: é o dia de Nossa Senhora da Conceição, feriado municipal em 13 capitais — Aracaju, Belo Horizonte, Boa Vista, Belém, Cuiabá, João Pessoa, Macapá, Maceió, Manaus, Recife, Salvador, São Luís e Teresina. Não é feriado nacional, mas é feriado estadual no Amazonas e no Maranhão. Em São Paulo, na capital, em Brasília e em Campo Grande, o dia 8 é dia normal. Onde é feriado, os bancos fecham.")
 f.para("E as férias chegam: na rede estadual de São Paulo, o último dia de aula é na sexta, 18; o recesso vai de 19 a 31 de dezembro e as aulas voltam em 11 de fevereiro de 2027. Na rede municipal da capital, o ano letivo vai até 22 de dezembro. E o verão começa na segunda, 21, às 17h50 — o dia mais longo do ano no Hemisfério Sul.")
 f.head("COMPRAR EM DEZEMBRO?", 25)
 f.para("Com a segunda parcela na conta, o comércio espera um dezembro forte. Antes de comprar, compare o preço em mais de um lugar — e guarde o anúncio e o comprovante.", 23.5)
