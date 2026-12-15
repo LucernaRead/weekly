@@ -14,7 +14,7 @@ p.band("CULTURA　Cultura", "A Lucerna", "A2 → B1 · A árvore do Ibirapuera a
 f = Flow(p, [(COLX[0], CW), (COLX[1], CW)], 200, 1560, tag="P3-main")
 f.title("A árvore do Ibirapuera acendeu", 32)
 f.byline("Da redação da Lucerna　Nível de leitura: A2 → B1")
-f.para("A árvore do Ibirapuera tem 57 metros e mais de 200 mil LEDs: é a maior árvore de São Paulo. No sábado, 5, às 19h, a árvore acendeu entre os portões 9 e 10, com fogos de artifício. O tema de 2026 é «Vingadores: Doutor Destino», da Marvel — com visitação interna e um espaço de super-heróis. O filme estreia em 17 de dezembro.")
+f.para("A árvore do Ibirapuera tem 57 metros e mais de 200 mil LEDs: é a maior árvore de São Paulo. No sábado, 5, às 19h, a árvore acendeu entre os portões 9 e 10, com fogos de artifício. O tema de 2026 é «Vingadores: Doutor Destino», da Marvel — com visitação interna e um espaço de super-heróis. O filme estreia em 16 de dezembro.")
 f.para("E a festa continua: tem espetáculo de luzes no lago e Papai Noel — e a temporada vai até 3 de janeiro de 2027. No Parque Villa-Lobos, a árvore tem 55 metros. E o Natal Iluminado da cidade abriu em 27 de novembro, na Praça da Sé, com uma árvore de 23 metros no Viaduto do Chá, uma pista de patinação na Praça do Patriarca e um túnel de luz no Viaduto Santa Ifigênia. A programação vai até 6 de janeiro de 2027.")
 f.para("E o Advento continua: no domingo, 13, acende-se a terceira vela da coroa do Advento, a rosa, a cor da alegria. São três velas roxas e uma rosa: a primeira acendeu em 29 de novembro, a segunda, em 6 de dezembro, e a quarta acende em 20 de dezembro. O Natal é na sexta, 25 de dezembro.")
 f.para("E o cinema brasileiro também é festa: na quinta, 3, estreou «Amadeo e o Hipotético Mundo Novo», uma animação brasileira em 2D, sem uso de inteligência artificial, com 104 minutos. Amadeo, um jovem africano, inventa a câmera fotográfica antes dos europeus, no Brasil escravocrata do século XIX. O filme passou pela 50ª Mostra de São Paulo — e a estreia mundial foi em junho, no Festival de Xangai.")
@@ -126,10 +126,10 @@ p.band("ESPORTE　Sport", "A Lucerna", "NÍVEL B1 · A rodada 38 e a Fórmula 1�
 f = Flow(p, [(COLX[0], CW), (COLX[1], CW), (COLX[2], CW)], 200, 1080, tag="P4-main")
 f.title("Quarta, 2: dez jogos, uma taça e duas vagas no Z-4", 32)
 f.byline("Da redação da Lucerna　Nível de leitura: B1")
-f.para("Na quarta, 2, às 21h30, dez jogos começam ao mesmo tempo — e a última rodada do Brasileirão decide quem cai. No Maracanã, Flamengo × Chapecoense: o campeão recebe a taça do décimo título, com 81 pontos. No Nubank Parque, Palmeiras × Coritiba. E a briga é feia: Chapecoense, com 24 pontos, e Remo, com 32, já caíram; duas vagas ainda estão abertas entre Internacional, com 41, Grêmio, com 41, Botafogo, com 43, e Mirassol, com 44.")
-f.para("Os números do rebaixamento são projeções de modelos — e os modelos não concordam. O Valor Final dá 84,9% para o Internacional, 63,9% para o Grêmio, 39,2% para o Botafogo e 12,0% para o Mirassol; outro simulador dá 90,5% para o Internacional, 47,5% para o Botafogo e 45,3% para o Grêmio. Nenhum número é fato: é a conta de um modelo, antes da última rodada. Os últimos jogos: Grêmio × Mirassol e Internacional × Cruzeiro. [TO-FILL: resultados da rodada 38 e os dois últimos rebaixados, 2 de dezembro]")
-f.para("E no domingo, 6, às 10h, a Fórmula 1 fecha a temporada em Abu Dhabi, no circuito de Yas Marina. O título já tem dono: Kimi Antonelli, da Mercedes, foi campeão no México e venceu o GP do Catar no domingo, 29. Dois brasileiros estão na pista: Gabriel Bortoleto, da Audi, 14º no campeonato, com 15 pontos, e Rafael Câmara, da Haas. Em jogo: o 7º lugar entre as equipes — Haas, com 31, contra Audi, com 29 — e o 3º lugar entre os pilotos. [TO-FILL: resultado do GP de Abu Dhabi, 6 de dezembro]")
-f.para("E a semana é das decisões: no sábado, 28, o Palmeiras conquistou o tetra da Libertadores em Montevidéu, com o gol de Sosa aos 52 minutos. No domingo, 29, Flamengo e Coritiba empataram por 2 a 2, na rodada 37. E no domingo, 6, às 16h, Grêmio × Palmeiras decidem a Copa do Brasil, no Mané Garrincha. A final é em jogo único — a primeira da história da Copa.")
+f.para("Na quarta, 2, às 21h30, dez jogos começaram ao mesmo tempo — e a última rodada do Brasileirão decidiu quem cai. No Maracanã, Flamengo 0 × 0 Chapecoense: o campeão recebeu a taça do décimo título, com 82 pontos. No Nubank Parque, Palmeiras 1 × 1 Coritiba. E a briga foi feia: Chapecoense, com 25 pontos, e Remo, com 32, já tinham caído — e duas vagas ainda estavam abertas.")
+f.para("A rodada decidiu nos minutos finais. O Grêmio venceu o Mirassol por 1 a 0, com gol de Gustavo Martins, e ficou na Série A, com 44 pontos — os mesmos do Mirassol, que também escapou. O Internacional perdeu de virada para o Cruzeiro por 3 a 2 e caiu, com 41 pontos; o Botafogo levou 4 a 0 do Santos e caiu, com 43. Os quatro rebaixados de 2026: Chapecoense, Remo, Botafogo e Internacional.")
+f.para("E no domingo, 6, às 10h, a Fórmula 1 fechou a temporada em Abu Dhabi, no circuito de Yas Marina. O título já tinha dono: Kimi Antonelli, da Mercedes, foi campeão no México e venceu o GP do Catar no domingo, 29. O resultado: Max Verstappen, da Red Bull, venceu a corrida, com Oscar Piastri, da McLaren, em segundo e Kimi Antonelli em terceiro. Gabriel Bortoleto abandonou a prova. A Haas ficou com o 7º lugar, com 32 pontos contra 29 da Audi, e George Russell, da Mercedes, ficou com o 3º lugar entre os pilotos, com 294 pontos.")
+f.para("E a semana é das decisões: no sábado, 28, o Palmeiras conquistou o tetra da Libertadores em Montevidéu, com o gol de Sosa aos 52 minutos. No domingo, 29, Flamengo e Coritiba empataram por 2 a 2, na rodada 37. E no domingo, 6, às 16h, Grêmio × Palmeiras decidiram a Copa do Brasil, no Mané Garrincha. O Palmeiras venceu por 2 a 1 — Flaco López, de pênalti, e Jhon Arias — e é o pentacampeão.")
 f.gloss("cair — scendere in Série B · rebaixamento — la retrocessione in Série B · rodada — le partite di una settimana di campionato · piloto — chi guida la macchina di Formula 1 · taça — il trofeo del campione.")
 f.end_report()
 
@@ -137,9 +137,9 @@ f.end_report()
 bx = COLX[3]
 p.rect(bx, 200, CW, 376, fill=BOX)
 p.text(bx + 22, 240, "OS NÚMEROS", 23, "sans", True, OLIVE)
-p.para(bx + 22, 282, "Flamengo, 81 pontos — o campeão, com o décimo título. Palmeiras, 74 pontos — atrás do campeão. Palmeiras 1 × 0 Estudiantes — o tetra da Libertadores. Bortoleto, 15 pontos — 14º no campeonato. Haas 31 × Audi 29 — a briga pelo 7º lugar.", 21.5, "serif", False, INK, CW - 44, 1.42)
+p.para(bx + 22, 282, "Flamengo, 82 pontos — o campeão, com o décimo título. Palmeiras, 75 pontos — atrás do campeão. Palmeiras 1 × 0 Estudiantes — o tetra da Libertadores. Bortoleto, 15 pontos — 14º no campeonato. Haas 32 × Audi 29 — o 7º lugar é da Haas.", 21.5, "serif", False, INK, CW - 44, 1.42)
 ey3 = 602
-etvous = "E você? Quem cai para a Série B — Internacional, Grêmio, Botafogo ou Mirassol? Escreva duas frases em português e mande para a redação."
+etvous = "E você? O que você achou da queda do Internacional e do Botafogo? Escreva duas frases em português e mande para a redação."
 eh = 62 + len(wrap(etvous, "serif", False, 21.5, CW - 44)) * 30.5 + 12 + 20
 p.rect(bx, ey3, CW, eh, fill="#f0eee5")
 yy3 = ey3 + 16
@@ -154,12 +154,12 @@ p.text(MX, ty, "A SEMANA DO FUTEBOL", 26, "sans", True, OLIVE)
 rows = [
     ("Sáb 28.11", "Libertadores", "Palmeiras 1 × 0 Estudiantes — o tetra, em Montevidéu"),
     ("Dom 29.11", "Brasileirão", "Flamengo 2 × 2 Coritiba (rodada 37)"),
-    ("Qua 02.12", "Brasileirão", "Rodada 38: dez jogos às 21h30 — TO-FILL: resultados"),
-    ("Qua 02.12", "Brasileirão", "A festa do título no Maracanã — TO-FILL"),
+    ("Qua 02.12", "Brasileirão", "Rodada 38: Grêmio 1 × 0 Mirassol; Cruzeiro 3 × 2 Internacional; Santos 4 × 0 Botafogo"),
+    ("Qua 02.12", "Brasileirão", "A festa do título no Maracanã: Flamengo 0 × 0 Chapecoense — 82 pontos"),
     ("Sex 04.12", "Fórmula 1", "Treinos em Abu Dhabi"),
     ("Sáb 05.12", "Fórmula 1", "Classificação em Abu Dhabi, às 11h"),
-    ("Dom 06.12", "Fórmula 1", "GP de Abu Dhabi, às 10h — TO-FILL: resultado"),
-    ("Dom 06.12", "Copa do Brasil", "Grêmio × Palmeiras, às 16h — TO-FILL: resultado"),
+    ("Dom 06.12", "Fórmula 1", "GP de Abu Dhabi, às 10h — Verstappen vence; Piastri em 2º, Antonelli em 3º"),
+    ("Dom 06.12", "Copa do Brasil", "Grêmio 1 × 2 Palmeiras — o penta, no Mané Garrincha"),
 ]
 yy = ty + 16
 for i, (d, t, m) in enumerate(rows):
@@ -168,7 +168,7 @@ for i, (d, t, m) in enumerate(rows):
     p.text(MX + 185, yy + 29, t, 20, "sans", False, GREY)
     p.text(MX + 430, yy + 29, m, 21, "serif", False, INK)
     yy += 44
-tnote = "Nota: esta edição fechou em 30 de novembro. Os jogos de 2 e 6 de dezembro ainda não tinham acontecido — os resultados entram na revisão final desta edição."
+tnote = "Nota: esta edição fechou em 30 de novembro. Os jogos de 6 de dezembro já aconteceram — os resultados entraram na revisão final desta edição."
 p.para(MX, yy + 26, tnote, 20.5, "serif", False, INK, RIGHT - MX, 1.42)
 
 # ---- P4 exercises ----
@@ -201,14 +201,14 @@ e.match_set("B1", "Abbinare il lessico",
             instr="Abbina")
 e.head("C　COMPARATIVOS", 25)
 e.bridge("Completa con la forma giusta del comparativo.")
-e.ex("B1", "Completa la frase", "mais", "81 è più di 74: mais",
-     "81 pontos são ___ do que 74 pontos. (mais / menos)", instr="Completa", size=20, gap=8)
-e.ex("B1", "Completa la frase", "menos", "24 è meno di 41: menos",
-     "24 pontos são ___ do que 41 pontos. (mais / menos)", instr="Completa", size=20, gap=8)
+e.ex("B1", "Completa la frase", "mais", "82 è più di 75: mais",
+     "82 pontos são ___ do que 75 pontos. (mais / menos)", instr="Completa", size=20, gap=8)
+e.ex("B1", "Completa la frase", "menos", "25 è meno di 41: menos",
+     "25 pontos são ___ do que 41 pontos. (mais / menos)", instr="Completa", size=20, gap=8)
 e.ex("B1", "Completa la frase", "mais", "57 è più di 55: mais",
      "57 metros são ___ do que 55 metros. (mais / menos)", instr="Completa", size=20, gap=8)
-e.ex("B1", "Completa la frase", "menos", "15 è meno di 31: menos",
-     "15 pontos são ___ do que 31 pontos. (mais / menos)", instr="Completa", size=20, gap=8)
+e.ex("B1", "Completa la frase", "menos", "15 è meno di 32: menos",
+     "15 pontos são ___ do que 32 pontos. (mais / menos)", instr="Completa", size=20, gap=8)
 e.head("D　O PRETÉRITO PERFEITO", 25)
 e.bridge("Completa con il verbo al passato (pretérito perfeito).")
 e.ex("B1", "Completa la frase", "venceu", "vincere al passato (lui): venceu",
