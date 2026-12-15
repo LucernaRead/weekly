@@ -17,8 +17,8 @@ f.ex("B1", "文の完成", "A", "12月7日（月）はフヴェストの2日目�
      "Na segunda, 7, é o segundo dia ___ . (A. da Fuvest · B. do Enem)", size=14.5, gap=0)
 f.ex("B1", "文の完成", "A", "13か月目の給与は2回に分けて払われる：11月と12月。",
      "O 13º salário é pago em ___ parcelas. (A. duas · B. três)", size=14.5, gap=0)
-f.ex("B1", "文の完成", "B", "フラメンゴは81ポイントで優勝。",
-     "O Flamengo é o campeão brasileiro de 2026 com ___ pontos. (A. 74 · B. 81)", size=14.5, gap=0)
+f.ex("B1", "文の完成", "B", "フラメンゴは82ポイントで優勝。",
+     "O Flamengo é o campeão brasileiro de 2026 com ___ pontos. (A. 75 · B. 82)", size=14.5, gap=0)
 f.ex("B1", "文の完成", "A", "パルメイラスは4度目の優勝：リベルタドーレス4回。",
      "O Palmeiras é o tetracampeão da Libertadores: ___ títulos. (A. 4 · B. 5)", size=14.5, gap=0)
 f.ex("B1", "文の完成", "B", "サンパウロでいちばん高い木は57メートル。",
@@ -38,7 +38,7 @@ f.ex("B1", "選択", "B", "法案では1,741レアル。公式の金額は政令
      "O salário mínimo previsto para 2027 é de... A. R$ 1.621 · B. R$ 1.741 · C. R$ 1.861", size=14.5, gap=0)
 f.ex("B1", "選択", "A", "決勝はパルメイラス×エストゥディアンテス、モンテビデオで。",
      "A final da Libertadores foi entre... A. Palmeiras e Estudiantes · B. Flamengo e Boca · C. Grêmio e Palmeiras", size=14.5, gap=0)
-f.ex("B1", "選択", "B", "SpotifyはまだWrapped 2026の日付を発表していない。",
+f.ex("B1", "選択", "A", "Spotify Wrapped 2026は12月2日に公開された。",
      "O Spotify Wrapped 2026... A. já tem data oficial · B. ainda não tem data oficial · C. saiu em novembro", size=14.5, gap=0)
 f.ex("A2", "選択", "A", "アドヴェントリースには4本のろうそく：紫3本とピンク1本。",
      "A coroa do Advento tem... A. quatro velas · B. duas velas · C. dez velas", size=14.5, gap=0)
