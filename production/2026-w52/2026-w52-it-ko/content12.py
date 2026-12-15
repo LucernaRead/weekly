@@ -1,0 +1,263 @@
+# -*- coding: utf-8 -*-
+import sys, os
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from bslib4 import *
+
+OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "svg")
+os.makedirs(OUT, exist_ok=True)
+
+# ================= P1 · PRIMA PAGINA (A2) =================
+CURPAGE[0] = 1
+p = BSPage4()
+p.text(MX, 92, "VOL. 9　NONA EDIZIONE", 17, "sans", True, OLIVE, spacing=1.7)
+p.text(975, 92, "OGNI SETTIMANA IN ITALIANO　매주 이탈리아어로", 17, "sans", False, GREY, anchor="middle", spacing=1.7)
+p.text(RIGHT, 92, "SETTIMANA DAL 21 AL 27 DICEMBRE 2026", 17, "sans", False, GREY, anchor="end", spacing=1.7)
+p.text(975, 262, "La Lucerna", 196, family="UnifrakturMaguntia", anchor="middle")
+p.text(975, 330, "이탈리아어 주간지　VOL.9　SUPERCOPPA　NATALE　CINEMA", 36, "serif", True, OLIVE, anchor="middle", spacing=8.5)
+p.text(975, 372, "IL GIORNALE SETTIMANALE PER IMPARARE — L'ITALIA VERA, IN ITALIANO, DALL'ITALIA", 16, "sans", False, GREY, anchor="middle")
+p.hline(MX, RIGHT, 420, OLIVE, 2)
+moth(p, 975, 420)
+p.rect(MX, 470, RIGHT - MX, 118, fill=CLOTH)
+p.text(MX + 30, 524, "MARTEDÌ 22 DICEMBRE: LA FINALE A SAN SIRO!", 46, "sans", True, ONCLOTH)
+p.text(MX + 30, 568, "Inter e Lazio, una sola partita, un solo trofeo: la Supercoppa torna in Italia.", 25, "serif", False, "#cac8ba")
+p.text(RIGHT - 30, 524, "Ore 21.00", 27, "sans", True, GOOSE, anchor="end")
+p.text(RIGHT - 30, 568, "In diretta sulle reti Mediaset", 18, "sans", False, GOOSE, anchor="end")
+
+hy = 590
+p.text(MX, hy + 26, "LA NOTIZIA　톱 기사", 22, "sans", True, OLIVE)
+hy = p.para(MX, hy + 92, "La Supercoppa torna a casa", 44, "serif", True, INK, 1388, 1.2)
+p.text(MX, hy + 28, "Dalla redazione de La Lucerna　Livello: A2", 20, "sans", False, GREY)
+hy += 48
+f = Flow(p, [(COLX[0], CW), (COLX[1], CW), (COLX[2], CW)], hy, 1828, tag="P1-headline")
+f.para("Martedì 22 dicembre, alle 21, Inter e Lazio si sfidano a San Siro. La Supercoppa torna in Italia dopo quattro edizioni a Riad: una sola partita decide il trofeo, davanti al pubblico di Milano.")
+f.para("Perché proprio Inter e Lazio? L'Inter ha vinto il campionato e la Coppa Italia della stagione scorsa: in finale di Coppa, a maggio, ha battuto la Lazio 2–0. La Lazio, finalista di Coppa, è quindi l'altra squadra della finale. Se dopo 90 minuti il risultato è pari, si giocano due tempi supplementari da 15 minuti; poi, se serve, i rigori.")
+f.para("E la Serie A? Il campionato si ferma per Natale dopo la 16ª giornata, dal 18 al 20 dicembre, e riprende il 2 gennaio. In Italia non c'è una giornata di Santo Stefano come in Inghilterra: il 26 dicembre si gioca a pallavolo e a basket, non a calcio. Ne parliamo a pagina 4.")
+f.para("E poi? Venerdì 25 dicembre è Natale, sabato 26 è Santo Stefano: due giorni di festa, pranzi in famiglia e tre film nuovi al cinema. Buona settimana e buon Natale da La Lucerna!")
+f.bridge("해설 — la finale secca: 단판 결승이에요. 이긴 팀이 트로피를 가져가요. La sosta natalizia: 리그의 크리스마스 휴식기예요.")
+f.head("CHI VINCE?", 25)
+f.para("La Lazio è prima in campionato con 39 punti e non ha mai perso; l'Inter è seconda con 34 punti. Ma una finale è una partita speciale: il risultato e i marcatori saranno inseriti prima della stampa (TO-FILL).", 23.5)
+f.para("Per i tifosi della Lazio è una trasferta speciale: la squadra più in forma d'Italia gioca la finale in casa dell'Inter. Per i tifosi dell'Inter, invece, è la sera per chiudere un anno perfetto: campionato, Coppa e Supercoppa. Chi solleverà il trofeo sotto le luci di San Siro, due giorni prima della Vigilia?", 23.5)
+f.box("LA SETTIMANA IN CIFRE　숫자로 보는", [
+    ("22 — dicembre, ore 21.00: Inter–Lazio a San Siro", "serif", False, INK, 20.5, 1.35),
+    ("39 — i punti della Lazio, prima in Serie A", "serif", False, INK, 20.5, 1.35),
+    ("25 — dicembre, venerdì: Natale, tre film nuovi", "serif", False, INK, 20.5, 1.35),
+    ("2 — gennaio: la Serie A riprende con la 17ª giornata", "serif", False, INK, 20.5, 1.35),
+], tsize=17.5)
+f.head("ADESSO TU　이제 해보세요", 25)
+f.ex("A2", "문장을 완성하세요", "22", "결승은 12월 22일이에요.",
+     "La finale di Supercoppa è il ___ dicembre.", size=20, gap=7)
+f.ex("A2", "문장을 완성하세요", "San Siro", "결승은 밀라노 산 시로에서 열려요.",
+     "La finale si gioca a ___, a Milano.", size=20, gap=7)
+f.ex("A2", "문장을 완성하세요", "Lazio", "인테르의 상대는 라치오예요.",
+     "L'Inter sfida la ___ in finale.", size=20, gap=7)
+f.ex("A2", "문장을 완성하세요", "Riad", "지난 네 번의 대회는 리야드에서 열렸어요.",
+     "Le ultime quattro edizioni erano a ___.", size=20, gap=7)
+f.ex("A2", "문장을 완성하세요", "21", "경기는 21시에 시작해요.",
+     "La partita comincia alle ___.", size=20, gap=7)
+f.ex("B1", "문장을 완성하세요", "rigori", "동점이면 연장전 뒤 승부차기를 해요.",
+     "Se il risultato resta pari, decidono i ___.", size=20, gap=7)
+f.end_report()
+
+gx, gw = COLX[3], CW
+gy = 588
+p.rect(gx, gy, gw, 700, fill=BOX)
+p.text(gx + 22, gy + 40, "LA SETTIMANA", 27, "sans", True, OLIVE)
+p.text(gx + 22, gy + 76, "GIORNO PER GIORNO", 27, "sans", True, OLIVE)
+p.text(gx + 22, gy + 106, "요일별 일정", 19, "sans", False, GREY)
+sett = [
+    "LUN 21 — Sci: slalom in notturna in Alta Badia; alle 21.50 il solstizio d'inverno.",
+    "MAR 22 — Supercoppa: Inter–Lazio a San Siro, ore 21.00.",
+    "MER 23 — Sci: la 3Tre di Madonna di Campiglio, in notturna.",
+    "GIO 24 — La Vigilia: cena di pesce e messa di mezzanotte.",
+    "VEN 25 — Natale: pranzo in famiglia e tre film nuovi al cinema.",
+    "SAB 26 — Santo Stefano: pallavolo e basket, avanzi a tavola.",
+    "DOM 27 — Derby di pallavolo Milano–Monza; viaggi di ritorno.",
+]
+byy = gy + 148
+for t in sett:
+    byy = p.para(gx + 22, byy + 12, t, 19, "serif", False, INK, gw - 44, 1.36) + 2
+byy = p.para(gx + 22, byy + 12, "날짜와 시간은 바뀔 수 있어요.", 18.5, "sans", False, GREY, gw - 44, 1.36) + 4
+print("P1 settimana ends", byy)
+
+sy = 1312
+p.rect(gx, sy, gw, 340, fill=BOX)
+p.text(gx + 22, sy + 40, "IN QUESTO NUMERO　목차", 24, "sans", True, OLIVE)
+som = [
+    ("Pag. 2", "Panettone o pandoro?", "A2"),
+    ("Pag. 3", "Natale al cinema e presepi", "A2→B1"),
+    ("Pag. 4", "Sport: finale e sci in notturna", "B1"),
+    ("Pag. 5", "Giovani: le ricerche dell'anno", "B1"),
+    ("Pag. 6", "La manovra di Natale", "B2"),
+    ("Pag. 7", "Frasi della settimana", "A2→B2"),
+    ("Pag. 8", "Esercizi e risposte", "tutti"),
+]
+yy = sy + 84
+for pg, t, lv in som:
+    p.text(gx + 22, yy, pg, 21, "sans", True, OLIVE)
+    p.text(gx + 88, yy, t, 20, "serif", False, INK)
+    p.text(gx + gw - 22, yy, lv, 18, "sans", True, OLIVE, anchor="end")
+    yy += 40
+
+my = 1652
+p.text(gx, my + 24, "LA PAROLA DELLA SETTIMANA", 22, "sans", True, OLIVE)
+p.hline(gx, gx + gw, my + 38, OLIVE, 2)
+y2 = p.para(gx, my + 76, "« la finale secca » : una sola partita decide il trofeo, senza andata e ritorno.", 21.5, "serif", False, INK, gw, 1.4)
+p.para(gx, y2 + 28, "12월 22일 화요일, 인테르–라치오: 이긴 팀이 수페르코파를 들어 올려요.", 19, "sans", False, GREY, gw, 1.35)
+
+p.hline(MX, RIGHT, 1864, LINE, 1.2)
+iy = 1874
+ix, iw = span_x(0, 2)
+image(p, "sansiro.jpg", ix, iy, iw, 320)
+caption(p, ix, iy + 320, iw,
+        "1950년대 엽서 속 산 시로: 12월 22일 화요일에 인테르–라치오 결승이 열려요.",
+        "사진: 작가 미상 — 위키미디어 공용, 퍼블릭 도메인")
+f2 = Flow(p, [(COLX[2], CW)], 1874, 2290, tag="P1-cinema25")
+f2.head("IL CINEMA DI NATALE", 25)
+f2.para("Venerdì 25 dicembre escono tre film nuovi: due commedie italiane, «Bentornati al Sud» e «Salute!», e «Jumanji: Open World». Il bilancio del Dunesday è a pagina 3 (TO-FILL).", 22.5)
+f2.para("Il consiglio: il 22 la finale, il 25 il cinema!", 22.5)
+f2.end_report()
+bx = COLX[3]
+p.rect(bx, 1874, CW, 430, fill=BOX)
+p.text(bx + 22, 1914, "IN BREVE　간추린 소식", 24, "sans", True, OLIVE)
+brefs = [
+    ("SANREMO", "프리모제니토와 산타마레아가 조바니 부문에서 우승했어요. 캄피오니는 25명이에요. (3면)"),
+    ("MANOVRA", "하원은 크리스마스 전에, 상원은 연말에 표결해요. (6면)"),
+    ("SCI", "야간 회전 경기가 두 번 있어요. 월요일 알타 바디아, 수요일 캄필리오예요. (4면)"),
+]
+byy = 1944
+for h, b in brefs:
+    p.text(bx + 22, byy + 22, h, 20, "sans", True, OLIVE)
+    byy = p.para(bx + 22, byy + 50, b, 20, "serif", False, INK, CW - 44, 1.30) + 8
+
+qy = 2312
+p.hline(MX, RIGHT, qy, OLIVE, 2)
+p.text(MX, qy + 36, "QUIZ LAMPO　번개 퀴즈", 26, "sans", True, OLIVE)
+p.text(RIGHT, qy + 36, "1면을 읽고 정답을 고르세요　정답은 8면", 20, "sans", False, GREY, anchor="end")
+qf = Flow(p, [(COLX[i], CW) for i in range(4)], qy + 54, 2540, tag="P1-quiz")
+qf.ex("A2", "객관식", "B", "결승은 12월 22일 화요일이에요.",
+      "La finale di Supercoppa è... A. lunedì 21 dicembre · B. martedì 22 dicembre · C. venerdì 25 dicembre", size=21)
+qf.ex("A2", "객관식", "A", "라치오는 승점 39점이에요.",
+      "La Lazio è prima con... A. 39 punti · B. 34 punti · C. 33 punti", size=21)
+qf.ex("A2", "객관식", "C", "크리스마스는 12월 25일 금요일이에요.",
+      "Natale quest'anno è... A. giovedì · B. sabato · C. venerdì", size=21)
+qf.ex("A2", "객관식", "A", "세리에 A는 1월 2일에 다시 시작해요.",
+      "La Serie A riprende... A. il 2 gennaio · B. il 26 dicembre · C. il 27 dicembre", size=21)
+qf.end_report()
+p.foot(1)
+p.save(f"{OUT}/p1-prima.svg")
+print("P1 saved, exercises so far:", len(REG))
+
+# ================= P2 · VITA (A2) =================
+CURPAGE[0] = 2
+p = BSPage4()
+p.band("VITA　일상", "La Lucerna", "LIVELLO A2　Panettone o pandoro?　파네토네? 판도로?")
+
+f = Flow(p, [(COLX[0], CW), (COLX[1], CW), (COLX[2], CW)], 200, 1540, tag="P2-feature")
+f.title("Panettone o pandoro? L'Italia si divide", 37)
+f.byline("Dalla redazione de La Lucerna　Livello: A2")
+f.para("A Natale, in Italia, la domanda è sempre la stessa: panettone o pandoro? Secondo un'indagine AstraRicerche per Magazzini Gabrielli, il panettone è «irrinunciabile» per il 42,0% degli italiani, il pandoro per il 38,8%. Ma le generazioni non sono d'accordo: i più anziani scelgono il panettone (53%), i più giovani il pandoro (46%).")
+f.para("E il portafoglio? Più di una famiglia su due (52,6%) spende come l'anno scorso per il cibo di Natale, ma il 42,3% dice che il suo potere d'acquisto è più basso del 2025. Secondo Federconsumatori, i prezzi tipici di Natale salgono del 4,1% e la spesa media è di 181,60 euro a persona. Un panettone costa in media 16,97 euro, un pandoro 16,47 euro.")
+f.para("E le vacanze? Nella maggior parte delle regioni l'ultimo giorno di scuola è martedì 22 dicembre; in altre, come Emilia-Romagna e Toscana, si va a scuola fino al 23. Quasi tutti tornano in classe giovedì 7 gennaio, dopo l'Epifania; in Sicilia l'8 gennaio. Venerdì 25 dicembre è Natale, sabato 26 è Santo Stefano: due feste di fila, poi la domenica.")
+f.para("E i viaggi? Le partenze più affollate sono il 23 e il 24 dicembre; la seconda ondata di viaggi è dal 26 al 27. Ma una buona notizia c'è: a Natale gli scioperi nei trasporti passeggeri sono vietati fino al 7 gennaio. Treni e aerei viaggiano: è la tregua di Natale.")
+f.head("LA VIGILIA E GLI AVANZI", 25)
+f.para("Giovedì 24 dicembre è la Vigilia: non è un giorno di festa ufficiale, ma negozi e uffici chiudono presto. La sera si mangia pesce e molti vanno alla messa di mezzanotte. Il 26, Santo Stefano, si mangiano gli avanzi del pranzo di Natale e si va a trovare parenti e amici.", 23.5)
+f.para("E i mercatini? A Bolzano il mercatino chiude il 25 dicembre; a Trento, invece, apre dalle 16 alle 20. Due città vicine, due Natali diversi!", 23.5)
+f.bridge("해설 — irrinunciabile: 빠지면 안 되는 것이에요. Gli avanzi: 점심 뒤에 남은 음식이에요.")
+f.box("LA FRASE PER RICORDARE　기억해", [
+    ("«Panettone o pandoro?» A Natale, in Italia, tutti devono scegliere: e tu, da che parte stai?", "serif", False, INK, 21.5, 1.4),
+], tsize=21.5)
+f.para("E Capodanno? Giovedì 31 dicembre è l'ultimo giorno dell'anno: cene con gli amici, brindisi a mezzanotte e buoni propositi per il 2027. Ne parliamo nel prossimo numero: questa settimana, intanto, godiamoci il Natale.", 23.5)
+f.para("E chi paga a rate? Secondo Federconsumatori, più di un terzo di chi fa regali potrebbe usare il «compra ora, paga dopo»: prima il regalo, poi le rate a gennaio. È comodo, ma attenzione: a gennaio arrivano anche i saldi e le bollette dell'inverno.", 23.5)
+f.para("Il consiglio della redazione? Un budget chiaro, una lista dei regali e un po' di tempo in più: a Natale la cosa più preziosa non è il panettone, è il tempo con le persone che amiamo.", 23.5)
+f.gloss("la Vigilia · gli avanzi · il potere d'acquisto · la tregua · irrinunciabile.")
+f.end_report()
+
+ix = COLX[3]
+image(p, "panettone.jpg", ix, 200, CW, 270)
+cy3 = caption(p, ix, 470, CW, "건포도와 절인 과일이 든 밀라노식 파네토네: 이탈리아인의 42.0%에게는 크리스마스에 빠지면 안 돼요.",
+              "사진: Codice1000 — 위키미디어 공용, 퍼블릭 도메인")
+facts = ["42,0%: il panettone è irrinunciabile (AstraRicerche).",
+         "181,60 euro: la spesa media di Natale (Federconsumatori).",
+         "7 gennaio: quasi tutte le scuole riaprono."]
+sy3 = cy3 + 24
+sh = 62 + sum(len(wrap(t, "serif", False, 21.5, CW - 44)) * 30.5 + 12 for t in facts) + 32
+p.rect(ix, sy3, CW, sh, fill=BOX)
+yy3 = sy3 + 16
+p.text(ix + 22, yy3 + 26, "LO SAPEVI?　알고 있었나요?", 24, "sans", True, OLIVE)
+yy3 += 52
+for t in facts:
+    yy3 = p.para(ix + 22, yy3 + 21, t, 21.5, "serif", False, INK, CW - 44, 1.42) + 12
+ey3 = sy3 + sh + 26
+etvous = "E tu? Panettone o pandoro? 이탈리아어로 두 문장을 써서 편집부에 보내 주세요. 좋은 글은 VOL.10에 실려요 (7면, «Lettere dei lettori»)."
+eh = 62 + len(wrap(etvous, "serif", False, 21.5, CW - 44)) * 30.5 + 12 + 20
+p.rect(ix, ey3, CW, eh, fill=BOX)
+yy3 = ey3 + 16
+p.text(ix + 22, yy3 + 26, "E TU?　당신은요?", 24, "sans", True, OLIVE)
+yy3 += 52
+yy3 = p.para(ix + 22, yy3 + 21, etvous, 21.5, "serif", False, INK, CW - 44, 1.42) + 10
+print("P2 col3 ends", ey3 + eh)
+
+dy = 1566
+p.hline(MX, RIGHT, dy - 12, OLIVE, 2)
+p.text(MX, dy + 28, "IL SOLSTIZIO: LA NOTTE PIÙ LUNGA DELL'ANNO", 28, "sans", True, OLIVE)
+p.text(RIGHT, dy + 28, "Lunedì 21 dicembre, ore 21.50", 20, "sans", False, GREY, anchor="end")
+p.para(MX, dy + 72, "Lunedì 21 dicembre, alle 21.50, comincia l'inverno: è il solstizio, il giorno più corto dell'anno. A Roma la luce dura circa 9 ore e 8 minuti, a Milano circa 8 ore e 42 minuti. Da martedì le giornate ricominciano, piano piano, ad allungarsi.", 22.5, "serif", False, INK, RIGHT - MX, 1.45)
+p.para(MX, dy + 196, "Un proverbio dice: «Santa Lucia, il giorno più corto che ci sia». Ma Santa Lucia è il 13 dicembre: il giorno più corto vero è il solstizio, il 21 dicembre. I proverbi sono belli, ma il calendario ha sempre ragione!", 21, "serif", False, INK, RIGHT - MX, 1.45)
+
+ey = dy + 282
+p.hline(MX, RIGHT, ey - 12, OLIVE, 2)
+p.text(MX, ey + 28, "ESERCIZI　2면 연습", 28, "sans", True, OLIVE)
+p.text(RIGHT, ey + 28, "정답은 8면에 있어요 · 번호로 찾으세요", 20, "sans", False, GREY, anchor="end")
+e = Flow(p, [(COLX[i], CW) for i in range(4)], ey + 56, 2580, tag="P2-ex")
+e.head("A　I NUMERI DEL NATALE", 25)
+e.bridge("본문의 숫자로 문장을 완성하세요.")
+e.ex("A2", "문장을 완성하세요", "42,0", "파네토네는 이탈리아인의 42.0%에게 꼭 필요해요.",
+     "Il panettone è irrinunciabile per il ___% degli italiani.", instr="빈칸 채우기", size=20, gap=8)
+e.ex("A2", "문장을 완성하세요", "38,8", "판도로는 38.8%에게 꼭 필요해요.",
+     "Il pandoro è irrinunciabile per il ___%.", instr="빈칸 채우기", size=20, gap=8)
+e.ex("A2", "문장을 완성하세요", "181,60", "평균 지출은 181.60유로예요.",
+     "La spesa media di Natale è di ___ euro a persona.", instr="빈칸 채우기", size=20, gap=8)
+e.ex("A2", "문장을 완성하세요", "25", "크리스마스는 12월 25일이에요.",
+     "Natale è venerdì ___ dicembre.", instr="빈칸 채우기", size=20, gap=8)
+e.ex("A2", "문장을 완성하세요", "26", "산토 스테파노는 12월 26일이에요.",
+     "Santo Stefano è sabato ___ dicembre.", instr="빈칸 채우기", size=20, gap=8)
+e.keep_next(200)
+e.head("B　IL PRESENTE", 25)
+e.bridge("동사를 현재형으로 채우세요.")
+e.ex("A2", "문장을 완성하세요", "scegliamo", "scegliere: noi → scegliamo",
+     "Noi ___ (scegliere) il panettone.", instr="빈칸 채우기", size=20, gap=8)
+e.ex("A2", "문장을 완성하세요", "costa", "costare: il panettone → costa",
+     "Un panettone ___ (costare) in media 16,97 euro.", instr="빈칸 채우기", size=20, gap=8)
+e.ex("A2", "문장을 완성하세요", "chiude", "chiudere: il mercatino → chiude",
+     "Il mercatino di Bolzano ___ (chiudere) il 25 dicembre.", instr="빈칸 채우기", size=20, gap=8)
+e.ex("A2", "문장을 완성하세요", "viaggiano", "viaggiare: treni e aerei → viaggiano",
+     "A Natale treni e aerei ___ (viaggiare) senza scioperi.", instr="빈칸 채우기", size=20, gap=8)
+e.ex("A2", "문장을 완성하세요", "comincia", "cominciare: l'inverno → comincia",
+     "L'inverno ___ (cominciare) il 21 dicembre.", instr="빈칸 채우기", size=20, gap=8)
+e.keep_next(200)
+e.head("C　COMPRENSIONE", 25)
+e.bridge("2면을 읽고 정답을 고르세요.")
+e.ex("A2", "객관식", "B", "가장 젊은 세대는 판도로를 골라요 (46%).",
+     "I più giovani scelgono... A. il panettone · B. il pandoro · C. niente", size=20, gap=8)
+e.ex("A2", "객관식", "A", "La Vigilia는 12월 24일이에요.",
+     "La Vigilia è... A. il 24 dicembre · B. il 25 dicembre · C. il 26 dicembre", size=20, gap=8)
+e.ex("A2", "객관식", "B", "트렌토에서는 25일에 시장이 16시부터 20시까지 열어요.",
+     "Il 25 dicembre il mercatino di Trento... A. è chiuso · B. apre dalle 16 alle 20 · C. apre alle 9", size=20, gap=8)
+e.ex("B1", "객관식", "A", "가장 짧은 날은 동지, 12월 21일이에요.",
+     "Il giorno più corto dell'anno è... A. il 21 dicembre · B. il 13 dicembre · C. il 25 dicembre", size=20, gap=8)
+e.keep_next(520)
+e.head("D　LE PAROLE DEL NATALE", 22)
+e.match_set("A2", "단어 짝짓기",
+            ["la Vigilia", "gli avanzi", "il solstizio", "la tregua"],
+            ["점심 뒤에 남은 음식",
+             "크리스마스 전날 저녁, 12월 24일",
+             "크리스마스에는 교통 파업이 없어요",
+             "일 년 중 가장 짧은 날"],
+            ["b", "a", "d", "c"],
+            ["Vigilia = 크리스마스 전날 저녁 (b)", "avanzi = 남은 음식 (a)",
+             "solstizio = 가장 짧은 날 (d)", "tregua = 파업이 없음 (c)"],
+            instr="단어와 뜻을 연결하세요")
+e.end_report()
+p.foot(2)
+p.save(f"{OUT}/p2-vita.svg")
+print("P2 saved, exercises so far:", len(REG))
