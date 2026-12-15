@@ -1,0 +1,181 @@
+# -*- coding: utf-8 -*-
+import sys, os
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from bslib4 import *
+
+OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "svg")
+os.makedirs(OUT, exist_ok=True)
+
+# ================= P5　YOUTH (B1) =================
+CURPAGE[0] = 5
+p = BSPage4()
+p.band("YOUTH", "The Lucerna", "LEVEL B1　Young players, big ice")
+
+f = Flow(p, [(COLX[0], CW), (COLX[1], CW), (COLX[2], CW)], 200, 2560, tag="P5-main")
+f.title("Young Players, Big Ice — and the Darts Come Back", 32)
+f.byline("By The Lucerna newsroom　Reading level: B1")
+f.para("On Boxing Day, Canada's young ice hockey players open their home championship. The World Junior Championship runs from December 26 to January 5 in Edmonton and Red Deer, in Alberta. Canada play Switzerland first, on Saturday, December 26, at 5 p.m. local time. In their group are Czechia, Latvia and Norway. Young players, far from home, play for their country. It is Christmas week.")
+f.para("For Canadian families, this championship is a Christmas tradition on television. Canada named a roster of twenty-two players on December 7, with no long selection camp this year. Before the championship, Canada play a warm-up match against Sweden on Tuesday, December 22. Then the real games begin — on the day after Christmas.")
+f.box("CANADA — IN VOL.10", [
+("The opening match is played on Saturday, December 26, in Edmonton. The score is not known at press time; VOL.10 will report it. 【TO-FILL T5】", "serif", False, INK, 20.5, 1.35),
+], tsize=20.5)
+f.para("In London, the darts rest — and then come back. The World Darts Championship at Alexandra Palace has 128 players this year, in the Great Hall for the first time. The second round runs until Wednesday, December 23. Then the championship stops for Christmas, from December 24 to December 26, and the third round starts again on Sunday, December 27. Luke Littler, the champion, wants a third title in a row. The final is on Sunday, January 3 — read it in VOL.10.")
+f.box("DARTS — IN VOL.10", [
+("The third round is played from Sunday, December 27. The results are not known at press time; VOL.10 will report them. 【TO-FILL T6】", "serif", False, INK, 20.5, 1.35),
+], tsize=20.5)
+f.para("The cinemas are busy too. Two big films opened last week, and the family films run all through the school holidays, with new ones on December 23 and 24. Book early, go with friends, and tell the story afterwards in five English sentences — page 3 shows you how.", 23.5)
+f.para("The darts crowd is part of the show. Fans wear fancy dress, sing together, and shout “One hundred and eighty!” for a perfect visit. At Alexandra Palace, the championship is a party and a sport at the same time — which is why young fans love it, and why the Christmas break feels so long.")
+f.para("And if you are not at the ice or the darts, there is the cinema. The school holidays make this a very busy week for family films. Choose a film, buy popcorn, and afterwards tell the story in five English sentences. Young players, young fans, young English — Christmas week is for all of them.")
+f.gloss("a roster是一支队伍的球员名单；a warm-up是热身赛；fancy dress是聚会上穿的滑稽服装。")
+f.head("A　COMPREHENSION", 25)
+f.bridge("读第5版的文章，选出正确答案。")
+f.ex("B1", "选择题", "A", "加拿大队12月26日迎来首战",
+"Canada open the championship on... A. Sat, Dec 26　B. Tue, Dec 22　C. Sun, Jan 3", size=22)
+f.ex("B1", "选择题", "D", "加拿大队首场比赛对阵瑞士队",
+"Canada play first against... A. Sweden　B. Norway　C. Latvia　D. Switzerland", size=22)
+f.ex("B1", "选择题", "B", "锦标赛在埃德蒙顿和红鹿市举行",
+"The championship is in... A. Toronto　B. Edmonton and Red Deer　C. Vancouver", size=22)
+f.ex("B1", "选择题", "C", "飞镖世锦赛一共有128名选手",
+"Players at the darts championship: ... A. 22　B. 64　C. 128", size=22)
+f.ex("B1", "选择题", "A", "飞镖赛12月24日至26日休赛",
+"The darts stop for Christmas from... A. Dec 24 to Dec 26　B. Dec 21 to Dec 23　C. Dec 27 to Jan 3", size=22)
+f.ex("B1", "选择题", "D", "飞镖锦标赛决赛在1月3日举行",
+"The darts final is on... A. Dec 23　B. Dec 26　C. Dec 27　D. Sun, Jan 3", size=22)
+f.head("B　SENTENCES", 25)
+f.bridge("用文章里的词完成句子。")
+f.ex("B1", "完成句子", "play", "play在这里的意思是参加一场比赛",
+"Canada ___ Switzerland first.", instr="填空")
+f.ex("B1", "完成句子", "runs", "run → runs",
+"The championship ___ from December 26 to January 5.", instr="填空")
+f.ex("B1", "完成句子", "starts", "start → starts",
+"The third round ___ again on December 27.", instr="填空")
+f.ex("A2", "完成句子", "home", "home的意思是你住的地方、家",
+"Young players, far from ___, play for their country.", instr="填空")
+f.head("C　THE WORDS", 25)
+f.match_set("B1", "词语配对",
+["a roster", "a warm-up", "fancy dress", "a treble"],
+["funny clothes for a party",
+"three times the number on the board",
+"the list of players in a team",
+"a practice match"],
+["c", "d", "a", "b"],
+["roster c", "warm-up d", "fancy dress a", "treble b"],
+instr="词语配对")
+f.head("D　PRESENT CONTINUOUS", 25)
+f.bridge("用现在进行时改写（正在发生的事）。")
+f.ex("B1", "改写", "The fans are watching in Edmonton.", "watch → are watching",
+"The fans (watch) in Edmonton. → ___", instr="改写")
+f.ex("B1", "改写", "Littler is defending his title.", "defend → is defending",
+"Littler (defend) his title. → ___", instr="改写")
+f.ex("B1", "改写", "Young players are playing for their country.", "play → are playing",
+"Young players (play) for their country. → ___", instr="改写")
+f.ex("B1", "改写", "The crowd is singing at Alexandra Palace.", "sing → is singing",
+"The crowd (sing) at Alexandra Palace. → ___", instr="改写")
+f.end_report()
+
+ix = COLX[3]
+image(p, "allypally.jpg", ix, 200, CW, 470)
+cy5 = caption(p, ix, 670, CW, "伦敦的Alexandra Palace——“Ally Pally”。飞镖赛在圣诞节休赛，第三轮12月27日重新开始。",
+"Robert-brook — CC0, via Wikimedia Commons")
+v5 = Flow(p, [(ix, CW)], int(cy5) + 18, 2560, tag="P5-col3")
+v5.box("SPEAK UP AT ALLY PALLY", [
+("“One hundred and eighty!” — the crowd shouts it every time. Learn three sentences: “Game on!” “He needs 32.” “He wins!” Sunday night in English starts here.", "serif", False, INK, 21.5, 1.42),
+])
+v5.head("THE TREBLE", 25)
+v5.para("A treble is three times the number. Treble 20 is 60 — the biggest score with one dart. Three treble 20s make 180. The last darts are the checkout — the darts that win the game.", 22)
+v5.bridge("译注｜treble 20=60分；三个treble 20共180分，是单轮满分。")
+v5.head("AFTER THE DARTS", 25)
+v5.para("After the final on Sunday, January 3, one player lifts the trophy. The others go home — to practice, to rest, and to next year. Ally Pally stays in London. The darts come back every December.", 22)
+v5.end_report()
+p.foot(5)
+p.save(f"{OUT}/p5-youth.svg")
+print("P5 saved, exercises so far:", len(REG))
+
+# ================= P6　DEEP READ (B2) =================
+CURPAGE[0] = 6
+p = BSPage4()
+p.band("DEEP READ", "The Lucerna", "LEVEL B2　Winter here, summer there")
+
+f = Flow(p, [(COLX[0], CW), (COLX[1], CW), (COLX[2], CW)], 200, 2560, tag="P6-main")
+f.title("Winter Here, Summer There", 32)
+f.byline("By The Lucerna newsroom　Reading level: B2")
+f.para("In December, the same date can mean winter and summer. On Monday, December 21, London has seven hours and forty-nine minutes of daylight, and the sun sets before four in the afternoon. On the same day in Melbourne and Sydney, it is high summer: long evenings, hot days, and sport played outside in the sun. The English-speaking world does not share a season. It shares a calendar.")
+f.para("That is why Boxing Day looks so different in different places. In England, seven football matches are played in the cold, four of them at 3 p.m. under a television blackout that protects the stadiums. In Melbourne, a Test match begins in summer heat. In Sydney, yachts sail 628 nautical miles to Hobart. In Edmonton, young Canadians play ice hockey indoors, in a Canadian winter. One holiday, winter and summer.")
+f.para("The calendar bends, too. Because Boxing Day falls on a Saturday this year, Britain takes its bank holiday on Monday, December 28. New Zealand does the same for workers who do not usually work on Saturday; Saturday workers keep Saturday. The roads tell the other half of the story: about 24.9 million cars on Friday, December 18, more than 23 million a day from December 21 to 23, no trains on Christmas Day, and only a few on Boxing Day. A country stops — and then it plays.")
+f.para("Even the songs follow the season. A Christmas song can come back every year because December comes back every year: the same shops, the same films, the same fixtures. Wham! were Christmas Number One in 2023 and 2024 and are running again. Streaming has made the past permanent — every December, the old songs are new again.")
+f.para("This issue went to press on Monday, December 14, 2026. The results of Christmas week — the song, the scores, the race — are not known yet; VOL.10 will carry them, and what changed.")
+f.para("The engineering works tell the same story from the other side. With fewer people travelling, Britain repairs its railways at Christmas: Birmingham New Street has no trains from December 24 to 28, and Paddington loses its Great Western trains from December 27 into January. The country uses the quiet week to fix the lines that the busy weeks wear out.")
+f.para("There is an economy of leftovers, too. The food bought for one day feeds three: cold turkey on Boxing Day, sandwiches on December 27, soup after that. The sport, the songs and the films all run on the same fuel — people at home, with time. Christmas week is the one week when the calendar, not the clock, decides the day.")
+f.gloss("daylight是白昼的光；a blackout指周六下午英国电视不直播足球；permanent是永久的。")
+f.head("READ THE CHART", 25)
+f.para("The numbers of Christmas week, published or estimated in December 2026. The car numbers are AA estimates, not counts.", 22)
+for lab in ["London daylight, Dec 21: 7 hours 49 minutes",
+    "Edinburgh daylight, Dec 21: 6 hours 58 minutes",
+    "Cars on British roads, Dec 18: about 24.9 million (AA estimate)",
+    "Cars each day, Dec 21–23: more than 23 million",
+    "Premier League matches, Dec 26: seven (four at 3 p.m.)",
+    "Sydney to Hobart: 628 nautical miles, 81st race",
+    "World Junior Championship: Dec 26 to Jan 5, Edmonton"]:
+    f.para(lab, 22, "serif", True, OLIVE, 1.3, 2)
+f.head("A　CHART READING", 25)
+f.bridge("读上面的12月图表，选出正确答案。")
+f.ex("B2", "读图表", "D", "伦敦最短一天日照7小时49分钟",
+"London daylight on December 21 is... A. 6 hours 58 minutes　B. 12 hours　C. 5 hours 49 minutes　D. 7 hours 49 minutes", size=22)
+f.ex("B2", "读图表", "B", "12月18日约有2,490万辆汽车",
+"Cars on December 18: about... A. 23 million　B. 24.9 million　C. 7 million", size=22)
+f.ex("B2", "读图表", "C", "七场比赛，其中四场在下午3点",
+"Matches at 3 p.m. on Boxing Day: ... A. seven　B. three　C. four", size=22)
+f.ex("B2", "读图表", "D", "全程628海里",
+"The Sydney to Hobart race is... A. 81 nautical miles　B. 100 nautical miles　C. 26 nautical miles　D. 628 nautical miles", size=22)
+f.ex("B2", "读图表", "A", "世界青年锦标赛1月5日结束",
+"The World Junior Championship ends on... A. Jan 5　B. Dec 26　C. Jan 3", size=22)
+f.ex("B2", "读图表", "D", "爱丁堡日照6小时58分钟",
+"Edinburgh daylight is... A. 7 hours 49 minutes　B. 24.9 million　C. 628 minutes　D. 6 hours 58 minutes", size=22)
+f.head("B　COMPREHENSION", 25)
+f.bridge("读第6版的文章，选出正确答案。")
+f.ex("B2", "选择题", "A", "同一个日期既是冬天也是夏天",
+"In December, the same date can mean... A. winter and summer　B. two winters　C. no season", size=22)
+f.ex("B2", "选择题", "B", "下午电视禁播保护球场的上座率",
+"The 3 p.m. blackout protects... A. television　B. the stadiums　C. the shops", size=22)
+f.ex("B2", "选择题", "C", "今年银行假日是12月28日星期一",
+"Britain takes its bank holiday on... A. Dec 25　B. Dec 26　C. Mon, Dec 28", size=22)
+f.ex("B2", "选择题", "B", "Wham!在2023年和2024年夺冠",
+"Wham! were Christmas Number One in... A. 2025　B. 2023 and 2024　C. 2020", size=22)
+f.ex("B2", "选择题", "B", "圣诞节当天英国没有火车运行",
+"On Christmas Day there are... A. many trains　B. no trains　C. night trains", size=22)
+f.ex("B2", "选择题", "A", "VOL.10会报道截稿后的变化",
+"What will VOL.10 carry? A. what changed after press time　B. the 2024 news　C. the 2023 news", size=22)
+f.head("C　SENTENCES", 25)
+f.bridge("用文章里的词完成句子。")
+f.ex("B2", "完成句子", "means", "mean → means",
+"The same date ___ winter and summer.", instr="填空")
+f.ex("B2", "完成句子", "protects", "protect → protects",
+"The blackout ___ the stadiums.", instr="填空")
+f.ex("B2", "完成句子", "falls", "fall → falls",
+"Boxing Day ___ on a Saturday this year.", instr="填空")
+f.ex("B2", "完成句子", "sail", "sail在这里的意思是乘船航行",
+"The yachts ___ 628 nautical miles to Hobart.", instr="填空")
+f.ex("B1", "完成句子", "begins", "begin → begins",
+"The Test ___ in summer heat.", instr="填空")
+f.ex("B1", "完成句子", "stops", "stop → stops",
+"A country ___ — and then it plays.", instr="填空")
+f.end_report()
+
+ix = COLX[3]
+v6 = Flow(p, [(ix, CW)], 200, 2560, tag="P6-col3")
+v6.box("WHY A BLACKOUT?", [
+("The Saturday 3 p.m. blackout is an old British rule: if every match were live on television, small stadiums would empty. So the 3 p.m. matches belong to the people in the seats — and the television matches come before and after.", "serif", False, INK, 21.5, 1.4),
+])
+v6.box("THREE DECEMBER NUMBERS", [
+("7 hours 49 minutes of daylight　24.9 million cars　628 nautical miles. Three numbers, one December.", "serif", False, INK, 21.5, 1.42),
+])
+v6.head("A CALENDAR, NOT A SEASON", 25)
+v6.para("The English-speaking world does not share a season. It shares a calendar — and on December 26, the calendar is full.", 22)
+v6.bridge("译注｜是日历，不是季节——12月26日在冬天也在夏天。")
+v6.head("WHAT IS A BANK HOLIDAY?", 25)
+v6.para("A bank holiday is a public holiday in Britain. When Christmas Day or Boxing Day falls on a weekend, the holiday moves to the next weekday — this year, Monday, December 28.", 22)
+v6.bridge("译注｜假期会挪，日期不会挪。")
+v6.end_report()
+p.foot(6)
+p.save(f"{OUT}/p6-deep.svg")
+print("P6 saved, exercises so far:", len(REG))
