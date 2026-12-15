@@ -17,8 +17,8 @@ nativeLabel: "简体中文"
 exercises: 150
 pages: 8
 pdf: 2026-w50-ru-zh-cn.pdf
-pdfBytes: 3067251
-pdfSha256: abae13dfd96e69f4453a00de7da50ad7b4c28f97b8019136f6118006a9c23e95
+pdfBytes: 1024410
+pdfSha256: e837ea6b32862256dd494bf35d974ddae6930c8ea902c7605e4fa6f5e6e99bb3
 discordThread: "1562312805938364477"
 draft: false
 ---
