@@ -132,7 +132,7 @@ for i, (q, cn, pg) in enumerate(quotes):
 py = 2404
 p.rect(MX, py, RIGHT - MX, 118, fill=CLOTH)
 p.text(MX + 28, py + 44, "LA PROSSIMA SETTIMANA　A PRÓXIMA SEMANA (VOL.8)", 24, "sans", True, "#cac8ba")
-p.para(MX + 28, py + 84, "I risultati della 15ª giornata e la classifica aggiornata; il vincitore di «Sarà Sanremo» e i 23 Big; i voti finali in commissione sulla manovra (16 dicembre); Natale al cinema (16 dicembre: «Avengers: Doomsday» e «Dune – Parte Tre»). E poi: le vostre lettere vere e i testi migliori della pagina 8. A lunedì!", 21, "serif", False, ONCLOTH, RIGHT - MX - 56, 1.36)
+p.para(MX + 28, py + 84, "I risultati della 15ª giornata e la classifica aggiornata; i due vincitori di «Sarà Sanremo» e i 25 Campioni; i voti finali in commissione sulla manovra (16 dicembre); Natale al cinema (16 dicembre: «Avengers: Doomsday» e «Dune – Parte Tre»). E poi: le vostre lettere vere e i testi migliori della pagina 8. A lunedì!", 21, "serif", False, ONCLOTH, RIGHT - MX - 56, 1.36)
 p.foot(7)
 p.save(f"{OUT}/p7-lingua.svg")
 print("P7 saved, exercises so far:", len(REG))
