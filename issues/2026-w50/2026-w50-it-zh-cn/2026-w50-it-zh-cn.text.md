@@ -36,13 +36,13 @@ L'Italia è testa di serie: nel sorteggio evita Francia, Belgio, Olanda, Germani
 
 E in campionato? La 13ª giornata regala gol: il Como batte 3–0 la Juventus, la Roma vince 4–0 con il Monza, l'Inter vince 4–0 con il Genoa. La Lazio vince 2–1 a Torino e resta capolista, con 35 punti. I risultati e la classifica sono a pagina 4.
 
-Lunedì 7 dicembre la Scala apre la stagione con «Otello»; venerdì 11 dicembre «Sarà Sanremo» sceglie il ventiquattresimo Campione. Benvenuti in una settimana di calcio, opera e canzoni!
+Lunedì 7 dicembre la Scala apre la stagione con «Otello»; venerdì 11 dicembre «Sarà Sanremo» ha scelto due Campioni in più: a Sanremo 2027 saranno venticinque. Benvenuti in una settimana di calcio, opera e canzoni!
 
 *译注｜il sorteggio，抽签：决定谁和谁交手。la testa di serie，种子队：小组中最强的队，不会遇到其他种子队。il girone，小组：预选赛中相互交手的队。*
 
-### IL GIRONE (TO-FILL)
+### IL GIRONE K
 
-Il girone sorteggiato sarà inserito prima della stampa: le avversarie, il calendario e la prima partita dell'Italia. TO-FILL.
+Domenica il sorteggio ha parlato: l'Italia è nel girone K con Bosnia-Erzegovina, Albania, Finlandia e Andorra. Le qualificazioni cominciano a marzo 2027, con partite di andata e ritorno, in casa e fuori.
 
 ### LA SETTIMANA IN CIFRE　数字看本周
 
@@ -158,7 +158,7 @@ La Prima è lunedì 7 dicembre, ore 18: «Otello» di Verdi. (Pagina 3)
 
 SANREMO
 
-«Sarà Sanremo» è venerdì 11 dicembre: sei finalisti, un posto. (Pagina 5)
+«Sarà Sanremo» è venerdì 11 dicembre: sei finalisti, due vincitori. (Pagina 5)
 
 MANOVRA
 
@@ -308,7 +308,7 @@ Al Nord, invece, Santa Lucia porta i doni ai bambini nella notte tra il 12 e il 
 
 ### TORINO FILM FESTIVAL
 
-Il Torino Film Festival, 44ª edizione, ha chiuso mercoledì 2 dicembre: i vincitori dei tre concorsi saranno inseriti prima della stampa. TO-FILL.
+Il Torino Film Festival, 44ª edizione, ha chiuso mercoledì 2 dicembre. Lungometraggi: miglior film «L'Espèce explosive» di Sarah Arnold; premio speciale della giuria a «Girl in the Night» di Luka Marčetić; migliori interpretazioni a Renate Reinsve e Helene Bjørnebye («Butterfly») e ad Alicia Vikander e Victoria Pedretti («The Last Day»); miglior sceneggiatura «Paradise». Documentari: miglior film «Dream of Another Summer» di Irene Bartolomé; premio speciale a «Les Survivants du Che». Cortometraggi: miglior film ex aequo «Qué tú hace, Sara?» e «Monochrome»; premio speciale a «Madre mía».
 
 ### BOOKCITY: IL BILANCIO
 
@@ -402,13 +402,13 @@ Dalla redazione sportiva de La Lucerna　Livello di lettura: B1
 
 La 13ª giornata regala gol e spettacolo: otto partite giocate, dal 27 al 29 novembre. La Lazio vince 2–1 a Torino e resta capolista con 35 punti. La Roma vince 4–0 con il Monza, l'Inter vince 4–0 con il Genoa, il Como batte 3–0 la Juventus.
 
-Gli altri: Venezia–Bologna 0–0, Frosinone–Parma 3–0, Udinese–Fiorentina 1–0, Sassuolo–Napoli 0–0 — due pareggi senza gol. Restano due partite, lunedì 30 novembre: Lecce–Atalanta 18.30, Cagliari–Milan 20.45. I risultati saranno inseriti (TO-FILL).
+Gli altri: Venezia–Bologna 0–0, Frosinone–Parma 3–0, Udinese–Fiorentina 1–0, Sassuolo–Napoli 0–0 — due pareggi senza gol. Lunedì 30 novembre le ultime due: Lecce–Atalanta 1–2 (Elmas e Krstović per l'Atalanta, Berisha per il Lecce) e Cagliari–Milan 0–1, gol di Rabiot all'8'. Il Milan sale a 30 punti, quarto; il Como è quinto con 29.
 
 E la 12ª giornata? Si è chiusa lunedì 23 novembre con Monza–Fiorentina 3–0: doppietta di Varela, al 45' su rigore e al 51', e gol di Robinson al 59'. Il Monza sale a 10 punti, la Fiorentina resta a 9.
 
 E adesso? La 14ª giornata si gioca dal 4 al 7 dicembre. Domenica 13 dicembre c'è il derby: Lazio–Roma alle 12.30, allo Stadio Olimpico; poi Napoli–Milan alle 20.45. La Roma, seconda a due punti, sogna la rimonta sulla Lazio capolista. Venerdì 11 dicembre la 15ª giornata comincia con Udinese–Frosinone, alle 20.45.
 
-E in Europa? La 5ª giornata di Champions è stata una festa per le italiane: Como–AEK Atene 1–0, Manchester City–Napoli 2–2, Inter–Stoccarda 2–0, Paris Saint-Germain–Roma 2–2. Il Como è terzo con 12 punti, l'Inter è 12ª con 9, la Roma è 25ª con 5, il Napoli è 28º con 4. La 6ª giornata è l'8 e il 9 dicembre. E in Coppa Italia? Martedì 1º dicembre Inter–Genoa, mercoledì 2 Como–Cremonese, giovedì 3 Juventus–Sassuolo: gara secca, chi vince va ai quarti; in caso di parità, direttamente ai rigori. I risultati saranno inseriti prima della stampa (TO-FILL). Domenica 6 dicembre, a Belfast, l'Italia scopre il girone di Euro 2028: i dettagli sono a pagina 1.
+E in Europa? La 5ª giornata di Champions è stata una festa per le italiane: Como–AEK Atene 1–0, Manchester City–Napoli 2–2, Inter–Stoccarda 2–0, Paris Saint-Germain–Roma 2–2. Il Como è terzo con 12 punti, l'Inter è 12ª con 9, la Roma è 25ª con 5, il Napoli è 28º con 4. La 6ª giornata è l'8 e il 9 dicembre. E in Coppa Italia? Martedì 1º dicembre Inter–Genoa, mercoledì 2 Como–Cremonese, giovedì 3 Juventus–Sassuolo: gara secca, chi vince va ai quarti. Risultati: Inter–Genoa 1–0 (Pavard), Como–Cremonese 0–2 (Fellipe Jack e Berti), Juventus–Sassuolo 2–1 (Douglas Luiz, autogol di Cabal, rigore di Kolo Muani). Inter, Cremonese e Juventus sono ai quarti di finale. Domenica 6 dicembre, a Belfast, l'Italia scopre il girone di Euro 2028: i dettagli sono a pagina 1.
 
 *讲解｜la capolista · il pareggio · la rimonta · il girone · i rigori.*
 
@@ -424,15 +424,15 @@ LA CLASSIFICA　DOPO 13 GIORNATE
 
 3. Inter — 32 punti
 
-4. Como — 29 punti
+4. Milan — 30 punti
 
-5. Milan — 27 punti
+5. Como — 29 punti
 
 6. Frosinone — 23 punti
 
 7. Juventus — 21 punti
 
-Dopo 8 partite della 13ª giornata; il Milan gioca lunedì 30 novembre a Cagliari (TO-FILL).
+Classifica completa dopo la 13ª giornata: lunedì 30 novembre il Milan ha vinto 1–0 a Cagliari.
 
 E TU?　说说你自己
 
@@ -528,15 +528,15 @@ ESERCIZI　第4版练习
 
 *LIVELLO B1　Sarà Sanremo　萨拉·圣雷莫*
 
-## Sarà Sanremo: sei voci, un posto
+## Sarà Sanremo: sei voci, due vincitori
 
 Dalla redazione de La Lucerna　Livello di lettura: B1
 
-Venerdì 11 dicembre, alle 21.30, su Rai 1, dal Teatro del Casinò di Sanremo, si gioca «Sarà Sanremo»: i sei finalisti cantano un brano inedito per l'unico posto tra i Campioni di Sanremo 2027. Vince chi sceglie la commissione musicale: non c'è il televoto.
+Venerdì 11 dicembre, alle 21.30, su Rai 1, dal Teatro del Casinò di Sanremo, si gioca «Sarà Sanremo»: i sei finalisti cantano un brano inedito per un posto tra i Campioni di Sanremo 2027. Decide la commissione musicale: non c'è il televoto. E la sorpresa: i vincitori sono stati due.
 
-I sei finalisti: Florinda con «Senza 'e te», Petit con «Sei tu», Santamarea con «Tutto questo mare dentro», Lens con «Che scemo», Nausica e l'Inganno con «Ancora», Primogenito con «Ho già le mie battaglie». Chi vince diventa il ventiquattresimo Campione di Sanremo 2027: gli altri ventitré li svela la stessa sera il direttore artistico Stefano De Martino.
+I sei finalisti: Florinda con «Senza 'e te», Petit con «Sei tu», Santamarea con «Tutto questo mare dentro», Lens con «Che scemo», Nausica e l'Inganno con «Ancora», Primogenito con «Ho già le mie battaglie». Hanno vinto ex aequo Primogenito e Santamarea, e il direttore artistico Stefano De Martino li ha ammessi entrambi: i Campioni di Sanremo 2027 saranno venticinque, non ventiquattro.
 
-Sanremo 2027 si tiene dal 16 al 20 febbraio, al Teatro Ariston. Il vincitore di venerdì e i 23 Big saranno inseriti prima della stampa (TO-FILL). E intanto gli italiani scommettono: al TotoFestival, il gioco dei pronostici, sono arrivate quasi 16.000 schedine in due settimane.
+Sanremo 2027 si tiene dal 16 al 20 febbraio, al Teatro Ariston. A febbraio Primogenito canterà «Una carezza a mano chiusa» e Santamarea «Chiamami temporale». I 23 Big svelati da De Martino: Salmo, Emma, Loredana Bertè, Centomilacarie, Gaia, Tamango, Annalisa, FreshMula, Paola&Chiara, Alfa, Sarah Toscano, Ghali, California, Tananai, Emma Nolde, Settembre, Jalisse, Rose Villain, 22Simba, The Kolors, Diodato, Lumiero e Achille Lauro. E intanto gli italiani scommettono: al TotoFestival, il gioco dei pronostici, sono arrivate quasi 16.000 schedine in due settimane.
 
 I più pronosticati? Emma Marrone, con il 30,7% delle schedine, poi Alfa con il 22,8% e i Jalisse con il 22,5%. Ma il verdetto vero arriva venerdì 11 dicembre.
 
@@ -560,7 +560,7 @@ I più pronosticati? Emma Marrone, con il 30,7% delle schedine, poi Alfa con il 
 
 I GIOVANI IN NUMERI
 
-Sanremo Giovani: sei finalisti, un posto tra i Big di Sanremo 2027.
+Sanremo Giovani: sei finalisti, due vincitori ex aequo tra i Big.
 
 «Sarà Sanremo»: venerdì 11 dicembre, ore 21.30, Rai 1.
 
@@ -584,7 +584,7 @@ ESERCIZI　第5版练习
 
 66. La finale «Sarà Sanremo» è... A. il 6 dicembre · B. l'11 dicembre · C. il 16 febbraio
 
-67. Il vincitore è scelto... A. dal televoto · B. dal pubblico · C. dalla commissione musicale
+67. I vincitori sono scelti... A. dal televoto · B. dal pubblico · C. dalla commissione musicale
 
 68. Sanremo 2027 si tiene... A. dal 16 al 20 febbraio · B. dal 6 al 10 dicembre · C. dal 24 al 28 novembre
 
@@ -594,19 +594,19 @@ ESERCIZI　第5版练习
 
 *用正文中的单词填空。注意有些词要用复数。*
 
-finalista · brano · commissione · vincitore · direttore · canzone
+finalista · brano · commissione · vincitori · direttore · canzone
 
 70. I sei ___ di Sanremo Giovani aspettano la finale. [填空]
 
 71. Ogni finalista canta un ___ nuovo. [填空]
 
-72. Il vincitore è scelto dalla ___ musicale. [填空]
+72. I vincitori sono scelti dalla ___ musicale. [填空]
 
-73. Il ___ diventa il 24º Campione di Sanremo 2027. [填空]
+73. I due ___ diventano Campioni di Sanremo 2027. [填空]
 
 74. Stefano De Martino è il ___ artistico di Sanremo. [填空]
 
-75. Sei giovani, sei ___, un solo posto. [填空]
+75. Sei giovani, sei ___, due vincitori. [填空]
 
 ### C　IL FUTURO
 
@@ -614,7 +614,7 @@ finalista · brano · commissione · vincitore · direttore · canzone
 
 76. Venerdì 11 dicembre noi ___ (vedere) la finale in televisione. [填空]
 
-77. A Sanremo ___ (esserci) un solo vincitore. [填空]
+77. A Sanremo ___ (esserci) due vincitori. [填空]
 
 78. I sei finalisti ___ (cantare) dal Teatro del Casinò. [填空]
 
@@ -624,7 +624,7 @@ finalista · brano · commissione · vincitore · direttore · canzone
 
 80. I finalisti di Sanremo Giovani sono sei. Vero o falso? [判断]
 
-81. Il vincitore è scelto dal televoto. Vero o falso? [判断]
+81. I vincitori sono scelti dal televoto. Vero o falso? [判断]
 
 82. Il Torino Film Festival chiude il 24 novembre. Vero o falso? [判断]
 
@@ -708,7 +708,7 @@ Juventus
 
 21
 
-Dopo 8 partite della 13ª giornata; Lecce–Atalanta e Cagliari–Milan si giocano lunedì 30 novembre.
+Classifica completa: lunedì 30 novembre Lecce–Atalanta 1–2 e Cagliari–Milan 0–1.
 
 IL RANKING UEFA
 
@@ -904,7 +904,7 @@ FRASI DELLA SETTIMANA　本周金句（逐字摘自本期文章）
 
 LA PROSSIMA SETTIMANA　下期预告 (VOL.8)
 
-I risultati della 15ª giornata e la classifica aggiornata; il vincitore di «Sarà Sanremo» e i 23 Big; i voti finali in commissione sulla manovra (16 dicembre); Natale al cinema (16 dicembre: «Avengers: Doomsday» e «Dune – Parte Tre»). E poi: le vostre lettere vere e i testi migliori della pagina 8. A lunedì!
+I risultati della 15ª giornata e la classifica aggiornata; i due vincitori di «Sarà Sanremo» e i 25 Campioni; i voti finali in commissione sulla manovra (16 dicembre); Natale al cinema (16 dicembre: «Avengers: Doomsday» e «Dune – Parte Tre»). E poi: le vostre lettere vere e i testi migliori della pagina 8. A lunedì!
 
 # Page 8
 
@@ -944,7 +944,7 @@ I risultati della 15ª giornata e la classifica aggiornata; il vincitore di «Sa
 
 126. «Il governo propone»... A. è già legge · B. non è ancora legge · C. è un errore
 
-127. Il vincitore di Sanremo Giovani è scelto... A. dal televoto · B. dalla commissione musicale · C. dal pubblico
+127. I vincitori di Sanremo Giovani sono scelti... A. dal televoto · B. dalla commissione musicale · C. dal pubblico
 
 128. Sant'Ambrogio è festa... A. in tutta Italia · B. solo a Milano · C. solo a Roma
 
@@ -1002,7 +1002,7 @@ Luca vive a Milano: lunedì 7 dicembre non va a scuola, è Sant'Ambrogio, e va a
 
 150. «La sera di Sanremo» Scrivi 80–100 parole: una sera davanti alla televisione, i finalisti, il tuo pronostico. [写作]
 
-范文：Venerdì 11 dicembre resto a casa e guardo «Sarà Sanremo» in televisione con mia sorella. Alle 21.30, dal Teatro del Casinò, sei giovani cantano per un solo posto tra i Big di Sanremo 2027. Io tifo per Florinda: la sua canzone «Senza 'e te» mi piace molto. Mia sorella, invece, preferisce Petit. Non c'è il televoto: decide solo la commissione musicale. Alle 23 il direttore artistico svela i 23 Big: io aspetto Emma Marrone, la più pronosticata al TotoFestival, con il 30,7% delle schedine. Una sera di musica, pronostici e risate.
+范文：Venerdì 11 dicembre resto a casa e guardo «Sarà Sanremo» in televisione con mia sorella. Alle 21.30, dal Teatro del Casinò, sei giovani cantano per un posto tra i Big di Sanremo 2027. Io tifo per Florinda: la sua canzone «Senza 'e te» mi piace molto. Mia sorella, invece, preferisce Petit. Non c'è il televoto: decide solo la commissione musicale. Alle 23 il direttore artistico svela i 23 Big: io aspetto Emma Marrone, la più pronosticata al TotoFestival, con il 30,7% delle schedine. Una sera di musica, pronostici e risate.
 
 *Una donna scrive una lettera: la scrittura è l'ultimo esercizio della settimana.*
 
@@ -1154,7 +1154,7 @@ RISPOSTE　参考答案 — 按版面分页排列，找到题号即可
 
 66. B — 决赛在12月11日周五。
 
-67. C — 胜者由音乐委员会选出，无电话投票。
+67. C — 两位胜者由音乐委员会选出，无电话投票。
 
 68. A — 圣雷莫2027于2月16–20日举办。
 
@@ -1164,9 +1164,9 @@ RISPOSTE　参考答案 — 按版面分页排列，找到题号即可
 
 71. brano — brano = 参赛歌曲
 
-72. commissione — commissione = 选出胜者的评委会
+72. commissione — commissione = 选出两位胜者的评委会
 
-73. vincitore — vincitore = 决赛胜者
+73. vincitori — vincitori = 决赛胜者
 
 74. direttore — direttore artistico = 艺术总监
 
@@ -1182,7 +1182,7 @@ RISPOSTE　参考答案 — 按版面分页排列，找到题号即可
 
 80. Vero — 圣雷莫青年组决赛选手有六位。
 
-81. Falso — 胜者由委员会选出，而非电话投票。
+81. Falso — 两位胜者由委员会选出，而非电话投票。
 
 82. Falso — 电影节于12月2日闭幕。
 
@@ -1280,7 +1280,7 @@ RISPOSTE　参考答案 — 按版面分页排列，找到题号即可
 
 126. B — 《政府提案》还不是法律。
 
-127. B — 胜者由委员会选出。
+127. B — 两位胜者由委员会选出。
 
 128. B — 圣安布罗西节只在米兰放假。
 

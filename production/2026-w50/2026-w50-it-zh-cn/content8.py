@@ -42,8 +42,8 @@ f.ex("B1", '单选', "B", '最终批准预计在12月30–31日之前出来。',
      "La manovra deve essere approvata entro... A. il 16 dicembre · B. il 30–31 dicembre · C. il 23 novembre", size=15.5, gap=1)
 f.ex("B2", '单选', "B", '《政府提案》还不是法律。',
      "«Il governo propone»... A. è già legge · B. non è ancora legge · C. è un errore", size=15.5, gap=1)
-f.ex("B1", '单选', "B", '胜者由委员会选出。',
-     "Il vincitore di Sanremo Giovani è scelto... A. dal televoto · B. dalla commissione musicale · C. dal pubblico", size=15.5, gap=1)
+f.ex("B1", '单选', "B", '两位胜者由委员会选出。',
+     "I vincitori di Sanremo Giovani sono scelti... A. dal televoto · B. dalla commissione musicale · C. dal pubblico", size=15.5, gap=1)
 f.ex("B1", '单选', "B", '圣安布罗西节只在米兰放假。',
      "Sant'Ambrogio è festa... A. in tutta Italia · B. solo a Milano · C. solo a Roma", size=15.5, gap=1)
 f.head("C　LEGGI E RISPONDI", 22, OLIVE, 5)
@@ -97,7 +97,7 @@ f.ex("B1", '单选', "A", '博尔查诺的小木屋有112个。',
      "— A Bolzano le casette sono ___. (A. 112 · B. 443)", size=15.5, gap=1)
 f.head("H　SCRIVI TU", 22, OLIVE, 5)
 MODELO = ("Venerdì 11 dicembre resto a casa e guardo «Sarà Sanremo» in televisione con mia sorella. "
-          "Alle 21.30, dal Teatro del Casinò, sei giovani cantano per un solo posto tra i Big di Sanremo 2027. "
+          "Alle 21.30, dal Teatro del Casinò, sei giovani cantano per un posto tra i Big di Sanremo 2027. "
           "Io tifo per Florinda: la sua canzone «Senza 'e te» mi piace molto. "
           "Mia sorella, invece, preferisce Petit. "
           "Non c'è il televoto: decide solo la commissione musicale. "
