@@ -17,8 +17,8 @@ f.ex("B1", "문장을 완성하기", "A", "7일 월요일은 Fuvest 둘째 날�
      "Na segunda, 7, é o segundo dia ___ . (A. da Fuvest · B. do Enem)", size=14.5, gap=0)
 f.ex("B1", "문장을 완성하기", "A", "13월 급여는 두 번에 나눠서 줘요: 11월과 12월.",
      "O 13º salário é pago em ___ parcelas. (A. duas · B. três)", size=14.5, gap=0)
-f.ex("B1", "문장을 완성하기", "B", "플라멩구는 81점으로 우승했어요.",
-     "O Flamengo é o campeão brasileiro de 2026 com ___ pontos. (A. 74 · B. 81)", size=14.5, gap=0)
+f.ex("B1", "문장을 완성하기", "B", "플라멩구는 82점으로 우승했어요.",
+     "O Flamengo é o campeão brasileiro de 2026 com ___ pontos. (A. 75 · B. 82)", size=14.5, gap=0)
 f.ex("B1", "문장을 완성하기", "A", "파우메이라스는 4번 우승했어요: 리베르타도레스 4회.",
      "O Palmeiras é o tetracampeão da Libertadores: ___ títulos. (A. 4 · B. 5)", size=14.5, gap=0)
 f.ex("B1", "문장을 완성하기", "B", "상파울루에서 가장 큰 트리는 57미터예요.",
@@ -38,7 +38,7 @@ f.ex("B1", "하나 고르기", "B", "정부안은 R$ 1.741을 예상해요. 공�
      "O salário mínimo previsto para 2027 é de... A. R$ 1.621 · B. R$ 1.741 · C. R$ 1.861", size=14.5, gap=0)
 f.ex("B1", "하나 고르기", "A", "결승은 몬테비데오에서 파우메이라스 × 에스투디안테스였어요.",
      "A final da Libertadores foi entre... A. Palmeiras e Estudiantes · B. Flamengo e Boca · C. Grêmio e Palmeiras", size=14.5, gap=0)
-f.ex("B1", "하나 고르기", "B", "스포티파이는 아직 Wrapped 2026 날짜를 발표하지 않았어요.",
+f.ex("B1", "하나 고르기", "A", "Spotify Wrapped 2026은 12월 2일에 나왔어요.",
      "O Spotify Wrapped 2026... A. já tem data oficial · B. ainda não tem data oficial · C. saiu em novembro", size=14.5, gap=0)
 f.ex("A2", "하나 고르기", "A", "대림 리스에는 촛불이 네 개 있어요: 보라색 세 개와 분홍색 한 개.",
      "A coroa do Advento tem... A. quatro velas · B. duas velas · C. dez velas", size=14.5, gap=0)
