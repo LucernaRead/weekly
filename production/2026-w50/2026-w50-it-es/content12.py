@@ -37,10 +37,10 @@ f = Flow(p, [(COLX[0], CW), (COLX[1], CW), (COLX[2], CW)], hy, 1828, tag="P1-hea
 f.para("Domenica 6 dicembre, alle 18, a Belfast, l'Italia scopre le avversarie: è il sorteggio delle qualificazioni a Euro 2028. Cinquantaquattro squadre, dodici gironi: le prime di ogni girone e le otto migliori seconde vanno alla fase finale, dal 9 giugno al 9 luglio 2028, in Inghilterra, Scozia, Galles e Irlanda.")
 f.para("L'Italia è testa di serie: nel sorteggio evita Francia, Belgio, Olanda, Germania, Spagna, Inghilterra, Portogallo, Danimarca, Norvegia, Croazia e Grecia. Le qualificazioni cominciano a marzo 2027 e finiscono a novembre: partite di andata e ritorno, in casa e fuori.")
 f.para("E in campionato? La 13ª giornata regala gol: il Como batte 3–0 la Juventus, la Roma vince 4–0 con il Monza, l'Inter vince 4–0 con il Genoa. La Lazio vince 2–1 a Torino e resta capolista, con 35 punti. I risultati e la classifica sono a pagina 4.")
-f.para("Lunedì 7 dicembre la Scala apre la stagione con «Otello»; venerdì 11 dicembre «Sarà Sanremo» sceglie il ventiquattresimo Campione. Benvenuti in una settimana di calcio, opera e canzoni!")
+f.para("Lunedì 7 dicembre la Scala apre la stagione con «Otello»; venerdì 11 dicembre «Sarà Sanremo» ha scelto due Campioni in più: a Sanremo 2027 saranno venticinque. Benvenuti in una settimana di calcio, opera e canzoni!")
 f.bridge("Nota — il sorteggio: el momento en que se decide quién juega contra quién. La testa di serie: el equipo más fuerte del grupo, que evita a los otros cabezas de serie. Il girone: el grupo de equipos.")
-f.head("IL GIRONE (TO-FILL)", 25)
-f.para("Il girone sorteggiato sarà inserito prima della stampa: le avversarie, il calendario e la prima partita dell'Italia. TO-FILL.", 23.5)
+f.head("IL GIRONE K", 25)
+f.para("Domenica il sorteggio ha parlato: l'Italia è nel girone K con Bosnia-Erzegovina, Albania, Finlandia e Andorra. Le qualificazioni cominciano a marzo 2027, con partite di andata e ritorno, in casa e fuori.", 23.5)
 f.box("LA SETTIMANA IN CIFRE", [
     ("54 — le squadre al sorteggio di Euro 2028", "serif", False, INK, 20.5, 1.35),
     ("12 — i gironi delle qualificazioni", "serif", False, INK, 20.5, 1.35),
@@ -131,7 +131,7 @@ p.rect(bx, 1874, CW, 430, fill=BOX)
 p.text(bx + 22, 1914, "IN BREVE　EN BREVE", 24, "sans", True, OLIVE)
 brefs = [
     ("SCALA", "La Prima es el lunes 7 de diciembre, ore 18: «Otello» di Verdi. (Pagina 3)"),
-    ("SANREMO", "«Sarà Sanremo» es el viernes 11 de diciembre: sei finalisti, un posto. (Pagina 5)"),
+    ("SANREMO", "«Sarà Sanremo» es el viernes 11 de diciembre: sei finalisti, due vincitori. (Pagina 5)"),
     ("MANOVRA", "Dal 9 dicembre i lavori riprendono in commissione. (Pagina 6)"),
 ]
 byy = 1944
