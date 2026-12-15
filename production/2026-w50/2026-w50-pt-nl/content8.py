@@ -17,8 +17,8 @@ f.ex("B1", "Zinnen aanvullen", "A", "Op maandag 7 is de tweede dag van de Fuvest
      "Na segunda, 7, é o segundo dia ___ . (A. da Fuvest · B. do Enem)", size=14.5, gap=0)
 f.ex("B1", "Zinnen aanvullen", "A", "De 13e maand wordt in twee delen betaald: november en december.",
      "O 13º salário é pago em ___ parcelas. (A. duas · B. três)", size=14.5, gap=0)
-f.ex("B1", "Zinnen aanvullen", "B", "Flamengo is kampioen met 81 punten.",
-     "O Flamengo é o campeão brasileiro de 2026 com ___ pontos. (A. 74 · B. 81)", size=14.5, gap=0)
+f.ex("B1", "Zinnen aanvullen", "B", "Flamengo is kampioen met 82 punten.",
+     "O Flamengo é o campeão brasileiro de 2026 com ___ pontos. (A. 75 · B. 82)", size=14.5, gap=0)
 f.ex("B1", "Zinnen aanvullen", "A", "Palmeiras is viervoudig kampioen: 4 Libertadores-titels.",
      "O Palmeiras é o tetracampeão da Libertadores: ___ títulos. (A. 4 · B. 5)", size=14.5, gap=0)
 f.ex("B1", "Zinnen aanvullen", "B", "De hoogste boom van São Paulo is 57 meter hoog.",
@@ -38,7 +38,7 @@ f.ex("B1", "Meerkeuze", "B", "Het plan voorziet R$ 1.741; het officiële bedrag 
      "O salário mínimo previsto para 2027 é de... A. R$ 1.621 · B. R$ 1.741 · C. R$ 1.861", size=14.5, gap=0)
 f.ex("B1", "Meerkeuze", "A", "De finale was Palmeiras × Estudiantes, in Montevideo.",
      "A final da Libertadores foi entre... A. Palmeiras e Estudiantes · B. Flamengo e Boca · C. Grêmio e Palmeiras", size=14.5, gap=0)
-f.ex("B1", "Meerkeuze", "B", "Spotify heeft de datum van Wrapped 2026 nog niet bekendgemaakt.",
+f.ex("B1", "Meerkeuze", "A", "Spotify Wrapped 2026 verscheen op 2 december.",
      "O Spotify Wrapped 2026... A. já tem data oficial · B. ainda não tem data oficial · C. saiu em novembro", size=14.5, gap=0)
 f.ex("A2", "Meerkeuze", "A", "De Adventskrans heeft vier kaarsen: drie paarse en één roze.",
      "A coroa do Advento tem... A. quatro velas · B. duas velas · C. dez velas", size=14.5, gap=0)
