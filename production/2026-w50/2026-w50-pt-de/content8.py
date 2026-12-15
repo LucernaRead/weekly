@@ -17,8 +17,8 @@ f.ex("B1", "Sätze vervollständigen", "A", "Am Montag, 7., ist der zweite Tag d
      "Na segunda, 7, é o segundo dia ___ . (A. da Fuvest · B. do Enem)", size=14.5, gap=0)
 f.ex("B1", "Sätze vervollständigen", "A", "Das 13. Monatsgehalt wird in zwei Raten gezahlt: November und Dezember.",
      "O 13º salário é pago em ___ parcelas. (A. duas · B. três)", size=14.5, gap=0)
-f.ex("B1", "Sätze vervollständigen", "B", "Flamengo ist Meister mit 81 Punkten.",
-     "O Flamengo é o campeão brasileiro de 2026 com ___ pontos. (A. 74 · B. 81)", size=14.5, gap=0)
+f.ex("B1", "Sätze vervollständigen", "B", "Flamengo ist Meister mit 82 Punkten.",
+     "O Flamengo é o campeão brasileiro de 2026 com ___ pontos. (A. 75 · B. 82)", size=14.5, gap=0)
 f.ex("B1", "Sätze vervollständigen", "A", "Palmeiras ist viermaliger Meister: 4 Libertadores-Titel.",
      "O Palmeiras é o tetracampeão da Libertadores: ___ títulos. (A. 4 · B. 5)", size=14.5, gap=0)
 f.ex("B1", "Sätze vervollständigen", "B", "Der größte Baum São Paulos ist 57 Meter hoch.",
@@ -38,7 +38,7 @@ f.ex("B1", "Multiple Choice", "B", "Der Gesetzentwurf sieht R$ 1.741 vor; der of
      "O salário mínimo previsto para 2027 é de... A. R$ 1.621 · B. R$ 1.741 · C. R$ 1.861", size=14.5, gap=0)
 f.ex("B1", "Multiple Choice", "A", "Das Finale war Palmeiras × Estudiantes, in Montevideo.",
      "A final da Libertadores foi entre... A. Palmeiras e Estudiantes · B. Flamengo e Boca · C. Grêmio e Palmeiras", size=14.5, gap=0)
-f.ex("B1", "Multiple Choice", "B", "Spotify hat das Datum von Wrapped 2026 noch nicht angekündigt.",
+f.ex("B1", "Multiple Choice", "A", "Spotify Wrapped 2026 ist am 2. Dezember erschienen.",
      "O Spotify Wrapped 2026... A. já tem data oficial · B. ainda não tem data oficial · C. saiu em novembro", size=14.5, gap=0)
 f.ex("A2", "Multiple Choice", "A", "Der Adventskranz hat vier Kerzen: drei lila und eine rosa.",
      "A coroa do Advento tem... A. quatro velas · B. duas velas · C. dez velas", size=14.5, gap=0)

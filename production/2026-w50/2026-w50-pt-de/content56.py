@@ -14,11 +14,11 @@ p.band("JOVENS", "A Lucerna", "NÍVEL B1 · A Fuvest e a CCXP")
 f = Flow(p, [(COLX[0], CW), (COLX[1], CW), (COLX[2], CW)], 200, 1560, tag="P5-main")
 f.title("Fuvest: a segunda fase é no domingo e na segunda", 32)
 f.byline("Da redação da Lucerna　Nível de leitura: B1")
-f.para("No domingo, 6, a final e a Fuvest no mesmo dia: a decisão da Copa do Brasil, no Mané Garrincha — e a segunda fase da Fuvest, o vestibular da USP. No domingo, 6, os candidatos fazem 10 questões discursivas de português e a redação, que valem 100 pontos; na segunda, 7, são 12 questões das matérias específicas, que também valem 100 pontos. Os portões abrem às 12h e fecham às 13h; a prova dura 4 horas. Os enunciados saem às 18h de cada dia. [TO-FILL: tema da redação da Fuvest, 2ª fase, 6 de dezembro]")
+f.para("No domingo, 6, a final e a Fuvest no mesmo dia: a decisão da Copa do Brasil, no Mané Garrincha — e a segunda fase da Fuvest, o vestibular da USP. No domingo, 6, os candidatos fazem 10 questões discursivas de português e a redação, que valem 100 pontos; na segunda, 7, são 12 questões das matérias específicas, que também valem 100 pontos. Os portões abrem às 12h e fecham às 13h; a prova dura 4 horas. Os enunciados saem às 18h de cada dia. O tema da redação foi «O ser humano é mortal, mas suas criações, nem sempre» — ou, à escolha do candidato, uma narrativa em primeira pessoa sobre G.H., de «A paixão segundo G.H.», de Clarice Lispector.")
 f.para("São cerca de 31,7 mil convocados para a segunda fase. A primeira fase foi no dia 1º de novembro, com 80 questões de múltipla escolha. Os locais saíram em 20 de novembro — e o local da segunda fase pode ser diferente do da primeira. As provas de competências específicas — Música, Artes Visuais e Artes Cênicas — são de 8 a 11 de dezembro. A primeira chamada sai em 26 de janeiro de 2027. E tem novidade: Fortaleza, no Ceará, é cidade de prova pela primeira vez.")
-f.para("E a Unesp também decide a semana: na segunda, 7, sai o resultado da primeira fase e os locais da segunda fase. A segunda fase é no domingo, 13, e na segunda, 14, com 36 questões discursivas e a redação, nas mesmas 35 cidades da primeira fase. São 65.706 candidatos para 5.850 vagas — e Medicina foi ampliada de 90 para 105 vagas. O resultado final sai em 27 de janeiro de 2027. [TO-FILL: resultado da 1ª fase da Unesp e locais da 2ª fase, 7 de dezembro]")
-f.para("E o fim de semana foi geek: a CCXP26, o maior festival de cultura pop do Brasil, foi de quinta, 3, a domingo, 6, no São Paulo Expo. Teve Elijah Wood e Christopher Lloyd, o painel dos 25 anos de «O Senhor dos Anéis» na sexta, 4, Samuel L. Jackson e Sylvester Stallone no sábado, 5 — e Marta, com o painel da Copa do Mundo Feminina, no domingo, 6. O sábado teve ingressos esgotados. [TO-FILL: destaques do encerramento da CCXP26, domingo 6]")
-f.para("E o Spotify Wrapped 2026? Ainda sem data oficial: o Spotify não anunciou a data até agora. A imprensa aposta na quarta, 2 de dezembro — é aposta, não anúncio. Desde 2021, o Wrapped sempre saiu numa quarta-feira, entre 29 de novembro e 4 de dezembro. A contagem cobre de 1º de janeiro a meados de novembro — o que você ouve depois disso não entra. [TO-FILL: data do Spotify Wrapped 2026, se o Spotify anunciar]")
+f.para("E a Unesp também decide a semana: na segunda, 7, saiu o resultado da primeira fase e os locais da segunda fase — a consulta é individual, na Área do Candidato da Vunesp, com CPF e senha; não há lista pública. A segunda fase é no domingo, 13, e na segunda, 14, com 36 questões discursivas e a redação, nas mesmas 35 cidades da primeira fase. São 65.706 candidatos para 5.850 vagas — e Medicina foi ampliada de 90 para 105 vagas. O resultado final sai em 27 de janeiro de 2027.")
+f.para("E o fim de semana foi geek: a CCXP26, o maior festival de cultura pop do Brasil, foi de quinta, 3, a domingo, 6, no São Paulo Expo. Teve Elijah Wood e Christopher Lloyd, o painel dos 25 anos de «O Senhor dos Anéis» na sexta, 4, Samuel L. Jackson no sábado, 5 — Sylvester Stallone cancelou a viagem na véspera, por causa das gravações da quinta temporada de «Tulsa King», e mandou um recado em vídeo — e Marta, com o painel da Copa do Mundo Feminina, no domingo, 6. O sábado teve ingressos esgotados. No domingo, o encerramento trouxe o painel da nova série de «Harry Potter», da HBO Max, com Nick Frost e Daniel Rigby, a prévia da terceira temporada de «Percy Jackson e os Olimpianos» e o show de Emicida com a Crunchyroll. A CCXP26 reuniu 300 mil pessoas — e a edição de 2027 já tem data: de 2 a 5 de dezembro.")
+f.para("E o Spotify Wrapped 2026? Saiu na quarta, 2 de dezembro — a data oficial, enfim. No mundo, o artista mais ouvido foi Bad Bunny, pela quinta vez; a música mais ouvida foi «End of Beginning», de Djo. No Brasil, o artista mais ouvido foi MC Ryan SP. A contagem cobre de 1º de janeiro a 15 de novembro — o que você ouve depois disso não entra.")
 f.box("O PLANO DA FUVEST", [
     ("1. Confira o seu local de prova antes do domingo", "serif", False, INK, 21, 1.36),
     ("2. Leve documento com foto e caneta preta", "serif", False, INK, 21, 1.36),
@@ -43,7 +43,7 @@ yy3 += 52
 for t in facts:
     yy3 = p.para(ix + 22, yy3 + 21, t, 21.5, "serif", False, INK, CW - 44, 1.42) + 12
 ey3 = sy3 + sh + 26
-etvous = "E você? Vai fazer a Fuvest no domingo — ou vai à CCXP? Schreiben Sie zwei Sätze auf Portugiesisch."
+etvous = "E você? Você fez a Fuvest no domingo — ou foi à CCXP? Schreiben Sie zwei Sätze auf Portugiesisch."
 eh = 62 + len(wrap(etvous, "serif", False, 21.5, CW - 44)) * 30.5 + 12 + 20
 p.rect(ix, ey3, CW, eh, fill="#f0eee5")
 yy3 = ey3 + 16
@@ -73,7 +73,7 @@ e.ex("B1", "Multiple Choice", "A", "Die Unesp hat 65.706 Bewerber für 5.850 Pl�
      "A Unesp tem... A. 65.706 candidatos para 5.850 vagas · B. 31,7 mil candidatos · C. 80 vagas", size=20, gap=8)
 e.ex("B1", "Multiple Choice", "A", "Die CCXP26 ging von Donnerstag, 3., bis Sonntag, 6.",
      "A CCXP26 foi... A. de quinta, 3, a domingo, 6 · B. só no sábado · C. em janeiro", size=20, gap=8)
-e.ex("B1", "Multiple Choice", "B", "Spotify hat das Datum nicht angekündigt; die Presse tippt auf den 2. Dezember.",
+e.ex("B1", "Multiple Choice", "A", "Spotify Wrapped 2026 ist am Mittwoch, 2. Dezember, erschienen.",
      "O Spotify Wrapped 2026... A. já tem data oficial: 2 de dezembro · B. ainda não tem data oficial · C. saiu em novembro", size=20, gap=8)
 e.head("B　AS PALAVRAS DO TEXTO", 25)
 e.bridge("Verwenden Sie die Wörter aus dem Kasten.")
@@ -99,11 +99,11 @@ e.ex("B1", "Sätze vervollständigen", "farão", "fazer, Futur, eles-Form: farã
 e.ex("B2", "Sätze vervollständigen", "sairá", "sair, Futur: sairá",
      "A primeira chamada ___ (sair) no dia 26 de janeiro.", instr="Ergänzen Sie", size=20, gap=8)
 e.ex("B2", "Sätze vervollständigen", "sairá", "sair, Futur: sairá",
-     "O resultado da Unesp ___ (sair) na segunda, 7.", instr="Ergänzen Sie", size=20, gap=8)
+     "O resultado final da Unesp ___ (sair) em 27 de janeiro de 2027.", instr="Ergänzen Sie", size=20, gap=8)
 e.head("D　VERDADEIRO OU FALSO?", 25)
 e.ex("B1", "Richtig oder falsch", "Verdadeiro", "Richtig: Die zweite Phase hat zwei Prüfungstage.",
      "A segunda fase da Fuvest tem dois dias de prova. Verdadeiro ou falso?", instr="Richtig oder falsch?", size=20, gap=8)
-e.ex("B1", "Richtig oder falsch", "Falso", "Falsch: Spotify hat das offizielle Datum noch nicht angekündigt.",
+e.ex("B1", "Richtig oder falsch", "Verdadeiro", "Richtig: Spotify Wrapped 2026 ist am 2. Dezember erschienen.",
      "O Spotify já anunciou a data oficial do Wrapped 2026. Verdadeiro ou falso?", instr="Richtig oder falsch?", size=20, gap=8)
 e.ex("B2", "Richtig oder falsch", "Falso", "Falsch: Die CCXP26 ging von Donnerstag, 3., bis Sonntag, 6.",
      "A CCXP26 foi só no sábado, 5. Verdadeiro ou falso?", instr="Richtig oder falsch?", size=20, gap=8)
