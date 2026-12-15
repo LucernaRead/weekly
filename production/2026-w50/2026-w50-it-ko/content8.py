@@ -42,8 +42,8 @@ f.ex("B1", '객관식', "B", '최종 승인은 12월 30–31일 안에 나올 �
      "La manovra deve essere approvata entro... A. il 16 dicembre · B. il 30–31 dicembre · C. il 23 novembre", size=15.5, gap=1)
 f.ex("B2", '객관식', "B", '«정부가 제안한다»는 아직 법률이 아니에요.',
      "«Il governo propone»... A. è già legge · B. non è ancora legge · C. è un errore", size=15.5, gap=1)
-f.ex("B1", '객관식', "B", '우승자는 위원회가 뽑아요.',
-     "Il vincitore di Sanremo Giovani è scelto... A. dal televoto · B. dalla commissione musicale · C. dal pubblico", size=15.5, gap=1)
+f.ex("B1", '객관식', "B", '우승자 두 명은 위원회가 뽑아요.',
+     "I vincitori di Sanremo Giovani sono scelti... A. dal televoto · B. dalla commissione musicale · C. dal pubblico", size=15.5, gap=1)
 f.ex("B1", '객관식', "B", '성 암브로시오 축일은 밀라노에서만 공휴일이에요.',
      "Sant'Ambrogio è festa... A. in tutta Italia · B. solo a Milano · C. solo a Roma", size=15.5, gap=1)
 f.head("C　LEGGI E RISPONDI", 22, OLIVE, 5)
@@ -97,7 +97,7 @@ f.ex("B1", '객관식', "A", '볼차노 가판은 112개예요.',
      "— A Bolzano le casette sono ___. (A. 112 · B. 443)", size=15.5, gap=1)
 f.head("H　SCRIVI TU", 22, OLIVE, 5)
 MODELO = ("Venerdì 11 dicembre resto a casa e guardo «Sarà Sanremo» in televisione con mia sorella. "
-          "Alle 21.30, dal Teatro del Casinò, sei giovani cantano per un solo posto tra i Big di Sanremo 2027. "
+          "Alle 21.30, dal Teatro del Casinò, sei giovani cantano per un posto tra i Big di Sanremo 2027. "
           "Io tifo per Florinda: la sua canzone «Senza 'e te» mi piace molto. "
           "Mia sorella, invece, preferisce Petit. "
           "Non c'è il televoto: decide solo la commissione musicale. "
