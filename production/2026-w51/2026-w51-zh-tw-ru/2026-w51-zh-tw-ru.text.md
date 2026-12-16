@@ -1385,51 +1385,11 @@ LINE
 
 Погода
 
-（待補）
 
-截至
 
-12
+中央氣象署一週預報：12月14–15日鋒面通過、東北季風增強，北部轉涼有雨；16日季風減弱、天氣最穩定；17–18日水氣再增；19日下半天另一波鋒面到，20日最冷，北部低溫下探14度以下，可能成為入冬首波大陸冷氣團。
 
-月
-
-7
-
-日，台北還沒有首波大陸冷
-
-氣團。預報說
-
-12
-
-月
-
-14
-
-日前後有降溫訊
-
-號，但強度未必達到冷氣團標準。
-
-12
-
-月
-
-14
-
-日到
-
-20
-
-日逐日氣溫，待中央氣象
-
-署一週預報公布後補上。
-
-No cold air mass yet as of Dec 7. A
-
-cooling signal is expected around Dec
-
-14. Daily temperatures Dec 14-20:
-
-TO-FILL after the CWA weekly forecast.
+The CWA weekly forecast: a front and a stronger north-east monsoon cool the north on Dec 14–15; Dec 16 is the most stable day; moisture returns Dec 17–18; another front arrives late on Dec 19, and Dec 20 is the coldest day, with northern lows below 14°C — possibly the season's first cold air mass.
 
 繁體中文週報
 

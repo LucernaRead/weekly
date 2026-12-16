@@ -17,8 +17,8 @@ nativeLabel: "Русский"
 exercises: 150
 pages: 8
 pdf: 2026-w51-zh-tw-ru.pdf
-pdfBytes: 2341029
-pdfSha256: 5b3771318ab07a3628a6486a27566ae3e76bc4e2ee64ca61db460de9757a3c12
+pdfBytes: 1775789
+pdfSha256: e9f9b94a88b95df0ca44625a034e21c2033c417c5510a3bfd10a383c28490577
 discordThread: "1562312921759875144"
 draft: false
 ---
