@@ -23,9 +23,9 @@ moth(p, 975, 420)
 # dark band: SPOTY
 p.rect(MX, 470, RIGHT - MX, 118, fill=CLOTH)
 p.text(MX + 30, 524, "SUNDAY NIGHT, BRITAIN VOTES!", 46, "sans", True, ONCLOTH)
-p.text(MX + 30, 568, "Sports Personality of the Year, live from Salford — and the shortlist comes out on Monday.", 25, "serif", False, "#cac8ba")
+p.text(MX + 30, 568, "Sports Personality of the Year, live from Salford — and Harry Kane is the winner.", 25, "serif", False, "#cac8ba")
 p.text(RIGHT - 30, 524, "SPOTY　Domingo, 13 de diciembre", 27, "sans", True, GOOSE, anchor="end")
-p.text(RIGHT - 30, 568, "El ganador se indicará antes de la impresión", 18, "sans", False, GOOSE, anchor="end")
+p.text(RIGHT - 30, 568, "El ganador: Harry Kane", 18, "sans", False, GOOSE, anchor="end")
 
 # ---- headline (span cols 0-2) ----
 hy = 590
@@ -35,15 +35,15 @@ p.text(MX, hy + 28, "By The Lucerna newsroom　Reading level: A2", 17, "sans", F
 hy += 48
 f = Flow(p, [(COLX[0], CW), (COLX[1], CW), (COLX[2], CW)], hy, 1828, tag="P1-headline")
 f.para("On Sunday, December 13, at 5:45 p.m., Britain votes for its Sports Personality of the Year. The show is live from Salford, on BBC One and iPlayer. Five of the nine awards are decided by the public — including the big one, Sports Personality of the Year itself. On Sunday night, Britain votes — and the whole country watches.")
-f.para("The shortlist comes out on Monday, December 7 — the first day of this week. The names are not known yet at press time. But the contenders are already talked about: Harry Kane, who won the Ballon d'Or this year; Amy Hunt, a four-gold European champion; Josh Kerr, the 3:42.66 world-record miler; Matt Weston, a double Winter Olympic champion; Luke Littler, the darts star; and Rory McIlroy, who won the Masters for the second year in a row.")
-f.para("There is a new award this year: BBC Men's Footballer of the Year. The five names are already out: Jude Bellingham, Harry Kane, Kylian Mbappé, Rodri and Lamine Yamal. Voting closed on Friday, November 27, at 9 a.m. The winner is announced at the ceremony.")
-f.box("THE WINNER — TO BE FILLED IN", [
-("The SPOTY shortlist is revealed on Monday, December 7; the winner is announced on Sunday, December 13. Both will be filled in here before printing. 【TO-FILL T1】", "serif", False, INK, 20.5, 1.35),
+f.para("The shortlist came out on Monday, December 7 — the first day of this week. The six names were: Harry Kane, who won the Ballon d'Or this year; Amy Hunt, a four-gold European champion; Josh Kerr, the 3:42.66 world-record miler; Matt Weston, a double Winter Olympic champion; Luke Littler, the darts star; and Rory McIlroy, who won the Masters for the second year in a row.")
+f.para("There is a new award this year: BBC Men's Footballer of the Year. The five names are already out: Jude Bellingham, Harry Kane, Kylian Mbappé, Rodri and Lamine Yamal. Voting closed on Friday, November 27, at 9 a.m. The winner was announced at the ceremony: Harry Kane.")
+f.box("THE WINNER", [
+("The shortlist, revealed on Monday, December 7, was Amy Hunt, Harry Kane, Josh Kerr, Luke Littler, Rory McIlroy and Matt Weston. On Sunday, December 13, Harry Kane won; Amy Hunt was second and Matt Weston third.", "serif", False, INK, 20.5, 1.35),
 ], tsize=20.5, gap=8)
-f.para("Also this week: on Saturday, December 12, at 6:30 p.m., Strictly Come Dancing has its semi-final — two dances for every couple. The semi-final list comes out on Sunday night, December 6. Page 5 has the dancers.")
-f.para("And on Monday, December 7, the jungle ends — or does it? The listings say the final of I'm a Celebrity is on Monday night at 9 p.m., but ITV has not confirmed the date.")
-f.box("THE JUNGLE — TO BE FILLED IN", [
-("The final is listed for Monday, December 7, at 9 p.m. on ITV1, but ITV has not confirmed the date. The date and the winner will be filled in here before printing. 【TO-FILL T3】", "serif", False, INK, 20.5, 1.35),
+f.para("Also this week: on Saturday, December 12, at 6:30 p.m., Strictly Come Dancing has its semi-final — two dances for every couple. The semi-final list came out on Sunday night, December 6. Page 5 has the dancers.")
+f.para("And on Monday, December 7, the jungle ended. The final of I'm a Celebrity was on Monday night at 9 p.m. on ITV1.")
+f.box("THE JUNGLE", [
+("The final was on Monday, December 7, at 9 p.m. on ITV1. Wayne Rooney won and was crowned King of the Jungle; Chloe Burrows was second and Leigh Francis third.", "serif", False, INK, 20.5, 1.35),
 ], tsize=20.5, gap=8)
 f.bridge("Nota: to vote = elegir; a shortlist = la lista de finalistas.")
 f.head("TRY IT NOW", 25, gap=8)
@@ -118,13 +118,13 @@ iy = 1874
 ix, iw = span_x(0, 2)
 image(p, "spoty.jpg", ix, iy, iw, 320)
 caption(p, ix, iy + 320, iw,
-"The SPOTY trophy — a silver television camera on a tripod. On Sunday night, one sports star lifts it in Salford.",
+"The SPOTY trophy — a silver television camera on a tripod. On Sunday night, Harry Kane won it.",
 "Parrot of Doom — public domain, via Wikimedia Commons")
 # col 2 mini feature
 f2 = Flow(p, [(COLX[2], CW)], 1874, 2300, tag="P1-countries")
 f2.head("ONE WEEK, THREE FINALS", 25)
-f2.para("Sunday night is SPOTY. Saturday night is Strictly. Monday night is the jungle — if the listings are right. Three finals, seven days, one week.", 22.5)
-f2.para("And the shortlist? It comes out on Monday, December 7 — the first day of the week. The names will be filled in before printing.", 22.5)
+f2.para("Sunday night is SPOTY. Saturday night is Strictly. Monday night is the jungle. Three finals, seven days, one week.", 22.5)
+f2.para("And the shortlist? It came out on Monday, December 7 — the first day of the week: Hunt, Kane, Kerr, Littler, McIlroy and Weston.", 22.5)
 f2.end_report()
 # col 3 IN BRIEF
 bx = COLX[3]
