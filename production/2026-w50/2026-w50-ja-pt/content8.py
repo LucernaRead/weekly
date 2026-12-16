@@ -34,8 +34,8 @@ f.ex("A2", "escolha múltipla", "A", "Foram nomeadas 30 palavras da moda",
      "流行語のノミネートは何語ですか。 A. 30語　B. 10語　C. 42組", size=13.8, gap=0)
 f.ex("B1", "escolha múltipla", "B", "Palavras da Sanseido: 1 de dezembro, 19 h",
      "三省堂の新語の発表は、12月1日の何時ですか。 A. 午後2時　B. 夜7時　C. 朝9時", size=13.8, gap=0)
-f.ex("B1", "escolha múltipla", "C", "O bônus de dezembro dos funcionários é de 2,375 meses",
-     "公務員の12月期のボーナスは何か月分ですか。 A. 3.0か月　B. 4.70か月　C. 2.375か月", size=13.8, gap=0)
+f.ex("B1", "escolha múltipla", "C", "O bônus de dezembro dos funcionários é de 2,335 meses",
+     "公務員の12月期のボーナスは何か月分ですか。 A. 3.0か月　B. 4.70か月　C. 2.335か月", size=13.8, gap=0)
 f.ex("A2", "escolha múltipla", "A", "Um cartão de Ano Novo custa 85 ienes",
      "年賀状は、1枚いくらですか。 A. 85円　B. 63円　C. 300円", size=13.8, gap=0)
 f.ex("B1", "escolha múltipla", "B", "A final do GP é em Chongqing, na China",
