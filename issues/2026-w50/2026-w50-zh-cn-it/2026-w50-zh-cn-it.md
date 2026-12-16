@@ -17,8 +17,8 @@ nativeLabel: "Italiano"
 exercises: 150
 pages: 8
 pdf: 2026-w50-zh-cn-it.pdf
-pdfBytes: 2600080
-pdfSha256: 6f3dacfb69fb0f56bd4e3d7bd541d6fa758305a1b61e3806987c009dc92b5b72
+pdfBytes: 1451819
+pdfSha256: e438ed760fa4706dd63a8b7ae071f81481ad36717377b85539bc0639e07152da
 discordThread: "1562312827774042172"
 draft: false
 ---
