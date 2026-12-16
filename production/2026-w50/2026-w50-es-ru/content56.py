@@ -122,10 +122,10 @@ f.para("El resultado de aquella noche es provisional. El recuento oficial dura c
 f.para("España no suma los votos en una sola lista nacional: cada provincia reparte sus escaños por separado, con el método D'Hondt. Un partido necesita, en cada provincia, al menos el 3% de los votos para entrar en el reparto. El Congreso tiene 350 diputados. La mayoría absoluta son 176 escaños: quien los tiene, gobierna solo; quien no los tiene, tiene que pactar.")
 f.para("La participación fue histórica: a las 18:00 ya había votado el 68,2% del censo, unos 15 puntos más que a la misma hora en 2023. Y la noche electoral terminó con un gesto: el presidente Sánchez llamó a Feijóo para felicitarle por la victoria. Leer un resultado es leer también su fecha.")
 f.para("Y mientras se cuenta, el tiempo: diciembre empieza estable y algo más cálido de lo normal, según AEMET, con nieblas matinales densas en el interior y pocas lluvias. Para la semana del 7 al 13, las temperaturas bajarían a valores propios de la época.")
-f.box("EL RESULTADO — [TO-FILL]", [
-    ("[TO-FILL — RESULTADO OFICIAL DEL 29-N] Escrutinio general, del 4 al 7 de diciembre; fuente: Junta Electoral Central / Ministerio del Interior.", "serif", False, INK, 20.5, 1.35),
-    ("Participación: [TO-FILL] · PP: [TO-FILL] votos / [TO-FILL] escaños · PSOE: [TO-FILL] / [TO-FILL]", "serif", False, INK, 20.5, 1.35),
-    ("Vox: [TO-FILL] / [TO-FILL] · Frente Amplio: [TO-FILL] / [TO-FILL] · ¿Mayoría absoluta (176)? [TO-FILL]", "serif", False, INK, 20.5, 1.35),
+f.box("EL RESULTADO — PP, 132 escaños", [
+    ("Resultado oficial del 29-N: escrutinio general, del 4 al 7 de diciembre, con el voto exterior, y proclamación de electos; fuente: Junta Electoral Central / Ministerio del Interior.", "serif", False, INK, 20.5, 1.35),
+    ("Participación: 79,52 % · PP: 9.203.551 votos / 132 escaños · PSOE: 8.168.941 / 117", "serif", False, INK, 20.5, 1.35),
+    ("Vox: 4.555.225 / 52 · Frente Amplio: 1.434.767 / 10 · ¿Mayoría absoluta (176)? No: PP + Vox + UPN-PP = 186", "serif", False, INK, 20.5, 1.35),
 ])
 f.end_report()
 
