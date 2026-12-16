@@ -1409,53 +1409,11 @@ Weer
 
 Weather
 
-（待補）
 
-截至
 
-12
+中央氣象署一週預報：12月14–15日鋒面通過、東北季風增強，北部轉涼有雨；16日季風減弱、天氣最穩定；17–18日水氣再增；19日下半天另一波鋒面到，20日最冷，北部低溫下探14度以下，可能成為入冬首波大陸冷氣團。
 
-月
-
-7
-
-日，台北還沒有首波大陸冷
-
-氣團。預報說
-
-12
-
-月
-
-14
-
-日前後有降溫訊
-
-號，但強度未必達到冷氣團標準。
-
-12
-
-月
-
-14
-
-日到
-
-20
-
-日逐日氣溫，待中央氣象
-
-署一週預報公布後補上。
-
-Nog geen koufront op 7 december. Rond
-
-14 december wordt afkoeling verwacht.
-
-Dagtemperaturen 14–20 december:
-
-TO-FILL nadat het weekbericht van het
-
-CWA is verschenen.
+Weekbericht van het CWA: een front en een sterkere noordoostmoesson koelen het noorden op 14–15 december; 16 december is het stabielst; op 17–18 december keert vocht terug; op 19 december laat komt een nieuw front en 20 december is het koudst, met minima in het noorden onder 14 °C — mogelijk de eerste koude luchtmassa van het seizoen.
 
 繁體中文週報
 

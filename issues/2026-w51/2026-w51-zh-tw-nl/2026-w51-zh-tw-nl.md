@@ -17,8 +17,8 @@ nativeLabel: "Nederlands"
 exercises: 150
 pages: 8
 pdf: 2026-w51-zh-tw-nl.pdf
-pdfBytes: 2119785
-pdfSha256: ec963ca2c69a6e95d4a01bf1c2f03d173faa4b0e42dc07490833183021d46362
+pdfBytes: 1547876
+pdfSha256: 6f3b840326b14718dd869ee65d02dae476a579ff4909a7bf8ab6e8dd1a1a8415
 discordThread: "1562312921759875144"
 draft: false
 ---
