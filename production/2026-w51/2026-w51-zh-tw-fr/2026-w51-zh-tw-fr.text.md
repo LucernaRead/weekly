@@ -1375,55 +1375,11 @@ LINE est-il lié ? Écris-nous !
 
 Météo
 
-（待補）
 
-截至
 
-12
+中央氣象署一週預報：12月14–15日鋒面通過、東北季風增強，北部轉涼有雨；16日季風減弱、天氣最穩定；17–18日水氣再增；19日下半天另一波鋒面到，20日最冷，北部低溫下探14度以下，可能成為入冬首波大陸冷氣團。
 
-月
-
-7
-
-日，台北還沒有首波大陸冷
-
-氣團。預報說
-
-12
-
-月
-
-14
-
-日前後有降溫訊
-
-號，但強度未必達到冷氣團標準。
-
-12
-
-月
-
-14
-
-日到
-
-20
-
-日逐日氣溫，待中央氣象
-
-署一週預報公布後補上。
-
-Pas encore de masse d'air froid au 7 déc.
-
-Un signal de refroidissement est attendu
-
-vers le 14 déc. Températures
-
-quotidiennes du 14 au 20 déc. : TO-FILL
-
-après la prévision hebdomadaire du
-
-CWA.
+Prévision hebdomadaire du CWA : un front et une mousson de nord-est plus forte refroidissent le nord les 14–15 déc. ; le 16 est le jour le plus stable ; l'humidité revient les 17–18 ; un autre front arrive le 19 en fin de journée, et le 20 est le jour le plus froid, avec des minimales sous 14 °C dans le nord — peut-être la première masse d'air froid de la saison.
 
 繁體中文週報
 
