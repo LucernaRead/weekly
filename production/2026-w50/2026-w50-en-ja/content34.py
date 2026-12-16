@@ -102,9 +102,9 @@ f.byline("By The Lucerna newsroom　Reading level: B1")
 f.para("Sunday, November 29, was final day. At Twickenham, France beat South Africa 40–34 in the first Nations Championship final. South Africa fought back — and led late in the game. Then, in the 85th minute, Theo Attissogbe scored the winning try from an uncontested scrum. Four tries each. France led 20–3 at half-time — and still had to win it in the 85th minute.")
 f.para("The final weekend had six games, all at Twickenham. On Friday, November 27, Italy beat Fiji 23–21 and Ireland beat Australia 38–14. On Saturday, Wales beat Japan 40–10 — and England played New Zealand for third place, and lost 8–26. On Sunday, Argentina beat Scotland 34–26. France take the world Number One ranking from South Africa — just before the 2027 Rugby World Cup.")
 f.para("And there is more football news — for 2035. On Monday, November 23, FIFA confirmed it: England, Northern Ireland, Scotland and Wales will host the 2035 Women's World Cup together. It is the first football World Cup in the UK since 1966. The bid was called “All Together”. It was the only bid, and it passed by acclamation — everybody agreed. FIFA rated the bid 4.3 out of 5. The tournament will have 48 teams, and 19 to 22 stadiums in 16 cities — including Wembley, the Emirates, Tottenham Hotspur Stadium, the Etihad, St James' Park and Old Trafford. 2035 — start counting.")
-f.para("The league does not stop. Matchweek 15 is Saturday, December 12, to Monday, December 14. On Saturday: Fulham play Brentford, Ipswich play Newcastle, Liverpool play Leeds at 3 p.m. — and at 5:30 p.m., the big one: Manchester City play Chelsea. On Sunday: Arsenal play Bournemouth, Brighton play Everton, Sunderland play Nottingham Forest at 2 p.m., Coventry play Aston Villa at 4:30 p.m. — and at 7 p.m., Crystal Palace play Manchester United. On Monday, Hull play Spurs at 8 p.m. The results will be filled in before printing.")
-f.box("MATCHWEEK 15 — TO BE FILLED IN", [
-("Matchweek 15 is played on December 12–14, after this issue goes to press. The results will be filled in here before printing. 【TO-FILL T4】", "serif", False, INK, 20.5, 1.35),
+f.para("The league does not stop. Matchweek 15 is Saturday, December 12, to Monday, December 14. On Saturday: Fulham play Brentford, Ipswich play Newcastle, Liverpool play Leeds at 3 p.m. — and at 5:30 p.m., the big one: Manchester City play Chelsea. On Sunday: Arsenal play Bournemouth, Brighton play Everton, Sunderland play Nottingham Forest at 2 p.m., Coventry play Aston Villa at 4:30 p.m. — and at 7 p.m., Crystal Palace play Manchester United. On Monday, Hull play Spurs at 8 p.m. The Saturday and Sunday results are in the box below.")
+f.box("MATCHWEEK 15 RESULTS", [
+("Saturday: Fulham 0–2 Brentford, Ipswich 0–3 Newcastle, Liverpool 0–0 Leeds, Manchester City 3–3 Chelsea. Sunday: Arsenal 4–1 Bournemouth, Brighton 2–1 Everton, Sunderland 2–2 Nottingham Forest, Coventry 0–6 Aston Villa, Crystal Palace 2–1 Manchester United. Hull play Tottenham on Monday night, outside this edition's week.", "serif", False, INK, 20.5, 1.35),
 ], tsize=20.5)
 f.para("One more date: the World Darts Championship starts on Friday, December 11, at Alexandra Palace in London. Page 5 has the darts — and the 19-year-old who wants to win it for the third time in a row.")
 f.box("WHY TWICKENHAM?", [
@@ -164,10 +164,10 @@ cy4 = caption(p, ix, 670, CW, "The crowd at Wembley for the 1923 FA Cup final �
 "Unknown author — public domain, via Wikimedia Commons")
 v4 = Flow(p, [(ix, CW)], int(cy4) + 18, 2560, tag="P4-col3")
 v4.box("MATCHWEEK 15", [
-("Sat Dec 12: Liverpool–Leeds 15:00, Man City–Chelsea 17:30.", "serif", False, INK, 21.5, 1.42),
-("Sun Dec 13: Sunderland–Forest 14:00, Coventry–Villa 16:30, Palace–Man Utd 19:00.", "serif", False, INK, 21.5, 1.42),
-("Mon Dec 14: Hull–Spurs 20:00. Results to be filled in.", "serif", False, INK, 21.5, 1.42),
-("Also: Fulham–Brentford, Ipswich–Newcastle, Arsenal–Bournemouth, Brighton–Everton.", "serif", False, INK, 21.5, 1.42),
+("Sat Dec 12: Liverpool 0–0 Leeds, Man City 3–3 Chelsea.", "serif", False, INK, 21.5, 1.42),
+("Sun Dec 13: Sunderland 2–2 Forest, Coventry 0–6 Villa, Palace 2–1 Man Utd.", "serif", False, INK, 21.5, 1.42),
+("Mon Dec 14: Hull–Spurs 20:00, Monday night.", "serif", False, INK, 21.5, 1.42),
+("Also: Fulham 0–2 Brentford, Ipswich 0–3 Newcastle, Arsenal 4–1 Bournemouth, Brighton 2–1 Everton.", "serif", False, INK, 21.5, 1.42),
 ])
 v4.head("ONE SCREEN, TWO SCREENS", 25)
 v4.para("The modern fan watches one game fully and follows the others on a phone. Try it in English: “The score is 1–0.” “Who scored?” “France are winning!” — short sentences, live English.", 22)
