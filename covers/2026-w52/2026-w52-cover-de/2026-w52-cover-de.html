@@ -1,0 +1,376 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light dark" />
+    <title>Die Lucerna · Wochenzeitung</title>
+    <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,600;6..72,700;6..72,800&amp;display=swap" rel="stylesheet" />
+    <style>
+      .lucerna-cover { --lc-bg: #fbfaf6; --lc-ink: #302c28; --lc-body: #3a3631; --lc-muted: #6f675d;
+        --lc-line: #d8d2c4; --lc-olive: #46581f; --lc-plate: #efebe1;
+        background: var(--lc-bg); color: var(--lc-body); padding: 8px 24px 28px;
+        font: 16px/1.55 "Newsreader", Georgia, "Noto Serif SC", "Songti SC", serif; }
+      @media (prefers-color-scheme: dark) {
+        .lucerna-cover { --lc-bg: #16180f; --lc-ink: #ece4cd; --lc-body: #cfc9b6; --lc-muted: #9a957f;
+          --lc-line: #3d3f2c; --lc-olive: #a9bf7d; --lc-plate: #26291a; }
+      }
+      .lucerna-cover * { box-sizing: border-box; }
+      .lucerna-cover .lc-wordmark-block { text-align: center; padding: 18px 0 20px; border-bottom: 2px solid var(--lc-ink); }
+      .lucerna-cover .lc-wordmark { margin: 0; color: var(--lc-ink); font-size: clamp(44px, 7vw, 80px); font-weight: 800; line-height: 1; }
+      .lucerna-cover .lc-wm-small { display: block; margin-top: 10px; font-size: 14px; font-weight: 600;
+        letter-spacing: .34em; text-transform: uppercase; color: var(--lc-olive); }
+      .lucerna-cover .lc-hero { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 28px 32px; padding-top: 24px; }
+      .lucerna-cover .lc-story { min-width: 0; }
+      .lucerna-cover .lc-media { margin: 0 0 12px; }
+      .lucerna-cover .lc-plate { display: flex; align-items: center; justify-content: center; aspect-ratio: 3 / 2;
+        background: var(--lc-plate); border: 1px solid var(--lc-line); }
+      .lucerna-cover .lc-mast { font-style: italic; font-size: 22px; color: var(--lc-ink); }
+      .lucerna-cover figcaption { margin-top: 6px; font-size: 12px; color: var(--lc-muted); }
+      .lucerna-cover h3 { margin: 0 0 8px; color: var(--lc-ink); font-size: 22px; line-height: 1.2; }
+      .lucerna-cover p { margin: 0 0 8px; }
+      .lucerna-cover .lc-teaser { color: var(--lc-muted); font-size: 14.5px; }
+      .lucerna-cover .lc-more { margin: 12px 0 0; padding: 10px 0 0; list-style: none; border-top: 1px solid var(--lc-line); }
+      .lucerna-cover .lc-more li + li { margin-top: 10px; }
+      .lucerna-cover .lc-more h4 { margin: 0 0 2px; color: var(--lc-ink); font-size: 16px; line-height: 1.3; }
+      .lucerna-cover .lc-more p { margin: 0; color: var(--lc-muted); font-size: 14px; }
+      .lucerna-cover .lc-word { margin-top: 12px; padding-top: 8px; border-top: 1px solid var(--lc-line); }
+      .lucerna-cover .lc-term { margin: 0; color: var(--lc-ink); font-size: 20px; font-style: italic; font-weight: 700; }
+      .lucerna-cover .lc-gloss { margin: 0; color: var(--lc-muted); font-size: 14px; }
+      .lucerna-cover .lc-pages { margin: 10px 0 0; padding-left: 1.6em; font-size: 14px; color: var(--lc-muted); }
+    </style>
+  </head>
+  <body data-story-langs="en de fr es it pt nl ru ja ko zh-cn zh-tw">
+    <div class="lucerna-cover">
+      <div class="lc-wordmark-block">
+        <h1 class="lc-wordmark">Die Lucerna<span class="lc-wm-small">Wochenzeitung</span></h1>
+      </div>
+      <div class="lc-hero">
+      <article class="lc-story">
+        <figure class="lc-media" data-image-slot data-alt="Foto: Das Wembley-Stadion aus der Luft, 1924.">
+          <div class="lc-plate"><span class="lc-mast" lang="en">The Lucerna</span></div>
+          <figcaption>Das Wembley-Stadion aus der Luft, 1924</figcaption>
+        </figure>
+        <h3 lang="en">Boxing Day: One Day, Four Countries</h3>
+        <p class="lc-excerpt" lang="en">On Saturday, December 26, four countries play four different sports.</p>
+        <p class="lc-teaser">Samstag, 26. Dezember: Fußball, Cricket, Yachten und Eishockey in vier Ländern.</p>
+        <ul class="lc-more">
+          <li data-page="2"><h4 lang="en">The Shortest Day — and Then the Light Comes Back</h4><p>Montag, 21. Dezember, ist Wintersonnenwende: London hat 7 Stunden 49 Minuten Licht; Stonehenge grüßt die Sonne.</p></li>
+          <li data-page="3"><h4 lang="en">A Song for Christmas, a Boy Wizard for Breakfast</h4><p>Am 25. Dezember wird mittags die Nummer eins verkündet, und um 8 Uhr startet Harry Potter.</p></li>
+          <li data-page="4"><h4 lang="en">Seven Matches, One Saturday</h4><p>Sieben Premier-League-Spiele am Samstag, 26. Dezember, um 15 Uhr ohne Live-Fußball im Fernsehen.</p></li>
+          <li data-page="5"><h4 lang="en">Young Players, Big Ice — and the Darts Come Back</h4><p>Kanadas junge Eishockeyspieler eröffnen am 26. Dezember die Junioren-WM; am Sonntag kehrt Darts zurück.</p></li>
+          <li data-page="6"><h4 lang="en">Winter Here, Summer There</h4><p>Der gleiche Dezembertag ist Winter in London und Sommer in Sydney: Tageslicht, gemessen und verglichen.</p></li>
+          <li data-page="7"><h4 lang="en">Words of the week</h4><p>Fixture und blackout, will und das Passiv: Wörter und Grammatik der Woche in drei Stufen.</p></li>
+        </ul>
+        <div class="lc-word" data-page="1"><p class="lc-term" lang="en">fixture</p><p class="lc-gloss">ein Spiel im Spielplan: „Seven fixtures fill Boxing Day.“</p></div>
+        <ol class="lc-pages" start="2">
+          <li lang="en">Life</li>
+          <li lang="en">Culture</li>
+          <li lang="en">Sport</li>
+          <li lang="en">Youth</li>
+          <li lang="en">Deep Read</li>
+          <li lang="en">Language in Hand</li>
+          <li lang="en">Exercises</li>
+        </ol>
+      </article>
+      <article class="lc-story">
+        <figure class="lc-media" data-image-slot data-alt="Foto: Eine Menschenmenge auf einem Stadtplatz.">
+          <div class="lc-plate"><span class="lc-mast" lang="de">Die Lucerna</span></div>
+          <figcaption>Eine Menschenmenge auf einem Stadtplatz</figcaption>
+        </figure>
+        <h3 lang="de">Deutschland singt im Stadion</h3>
+        <p class="lc-excerpt" lang="de">Am Mittwoch, dem 23. Dezember, singt Deutschland im Stadion. In Düsseldorf werden mehr als 40.000 Menschen in der Merkur Spiel-Arena erwartet.</p>
+        <p class="lc-teaser">Mittwoch, 23. Dezember: Über 40.000 singen in Düsseldorf, fünf Stadien live.</p>
+        <ul class="lc-more">
+          <li data-page="2"><h4 lang="de">Heiligabend am Donnerstag — um 14 Uhr ist Schluss</h4><p>Donnerstag, 24. Dezember, ist Heiligabend: Die Geschäfte schließen um 14 Uhr, dann sind Feiertage.</p></li>
+          <li data-page="3"><h4 lang="de">Letzte Runde auf dem Weihnachtsmarkt</h4><p>Die Weihnachtsmärkte enden diese Woche: Köln bis 23. Dezember, andere bis Heiligabend.</p></li>
+          <li data-page="4"><h4 lang="de">Winterpause in der Bundesliga — die Schanze ruft</h4><p>Kein Fußball an Weihnachten: Die Bundesliga pausiert, am Sonntag, 27. Dezember, beginnt das Skispringen in Oberstdorf.</p></li>
+          <li data-page="5"><h4 lang="de">„Ragebait“ ist das Jugendwort des Jahres</h4><p>Etwa eine Million junge Menschen von 11 bis 20 Jahren stimmten ab: „Ragebait“ ist das Jugendwort des Jahres.</p></li>
+          <li data-page="6"><h4 lang="de">„Anpassungskrise“ — das Wort des Jahres 2026</h4><p>Am Freitag, 11. Dezember, wurde in Wiesbaden „Anpassungskrise“ zum Wort des Jahres gewählt.</p></li>
+          <li data-page="7"><h4 lang="de">Sätze der Woche &amp; Fehlerklinik</h4><p>Sätze aus dieser Ausgabe, drei kurze Lektionen und die Fehlerklinik, alles auf Deutsch.</p></li>
+        </ul>
+        <div class="lc-word" data-page="1"><p class="lc-term" lang="de">Stadion</p><p class="lc-gloss">ein Stadion: 40.000 Menschen singen im Stadion in Düsseldorf.</p></div>
+        <ol class="lc-pages" start="2">
+          <li lang="de">Leben</li>
+          <li lang="de">Kultur</li>
+          <li lang="de">Sport</li>
+          <li lang="de">Jugend</li>
+          <li lang="de">Vertiefung</li>
+          <li lang="de">Sprache</li>
+          <li lang="de">Übungen</li>
+        </ol>
+      </article>
+      <article class="lc-story">
+        <figure class="lc-media" data-image-slot data-alt="Foto: Der Weihnachtsbaum in Colmar.">
+          <div class="lc-plate"><span class="lc-mast" lang="fr">Le Lucerna</span></div>
+          <figcaption>Der Weihnachtsbaum in Colmar</figcaption>
+        </figure>
+        <h3 lang="fr">Noël un vendredi : moins de cadeaux</h3>
+        <p class="lc-excerpt" lang="fr">Cette année, Noël tombe un vendredi. Le jeudi 24 décembre au soir, c'est le réveillon ; le vendredi 25, jour férié, commence un week-end de trois jours, jusqu'au dimanche 27.</p>
+        <p class="lc-teaser">Weihnachten ist Freitag, 25. Dezember: drei Tage frei, weniger, teurere Geschenke.</p>
+        <ul class="lc-more">
+          <li data-page="2"><h4 lang="fr">Le solstice, les colis et les soldes</h4><p>Sonnenwende am Montag, 21. Dezember, um 21.50 Uhr, Paketfristen, dann Winterschlussverkauf am 6. Januar.</p></li>
+          <li data-page="3"><h4 lang="fr">Les marchés, la bûche et le cinéma</h4><p>Der Straßburger Weihnachtsmarkt schließt Donnerstag, 24. Dezember, um 18 Uhr; neue Filme ab Mittwoch, 23.</p></li>
+          <li data-page="4"><h4 lang="fr">Le rugby du dimanche et le ski</h4><p>Sieben Top-14-Rugbyspiele am Sonntag, 27. Dezember, der Fußball macht Winterpause.</p></li>
+          <li data-page="5"><h4 lang="fr">Miss France et les films des fêtes</h4><p>Shana Mendes, 19, wurde in der Nacht vom 12. zum 13. Dezember zur Miss France 2027 gewählt.</p></li>
+          <li data-page="6"><h4 lang="fr">Les sondages 2027 et le budget de Noël</h4><p>Dezember-Umfragen zur Präsidentschaftswahl 2027 und was Weihnachten wirklich kostet.</p></li>
+          <li data-page="7"><h4 lang="fr">Les phrases de la semaine</h4><p>Acht Sätze aus dieser Ausgabe, drei Sprachspalten und die Fehlerklinik.</p></li>
+        </ul>
+        <div class="lc-word" data-page="1"><p class="lc-term" lang="fr">un pont</p><p class="lc-gloss">eine Brücke und ein langes Wochenende: Freitag ist Feiertag, dann Samstag und Sonntag.</p></div>
+        <ol class="lc-pages" start="2">
+          <li lang="fr">Vie quotidienne</li>
+          <li lang="fr">Culture</li>
+          <li lang="fr">Sport</li>
+          <li lang="fr">Jeunesse</li>
+          <li lang="fr">Politique</li>
+          <li lang="fr">Langue en main</li>
+          <li lang="fr">Exercices</li>
+        </ol>
+      </article>
+      <article class="lc-story">
+        <figure class="lc-media" data-image-slot data-alt="Foto: Die Weihnachtslotterie vor langer Zeit.">
+          <div class="lc-plate"><span class="lc-mast" lang="es">La Lucerna</span></div>
+          <figcaption>Die Weihnachtslotterie vor langer Zeit</figcaption>
+        </figure>
+        <h3 lang="es">«Compartir nos da la vida»: el martes de El Gordo</h3>
+        <p class="lc-excerpt" lang="es">El martes 22 de diciembre, España escucha a los niños de San Ildefonso. Compartir nos da la vida: es el lema del anuncio de este año.</p>
+        <p class="lc-teaser">Dienstag, 22. Dezember, 9 Uhr: Kinder von San Ildefonso singen in Madrid die Zahlen.</p>
+        <ul class="lc-more">
+          <li data-page="2"><h4 lang="es">Navidad en casa: la mesa, el colegio y los Reyes</h4><p>Am Donnerstag, 24. Dezember, ist das Abendessen, Freitag, 25., ist Feiertag, und Briefe gehen an die Drei Könige.</p></li>
+          <li data-page="3"><h4 lang="es">«Corazonada»: compartir, también en el anuncio</h4><p>Der Lotto-Spot „Corazonada“ lief ab 6. November; Weihnachtsmärkte füllen die Plätze.</p></li>
+          <li data-page="4"><h4 lang="es">La Liga descansa y se corre</h4><p>Die Liga pausiert an Weihnachten; Läufer füllen am Sonntag, 27., und Donnerstag, 31. Dezember, die Straßen.</p></li>
+          <li data-page="5"><h4 lang="es">Regalos de segunda mano y series de Navidad</h4><p>Geschenke aus zweiter Hand, KI-Geschenkideen und neue Serienfolgen am Freitag, 25. Dezember.</p></li>
+          <li data-page="6"><h4 lang="es">El miércoles se constituyen las nuevas Cortes</h4><p>Am Mittwoch, 23. Dezember, um 10 Uhr tritt Spaniens neues Parlament zum ersten Mal zusammen.</p></li>
+          <li data-page="7"><h4 lang="es">Tres niveles, tres herramientas</h4><p>Zukunft, Wünsche mit me gustaría und cuando mit Konjunktiv, in drei Stufen.</p></li>
+        </ul>
+        <div class="lc-word" data-page="1"><p class="lc-term" lang="es">compartir</p><p class="lc-gloss">teilen: Ein Los wird mit Familie und Freunden geteilt.</p></div>
+        <ol class="lc-pages" start="2">
+          <li lang="es">Vida</li>
+          <li lang="es">Cultura</li>
+          <li lang="es">Deporte</li>
+          <li lang="es">Juventud</li>
+          <li lang="es">A fondo</li>
+          <li lang="es">Lengua</li>
+          <li lang="es">Ejercicios</li>
+        </ol>
+      </article>
+      <article class="lc-story">
+        <figure class="lc-media" data-image-slot data-alt="Foto: Das San-Siro-Stadion bei Nacht.">
+          <div class="lc-plate"><span class="lc-mast" lang="it">La Lucerna</span></div>
+          <figcaption>Das San-Siro-Stadion bei Nacht</figcaption>
+        </figure>
+        <h3 lang="it">La Supercoppa torna a casa</h3>
+        <p class="lc-excerpt" lang="it">Martedì 22 dicembre, alle 21, Inter e Lazio si sfidano a San Siro. La Supercoppa torna in Italia dopo quattro edizioni a Riad: una sola partita decide il trofeo, davanti al pubblico di Milano.</p>
+        <p class="lc-teaser">Dienstag, 22. Dezember, 21 Uhr: Inter und Lazio im Supercoppa-Finale in San Siro.</p>
+        <ul class="lc-more">
+          <li data-page="2"><h4 lang="it">Panettone o pandoro? L'Italia si divide</h4><p>Panettone führt vor Pandoro mit 42,0 zu 38,8 Prozent in einer Weihnachtsumfrage.</p></li>
+          <li data-page="3"><h4 lang="it">Natale al cinema: tre film il 25 dicembre</h4><p>Drei neue Filme starten am Weihnachtstag, Freitag, 25. Dezember, in Italiens Kinos.</p></li>
+          <li data-page="4"><h4 lang="it">Una finale, due notti di sci, niente calcio il 26</h4><p>Nachtslalom in Alta Badia am Montag, 21., und in Campiglio am Mittwoch, 23. Dezember; kein Fußball am 26.</p></li>
+          <li data-page="5"><h4 lang="it">«Cosa vuol dire six seven?»</h4><p>Googles Jahresrückblick: Italiener fragten am meisten, was six seven bedeutet.</p></li>
+          <li data-page="6"><h4 lang="it">Perché il Parlamento lavora a Natale</h4><p>Der Haushalt 2027, etwa 26 Milliarden Euro, muss bis Donnerstag, 31. Dezember, durch sein.</p></li>
+          <li data-page="7"><h4 lang="it">Tre livelli, tre strumenti</h4><p>Einfache Zukunft, Konjunktiv und Bedingungssätze, in drei Stufen.</p></li>
+        </ul>
+        <div class="lc-word" data-page="7"><p class="lc-term" lang="it">la finale secca</p><p class="lc-gloss">ein einzelnes Finale: ein Spiel, der Sieger nimmt den Pokal.</p></div>
+        <ol class="lc-pages" start="2">
+          <li lang="it">Vita</li>
+          <li lang="it">Cultura</li>
+          <li lang="it">Sport</li>
+          <li lang="it">Giovani</li>
+          <li lang="it">Approfondimento</li>
+          <li lang="it">Lingua</li>
+          <li lang="it">Valutazione</li>
+        </ol>
+      </article>
+      <article class="lc-story">
+        <figure class="lc-media" data-image-slot data-alt="Foto: Der Strand von Copacabana in Rio.">
+          <div class="lc-plate"><span class="lc-mast" lang="pt">A Lucerna</span></div>
+          <figcaption>Der Strand von Copacabana in Rio</figcaption>
+        </figure>
+        <h3 lang="pt">Natal de chinelo: o verão chega na segunda, o Natal cai na sexta</h3>
+        <p class="lc-excerpt" lang="pt">O verão chega na segunda, 21, e o Natal cai na sexta, 25. No Brasil, o Natal não é de neve: é de praia, de chinelo e de protetor solar.</p>
+        <p class="lc-teaser">Sommer ab Montag, 21. Dezember, Weihnachten Freitag, 25.: Strandfest in Flip-Flops.</p>
+        <ul class="lc-more">
+          <li data-page="2"><h4 lang="pt">A ceia, o panetone e a estrada para a praia</h4><p>Weihnachtsessen, Panettone-Verkäufe und die Straße zum Strand im langen Wochenende.</p></li>
+          <li data-page="3"><h4 lang="pt">Gramado faz neve de mentira — e Lisboa acende as luzes</h4><p>Gramados Natal Luz läuft bis 17. Januar; Lissabons Lichter bleiben bis 6. Januar an.</p></li>
+          <li data-page="4"><h4 lang="pt">No Brasil, férias; em Portugal, a bola continua</h4><p>Brasiliens Fußball ruht; in Portugal gibt es Ligaspiele am 21., 22. und 27. Dezember.</p></li>
+          <li data-page="5"><h4 lang="pt">Dois gigantes no cinema — e as férias começaram</h4><p>Zwei Riesenfilme laufen seit Donnerstag, 17. Dezember, im Kino, und die Schulferien haben begonnen.</p></li>
+          <li data-page="6"><h4 lang="pt">Um verão de El Niño — e três números para ler com calma</h4><p>El Niño ist von Dezember bis Februar sicher, sagt das Panel vom 1. Dezember; Zahlen in Ruhe lesen.</p></li>
+          <li data-page="7"><h4 lang="pt">Três níveis, três ferramentas</h4><p>Weihnachtsdaten, ir plus Infinitiv und der Futur-Konjunktiv, in drei Stufen.</p></li>
+        </ul>
+        <div class="lc-word" data-page="1"><p class="lc-term" lang="pt">o chinelo</p><p class="lc-gloss">ein Flip-Flop: Weihnachten am Strand, in Flip-Flops und mit Sonnencreme.</p></div>
+        <ol class="lc-pages" start="2">
+          <li lang="pt">Vida</li>
+          <li lang="pt">Cultura</li>
+          <li lang="pt">Esporte</li>
+          <li lang="pt">Jovens</li>
+          <li lang="pt">Aprofundamento</li>
+          <li lang="pt">Língua</li>
+          <li lang="pt">Avaliação</li>
+        </ol>
+      </article>
+      <article class="lc-story">
+        <figure class="lc-media" data-image-slot data-alt="Foto: Ein junger Mann mit Kopfhörern.">
+          <div class="lc-plate"><span class="lc-mast" lang="nl">De Lucerna</span></div>
+          <figcaption>Ein junger Mann mit Kopfhörern</figcaption>
+        </figure>
+        <h3 lang="nl">Van Glazen Huis naar Top 2000</h3>
+        <p class="lc-excerpt" lang="nl">Nederland luistert de kerst door. Donderdag 24 december om 20:00 uur sluit het Glazen Huis in Arnhem.</p>
+        <p class="lc-teaser">Das Glashaus schließt Donnerstag, 24. Dezember, 20 Uhr, in Arnhem; Top 2000 um Mitternacht.</p>
+        <ul class="lc-more">
+          <li data-page="2"><h4 lang="nl">Twee kerstdagen, één lange tafel</h4><p>Erster und zweiter Weihnachtstag, Freitag, 25., und Samstag, 26. Dezember, an einem langen Tisch.</p></li>
+          <li data-page="3"><h4 lang="nl">De top 10 is bekend: Jolene springt</h4><p>Queen ist zum 23. Mal Nummer eins; Jolene springt in der Top 2000 von 98 auf 10.</p></li>
+          <li data-page="4"><h4 lang="nl">Winterstop voor voetbal, ijs in Thialf</h4><p>Der Fußball ruht; die nationalen Eislaufmeisterschaften sind am 27. und 28. Dezember im Thialf.</p></li>
+          <li data-page="5"><h4 lang="nl">Naar de Efteling in het donker</h4><p>Ein neues Abendticket für die Winter-Efteling kostet in den Weihnachtsferien ab 16 Uhr 33 Euro.</p></li>
+          <li data-page="6"><h4 lang="nl">Oudjaar zonder vuurwerk</h4><p>Am Donnerstag, 31. Dezember, gilt erstmals ein landesweites Feuerwerksverbot; nur die leichteste Kategorie bleibt.</p></li>
+          <li data-page="7"><h4 lang="nl">Drie niveaus, drie gereedschappen</h4><p>Weihnachtswörter, Ordnungszahlen und als-Sätze, in drei Stufen.</p></li>
+        </ul>
+        <div class="lc-word" data-page="1"><p class="lc-term" lang="nl">het Glazen Huis</p><p class="lc-gloss">das Glashaus: DJs senden in Arnhem Tag und Nacht für den guten Zweck.</p></div>
+        <ol class="lc-pages" start="2">
+          <li lang="nl">Leven</li>
+          <li lang="nl">Cultuur</li>
+          <li lang="nl">Sport</li>
+          <li lang="nl">Jongeren</li>
+          <li lang="nl">Verdieping</li>
+          <li lang="nl">Taal</li>
+          <li lang="nl">Toets</li>
+        </ol>
+      </article>
+      <article class="lc-story">
+        <figure class="lc-media" data-image-slot data-alt="Foto: Der Rote Platz in Moskau.">
+          <div class="lc-plate"><span class="lc-mast" lang="ru">Lucerna</span></div>
+          <figcaption>Der Rote Platz in Moskau</figcaption>
+        </figure>
+        <h3 lang="ru">Десять дней до курантов: ёлки стоят, каникул ещё нет</h3>
+        <p class="lc-excerpt" lang="ru">До Нового года — десять дней. Главная ёлка страны уже стоит в Кремле, а дети ждут Кремлёвскую ёлку. Но 28, 29 и 30 декабря ещё нужно на работу и в школу.</p>
+        <p class="lc-teaser">Zehn Tage bis Neujahr: Der Kremlbaum steht, doch 28.–30. Dezember sind Arbeitstage.</p>
+        <ul class="lc-more">
+          <li data-page="2"><h4 lang="ru">Каникулы, ёлка и подарки: неделя перед Новым годом</h4><p>Die Ferien dauern vom 31. Dezember bis 10. Januar, elf Tage; vorher Baumpreise, Geschenke und Eisbahnen.</p></li>
+          <li data-page="3"><h4 lang="ru">«Щелкунчик», детские ёлки и кино</h4><p>Der Nussknacker im Bolschoi-Theater verkauft nur namentliche Karten, vier pro Person; dazu Kinderfeste und Filme.</p></li>
+          <li data-page="4"><h4 lang="ru">Чемпионат по фигурному катанию и хоккейное дерби</h4><p>Die Eiskunstlauf-Meisterschaft lief vom 17. bis 20. Dezember in Tscheljabinsk; Eishockey folgt am 22., 24. und 27.</p></li>
+          <li data-page="5"><h4 lang="ru">Поезд Деда Мороза и год Козы</h4><p>Der Zug von Väterchen Frost besucht in zwei Monaten 65 Städte; 2027 ist ab 6. Februar das Jahr der Ziege.</p></li>
+          <li data-page="6"><h4 lang="ru">Оливье: почему цены такие разные</h4><p>Ein Olivier-Salat, mehrere Preise: 357 Rubel nach einer Methode, mehr nach anderen — die Methoden im Vergleich.</p></li>
+          <li data-page="7"><h4 lang="ru">Три уровня, три темы</h4><p>Countdown-Wörter, das Wort des Jahres «нишевый» und выходной gegen праздник, in drei Stufen.</p></li>
+        </ul>
+        <div class="lc-word" data-page="1"><p class="lc-term" lang="ru">куранты</p><p class="lc-gloss">die Uhr am Kremlturm: „Куранты бьют двенадцать!“</p></div>
+        <ol class="lc-pages" start="2">
+          <li lang="ru">Жизнь</li>
+          <li lang="ru">Культура</li>
+          <li lang="ru">Спорт</li>
+          <li lang="ru">Молодёжь</li>
+          <li lang="ru">Большой разбор</li>
+          <li lang="ru">Язык</li>
+          <li lang="ru">Тест и ответы</li>
+        </ol>
+      </article>
+      <article class="lc-story">
+        <figure class="lc-media" data-image-slot data-alt="Foto: Ein blaues Studiomikrofon.">
+          <div class="lc-plate"><span class="lc-mast" lang="ja">Lucerna</span></div>
+          <figcaption>Ein blaues Studiomikrofon</figcaption>
+        </figure>
+        <h3 lang="ja">M-1グランプリ、新王者が決定</h3>
+        <p class="lc-excerpt" lang="ja">M-1グランプリの決勝は、12月20日に行われました。18時30分から22時10分まで、ABCテレビ・テレビ朝日系で生放送されました。今年のエントリーは、史上最多の12,663組でした。</p>
+        <p class="lc-teaser">M-1-Finale am Sonntag, 20. Dezember: zehn Duos aus 12.663 Anmeldungen, ein Rekord.</p>
+        <ul class="lc-more">
+          <li data-page="2"><h4 lang="ja">平日のクリスマス、冬至のゆず湯</h4><p>Heiligabend und Weihnachten sind Arbeitstage; die Sonnenwende ist Dienstag, 22. Dezember.</p></li>
+          <li data-page="3"><h4 lang="ja">今年の漢字「嵐」と紅白</h4><p>Das Kanji des Jahres, arashi, wurde Montag, 14. Dezember, im Kiyomizu-dera in Kyoto bekannt gegeben.</p></li>
+          <li data-page="4"><h4 lang="ja">全日本フィギュア、24日に開幕</h4><p>Die nationalen Eiskunstlauf-Meisterschaften laufen vom 24. bis 27. Dezember in Kadoma, Osaka.</p></li>
+          <li data-page="5"><h4 lang="ja">ボンドロシール、若者に人気</h4><p>Bondoro-Aufkleber sind ein Jugendtrend, über 30 Millionen sollen verkauft sein.</p></li>
+          <li data-page="6"><h4 lang="ja">「値上げの嵐」と家計</h4><p>Die Dezember-Preissteigerungen betreffen 167 Lebensmittel, im Schnitt plus 11 Prozent, so eine Umfrage vom 30. November.</p></li>
+          <li data-page="7"><h4 lang="ja">三つのレベル、三つのテーマ</h4><p>Winterwörter, Fristen mit made ni und das Kanji arashi, in drei Stufen.</p></li>
+        </ul>
+        <div class="lc-word" data-page="1"><p class="lc-term" lang="ja">敗者復活</p><p class="lc-gloss">eine Verlierer-Runde: Ein geschlagenes Duo kehrt ins Finale zurück.</p></div>
+        <ol class="lc-pages" start="2">
+          <li lang="ja">生活</li>
+          <li lang="ja">文化</li>
+          <li lang="ja">スポーツ</li>
+          <li lang="ja">若者・エンタメ</li>
+          <li lang="ja">深読み</li>
+          <li lang="ja">ことば</li>
+          <li lang="ja">テストと答え</li>
+        </ol>
+      </article>
+      <article class="lc-story">
+        <figure class="lc-media" data-image-slot data-alt="Foto: Kugeln an einem Weihnachtsbaum.">
+          <div class="lc-plate"><span class="lc-mast" lang="ko">Lucerna</span></div>
+          <figcaption>Kugeln an einem Weihnachtsbaum</figcaption>
+        </figure>
+        <h3 lang="ko">크리스마스가 금요일에 왔다 — 가요대전도 처음으로 이틀 밤을 연다</h3>
+        <p class="lc-excerpt" lang="ko">올해 크리스마스는 금요일이에요. 12월 25일 성탄절은 법정 공휴일이에요. 토요일과 일요일까지 사흘 연휴예요. 크리스마스이브인 12월 24일 목요일은 평일이에요. 그래도 그날 밤부터 큰 무대가 열려요.</p>
+        <p class="lc-teaser">Weihnachten ist Freitag, 25., drei Tage frei; das SBS-Festival dauert zwei Abende.</p>
+        <ul class="lc-more">
+          <li data-page="2"><h4 lang="ko">동지 팥죽부터 광화문 마켓까지</h4><p>Dongzhi am Dienstag, 22. Dezember, heißt rote Bohnenbrei; Märkte und Laternen erhellen Seouls Nächte.</p></li>
+          <li data-page="3"><h4 lang="ko">연말 시상식 지도 — 가요대전부터 연예대상까지</h4><p>Koreas Preisverleihungen zum Jahresende: vom 18. Dezember über das SBS-Festival am 24./25. bis zum 26.</p></li>
+          <li data-page="4"><h4 lang="ko">광주, 연장 끝에 살아남았어요</h4><p>Gwangju blieb am 12. Dezember in der ersten Liga: 2:1 nach Verlängerung, insgesamt 3:2.</p></li>
+          <li data-page="5"><h4 lang="ko">몰아보기와 시즌송 — 청년의 크리스마스</h4><p>Neue Serien und Filme kommen am 24. und 25. Dezember für drei freie Tage zu Hause.</p></li>
+          <li data-page="6"><h4 lang="ko">독감 입원, 7년 만에 가장 많아요</h4><p>Grippepatienten im Krankenhaus: 1.738 in Woche 49, die meisten seit sieben Jahren, so die Behörde am 11. Dezember.</p></li>
+          <li data-page="7"><h4 lang="ko">세 가지 레벨, 세 가지 주제</h4><p>Daten mit -에, Zeiträume mit -부터 -까지 und 처음으로: Grammatik der Woche in drei Stufen.</p></li>
+        </ul>
+        <div class="lc-word" data-page="1"><p class="lc-term" lang="ko">연휴</p><p class="lc-gloss">mehrere freie Tage am Stück: „금요일부터 사흘 연휴예요.“</p></div>
+        <ol class="lc-pages" start="2">
+          <li lang="ko">생활</li>
+          <li lang="ko">문화</li>
+          <li lang="ko">스포츠</li>
+          <li lang="ko">청년</li>
+          <li lang="ko">깊이 읽기</li>
+          <li lang="ko">말 공부</li>
+          <li lang="ko">시험과 답</li>
+        </ol>
+      </article>
+      <article class="lc-story">
+        <figure class="lc-media" data-image-slot data-alt="Foto: Eine Eisskulptur in Harbin.">
+          <div class="lc-plate"><span class="lc-mast" lang="zh-cn">Lucerna</span></div>
+          <figcaption>Eine Eisskulptur in Harbin</figcaption>
+        </figure>
+        <h3 lang="zh-cn">冰雪大世界第28届，12月16日开园</h3>
+        <p class="lc-excerpt" lang="zh-cn">第28届哈尔滨冰雪大世界12月16日10时开园，赶在圣诞周迎客。12月16日到23日，标准成人票酬宾特价298元一张；12月24日起恢复328元。</p>
+        <p class="lc-teaser">Harbin's 28. Eis- und Schneewelt öffnete am 16. Dezember, rechtzeitig zur Weihnachtswoche.</p>
+        <ul class="lc-more">
+          <li data-page="2"><h4 lang="zh-cn">冬至到了：北饺子，南汤圆</h4><p>Dongzhi ist Dienstag, 22. Dezember: Teigtaschen im Norden, Tangyuan im Süden.</p></li>
+          <li data-page="3"><h4 lang="zh-cn">贺岁档35天，国产片唱主角</h4><p>Die Neujahrs-Filmsaison läuft 35 Tage bis 31. Dezember, mit chinesischen Filmen vorn.</p></li>
+          <li data-page="4"><h4 lang="zh-cn">滑雪季正热，CBA冬日赛程</h4><p>Die Skisaison läuft auf Hochtouren, und die CBA spielt durch die Winterwoche.</p></li>
+          <li data-page="5"><h4 lang="zh-cn">十大流行语：手搓也是一种认真</h4><p>Die zehn Schlagwörter des Jahres wurden Montag, 1. Dezember, veröffentlicht.</p></li>
+          <li data-page="6"><h4 lang="zh-cn">冰雪经济：先算账，再出发</h4><p>Vor einer Harbin-Reise Kosten zählen: Tickets, Hotel, Essen und warme Kleidung.</p></li>
+          <li data-page="7"><h4 lang="zh-cn">三个级别，三个主题</h4><p>Zählwörter für Winteressen, yue...yue... und neue Schlagwörter, in drei Stufen.</p></li>
+        </ul>
+        <div class="lc-word" data-page="1"><p class="lc-term" lang="zh-cn">数九</p><p class="lc-gloss">die Neuner zählen: 81 kalte Tage ab der Wintersonnenwende.</p></div>
+        <ol class="lc-pages" start="2">
+          <li lang="zh-cn">生活</li>
+          <li lang="zh-cn">文化</li>
+          <li lang="zh-cn">体育</li>
+          <li lang="zh-cn">青年</li>
+          <li lang="zh-cn">深读</li>
+          <li lang="zh-cn">词语</li>
+          <li lang="zh-cn">测验与答案</li>
+        </ol>
+      </article>
+      <article class="lc-story">
+        <figure class="lc-media" data-image-slot data-alt="Foto: Eine Schale Tangyuan.">
+          <div class="lc-plate"><span class="lc-mast" lang="zh-tw">Lucerna</span></div>
+          <figcaption>Eine Schale Tangyuan</figcaption>
+        </figure>
+        <h3 lang="zh-tw">湯圓還沒吃完，聖誕連假就來了</h3>
+        <p class="lc-excerpt" lang="zh-tw">12月22日星期二吃湯圓，12月25日星期五開始放三天假。冬至、平安夜、聖誕連假，一個接一個，這一週的台灣和香港，節日比上班日還多。12月22日（週二）清晨4點50分交冬至。</p>
+        <p class="lc-teaser">Tangyuan Dienstag, 22. Dezember, dann drei freie Tage ab Freitag, 25., Taiwan und Hongkong.</p>
+        <ul class="lc-more">
+          <li data-page="2"><h4 lang="zh-tw">交換禮物寄件倒數，週三是最後機會</h4><p>Geschenkpakete müssen bis Mittwoch, 23. Dezember, 17 Uhr raus, bei einem Dienst schon Dienstag.</p></li>
+          <li data-page="3"><h4 lang="zh-tw">冬至吃湯圓，香港做冬吃團年飯</h4><p>Sonnenwende am Dienstag, 22. Dezember: Tangyuan in Taiwan, Familienessen in Hongkong.</p></li>
+          <li data-page="4"><h4 lang="zh-tw">臺北馬拉松星期日早上六點半起跑</h4><p>Der Taipeh-Marathon startet Sonntag, 20. Dezember, um 6.30 Uhr, mit etwa 28.000 Läufern.</p></li>
+          <li data-page="5"><h4 lang="zh-tw">期末考還沒考完，連假就來了</h4><p>Uni-Prüfungen laufen vom 21. bis 25. Dezember, direkt in die Weihnachtsferien hinein.</p></li>
+          <li data-page="6"><h4 lang="zh-tw">先訂票，再排連假的行程</h4><p>Zusatzzüge für die Feiertage: 82 Schnellzüge und 111 normale Züge kommen dazu.</p></li>
+          <li data-page="7"><h4 lang="zh-tw">三個級別　三個主題</h4><p>Feiertagswörter, Reise- und Prüfungswörter und Taiwan-Hongkong-Kontraste, in drei Stufen.</p></li>
+        </ul>
+        <div class="lc-word" data-page="1"><p class="lc-term" lang="zh-tw">連假</p><p class="lc-gloss">lange Ferien: drei freie Tage am Stück, 25. bis 27. Dezember.</p></div>
+        <ol class="lc-pages" start="2">
+          <li lang="zh-tw">生活</li>
+          <li lang="zh-tw">文化</li>
+          <li lang="zh-tw">體育</li>
+          <li lang="zh-tw">青年</li>
+          <li lang="zh-tw">深讀</li>
+          <li lang="zh-tw">語言</li>
+          <li lang="zh-tw">測驗與答案</li>
+        </ol>
+      </article>
+      </div>
+    </div>
+  </body>
+</html>
