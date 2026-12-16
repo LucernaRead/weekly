@@ -1,0 +1,263 @@
+# -*- coding: utf-8 -*-
+# W52 zh-tw core, VOL.9: P3 culture, P4 sport.
+# P3: winter solstice + two cities of Christmas lights + Nutcracker and
+#     exhibition openings. P4: Taipei Marathon Dec 20 (results TO-FILL),
+#     HBL follow-up, WTT Hong Kong finals results (W51 promise).
+import sys, os
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from bslib4 import *
+
+OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "svg")
+os.makedirs(OUT, exist_ok=True)
+
+# ============================================================ P3 · culture
+CURPAGE[0] = 3
+p = BSPage4()
+p.band("文化　Kultur", "Lucerna", "第3版　冬至湯圓　兩城聖誕燈　胡桃夾子　Sonnenwende, Lichter, Ballett")
+f = Flow(p, [(COLX[i], CW) for i in range(3)], 208, 2560, tag="P3-main")
+f.title("冬至吃湯圓，香港做冬吃團年飯", 32)
+f.para("12月22日（週二）清晨4點50分交節，是北半球白天最短的一天。台灣稱冬節，前一晚全家搓湯圓，台語叫「挲圓仔」，當天早上拜祖先，紅白小湯圓叫冬節圓；客家多吃鹹湯圓，加肉絲、香菇、蝦米和茼蒿。")
+f.para("香港稱做冬，重點是團年飯：海味、鮑魚上桌，飯後再吃湯圓。超市把做冬團年飯和聖誕大餐放在同一個檔期賣，一週之內，兩種節日餐桌疊在一起。")
+f.gloss("Sonnenwende: Dienstag, 22. Dez., 4:50 Uhr. Taiwan rollt rot-weiße dongjieyuan; Hakka-Familien mögen herzhafte tangyuan. Hongkong feiert mit Familienessen.")
+f.title("兩座城市的聖誕燈", 32)
+f.para("新北歡樂耶誕城今年主題「萌幻旅行」，板橋市民廣場、站前廣場、萬坪公園、府中廣場四大燈區，每日下午5點半到晚上11點亮燈，12月27日（週日）最後一天。巨星耶誕演唱會12月12日、13日已經唱完，剩下的是看燈的人潮。")
+f.para("香港冬日小鎮今年擴展到中環、尖沙咀、銅鑼灣三區：中環皇后像廣場有逾22公尺高的戶外聖誕樹，是旅發局歷年最高，九幢地標建築的光影表演每晚6點到11點、每30分鐘一場，12月24日到26日延長到凌晨1點。台灣說耶誕城，香港說冬日小鎮，名字不同，燈一樣亮。")
+f.gloss("Christmasland erleuchtet vier Viertel in Banqiao bis 27. Dez. Hongkongs WinterFest erstreckt sich über Central, Tsim Sha Tsui und Causeway Bay, mit einem Baum von über 22 Metern Höhe.")
+f.title("胡桃夾子尾場，展覽連假開展", 32)
+f.para("香港芭蕾舞團《胡桃夾子》12月11日到27日在香港文化中心大劇院一共22場，27日（週日）下午2點半尾場。港版把故事搬到二十世紀初的香港，有跳舞的點心和賽馬騎師，票價港幣180到1,280元。")
+f.para("台北的展覽選在連假開展：華山《與幾米頭碰頭》12月24日開展，松山文創園區《排球少年!!》動畫10週年紀念展12月25日開展；另一頭，故宮多檔展覽12月27日結束，連假最後一天是看展末班車。")
+f.gloss("Der Nussknacker des Hong Kong Ballet endet am 27. Dez. nach 22 Vorstellungen, im Hongkong der frühen 1900er Jahre. In Taipeh öffnen neue Ausstellungen am 24.–25. Dez., Palastmuseum-Schauen schließen am 27. Dez.")
+f.title("聖誕檔展覽，連假開展潮", 32)
+f.para("台北多檔大型展覽選在聖誕連假開展：華山《與幾米頭碰頭》沉浸展12月24日到明年2月14日，《國家地理影像方舟20週年特展》12月25日開展，富邦美術館《莫內到馬諦斯》12月12日起已經在展。")
+f.para("開展和結束撞在同一週，看展的人要先排順序：先看12月27日結束的故宮，再慢慢看新開展的展覽。連假三天，一天看燈、一天看展、一天在家吃湯圓，剛剛好。")
+f.gloss("Neue Ausstellungen in Taipeh öffnen am 24.–25. Dez., Palastmuseum-Schauen schließen am 27. Dez.: erst die schließenden sehen.")
+f.title("冬日小鎮聖誕老人見面會", 32)
+f.para("香港冬日小鎮12月23日（週三）起有聖誕老人見面會，一直到27日；平安夜冬日小鎮延長到凌晨1點半。尖沙咀文化中心、鐘樓一帶有光影表演，銅鑼灣的活動到明年1月3日。")
+f.gloss("Treffen mit dem Weihnachtsmann vom 23. bis 27. Dez. beim WinterFest in Hongkong, das an Heiligabend bis 1:30 Uhr geöffnet ist.")
+if f.bottom - f.y < 420 and f.ci < len(f.cols) - 1:
+    f.ci += 1
+    f.y = f.top
+f.head("讀懂了嗎？　Verstanden?", 25)
+f.ex("A2", "單選", "A", "Sonnenwende: 22. Dez., 4:50 Uhr.",
+"冬至交節是幾點？", opts=["A. 清晨4點50分", "B. 上午9點28分", "C. 晚上11點"], size=22.5, gap=8)
+f.ex("A2", "單選", "B", "Hakka-Art ist herzhaft.",
+"客家冬至多吃哪種湯圓？", opts=["A. 紅白小湯圓", "B. 鹹湯圓", "C. 芝麻湯圓"], size=22.5, gap=8)
+f.ex("B1", "單選", "C", "Christmasland: vier Viertel.",
+"新北耶誕城有幾個主要燈區？", opts=["A. 兩個", "B. 三個", "C. 四個"], size=22.5, gap=8)
+f.ex("B1", "單選", "A", "HK-Baum: über 22 Meter hoch.",
+"香港冬日小鎮的聖誕樹多高？", opts=["A. 逾22公尺", "B. 12公尺", "C. 45公尺"], size=22.5, gap=8)
+f.ex("B1", "單選", "B", "Nussknacker: 22 Vorstellungen.",
+"港版《胡桃夾子》一共幾場？", opts=["A. 12場", "B. 22場", "C. 45場"], size=22.5, gap=8)
+f.ex("B1", "單選", "C", "Palastmuseum-Schauen enden 27. Dez.",
+"故宮多檔展覽哪天結束？", opts=["A. 12月24日", "B. 12月25日", "C. 12月27日"], size=22.5, gap=8)
+if f.bottom - f.y < 420 and f.ci < len(f.cols) - 1:
+    f.ci += 1
+    f.y = f.top
+f.head("填一填　Lückentext", 25)
+f.ex("A2", "完成句子", "冬節圓", "Rot-weiße dongjieyuan.",
+"台灣紅白小湯圓叫___。", instr="Lückentext", size=22.5, gap=8)
+f.ex("A2", "完成句子", "做冬", "Hongkong nennt es zuodong.",
+"香港稱冬至為___。", instr="Lückentext", size=22.5, gap=8)
+f.ex("B1", "完成句子", "27", "Christmasland endet am 27. Dez.",
+"耶誕城12月___日最後一天。", instr="Lückentext", size=22.5, gap=8)
+f.ex("B1", "完成句子", "冬日小鎮", "Hongkong: WinterFest-Stadt.",
+"香港的聖誕活動叫香港___。", instr="Lückentext", size=22.5, gap=8)
+f.ex("B1", "完成句子", "22", "Nussknacker läuft 22-mal.",
+"《胡桃夾子》一共___場。", instr="Lückentext", size=22.5, gap=8)
+f.ex("B1", "完成句子", "1,280", "Teuerstes Ticket: HK$1.280.",
+"《胡桃夾子》票價最高港幣___元。", instr="Lückentext", size=22.5, gap=8)
+if f.bottom - f.y < 420 and f.ci < len(f.cols) - 1:
+    f.ci += 1
+    f.y = f.top
+f.head("算一算　Rechne nach", 25)
+f.ex("B1", "單選", "B", "13. Nov. bis 27. Dez. sind 45 Tage.",
+"耶誕城11月13日到12月27日，一共幾天？", opts=["A. 30天", "B. 45天", "C. 60天"], size=22.5, gap=8)
+f.ex("B1", "單選", "A", "1.280 minus 180 ist 1.100.",
+"《胡桃夾子》票價180到1,280元，相差幾元？", opts=["A. 1,100元", "B. 1,000元", "C. 1,280元"], size=22.5, gap=8)
+f.match_set("B1", "配對",
+["冬節圓", "做冬", "耶誕城", "冬日小鎮"],
+["台灣紅白小湯圓，加添一歲", "香港團年飯，海味鮑魚上桌", "板橋四大燈區，12月27日收官", "中環、尖沙咀、銅鑼灣三區"],
+["a", "b", "c", "d"],
+["Dongjieyuan: Taiwans rot-weiße Kugeln.",
+"Zuodong: Hongkongs Familienessen.",
+"Christmasland: Banqiao, endet 27. Dez.",
+"WinterFest: Central, TST, Causeway Bay."],
+instr="Zuordnen")
+f.end_report()
+
+rx = COLX[3]
+image(p, "harbour.jpg", rx, 208, CW, 300)
+caption(p, rx, 208 + 300 + 6, CW, "維多利亞港舊照，約1920年（資料照片，非今年冬日小鎮實拍）。聖誕週的香港，燈在三區亮起。",
+"Photo: Unknown author — Public domain (Wikimedia Commons)")
+by = 208 + 300 + 132
+p.rect(rx, by, CW, 470, fill=BOX)
+yy = by + 18
+p.text(rx + 22, yy + 26, "冬至小檔　Sonnenwende-Fakten", 25, "sans", True, OLIVE); yy += 56
+for t in [
+"交節：12月22日（二）04:50",
+"台灣：冬節圓，挲圓仔、拜祖先",
+"客家：鹹湯圓，肉絲香菇蝦米",
+"香港：做冬，團年飯加湯圓",
+"俗諺：吃了冬節圓，加添一歲",
+]:
+    yy = p.para(rx + 22, yy + 24, t, 22.5, "serif", False, INK, CW - 44, 1.32) + 8
+p.rect(rx, by + 488, CW, 250, fill=BOX)
+yy = by + 488 + 18
+p.text(rx + 22, yy + 26, "你呢？　Und du?", 25, "sans", True, OLIVE); yy += 54
+yy = p.para(rx + 22, yy + 24, "湯圓你吃甜的還是鹹的？耶誕城和冬日小鎮，你想先去哪一個？", 22.5, "serif", False, INK, CW - 44, 1.36) + 4
+p.para(rx + 22, yy + 21, "Süße oder herzhafte tangyuan? Erst Christmasland oder WinterFest?", 20, "sans", False, GREY, CW - 44, 1.3)
+by3 = by + 488 + 250 + 18
+p.rect(rx, by3, CW, 450, fill=BOX)
+yy = by3 + 18
+p.text(rx + 22, yy + 26, "聖誕燈小檔　Lichter-Fakten", 25, "sans", True, OLIVE); yy += 56
+for t in [
+"耶誕城：11月13日到12月27日，45天",
+"亮燈：每日17:30到23:00",
+"人次：到12月4日480萬 [TO-FILL 2026-12-27]",
+"冬日小鎮：中環、尖沙咀、銅鑼灣",
+"光影秀：每晚18:00到23:00，每30分鐘",
+]:
+    yy = p.para(rx + 22, yy + 24, t, 22.5, "serif", False, INK, CW - 44, 1.32) + 8
+by4 = by3 + 468
+p.rect(rx, by4, CW, 430, fill=BOX)
+yy = by4 + 18
+p.text(rx + 22, yy + 26, "舞台小檔　Bühnen-Fakten", 25, "sans", True, OLIVE); yy += 56
+for t in [
+"胡桃夾子：12月11到27日，22場",
+"尾場：12月27日14:30，文化中心",
+"票價：港幣180到1,280元",
+"幾米展：12月24日華山開展",
+"故宮：多檔展覽12月27日結束",
+]:
+    yy = p.para(rx + 22, yy + 24, t, 22.5, "serif", False, INK, CW - 44, 1.32) + 8
+p.foot(3)
+p.save(f"{OUT}/p3-culture.svg")
+print("P3 saved, exercises so far:", len(REG))
+
+# ============================================================ P4 · sport
+CURPAGE[0] = 4
+p = BSPage4()
+p.band("體育　Sport", "Lucerna", "第4版　臺北馬拉松　HBL後續　WTT賽果　Marathon, HBL, Tischtennis")
+f = Flow(p, [(COLX[i], CW) for i in range(3)], 208, 1020, tag="P4-main")
+f.title("臺北馬拉松星期日早上六點半起跑", 32)
+f.byline("本報訊　資料來源：臺北馬拉松賽事簡章，2026年")
+f.para("12月20日（週日）全馬6點30分自臺北市政府前市民廣場出發，終點臺北田徑場；半馬7點出發，終點南京東路四段。全馬名額9,000人、半馬19,000人，合計約2.8萬人，是世界田徑總會金標籤賽事。")
+f.para("全馬限時5小時30分，半馬限時3小時。預報說12月20日北部偏冷，跑者可能在濕冷中起跑。男女冠軍和完賽人數，賽後補上 [TO-FILL 2026-12-20]。")
+f.gloss("Der Taipei-Marathon startet am Sonntag, 20. Dez., um 6:30 Uhr am Rathausplatz: 9.000 Marathon- und 19.000 Halbmarathonläufer. Sieger und Finisher: [TO-FILL 2026-12-20].")
+f.title("HBL後續：女生組打到12月27日", 32)
+f.para("上期預告的HBL複賽有後續：男子組12強複賽12月14日到20日在新竹縣立體育館，首日能仁家商上半場落後19分，下半場逆轉，以69比66擊敗衛冕軍松山高中。男子組八強名單賽後補上 [TO-FILL 2026-12-20]。")
+f.para("女子組預賽第二階段12月19日到27日同樣在新竹，連假最後一天還有比賽，女子組進度賽後補上 [TO-FILL 2026-12-27]。")
+f.gloss("HBL-Jungen spielen vom 14. bis 20. Dez. in Hsinchu; Nengren holte 19 Punkte auf und schlug Titelverteidiger Songshan 69:66. Die Mädchen spielen vom 19. bis 27. Dez. Die letzten acht Jungenteams: [TO-FILL 2026-12-20]. Verlauf bei den Mädchen: [TO-FILL 2026-12-27].")
+f.title("WTT香港總決賽，賽果來了", 32)
+f.para("上期說「賽果請見下期」，現在補上：WTT香港總決賽12月9日到13日在啟德體藝館，12月13日（週日）決賽日，兩場單打決賽都打滿七局。女單孫穎莎4比3擊敗王藝迪，第四次奪冠；男單巴西的卡爾德拉諾4比3擊敗日本的戶上隼輔，第一次奪冠。")
+f.para("混雙決賽，林昀儒和鄭怡靜1比3不敵王楚欽和孫穎莎，拿下亞軍。")
+f.gloss("WTT Finals Hongkong, 13. Dez.: Sun Yingsha schlug Wang Yidi 4:3 zum vierten Titel, einem Rekord; Hugo Calderano schlug Shunsuke Togami 4:3. Lin und Cheng holten Silber im Mixed.")
+f.end_report()
+
+# ---- chart: Dec 20-27 sport timeline ----
+chy = 1070
+p.hline(MX, COLX[0] + 3 * CW + 2 * GUT, chy - 18, OLIVE, 2)
+p.text(MX, chy + 28, "12月20日到27日賽程　Eine Sportwoche, vom Marathon zum HBL-Abschluss", 27, "sans", True, OLIVE)
+X0, X1 = MX + 100, COLX[0] + 3 * CW + 2 * GUT - 40
+DAY = (X1 - X0) / 7.0
+AXIS = chy + 96
+p.hline(X0, X1, AXIS, INK, 2)
+for d in range(20, 28):
+    x = X0 + (d - 20) * DAY
+    p.add(f'<line x1="{x}" y1="{AXIS - 8}" x2="{x}" y2="{AXIS + 8}" stroke="{INK}" stroke-width="2"/>')
+    p.text(x, AXIS + 38, f"12/{d}", 20, "serif", False, INK, anchor="middle")
+EVENTS = [(20, "20日馬拉松"), (20, ""), (27, "27日HBL女")]
+for t, name, anch, dx in [(20, "20日馬拉松、HBL男收官", "start", -100), (24, "24日平安夜", "middle", 0), (27, "27日HBL女收官", "end", 40)]:
+    x = X0 + (t - 20) * DAY
+    p.add(f'<circle cx="{x}" cy="{AXIS}" r="9" fill="{OLIVE}" stroke="{INK}" stroke-width="1.5"/>')
+    p.text(x + dx, AXIS - 22, name, 21, "serif", True, INK, anchor=anch)
+chart_end = AXIS + 62
+p.text(MX, chart_end + 24, "12/20 臺北馬拉松、HBL男子組收官　12/24 平安夜　12/27 HBL女子組收官。", 21, "serif", False, GREY)
+p.text(MX, chart_end + 56, "Marathon und HBL-Jungen enden am 20. Dez.; HBL-Mädchen am 27. Dez.", 20, "sans", False, GREY)
+
+e = Flow(p, [(COLX[i], CW) for i in range(3)], int(chart_end) + 64, 2560, tag="P4-ex")
+e.head("讀懂了嗎？　Verstanden?", 25)
+e.ex("B1", "單選", "C", "Marathon: Sonntag, 20. Dez.",
+"臺北馬拉松哪天起跑？", opts=["A. 12月21日", "B. 12月27日", "C. 12月20日"], size=22, gap=6)
+e.ex("B1", "單選", "A", "Marathonstart um 6:30 Uhr.",
+"全馬幾點起跑？", opts=["A. 上午6點30分", "B. 上午7點", "C. 下午5點半"], size=22, gap=6)
+e.ex("B1", "單選", "B", "Insgesamt rund 28.000 Läufer.",
+"臺北馬拉松大約有幾名跑者？", opts=["A. 9,000人", "B. 2.8萬人", "C. 19,000人"], size=22, gap=6)
+e.ex("B1", "單選", "C", "Nengren schlug Songshan 69:66.",
+"HBL首日能仁家商以幾分擊敗松山？", opts=["A. 66比69", "B. 80比68", "C. 69比66"], size=22, gap=6)
+e.ex("B1", "單選", "B", "Sun Yingsha gewann 4:3.",
+"WTT女單冠軍是誰？", opts=["A. 王藝迪", "B. 孫穎莎", "C. 鄭怡靜"], size=22, gap=6)
+e.ex("B1", "單選", "A", "Calderano gewann den Männertitel.",
+"WTT男單冠軍是誰？", opts=["A. 卡爾德拉諾", "B. 戶上隼輔", "C. 林昀儒"], size=22, gap=6)
+e.head("填一填　Lückentext", 25)
+e.ex("B1", "完成句子", "20", "Marathontag: 20. Dez.",
+"臺北馬拉松12月___日開跑。", instr="Lückentext", size=22, gap=6)
+e.ex("B1", "完成句子", "9,000", "Marathonlimit: 9.000.",
+"全馬名額___人。", instr="Lückentext", size=22, gap=6)
+e.ex("B1", "完成句子", "新竹", "HBL wird in Hsinchu gespielt.",
+"HBL複賽在___縣立體育館。", instr="Lückentext", size=22, gap=6)
+e.ex("B1", "完成句子", "69", "Nengren erzielte 69 Punkte.",
+"能仁家商以___比66擊敗松山。", instr="Lückentext", size=22, gap=6)
+e.ex("B1", "完成句子", "七", "Beide Finals gingen über sieben Sätze.",
+"WTT兩場單打決賽都打滿___局。", instr="Lückentext", size=22, gap=6)
+e.ex("B1", "完成句子", "亞軍", "Lin und Cheng holten Silber.",
+"林昀儒和鄭怡靜混雙拿下___。", instr="Lückentext", size=22, gap=6)
+if e.bottom - e.y < 420 and e.ci < len(e.cols) - 1:
+    e.ci += 1
+    e.y = e.top
+e.head("看圖答題　Grafik lesen", 25)
+e.ex("B1", "單選", "C", "HBL-Mädchen enden am 27. Dez.",
+"時間軸上，HBL女子組哪天收官？", opts=["A. 12月20日", "B. 12月24日", "C. 12月27日"], size=22, gap=6)
+e.ex("B1", "單選", "B", "20. bis 27. Dez. sind 7 Tage.",
+"12月20日到12月27日，中間隔幾天？", opts=["A. 6天", "B. 7天", "C. 8天"], size=22, gap=6)
+e.match_set("B1", "配對",
+["馬拉松", "HBL男", "HBL女", "WTT"],
+["12月20日06:30，約2.8萬人", "12月14到20日新竹，能仁逆轉松山", "12月19到27日新竹", "孫穎莎、卡爾德拉諾奪冠"],
+["a", "b", "c", "d"],
+["Marathon: 20. Dez., 6:30, 28.000 Läufer.",
+"HBL-Jungen: Hsinchu, Nengren-Überraschung.",
+"HBL-Mädchen: 19.–27. Dez., Hsinchu.",
+"WTT: Sun und Calderano Sieger."],
+instr="Zuordnen")
+e.end_report()
+
+rx = COLX[3]
+image(p, "basketball.jpg", rx, 208, CW, 300)
+caption(p, rx, 208 + 300 + 6, CW, "一百多年前，騎馬打籃球（資料照片）。一百年後，HBL在新竹打聖誕週。",
+"Photo: Bain News Service — Public domain (Wikimedia Commons)")
+by = 208 + 300 + 132
+p.rect(rx, by, CW, 540, fill=BOX)
+yy = by + 18
+p.text(rx + 22, yy + 26, "馬拉松小檔　Marathon-Fakten", 25, "sans", True, OLIVE); yy += 56
+for t in [
+"起跑：12月20日（日）06:30",
+"起點：臺北市政府前市民廣場",
+"終點：全馬臺北田徑場",
+"人數：全馬9,000、半馬19,000人",
+"冠軍與完賽人數：[TO-FILL 2026-12-20]",
+]:
+    yy = p.para(rx + 22, yy + 24, t, 22.5, "serif", False, INK, CW - 44, 1.32) + 8
+p.rect(rx, by + 558, CW, 932, fill=BOX)
+yy = by + 558 + 18
+p.text(rx + 22, yy + 26, "賽果小檔　Ergebnisse", 25, "sans", True, OLIVE); yy += 56
+for t in [
+"WTT女單：孫穎莎4比3王藝迪",
+"WTT男單：卡爾德拉諾4比3戶上隼輔",
+"WTT混雙：林昀儒、鄭怡靜亞軍",
+"HBL男：能仁69比66松山（首日）",
+"HBL男八強：[TO-FILL 2026-12-20]",
+"HBL女：12月19到27日新竹",
+"HBL女進度：[TO-FILL 2026-12-27]",
+"馬拉松冠軍：[TO-FILL 2026-12-20]",
+"耶誕城收官人次：[TO-FILL 2026-12-27]",
+]:
+    yy = p.para(rx + 22, yy + 24, t, 22.5, "serif", False, INK, CW - 44, 1.32) + 8
+yy = p.para(rx + 22, yy + 21, "WTT: Sun und Calderano gewannen in sieben Sätzen. Marathon- und HBL-Ergebnisse: [TO-FILL 2026-12-20] und [TO-FILL 2026-12-27].", 20, "sans", False, GREY, CW - 44, 1.3)
+p.rect(rx, by + 558 + 950, CW, 250, fill=BOX)
+yy = by + 558 + 950 + 18
+p.text(rx + 22, yy + 26, "你呢？　Und du?", 25, "sans", True, OLIVE); yy += 54
+yy = p.para(rx + 22, yy + 24, "馬拉松你跑全馬還是半馬？HBL和WTT，你先看哪一個？", 22.5, "serif", False, INK, CW - 44, 1.36) + 4
+p.para(rx + 22, yy + 21, "Marathon oder Halbmarathon? Erst HBL oder Tischtennis?", 20, "sans", False, GREY, CW - 44, 1.3)
+p.foot(4)
+p.save(f"{OUT}/p4-sport.svg")
+print("P4 saved, exercises so far:", len(REG))
