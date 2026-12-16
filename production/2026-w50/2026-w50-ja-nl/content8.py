@@ -34,8 +34,8 @@ f.ex("A2", "meerkeuze", "A", "Er zijn 30 modewoorden genomineerd",
      "流行語のノミネートは何語ですか。 A. 30語　B. 10語　C. 42組", size=13.8, gap=0)
 f.ex("B1", "meerkeuze", "B", "Sanseido-woorden: 1 december, 19 uur",
      "三省堂の新語の発表は、12月1日の何時ですか。 A. 午後2時　B. 夜7時　C. 朝9時", size=13.8, gap=0)
-f.ex("B1", "meerkeuze", "C", "De decemberbonus van ambtenaren is 2,375 maanden",
-     "公務員の12月期のボーナスは何か月分ですか。 A. 3.0か月　B. 4.70か月　C. 2.375か月", size=13.8, gap=0)
+f.ex("B1", "meerkeuze", "C", "De decemberbonus van ambtenaren is 2,335 maanden",
+     "公務員の12月期のボーナスは何か月分ですか。 A. 3.0か月　B. 4.70か月　C. 2.335か月", size=13.8, gap=0)
 f.ex("A2", "meerkeuze", "A", "Eén nieuwjaarskaart kost 85 yen",
      "年賀状は、1枚いくらですか。 A. 85円　B. 63円　C. 300円", size=13.8, gap=0)
 f.ex("B1", "meerkeuze", "B", "De GP-finale is in Chongqing, China",
