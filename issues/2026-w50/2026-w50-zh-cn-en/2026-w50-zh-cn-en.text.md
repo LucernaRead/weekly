@@ -322,10 +322,7 @@ What happens this week
  
 — 
 这一周的最后一天
-Press time: Nov 30. CBA results (Dec 4–6)
-and the film response (Dec 5) are TO-FILL,
-added before the Dec 7 deadline. All times
-Beijing time.
+Press time: Nov 30; CBA results (Dec 4–6) and the film response added Dec 14. All times Beijing time.
 本期目录　
 Contents
 2
@@ -411,20 +408,9 @@ Briefs
 6
 版）
 电影
-12
-月
-5
-日，《西游记之真假美猴王》上映，
-首周末票房待补填。（第
-3
-版）
+12月5日，《西游记之真假美猴王》上映，首周末票房约150万美元。（第3版）
 CBA
-12
-月
-6
-日，辽宁对广东，赛果待补填。（第
-4
-版）
+12月6日，辽宁81比74赢广东。（第4版）
 闪电问答　
 Quick quiz
 Read page 1 and choose
@@ -934,11 +920,7 @@ B1
 八戒、兢兢业业的沙悟净，还有哪吒。
 既有神通较量，也有诙谐场面，小朋友
 和大人都能看。
-12
-月
-5
-日，电影院见。看完电影，你分
-得清哪个是真的美猴王吗？
+12月5日，电影上映了。看完电影，你分得清哪个是真的美猴王吗？
 Notes
 ｜
 zhēnji
@@ -1048,18 +1030,9 @@ Culture dates
  
 — 
 诺贝尔奖颁奖
-截稿前补填　
-TO-FILL
-《西游记之真假美猴王》
-12
-月
-5
-日上映
-后反响（首周末票房与观众评价），待
-截稿前补填，不得预写。
-TO-FILL: post-release response, to be
-filled before the Dec 7 deadline. Do
-not invent.
+上映之后　After the release
+《西游记之真假美猴王》12月5日上映，首周末票房约150万美元，排在中国票房第三；打分的人还不够，观众评分尚未开分。
+Released Dec 5: opening weekend about US$1.5 million, No. 3 at China's box office; audience score not yet opened.
 说说你自己　
 And you?
 你呢？你看过《西游记》吗？最喜欢哪
@@ -1311,8 +1284,7 @@ CBA
 89
 比
 73
-赢了广东。这一场，谁赢？
-比赛打完才知道。
+赢了广东。结果辽宁81比74赢了，半场还以37比44落后。
 打完广东，辽宁连打两个客场：
 12
 月
@@ -1342,13 +1314,7 @@ CBA
 广东回主场，晚上
 8
 点迎战新疆。
-这一周的赛程表，往下看。
-12
-月
-4
-日到
-6
-日的比赛结果，比赛打完后补填。
+这一周的赛程表和12月4日到6日的比赛结果，往下看。
 滑雪季也正热：崇礼九大雪场
 10
 月
@@ -1476,32 +1442,16 @@ CBA fixtures (Beijing time)
 ：浙江
 –
 辽宁
-【
-TO-FILL
-：
-12
-月
-4–6
-日赛果（含
-12
-月
-6
-日辽宁
-–
-广东），比赛打完后补填，不得预写比分。】
-Fixtures: CBA schedule. Results TO-FILL before the Dec 7 deadline.
+12月4日赛果：新疆99–87上海，广东82–78深圳，吉林114–106辽宁，宁波106–110同曦（加时），江苏87–73四川，广厦99–78山东
+12月5日赛果：北控89–92北京（加时），福建102–107山西，浙江85–81天津
+12月6日赛果：辽宁81–74广东，山东101–99吉林，江苏95–80宁波，广厦95–93同曦
+Fixtures and results: CBA schedule, Dec 4–6 results above.
 雪山和雪道（资料图）。雪季来了，先看雪场开板
 时间，再出门。
 Photo: Eric Miller — CC0 (Wikimedia Commons)
 体育小日历　
 Sports dates
-12
-月
-6
-日
- 
-19:35 — 
-辽宁对广东
+12月6日 — 辽宁81–74广东
 12
 月
 10
