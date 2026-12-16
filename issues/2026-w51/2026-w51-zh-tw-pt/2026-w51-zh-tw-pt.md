@@ -17,8 +17,8 @@ nativeLabel: "Português"
 exercises: 150
 pages: 8
 pdf: 2026-w51-zh-tw-pt.pdf
-pdfBytes: 2100963
-pdfSha256: 880e53711e7100331285c781933ad033ecb18a9d3b215720d35e5965660c2305
+pdfBytes: 1528987
+pdfSha256: 07b0aecbb22f6822863633ee5cda91aadf7f3b2da8796f01c91f338f1bfac801
 discordThread: "1562312921759875144"
 draft: false
 ---

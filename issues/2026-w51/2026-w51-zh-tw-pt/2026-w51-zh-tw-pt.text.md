@@ -1385,55 +1385,11 @@ O tempo
 
 Weather
 
-（待補）
 
-截至
 
-12
+中央氣象署一週預報：12月14–15日鋒面通過、東北季風增強，北部轉涼有雨；16日季風減弱、天氣最穩定；17–18日水氣再增；19日下半天另一波鋒面到，20日最冷，北部低溫下探14度以下，可能成為入冬首波大陸冷氣團。
 
-月
-
-7
-
-日，台北還沒有首波大陸冷
-
-氣團。預報說
-
-12
-
-月
-
-14
-
-日前後有降溫訊
-
-號，但強度未必達到冷氣團標準。
-
-12
-
-月
-
-14
-
-日到
-
-20
-
-日逐日氣溫，待中央氣象
-
-署一週預報公布後補上。
-
-Ainda sem massa de ar frio até 7 de
-
-dezembro. Espera-se um sinal de
-
-arrefecimento por volta de 14 de
-
-dezembro. Temperaturas diárias de 14 a
-
-20 de dezembro: TO-FILL após a
-
-previsão semanal da CWA.
+Previsão semanal da CWA: uma frente e uma monção de nordeste mais forte arrefecem o norte a 14–15 de dezembro; 16 de dezembro é o dia mais estável; a humidade volta a 17–18; outra frente chega ao fim do dia 19 e 20 de dezembro é o dia mais frio, com mínimas no norte abaixo de 14 °C — possivelmente a primeira massa de ar frio da época.
 
 繁體中文週報
 
