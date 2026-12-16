@@ -44,10 +44,10 @@ f.para("Después, las reclamaciones, del 4 al 8 de diciembre, y la proclamación
 f.para("¿Quién ganó? ¿Cuántos escaños tiene cada partido? ¿Hay mayoría absoluta? Las respuestas oficiales están abajo y en la página 6.")
 f.para("También manda el puente (página 2): el lunes 7 es festivo en nueve comunidades y el martes 8, la Inmaculada, en toda España. Y El Gordo ya tiene fecha: el martes 22 (página 3).")
 f.bridge("讲解｜el escrutinio general 正式计票 · el voto exterior (CERA) 海外选票 · la proclamación 宣布当选 · la mayoría absoluta 绝对多数。")
-f.box("EL RESULTADO — [TO-FILL]", [
-    ("[TO-FILL — RESULTADO OFICIAL DEL 29-N] Escrutinio general, 4–7 de diciembre. Fuente: JEC / Interior.", "serif", False, INK, 20.5, 1.35),
-    ("Ganador en votos: [TO-FILL] · En escaños: [TO-FILL] · Participación: [TO-FILL]", "serif", False, INK, 20.5, 1.35),
-    ("¿Mayoría absoluta (176)? [TO-FILL] · ¿Con quién suma? [TO-FILL]", "serif", False, INK, 20.5, 1.35),
+f.box("EL RESULTADO — PP, 132 escaños", [
+    ("Resultado oficial del 29-N: escrutinio general (4–7 dic., con voto CERA) y proclamación de electos. Fuente: JEC / Interior.", "serif", False, INK, 20.5, 1.35),
+    ("Ganador en votos: PP (9.203.551) · En escaños: PP, 132 · Participación: 79,52 %", "serif", False, INK, 20.5, 1.35),
+    ("¿Mayoría absoluta (176)? Ningún partido solo · ¿Con quién suma? PP + Vox + UPN-PP = 186", "serif", False, INK, 20.5, 1.35),
 ])
 f.box("LA SEMANA EN CIFRAS　数字", [
     ("4–7 — diciembre: el escrutinio general（12 月 4–7 日正式计票）", "serif", False, INK, 20.5, 1.35),

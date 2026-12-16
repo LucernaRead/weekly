@@ -1,7 +1,6 @@
 # -*- coding: utf-8 -*-
 # W50 ES x cn fanout (VOL.7) — P3 Adviento/RAE/cartelera + El Gordo / P4 LaLiga J16 + Champions J6 + Copa R2.
-# TO-FILL: J16 and Copa R2 results do not exist at build time (30 Nov). Fixtures
-# only; results boxes are marked placeholders (see WEEKLY-KIT.md §6).
+# J16 and Copa R2 results filled 2026-12-15 (official LaLiga / RFEF).
 # Unverified items NOT stated: Copa draw date; Doomsday exact day; FundéuRAE date.
 import sys, os
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -131,7 +130,7 @@ f.end_report()
 bx = COLX[3]
 p.rect(bx, 200, CW, 376, fill=BOX)
 p.text(bx + 22, 240, "LA JORNADA 16, EN CIFRAS", 23, "sans", True, OLIVE)
-p.para(bx + 22, 282, "Diez partidos, cuatro días: del viernes 11 al lunes 14 de diciembre. El sábado, Barça en Málaga, 18:30; el domingo, Real Madrid–Osasuna, 21:00. Los resultados se completan en esta edición: [TO-FILL — JORNADA 16].", 21.5, "serif", False, INK, CW - 44, 1.42)
+p.para(bx + 22, 282, "Diez partidos, cuatro días: del viernes 11 al lunes 14 de diciembre. El Barça goleó en Málaga (0-6) y el Real Madrid, a Osasuna (5-0); seis partidos acabaron en empate (fuente: LaLiga).", 21.5, "serif", False, INK, CW - 44, 1.42)
 ey3 = 602
 etvous = "¿Y tú? El martes a las 21:00, ¿ves el Barça–City en el Camp Nou o en la tele de tu casa? ¿Quién gana la jornada 16? Escribe dos frases en español."
 eh = 62 + len(wrap(etvous, "serif", False, 21.5, CW - 44)) * 30.5 + 12 + len(wrap("周二 21 点，你在诺坎普现场看巴萨对曼城还是在家看电视？第 16 轮谁赢？写两句西班牙语寄来。", "sans", False, 20, CW - 44)) * 29 + 20
@@ -145,18 +144,18 @@ print("P4 col3 ends", ey3 + eh)
 
 # ---- fixture table (full width) ----
 ty = 1140
-p.text(MX, ty, "LA JORNADA 16　LOS DIEZ PARTIDOS　第16轮十场比赛（赛程，赛果待填）", 26, "sans", True, OLIVE)
+p.text(MX, ty, "LA JORNADA 16　LOS DIEZ PARTIDOS　第16轮十场比赛（附赛果）", 26, "sans", True, OLIVE)
 rows = [
-    ("VIE 11 · 21:00", "Elche – Sevilla (abre la jornada 16)"),
-    ("SÁB 12 · 14:00", "Levante – Alavés (abre el sábado)"),
-    ("SÁB 12 · 16:15", "Villarreal – Rayo (en La Cerámica)"),
-    ("SÁB 12 · 18:30", "Málaga – Barcelona (el Barça visita Málaga)"),
-    ("SÁB 12 · 21:00", "Betis – Racing (en el Villamarín)"),
-    ("DOM 13 · 14:00", "Atlético – Valencia (abre el domingo)"),
-    ("DOM 13 · 16:15", "Deportivo – Athletic (en Riazor)"),
-    ("DOM 13 · 18:30", "Real Sociedad – Getafe (en Anoeta)"),
-    ("DOM 13 · 21:00", "Real Madrid – Osasuna (en el Bernabéu)"),
-    ("LUN 14 · 21:00", "Espanyol – Celta (cierra la jornada, fuera de esta semana)"),
+    ("VIE 11 · 21:00", "Elche 0-0 Sevilla (abre la jornada 16)"),
+    ("SÁB 12 · 14:00", "Levante 3-3 Alavés (abre el sábado)"),
+    ("SÁB 12 · 16:15", "Villarreal 2-0 Rayo (en La Cerámica)"),
+    ("SÁB 12 · 18:30", "Málaga 0-6 Barcelona (el Barça visita Málaga)"),
+    ("SÁB 12 · 21:00", "Betis 1-1 Racing (en La Cartuja)"),
+    ("DOM 13 · 14:00", "Atlético 2-2 Valencia (abre el domingo)"),
+    ("DOM 13 · 16:15", "Deportivo 1-1 Athletic (en Riazor)"),
+    ("DOM 13 · 18:30", "Real Sociedad 2-0 Getafe (en Anoeta)"),
+    ("DOM 13 · 21:00", "Real Madrid 5-0 Osasuna (en el Bernabéu)"),
+    ("LUN 14 · 21:00", "Espanyol 1-1 Celta (cierra la jornada)"),
 ]
 yy = ty + 16
 for i, (d, m) in enumerate(rows):
@@ -164,7 +163,7 @@ for i, (d, m) in enumerate(rows):
     p.text(MX + 18, yy + 29, d, 20.5, "sans", True, OLIVE)
     p.text(MX + 430, yy + 29, m, 21, "serif", False, INK)
     yy += 44
-tnote = "Horarios en hora peninsular. Resultados de la jornada 16: [TO-FILL — se completan del 11 al 14 de diciembre, con la fuente oficial de LaLiga]. Segunda ronda de la Copa del Rey (1–3 de diciembre): [TO-FILL — resultados, con la fuente oficial de la RFEF]."
+tnote = "Horarios en hora peninsular. Resultados de la jornada 16, con la fuente oficial de LaLiga. Segunda ronda de la Copa del Rey (1–3 de diciembre): seis equipos de Primera caen: Levante, Racing, Elche, Rayo, Celta y Getafe, ante Antequera, Reus, Cartagena, Europa, Arosa y Real Ávila (fuente: RFEF)."
 p.para(MX, yy + 26, tnote, 20.5, "serif", False, INK, RIGHT - MX, 1.42)
 
 # ---- P4 exercises ----

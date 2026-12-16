@@ -48,8 +48,8 @@ España y 2.769.645 en el extranjero.
 讲解｜el escrutinio general 正式计票 · el voto
 exterior (CERA) 海外选票 · la proclamación
 宣布当选 · la mayoría absoluta 绝对多数。
-EL RESULTADO — [TO-FILL]
-[TO-FILL — RESULTADO OFICIAL DEL
+EL RESULTADO — PP, 132 escaños
+Resultado oficial del 29-N:
 A2
 2.
 Las nuevas Cortes se constituyen el ___ de
@@ -77,11 +77,9 @@ cada partido? ¿Hay mayoría absoluta?
 Las respuestas oficiales están abajo y
 29-N] Escrutinio general, 4–7 de
 diciembre. Fuente: JEC / Interior.
-Ganador en votos: [TO-FILL] · En
-escaños: [TO-FILL] · Participación:
-[TO-FILL]
-¿Mayoría absoluta (176)? [TO-FILL] ·
-¿Con quién suma? [TO-FILL]
+Ganador en votos: PP (9.203.551) · En escaños: PP, 132 · Participación: 79,52 %
+¿Mayoría absoluta (176)? Ningún partido solo ·
+¿Con quién suma? PP + Vox + UPN-PP = 186
 LA SEMANA EN CIFRAS　数字
 4–7 — diciembre: el escrutinio general（
 12 月 4–7 日正式计票）
@@ -668,8 +666,7 @@ esta jornada solo quedarán dos fechas
 de la fase liga.
 Y la Copa del Rey: la segunda ronda se
 juega el 1, el 2 y el 3 de diciembre, 28
-esta edición: [TO-FILL — JORNADA
-16].
+esta edición: el Barça goleó en Málaga (0-6) y el Real Madrid, a Osasuna (5-0); seis partidos acabaron en empate (fuente: LaLiga).
 ¿Y TÚ?　说说你自己
 ¿Y tú? El martes a las 21:00, ¿ves el
 Barça–City en el Camp Nou o en la
@@ -694,7 +691,7 @@ Antes, la Champions: la jornada 6 se
 juega el martes 8 y el miércoles 9, con
 cinco equipos españoles en dos
 noches. El martes, el Villarreal recibe
-LA JORNADA 16　LOS DIEZ PARTIDOS　第16轮十场比赛（赛程，赛果待填）
+LA JORNADA 16　LOS DIEZ PARTIDOS　第16轮十场比赛（附赛果）
 VIE 11 · 21:00
 SÁB 12 · 14:00
 SÁB 12 · 16:15
@@ -707,24 +704,24 @@ DOM 13 · 21:00
 diciembre, ya con los cuatro equipos
 de la Supercopa: Real Madrid,
 Barcelona, Atlético y Real Sociedad.
-Elche – Sevilla (abre la jornada 16)
-Levante – Alavés (abre el sábado)
-Villarreal – Rayo (en La Cerámica)
-Málaga – Barcelona (el Barça visita Málaga)
-Betis – Racing (en el Villamarín)
-Atlético – Valencia (abre el domingo)
-Deportivo – Athletic (en Riazor)
-Real Sociedad – Getafe (en Anoeta)
-Real Madrid – Osasuna (en el Bernabéu)
+Elche 0-0 Sevilla (abre la jornada 16)
+Levante 3-3 Alavés (abre el sábado)
+Villarreal 2-0 Rayo (en La Cerámica)
+Málaga 0-6 Barcelona (el Barça visita Málaga)
+Betis 1-1 Racing (en La Cartuja)
+Atlético 2-2 Valencia (abre el domingo)
+Deportivo 1-1 Athletic (en Riazor)
+Real Sociedad 2-0 Getafe (en Anoeta)
+Real Madrid 5-0 Osasuna (en el Bernabéu)
 还是在家看电视？第 16 轮谁赢？写两句西
 班牙语寄来。
 
 LUN 14 · 21:00
-Espanyol – Celta (cierra la jornada, fuera de esta semana)
+Espanyol 1-1 Celta (cierra la jornada)
 
-Horarios en hora peninsular. Resultados de la jornada 16: [TO-FILL — se completan del 11 al 14 de diciembre, con la fuente oficial de LaLiga]. Segunda ronda de la Copa del Rey (1–3 de
+Horarios en hora peninsular. Resultados de la jornada 16, con la fuente oficial de LaLiga. Segunda ronda de la Copa del Rey (1–3 de
 
-diciembre): [TO-FILL — resultados, con la fuente oficial de la RFEF].
+diciembre): seis equipos de Primera caen: Levante, Racing, Elche, Rayo, Celta y Getafe, ante Antequera, Reus, Cartagena, Europa, Arosa y Real Ávila (fuente: RFEF).
 
 EJERCICIOS　第4版练习
 答案见第8版　题目可跨级混排，按题号找答案
@@ -1098,16 +1095,16 @@ cuentan de nuevo todos los votos e
 incorporan el voto exterior, el CERA,
 que no estaba en el provisional.
 bajarían a valores propios de la época.
-EL RESULTADO — [TO-FILL]
-[TO-FILL — RESULTADO OFICIAL DEL
+EL RESULTADO — PP, 132 escaños
+Resultado oficial del 29-N:
 LEER UN RESULTADO
 
-29-N] Escrutinio general, del 4 al 7 de
+escrutinio general, del 4 al 7 de
 Tres preguntas para leer el resultado:
 
 Después, las reclamaciones se pueden
 
-diciembre; fuente: Junta Electoral
+diciembre, con el voto exterior, y proclamación de electos; fuente: Junta Electoral
 ¿cuántos votos? ¿Cuántos escaños?
 
 presentar del 4 al 8 de diciembre y las
@@ -1117,7 +1114,7 @@ Central / Ministerio del Interior.
 juntas resuelven hasta el día 9. La
 votos no siempre gana en escaños:
 
-Participación: [TO-FILL] · PP:
+Participación: 79,52 % · PP:
 
 proclamación de electos será entre el
 cada provincia reparte por separado.
@@ -1132,11 +1129,8 @@ los votos para entrar en el reparto. El
 Congreso tiene 350 diputados. La
 mayoría absoluta son 176 escaños:
 EL CONGRESO: 350 ESCAÑOS　la mayoría absoluta es 176
-[TO-FILL] votos / [TO-FILL] escaños ·
-PSOE: [TO-FILL] / [TO-FILL]
-Vox: [TO-FILL] / [TO-FILL] · Frente
-Amplio: [TO-FILL] / [TO-FILL] ·
-¿Mayoría absoluta (176)? [TO-FILL]
+9.203.551 votos / 132 escaños · PSOE: 8.168.941 / 117
+Vox: 4.555.225 / 52 · Frente Amplio: 1.434.767 / 10 · ¿Mayoría absoluta (176)? No: PP + Vox + UPN-PP = 186
 
 EL CONGRESO　escaños
 ¿CUÁNDO SE SABE EL RESULTADO?
