@@ -5,7 +5,7 @@
 # HBL playoffs Hsinchu Dec 14-27 (P4), Taichung Christmas Carnival
 # Dec 14-Jan 3 (P3), readers' letters + best P8 writing (P7 disclosure,
 # rolls to VOL.9 — no real letter arrived by press time).
-# TO-FILL: P2 weather box Dec 14-20 daily temps (CWA forecast out ~Dec 13).
+# P2 weather box filled 2026-12-15: qualitative CWA weekly outlook, no daily numbers.
 # No international politics; no Chinese domestic politics.
 # Explanation layer in Traditional Chinese (this core's reader language).
 import sys, os
@@ -202,9 +202,9 @@ p.para(rx + 22, yy + 21, "¿El invierno suave es bueno o malo? ¿Ya vinculaste t
 by3 = by + 558 + 250 + 18
 p.rect(rx, by3, CW, 480, fill=BOX)
 yy = by3 + 18
-p.text(rx + 22, yy + 26, "本週天氣　Tiempo（待補）", 25, "sans", True, OLIVE); yy += 56
-yy = p.para(rx + 22, yy + 24, "截至12月7日，台北還沒有首波大陸冷氣團。預報說12月14日前後有降溫訊號，但強度未必達到冷氣團標準。12月14日到20日逐日氣溫，待中央氣象署一週預報公布後補上。", 22.5, "serif", False, INK, CW - 44, 1.36) + 4
-p.para(rx + 22, yy + 21, "Todavía no hay masa de aire frío (7 de dic.). Se espera una señal de enfriamiento hacia el 14 de dic. Temperaturas diarias del 14 al 20 de dic.: TO-FILL tras el pronóstico semanal de la CWA.", 20, "sans", False, GREY, CW - 44, 1.3)
+p.text(rx + 22, yy + 26, "本週天氣　Tiempo", 25, "sans", True, OLIVE); yy += 56
+yy = p.para(rx + 22, yy + 24, "中央氣象署一週預報：12月14–15日鋒面通過、東北季風增強，北部轉涼有雨；16日季風減弱、天氣最穩定；17–18日水氣再增；19日下半天另一波鋒面到，20日最冷，北部低溫下探14度以下，可能成為入冬首波大陸冷氣團。", 22.5, "serif", False, INK, CW - 44, 1.36) + 4
+p.para(rx + 22, yy + 21, "Pronóstico semanal de la CWA: un frente y un monzón del noreste más fuerte enfrían el norte el 14–15 de dic.; el 16 es el día más estable; la humedad vuelve el 17–18; otro frente llega el 19 por la tarde y el 20 es el día más frío, con mínimas en el norte por debajo de 14 °C, posiblemente la primera masa de aire frío de la temporada.", 20, "sans", False, GREY, CW - 44, 1.3)
 p.foot(2)
 p.save(f"{OUT}/p2-life.svg")
 print("P2 saved, exercises so far:", len(REG))
