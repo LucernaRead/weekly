@@ -34,8 +34,8 @@ f.ex("A2", "Choix multiple", "A", "30 mots à la mode ont été nommés",
      "流行語のノミネートは何語ですか。 A. 30語　B. 10語　C. 42組", size=13.8, gap=0)
 f.ex("B1", "Choix multiple", "B", "Mots nouveaux de Sanseido : 1er décembre, 19 h",
      "三省堂の新語の発表は、12月1日の何時ですか。 A. 午後2時　B. 夜7時　C. 朝9時", size=13.8, gap=0)
-f.ex("B1", "Choix multiple", "C", "La prime de décembre des fonctionnaires vaut 2,375 mois",
-     "公務員の12月期のボーナスは何か月分ですか。 A. 3.0か月　B. 4.70か月　C. 2.375か月", size=13.8, gap=0)
+f.ex("B1", "Choix multiple", "C", "La prime de décembre des fonctionnaires vaut 2,335 mois",
+     "公務員の12月期のボーナスは何か月分ですか。 A. 3.0か月　B. 4.70か月　C. 2.335か月", size=13.8, gap=0)
 f.ex("A2", "Choix multiple", "A", "Une carte de vœux coûte 85 yens",
      "年賀状は、1枚いくらですか。 A. 85円　B. 63円　C. 300円", size=13.8, gap=0)
 f.ex("B1", "Choix multiple", "B", "La finale du GP a lieu à Chongqing, en Chine",
