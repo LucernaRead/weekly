@@ -87,7 +87,7 @@ byy = gy + 150
 for i, t in enumerate(topics):
     yy_t = p.para(gx + 22, byy + 22, f"{i+1}. {t}", 20, "serif", True, INK, gw - 44, 1.32)
     byy = yy_t + 10
-p.para(gx + 22, byy + 12, "Fecho: 30 nov. Os resultados da CBA (4–6 dez.) e a reação ao filme (5 dez.) são TO-FILL, a acrescentar antes de 7 dez. Todas as horas são hora de Pequim.", 18.5, "sans", False, GREY, gw - 44, 1.35)
+p.para(gx + 22, byy + 12, "Fecho: 30 nov.; resultados da CBA (4–6 dez.) e reação ao filme acrescentados a 14 dez. Todas as horas são hora de Pequim.", 18.5, "sans", False, GREY, gw - 44, 1.35)
 
 # ---- contents (col 3) ----
 sy = 1370
@@ -134,8 +134,8 @@ p.rect(bx, 1874, CW, 416, fill=BOX)
 p.text(bx + 22, 1914, "快讯　Breves", 24, "sans", True, OLIVE)
 brefs = [
     ("天气", "这一周先暖和，再降温。12月5日后降温4到8℃。（第6版）"),
-    ("电影", "12月5日，《西游记之真假美猴王》上映，首周末票房待补填。（第3版）"),
-    ("CBA", "12月6日，辽宁对广东，赛果待补填。（第4版）"),
+    ("电影", "12月5日，《西游记之真假美猴王》上映，首周末票房约150万美元。（第3版）"),
+    ("CBA", "12月6日，辽宁81比74赢广东。（第4版）"),
 ]
 byy = 1944
 for h, b in brefs:
