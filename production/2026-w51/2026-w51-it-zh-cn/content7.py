@@ -115,7 +115,7 @@ quotes = [
     ("«Mercoledì 16 dicembre: due film, un solo giorno!»", "意大利的Dunesday那一天。", "Pagina 1"),
     ("«Caro Natale!»", "东西都贵了，就这么说。", "Pagina 2"),
     ("«la tregua di Natale»", "12月17–18日客运交通不停运。", "Pagina 2"),
-    ("«sono indiscrezioni, non l'elenco ufficiale»", "大牌歌手的名单要到12月11日周五才公布。", "Pagina 3"),
+    ("«l'elenco ufficiale è arrivato venerdì 11 dicembre»", "官方名单已于12月11日周五公布。", "Pagina 3"),
     ("«la Lazio resta l'unica squadra imbattuta»", "领头羊从未输过：11胜3平。", "Pagina 4"),
     ("«dieci anni di prove, poi il palco»", "阿莱克斯·丰塔纳十年磨练后赢得《X音素》。", "Pagina 5"),
     ("«il calendario è stretto»", "日子不多，表决很多：日程很紧。", "Pagina 6"),

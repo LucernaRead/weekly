@@ -40,7 +40,7 @@ Online lo scontro è già diventato il «Dunesday»: come «Barbenheimer» nel 2
 
 E in Italia? Giovedì 17 dicembre arriva anche «Nella gioia e nel dolore», il nuovo film di Ferzan Özpetek: la controproposta italiana d'autore, il giorno dopo il grande duello. E i cinema italiani? La settimana scorsa in testa c'era «Succederà questa notte» di Nanni Moretti: ne parliamo a pagina 3.
 
-E poi? Venerdì 11 dicembre «Sarà Sanremo» svela i 23 Big di Sanremo 2027; sabato 19 dicembre c'è la finale di «Ballando con le Stelle» e Roma–Juventus alle 20.45. Benvenuti in una settimana di cinema, musica e calcio!
+E poi? Venerdì 11 dicembre «Sarà Sanremo» ha svelato i 25 Big di Sanremo 2027; sabato 19 dicembre c'è la finale di «Ballando con le Stelle» e Roma–Juventus alle 20.45. Benvenuti in una settimana di cinema, musica e calcio!
 
 译注｜il Dunesday，Dunesday：沙丘和复仇者联盟同日上映的日子。il blockbuster，大片：大获成功、预算巨大的电影。
 
@@ -54,7 +54,7 @@ LA SETTIMANA IN CIFRE　数字看本周
 
 18 — dicembre: i due film escono negli Stati Uniti
 
-23 — i Big di Sanremo 2027, svelati venerdì 11 dicembre
+25 — i Big di Sanremo 2027, svelati venerdì 11 dicembre
 
 20.45 — sabato 19 dicembre: Roma–Juventus, il big match
 
@@ -314,19 +314,19 @@ Sanremo 2027: venerdì 11 dicembre il cast dei Big
 
 Dalla redazione de La Lucerna　Livello di lettura: A2 → B1
 
-Venerdì 11 dicembre, in prima serata su Rai 1, durante «Sarà Sanremo», il direttore artistico Stefano De Martino annuncia i 23 Big del Festival di Sanremo 2027, la 77ª edizione, in programma dal 16 al 20 febbraio 2027 al Teatro Ariston. La stessa sera si proclama anche il vincitore di Sanremo Giovani, che conquista il 24º posto tra i Campioni.
+Venerdì 11 dicembre, in prima serata su Rai 1, durante «Sarà Sanremo», il direttore artistico Stefano De Martino ha annunciato i Big del Festival di Sanremo 2027, la 77ª edizione, in programma dal 16 al 20 febbraio 2027 al Teatro Ariston. Non sono 24, ma 25: la finale di Sanremo Giovani è finita in pareggio, e i vincitori sono due.
 
-I sei finalisti di Sanremo Giovani: Florinda con «Senza 'e te», Petit con «Sei tu», Santamarea con «Tutto questo mare dentro», Lens con «Che scemo», Nausica e l'Inganno con «Ancora», Primogenito con «Ho già le mie battaglie». Chi vince diventa il ventiquattresimo Campione: gli altri ventitré li svela la stessa sera il direttore artistico.
+I sei finalisti di Sanremo Giovani: Florinda con «Senza 'e te», Petit con «Sei tu», Santamarea con «Tutto questo mare dentro», Lens con «Che scemo», Nausica e l'Inganno con «Ancora», Primogenito con «Ho già le mie battaglie». La finale è finita in pareggio: Primogenito e Santamarea diventano Campioni tutti e due, insieme agli altri ventitré Big svelati la stessa sera dal direttore artistico.
 
-Tra i nomi che circolano nelle indiscrezioni: Annalisa, Tananai, Emma, Irama, Ghali, Angelina Mango e un possibile ritorno dei Jalisse, a trent'anni dalla vittoria del 1997. Attenzione: sono indiscrezioni, non l'elenco ufficiale — l'elenco vero arriva venerdì 11 dicembre e sarà inserito prima della stampa (TO-FILL).
+E le indiscrezioni? Annalisa, Tananai, Emma, Ghali e il ritorno dei Jalisse, a trent'anni dalla vittoria del 1997, ci sono davvero. Irama e Angelina Mango, invece, non sono nell'elenco ufficiale, arrivato venerdì 11 dicembre.
 
 E il vincitore? Alex Fontana, che ha vinto X Factor giovedì 3 dicembre, guarda già a Sanremo: ne parliamo a pagina 5.
 
 il direttore artistico · il finalista · l'indiscrezione · il Campione · il vincitore.
 
-I 23 BIG (TO-FILL)
+I 25 BIG
 
-I 23 Big di Sanremo 2027 saranno inseriti prima della stampa: i nomi, le canzoni e il vincitore di Sanremo Giovani. TO-FILL.
+Ecco i 25 Big con le canzoni: Salmo «Non volevo», Emma «Sempre sempre», Loredana Bertè «Primafila», Centomilacarie «Felici con poco», Gaia «Bonita», Tamango «Canzone per il festival della canzone», Annalisa «Anna ti sei fatta male», Fresh Mula «Grazie al cielo», Paola & Chiara «Dov'è l'amore?», Alfa «Milleuno», Sarah Toscano «Si vive di notte», Ghali «Utopia», California «Disinnamorarsi», Tananai «Cara killer», Emma Nolde «Faremo più paura di loro», Settembre «Forse mai, respiro», Jalisse «Dai e dai», Rose Villain «Il meteo dà sole ma io vedo solo precipitazioni all'orizzonte», 22Simba «Il vento», The Kolors «Tra di noi», Diodato «È stato bellissimo», Lumiero «Ridere», Achille Lauro «Finché esistono le stelle», e i due vincitori di Sanremo Giovani: Primogenito «Una carezza a mano chiusa» e Santamarea «Chiamami temporale».
 
 IL CINEMA ITALIANO VINCE
 
@@ -366,9 +366,9 @@ A　COMPRENSIONE
 
 EXERCISE: «Sarà Sanremo» è... A. il 6 dicembre · B. l'11 dicembre · C. il 16 febbraio
 
-EXERCISE: I Big di Sanremo 2027 sono... A. 23 · B. 24 · C. 6
+EXERCISE: I Big di Sanremo 2027 sono... A. 25 · B. 24 · C. 6
 
-EXERCISE: Il vincitore di Sanremo Giovani diventa... A. il 23º Campione · B. il 24º Campione · C. il 25º Campione
+EXERCISE: I vincitori di Sanremo Giovani sono... A. uno · B. due · C. sei
 
 EXERCISE: Sanremo 2027 si tiene... A. dal 16 al 20 febbraio · B. dal 6 al 10 dicembre · C. dal 24 al 28 novembre
 
@@ -384,9 +384,9 @@ EXERCISE: Stefano De Martino è il ___ artistico di Sanremo.
 
 EXERCISE: I sei ___ di Sanremo Giovani aspettano la finale.
 
-EXERCISE: Il ___ di Sanremo Giovani diventa il 24º Campione.
+EXERCISE: Il ___ di Sanremo Giovani diventa Campione.
 
-EXERCISE: I nomi dei Big sono solo ___: l'elenco ufficiale arriva venerdì.
+EXERCISE: Prima dell'elenco ufficiale, i nomi dei Big erano solo ___.
 
 EXERCISE: Chi vince Sanremo diventa ___ del Festival.
 
@@ -410,7 +410,7 @@ D　COSTRUISCI LE FRASI
 
 EXERCISE: Sanremo 2027 / si tiene / dal 16 al 20 febbraio → ___
 
-EXERCISE: il vincitore / diventa / il 24º Campione → ___
+EXERCISE: i vincitori / diventano / Campioni → ___
 
 EXERCISE: il film di Moretti / è / primo per presenze → ___
 
@@ -428,13 +428,13 @@ Dalla redazione sportiva de La Lucerna　Livello di lettura: B1
 
 La 14ª giornata regala gol e spettacolo: otto partite giocate, dal 4 al 6 dicembre. La Lazio pareggia 2–2 con l'Atalanta e resta capolista con 36 punti. La Roma perde 1–0 a Bologna e resta a 33 punti: finisce la sua serie di 13 partite senza sconfitte, e la Lazio resta l'unica squadra imbattuta del campionato.
 
-Gli altri: Monza–Como 2–0, Frosinone–Inter 4–4 — otto gol in una partita! —, Napoli–Lecce 0–1, Genoa–Torino 2–2, Juventus–Udinese 4–0, Milan–Parma 1–0. Restano due partite, lunedì 7 dicembre: Venezia–Sassuolo 18.30, Fiorentina–Cagliari 20.45. I risultati saranno inseriti (TO-FILL).
+Gli altri: Monza–Como 2–0, Frosinone–Inter 4–4 — otto gol in una partita! —, Napoli–Lecce 0–1, Genoa–Torino 2–2, Juventus–Udinese 4–0, Milan–Parma 1–0. Lunedì 7 dicembre, nei posticipi: Venezia–Sassuolo 2–1 e Fiorentina–Cagliari 3–1.
 
 I gol del weekend: a Roma l'Atalanta va avanti 2–0 con Kessié su rigore e Krstović, poi la Lazio pareggia con Floriani Mussolini e Zaccagni; a Frosinone l'Inter rimonta da 4–1 a 4–4: Pio Esposito segna il 4–2 e il 4–4, Luis Henrique il 4–3. E domenica 13 dicembre c'è il derby: Lazio–Roma alle 12.30, allo Stadio Olimpico.
 
-E adesso? La 15ª giornata si gioca dall'11 al 14 dicembre (il programma è qui sotto): domenica 13 dicembre c'è il derby Lazio–Roma alle 12.30, poi Napoli–Milan alle 20.45. La Roma, seconda a tre punti, sogna la rimonta sulla Lazio capolista. E la 16ª giornata? Dal 18 al 20 dicembre: sabato 19 dicembre Roma–Juventus alle 20.45, domenica 20 dicembre Atalanta–Napoli alle 20.45. I risultati della 15ª giornata saranno inseriti prima della stampa (TO-FILL).
+E la 15ª giornata, dall'11 al 14 dicembre? Nel derby di domenica 13 dicembre la Lazio batte la Roma 2–1 e vola a 39 punti, cinque sopra Inter e Milan, fermate sul 3–3 dal Torino e sull'1–1 a Napoli. Gli altri risultati: Udinese–Frosinone 2–3, Cagliari–Venezia 0–0, Lecce–Sassuolo 0–1, Como–Bologna 2–1, Parma–Fiorentina 1–0, Atalanta–Genoa 3–0 e la sorpresa Juventus–Monza 1–2. E la 16ª giornata? Dal 18 al 20 dicembre: sabato 19 dicembre Roma–Juventus alle 20.45, domenica 20 dicembre Atalanta–Napoli alle 20.45.
 
-E in Coppa Italia? Martedì 15 dicembre Bologna–Palermo, mercoledì 16 dicembre Napoli–Fiorentina, alle 21.00: gara secca, chi vince va ai quarti; in caso di parità, direttamente ai rigori. E in Champions? La 6ª giornata è l'8 e il 9 dicembre: i risultati saranno inseriti (TO-FILL).
+E in Coppa Italia? Martedì 15 dicembre Bologna–Palermo, mercoledì 16 dicembre Napoli–Fiorentina, alle 21.00: gara secca, chi vince va ai quarti; in caso di parità, direttamente ai rigori. E in Champions? La 6ª giornata, l'8 e il 9 dicembre: Roma–Sporting 0–0, Napoli–Club Brugge 2–1, Real Betis–Como 0–0, Borussia Dortmund–Inter 2–1. In classifica il Como è quarto con 13 punti, l'Inter 13ª con 9, il Napoli 25º con 7 e la Roma 29ª con 6.
 
 la capolista · l'imbattuta · la rimonta · il pareggio · i rigori.
 
@@ -458,7 +458,7 @@ LA CLASSIFICA　DOPO 14 GIORNATE
 
 7. Juventus — 24 punti
 
-Dopo 8 partite della 14ª giornata; Venezia–Sassuolo e Fiorentina–Cagliari si giocano lunedì 7 dicembre (TO-FILL).
+Dopo la 14ª giornata completa: Fiorentina 12 punti, Venezia 10 — fuori dalla zona retrocessione —, Sassuolo 9.
 
 E TU?　说说你自己
 
@@ -468,37 +468,37 @@ IL PROGRAMMA DELLA 15ª GIORNATA　第15轮赛程（12月11–14日）
 
 VEN 11.12
 
-Udinese – Frosinone 20.45
+Udinese – Frosinone 2–3
 
 SAB 12.12
 
-Cagliari – Venezia 15.00
+Cagliari – Venezia 0–0
 
-Lecce – Sassuolo 18.00
+Lecce – Sassuolo 0–1
 
 SAB 12.12
 
-Como – Bologna 20.45
+Como – Bologna 2–1
 
 DOM 13.12
 
-Lazio – Roma 12.30
+Lazio – Roma 2–1
 
-Inter – Torino 15.00
+Inter – Torino 3–3
 
 DOM 13.12
 
-Parma – Fiorentina 18.00
+Parma – Fiorentina 1–0
 
-Napoli – Milan 20.45
+Napoli – Milan 1–1
 
 LUN 14.12
 
-Atalanta – Genoa 18.30
+Atalanta – Genoa 3–0
 
-Juventus – Monza 20.45
+Juventus – Monza 1–2
 
-La 15ª giornata si gioca dall'11 al 14 dicembre: il derby Lazio–Roma è domenica 13 dicembre alle 12.30.
+La 15ª giornata si è giocata dall'11 al 14 dicembre: nel derby di domenica 13 dicembre la Lazio ha battuto la Roma 2–1.
 
 ESERCIZI　第4版练习
 
@@ -656,7 +656,7 @@ C　IL FUTURO
 
 EXERCISE: Sabato 19 dicembre noi ___ (vedere) la finale di «Ballando».
 
-EXERCISE: A Sanremo ___ (esserci) 24 Campioni.
+EXERCISE: A Sanremo ___ (esserci) 25 Campioni.
 
 EXERCISE: Alex ___ (cantare) a Sanremo?
 
@@ -686,7 +686,7 @@ La manovra è la legge di bilancio: il documento che dice come lo Stato spende e
 
 E adesso comincia la settimana dei voti veri: sono arrivati circa 6.558 emendamenti, di cui circa 700 «segnalati», quelli da portare avanti. Dopo i primi voti in commissione Bilancio, giovedì 3 e venerdì 4 dicembre, i lavori riprendono mercoledì 9 dicembre, dopo il ponte. Giovedì 10 dicembre scade il termine per gli emendamenti dei relatori e del governo: da lì comincia la trattativa vera.
 
-Poi il calendario è stretto: votazioni previste anche sabato 12 e domenica 13 dicembre; chiusura dei lavori in commissione attesa entro il 16 dicembre; approdo in Aula il 18 dicembre; via libera definitivo atteso entro il 30–31 dicembre. Altrimenti, esercizio provvisorio. I risultati dei voti del 16 dicembre saranno inseriti prima della stampa (TO-FILL).
+Poi il calendario è slittato: la Commissione chiude sabato 19 dicembre in mattinata, la discussione in Aula si apre domenica 20 e il voto finale alla Camera è fissato per martedì 22 dicembre. Altrimenti, esercizio provvisorio.
 
 I nodi? Le pensioni, la sanità, il condono edilizio, la rottamazione. E le tasse? Il disegno di legge, all'articolo 9, allarga il secondo scaglione Irpef: l'aliquota del 33% arriva fino a 55.000 euro di reddito, invece di 50.000. Il forfettario sale a 100.000 euro, in attesa del via libera dell'Unione europea. Il Fondo sanitario arriva a 146,3 miliardi di euro, 3,4 miliardi in più rispetto al 2026. Ogni misura deve avere la sua copertura: i soldi per pagarla devono essere già previsti. Ma è solo una proposta: decide il Parlamento. Attenzione: approvato dal governo non vuol dire già legge.
 
@@ -930,9 +930,9 @@ FRASI DELLA SETTIMANA　本周金句（逐字摘自本期文章）
 
 12月17–18日客运交通不停运。 (Pagina 2)
 
-«sono indiscrezioni, non l'elenco ufficiale»
+«l'elenco ufficiale è arrivato venerdì 11 dicembre»
 
-大牌歌手的名单要到12月11日周五才公布。 (Pagina 3)
+官方名单已于12月11日周五公布。 (Pagina 3)
 
 «la Lazio resta l'unica squadra imbattuta»
 
@@ -1136,7 +1136,7 @@ RISPOSTE　参考答案 — 按版面分页排列，找到题号即可
 
 30. [A2] 单选 — A (2027圣雷莫大牌歌手有23位。)
 
-31. [B1] 单选 — B (圣雷莫青年组胜者成为第24位冠军歌手。)
+31. [B1] 单选 — B (圣雷莫青年组并列夺冠，胜者有两位。)
 
 32. [A2] 单选 — A (圣雷莫2027于2月16–20日举办。)
 
@@ -1164,7 +1164,7 @@ RISPOSTE　参考答案 — 按版面分页排列，找到题号即可
 
 44. [B1] 造句 — Sanremo 2027 si tiene dal 16 al 20 febbraio. (主语 + 动词)
 
-45. [A2] 造句 — Il vincitore diventa il 24º Campione. (主语 + 动词)
+45. [A2] 造句 — I vincitori diventano Campioni. (主语 + 动词)
 
 46. [B1] 造句 — Il film di Moretti è primo per presenze. (主语 + 动词 + 补语)
 
