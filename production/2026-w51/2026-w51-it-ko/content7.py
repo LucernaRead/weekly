@@ -115,7 +115,7 @@ quotes = [
     ("«Mercoledì 16 dicembre: due film, un solo giorno!»", "듄스데이, 이탈리아에서.", "Pagina 1"),
     ("«Caro Natale!»", "뭐든 비싸졌을 때 하는 말이에요.", "Pagina 2"),
     ("«la tregua di Natale»", "12월 17–18일부터 여객 운송 파업은 없어요.", "Pagina 2"),
-    ("«sono indiscrezioni, non l'elenco ufficiale»", "빅의 이름은 12월 11일 금요일에야 알려져요.", "Pagina 3"),
+    ("«l'elenco ufficiale è arrivato venerdì 11 dicembre»", "공식 명단은 12월 11일 금요일에 나왔어요.", "Pagina 3"),
     ("«la Lazio resta l'unica squadra imbattuta»", "선두는 한 번도 지지 않았어요. 11승 3무.", "Pagina 4"),
     ("«dieci anni di prove, poi il palco»", "알렉스 폰타나는 10년 연습 끝에 X 팩터를 우승했어요.", "Pagina 5"),
     ("«il calendario è stretto»", "날은 얼마 없고 표결은 많아요. 일정이 빡빡해요.", "Pagina 6"),
