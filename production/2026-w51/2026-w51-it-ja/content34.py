@@ -14,13 +14,13 @@ p.band("CULTURA　文化", "La Lucerna", "A2 → B1　Sanremo 2027: il cast　�
 f = Flow(p, [(COLX[0], CW), (COLX[1], CW), (COLX[2], CW)], 200, 1560, tag="P3-main")
 f.title("Sanremo 2027: venerdì 11 dicembre il cast dei Big", 37)
 f.byline("Dalla redazione de La Lucerna　Livello di lettura: A2 → B1")
-f.para("Venerdì 11 dicembre, in prima serata su Rai 1, durante «Sarà Sanremo», il direttore artistico Stefano De Martino annuncia i 23 Big del Festival di Sanremo 2027, la 77ª edizione, in programma dal 16 al 20 febbraio 2027 al Teatro Ariston. La stessa sera si proclama anche il vincitore di Sanremo Giovani, che conquista il 24º posto tra i Campioni.")
-f.para("I sei finalisti di Sanremo Giovani: Florinda con «Senza 'e te», Petit con «Sei tu», Santamarea con «Tutto questo mare dentro», Lens con «Che scemo», Nausica e l'Inganno con «Ancora», Primogenito con «Ho già le mie battaglie». Chi vince diventa il ventiquattresimo Campione: gli altri ventitré li svela la stessa sera il direttore artistico.")
-f.para("Tra i nomi che circolano nelle indiscrezioni: Annalisa, Tananai, Emma, Irama, Ghali, Angelina Mango e un possibile ritorno dei Jalisse, a trent'anni dalla vittoria del 1997. Attenzione: sono indiscrezioni, non l'elenco ufficiale — l'elenco vero arriva venerdì 11 dicembre e sarà inserito prima della stampa (TO-FILL).")
+f.para("Venerdì 11 dicembre, in prima serata su Rai 1, durante «Sarà Sanremo», il direttore artistico Stefano De Martino ha annunciato i Big del Festival di Sanremo 2027, la 77ª edizione, in programma dal 16 al 20 febbraio 2027 al Teatro Ariston. Non sono 24, ma 25: la finale di Sanremo Giovani è finita in pareggio, e i vincitori sono due.")
+f.para("I sei finalisti di Sanremo Giovani: Florinda con «Senza 'e te», Petit con «Sei tu», Santamarea con «Tutto questo mare dentro», Lens con «Che scemo», Nausica e l'Inganno con «Ancora», Primogenito con «Ho già le mie battaglie». La finale è finita in pareggio: Primogenito e Santamarea diventano Campioni tutti e due, insieme agli altri ventitré Big svelati la stessa sera dal direttore artistico.")
+f.para("E le indiscrezioni? Annalisa, Tananai, Emma, Ghali e il ritorno dei Jalisse, a trent'anni dalla vittoria del 1997, ci sono davvero. Irama e Angelina Mango, invece, non sono nell'elenco ufficiale, arrivato venerdì 11 dicembre.")
 f.para("E il vincitore? Alex Fontana, che ha vinto X Factor giovedì 3 dicembre, guarda già a Sanremo: ne parliamo a pagina 5.")
 f.gloss("il direttore artistico · il finalista · l'indiscrezione · il Campione · il vincitore.")
-f.head("I 23 BIG (TO-FILL)", 25)
-f.para("I 23 Big di Sanremo 2027 saranno inseriti prima della stampa: i nomi, le canzoni e il vincitore di Sanremo Giovani. TO-FILL.", 23.5)
+f.head("I 25 BIG", 25)
+f.para("Ecco i 25 Big con le canzoni: Salmo «Non volevo», Emma «Sempre sempre», Loredana Bertè «Primafila», Centomilacarie «Felici con poco», Gaia «Bonita», Tamango «Canzone per il festival della canzone», Annalisa «Anna ti sei fatta male», Fresh Mula «Grazie al cielo», Paola & Chiara «Dov'è l'amore?», Alfa «Milleuno», Sarah Toscano «Si vive di notte», Ghali «Utopia», California «Disinnamorarsi», Tananai «Cara killer», Emma Nolde «Faremo più paura di loro», Settembre «Forse mai, respiro», Jalisse «Dai e dai», Rose Villain «Il meteo dà sole ma io vedo solo precipitazioni all'orizzonte», 22Simba «Il vento», The Kolors «Tra di noi», Diodato «È stato bellissimo», Lumiero «Ridere», Achille Lauro «Finché esistono le stelle», e i due vincitori di Sanremo Giovani: Primogenito «Una carezza a mano chiusa» e Santamarea «Chiamami temporale».", 23.5)
 f.head("IL CINEMA ITALIANO VINCE", 25)
 f.para("«Succederà questa notte», il nuovo film di Nanni Moretti, con Jasmine Trinca e Louis Garrel, è uscito giovedì 3 dicembre e nel weekend 3–6 dicembre è primo per numero di spettatori: 144.028 presenze e 1.061.425 euro. Subito dietro «La notte delle fragole» di Ficarra e Picone: 142.325 presenze, ma 1.062.022 euro di incasso — prima per soldi, seconda per spettatori.", 23.5)
 f.para("Dal 1º dicembre Cinetel classifica i film per presenze, non più per incassi: una novità che cambia il modo di leggere il box office.", 23.5)
@@ -66,9 +66,9 @@ e.bridge("3ページを読んで正しい答えを選びなさい。")
 e.ex("A2", '選択問題', "B", '「Sarà Sanremo」は12月11日金曜日だ。',
      "«Sarà Sanremo» è... A. il 6 dicembre · B. l'11 dicembre · C. il 16 febbraio", size=20, gap=8)
 e.ex("A2", '選択問題', "A", 'サンレモ2027のビッグは23人だ。',
-     "I Big di Sanremo 2027 sono... A. 23 · B. 24 · C. 6", size=20, gap=8)
-e.ex("B1", '選択問題', "B", 'ジョヴァーニ優勝者は第24のチャンピオンになる。',
-     "Il vincitore di Sanremo Giovani diventa... A. il 23º Campione · B. il 24º Campione · C. il 25º Campione", size=20, gap=8)
+     "I Big di Sanremo 2027 sono... A. 25 · B. 24 · C. 6", size=20, gap=8)
+e.ex("B1", '選択問題', "B", 'ジョヴァーニは同点で、優勝者は2人だ。',
+     "I vincitori di Sanremo Giovani sono... A. uno · B. due · C. sei", size=20, gap=8)
 e.ex("A2", '選択問題', "A", 'サンレモ2027は2月16日から20日まで開催される。',
      "Sanremo 2027 si tiene... A. dal 16 al 20 febbraio · B. dal 6 al 10 dicembre · C. dal 24 al 28 novembre", size=20, gap=8)
 e.ex("B1", '選択問題', "C", '「Succederà questa notte」はモレッティ監督作。',
@@ -82,9 +82,9 @@ e.ex("A2", '文を完成させなさい', "direttore", '芸術監督はステフ
 e.ex("A2", '文を完成させなさい', "finalisti", 'finalisti = 競う6人の若者',
      "I sei ___ di Sanremo Giovani aspettano la finale.", instr='穴埋め', size=20, gap=8)
 e.ex("B1", '文を完成させなさい', "vincitore", 'vincitore = 決勝の優勝者',
-     "Il ___ di Sanremo Giovani diventa il 24º Campione.", instr='穴埋め', size=20, gap=8)
+     "Il ___ di Sanremo Giovani diventa Campione.", instr='穴埋め', size=20, gap=8)
 e.ex("B1", '文を完成させなさい', "indiscrezioni", 'indiscrezioni = 名前についての非公式のうわさ',
-     "I nomi dei Big sono solo ___: l'elenco ufficiale arriva venerdì.", instr='穴埋め', size=20, gap=8)
+     "Prima dell'elenco ufficiale, i nomi dei Big erano solo ___.", instr='穴埋め', size=20, gap=8)
 e.ex("B1", '文を完成させなさい', "Campione", 'Campione = フェスティバルの優勝者',
      "Chi vince Sanremo diventa ___ del Festival.", instr='穴埋め', size=20, gap=8)
 e.ex("B1", '文を完成させなさい', "presenze", 'presenze = 映画館の観客',
@@ -104,8 +104,8 @@ e.head("D　COSTRUISCI LE FRASI", 25)
 e.bridge("語を正しい順序に並べなさい。")
 e.ex("B1", '文を作りなさい', "Sanremo 2027 si tiene dal 16 al 20 febbraio.", '主語 + 動詞',
      "Sanremo 2027 / si tiene / dal 16 al 20 febbraio → ___", instr='文を作りなさい', size=20, gap=8)
-e.ex("A2", '文を作りなさい', "Il vincitore diventa il 24º Campione.", '主語 + 動詞',
-     "il vincitore / diventa / il 24º Campione → ___", instr='文を作りなさい', size=20, gap=8)
+e.ex("A2", '文を作りなさい', "I vincitori diventano Campioni.", '主語 + 動詞',
+     "i vincitori / diventano / Campioni → ___", instr='文を作りなさい', size=20, gap=8)
 e.ex("B1", '文を作りなさい', "Il film di Moretti è primo per presenze.", '主語 + 動詞 + 補語',
      "il film di Moretti / è / primo per presenze → ___", instr='文を作りなさい', size=20, gap=8)
 e.end_report()
@@ -122,10 +122,10 @@ f = Flow(p, [(COLX[0], CW), (COLX[1], CW), (COLX[2], CW)], 200, 1080, tag="P4-ma
 f.title("La 14ª giornata: la Lazio resta prima", 37)
 f.byline("Dalla redazione sportiva de La Lucerna　Livello di lettura: B1")
 f.para("La 14ª giornata regala gol e spettacolo: otto partite giocate, dal 4 al 6 dicembre. La Lazio pareggia 2–2 con l'Atalanta e resta capolista con 36 punti. La Roma perde 1–0 a Bologna e resta a 33 punti: finisce la sua serie di 13 partite senza sconfitte, e la Lazio resta l'unica squadra imbattuta del campionato.")
-f.para("Gli altri: Monza–Como 2–0, Frosinone–Inter 4–4 — otto gol in una partita! —, Napoli–Lecce 0–1, Genoa–Torino 2–2, Juventus–Udinese 4–0, Milan–Parma 1–0. Restano due partite, lunedì 7 dicembre: Venezia–Sassuolo 18.30, Fiorentina–Cagliari 20.45. I risultati saranno inseriti (TO-FILL).")
+f.para("Gli altri: Monza–Como 2–0, Frosinone–Inter 4–4 — otto gol in una partita! —, Napoli–Lecce 0–1, Genoa–Torino 2–2, Juventus–Udinese 4–0, Milan–Parma 1–0. Lunedì 7 dicembre, nei posticipi: Venezia–Sassuolo 2–1 e Fiorentina–Cagliari 3–1.")
 f.para("I gol del weekend: a Roma l'Atalanta va avanti 2–0 con Kessié su rigore e Krstović, poi la Lazio pareggia con Floriani Mussolini e Zaccagni; a Frosinone l'Inter rimonta da 4–1 a 4–4: Pio Esposito segna il 4–2 e il 4–4, Luis Henrique il 4–3. E domenica 13 dicembre c'è il derby: Lazio–Roma alle 12.30, allo Stadio Olimpico.")
-f.para("E adesso? La 15ª giornata si gioca dall'11 al 14 dicembre (il programma è qui sotto): domenica 13 dicembre c'è il derby Lazio–Roma alle 12.30, poi Napoli–Milan alle 20.45. La Roma, seconda a tre punti, sogna la rimonta sulla Lazio capolista. E la 16ª giornata? Dal 18 al 20 dicembre: sabato 19 dicembre Roma–Juventus alle 20.45, domenica 20 dicembre Atalanta–Napoli alle 20.45. I risultati della 15ª giornata saranno inseriti prima della stampa (TO-FILL).")
-f.para("E in Coppa Italia? Martedì 15 dicembre Bologna–Palermo, mercoledì 16 dicembre Napoli–Fiorentina, alle 21.00: gara secca, chi vince va ai quarti; in caso di parità, direttamente ai rigori. E in Champions? La 6ª giornata è l'8 e il 9 dicembre: i risultati saranno inseriti (TO-FILL).")
+f.para("E la 15ª giornata, dall'11 al 14 dicembre? Nel derby di domenica 13 dicembre la Lazio batte la Roma 2–1 e vola a 39 punti, cinque sopra Inter e Milan, fermate sul 3–3 dal Torino e sull'1–1 a Napoli. Gli altri risultati: Udinese–Frosinone 2–3, Cagliari–Venezia 0–0, Lecce–Sassuolo 0–1, Como–Bologna 2–1, Parma–Fiorentina 1–0, Atalanta–Genoa 3–0 e la sorpresa Juventus–Monza 1–2. E la 16ª giornata? Dal 18 al 20 dicembre: sabato 19 dicembre Roma–Juventus alle 20.45, domenica 20 dicembre Atalanta–Napoli alle 20.45.")
+f.para("E in Coppa Italia? Martedì 15 dicembre Bologna–Palermo, mercoledì 16 dicembre Napoli–Fiorentina, alle 21.00: gara secca, chi vince va ai quarti; in caso di parità, direttamente ai rigori. E in Champions? La 6ª giornata, l'8 e il 9 dicembre: Roma–Sporting 0–0, Napoli–Club Brugge 2–1, Real Betis–Como 0–0, Borussia Dortmund–Inter 2–1. In classifica il Como è quarto con 13 punti, l'Inter 13ª con 9, il Napoli 25º con 7 e la Roma 29ª con 6.")
 f.gloss("la capolista · l'imbattuta · la rimonta · il pareggio · i rigori.")
 f.end_report()
 
@@ -150,7 +150,7 @@ yy3 = cb + 78
 for t in classifica:
     p.text(bx + 22, yy3 + 21, t, 21, "serif", False, INK)
     yy3 += 44  # 7 rows now: 54.4px steps overflowed the 470 box + note into the E TU? box
-p.para(bx + 22, yy3 + 14, "Dopo 8 partite della 14ª giornata; Venezia–Sassuolo e Fiorentina–Cagliari si giocano lunedì 7 dicembre (TO-FILL).", 19, "sans", False, GREY, CW - 44, 1.35)
+p.para(bx + 22, yy3 + 14, "Dopo la 14ª giornata completa: Fiorentina 12 punti, Venezia 10 — fuori dalla zona retrocessione —, Sassuolo 9.", 19, "sans", False, GREY, CW - 44, 1.35)
 ey3 = cb + 470 + 26
 etvous = "E tu? Quale partita guardi domenica 13 dicembre? Scrivi due frasi in italiano."
 eh = 62 + len(wrap(etvous, "serif", False, 21.5, CW - 44)) * 30.5 + 12 + 7 + len(wrap("12月13日の試合を2文で書こう。", "sans", False, 20, CW - 44)) * 29 + 7
@@ -166,12 +166,12 @@ print("P4 col3 ends", ey3 + eh)
 ty = 1140
 p.text(MX, ty, "IL PROGRAMMA DELLA 15ª GIORNATA　15節の日程（12月11–14日）", 26, "sans", True, OLIVE)
 rows = [
-    ("VEN 11.12", "Udinese – Frosinone 20.45", ""),
-    ("SAB 12.12", "Cagliari – Venezia 15.00", "Lecce – Sassuolo 18.00"),
-    ("SAB 12.12", "Como – Bologna 20.45", ""),
-    ("DOM 13.12", "Lazio – Roma 12.30", "Inter – Torino 15.00"),
-    ("DOM 13.12", "Parma – Fiorentina 18.00", "Napoli – Milan 20.45"),
-    ("LUN 14.12", "Atalanta – Genoa 18.30", "Juventus – Monza 20.45"),
+    ("VEN 11.12", "Udinese – Frosinone 2–3", ""),
+    ("SAB 12.12", "Cagliari – Venezia 0–0", "Lecce – Sassuolo 0–1"),
+    ("SAB 12.12", "Como – Bologna 2–1", ""),
+    ("DOM 13.12", "Lazio – Roma 2–1", "Inter – Torino 3–3"),
+    ("DOM 13.12", "Parma – Fiorentina 1–0", "Napoli – Milan 1–1"),
+    ("LUN 14.12", "Atalanta – Genoa 3–0", "Juventus – Monza 1–2"),
 ]
 yy = ty + 16
 for i, (d, m1, m2) in enumerate(rows):
@@ -181,7 +181,7 @@ for i, (d, m1, m2) in enumerate(rows):
     if m2:
         p.text(MX + 700, yy + 38, m2, 21, "serif", False, INK)
     yy += 58
-p.para(MX, yy + 26, "La 15ª giornata si gioca dall'11 al 14 dicembre: il derby Lazio–Roma è domenica 13 dicembre alle 12.30.", 20.5, "serif", False, INK, RIGHT - MX, 1.42)
+p.para(MX, yy + 26, "La 15ª giornata si è giocata dall'11 al 14 dicembre: nel derby di domenica 13 dicembre la Lazio ha battuto la Roma 2–1.", 20.5, "serif", False, INK, RIGHT - MX, 1.42)
 
 # ---- P4 exercises ----
 ey = 1580

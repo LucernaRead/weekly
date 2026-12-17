@@ -115,7 +115,7 @@ quotes = [
     ("«Mercoledì 16 dicembre: due film, un solo giorno!»", "イタリアでのデューンズデイの日。", "Pagina 1"),
     ("«Caro Natale!»", "何もかも高くなると、こう言う。", "Pagina 2"),
     ("«la tregua di Natale»", "12月17–18日から旅客輸送のストライキはなし。", "Pagina 2"),
-    ("«sono indiscrezioni, non l'elenco ufficiale»", "ビッグの名前が分かるのは12月11日金曜日だけ。", "Pagina 3"),
+    ("«l'elenco ufficiale è arrivato venerdì 11 dicembre»", "公式リストは12月11日金曜日に発表された。", "Pagina 3"),
     ("«la Lazio resta l'unica squadra imbattuta»", "首位チームは一度も負けていない：11勝3分け。", "Pagina 4"),
     ("«dieci anni di prove, poi il palco»", "アレックス・フォンタナは10年の練習の末にXファクターで優勝する。", "Pagina 5"),
     ("«il calendario è stretto»", "日は少なく、投票は多い。日程はぎっしりだ。", "Pagina 6"),
