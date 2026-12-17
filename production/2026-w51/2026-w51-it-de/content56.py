@@ -94,7 +94,7 @@ e.bridge("Vervollständige mit dem futuro semplice.")
 e.ex("B1", "Vervollständige den Satz", "vedremo", "vedere al futuro, noi: vedremo",
      "Sabato 19 dicembre noi ___ (vedere) la finale di «Ballando».", instr="Einsetzen", size=20, gap=8)
 e.ex("B2", "Vervollständige den Satz", "ci saranno", "esserci al futuro, plurale: ci saranno",
-     "A Sanremo ___ (esserci) 24 Campioni.", instr="Einsetzen", size=20, gap=8)
+     "A Sanremo ___ (esserci) 25 Campioni.", instr="Einsetzen", size=20, gap=8)
 e.ex("B1", "Vervollständige den Satz", "canterà", "cantare al futuro, lui: canterà",
      "Alex ___ (cantare) a Sanremo?", instr="Einsetzen", size=20, gap=8)
 e.ex("B2", "Vervollständige den Satz", "durerà", "durare al futuro: durerà tutta la sera",
@@ -121,7 +121,7 @@ f.title("La manovra e il caro bollette: i voti veri", 37)
 f.byline("Dalla redazione de La Lucerna　Livello di lettura: B2　La legge di bilancio e i numeri")
 f.para("La manovra è la legge di bilancio: il documento che dice come lo Stato spende e dove trova i soldi. Il Documento programmatico di bilancio (DPB), mandato a Bruxelles il 15 ottobre, prevede per il 2027 una crescita del +0,8% e un deficit del 3,4% del PIL. Il 28 ottobre il Consiglio dei ministri ha approvato il disegno di legge: circa 26 miliardi di euro, 157 articoli.")
 f.para("E adesso comincia la settimana dei voti veri: sono arrivati circa 6.558 emendamenti, di cui circa 700 «segnalati», quelli da portare avanti. Dopo i primi voti in commissione Bilancio, giovedì 3 e venerdì 4 dicembre, i lavori riprendono mercoledì 9 dicembre, dopo il ponte. Giovedì 10 dicembre scade il termine per gli emendamenti dei relatori e del governo: da lì comincia la trattativa vera.")
-f.para("Poi il calendario è stretto: votazioni previste anche sabato 12 e domenica 13 dicembre; chiusura dei lavori in commissione attesa entro il 16 dicembre; approdo in Aula il 18 dicembre; via libera definitivo atteso entro il 30–31 dicembre. Altrimenti, esercizio provvisorio. I risultati dei voti del 16 dicembre saranno inseriti prima della stampa (TO-FILL).")
+f.para("Poi il calendario è slittato: la Commissione chiude sabato 19 dicembre in mattinata, la discussione in Aula si apre domenica 20 e il voto finale alla Camera è fissato per martedì 22 dicembre. Altrimenti, esercizio provvisorio.")
 f.para("I nodi? Le pensioni, la sanità, il condono edilizio, la rottamazione. E le tasse? Il disegno di legge, all'articolo 9, allarga il secondo scaglione Irpef: l'aliquota del 33% arriva fino a 55.000 euro di reddito, invece di 50.000. Il forfettario sale a 100.000 euro, in attesa del via libera dell'Unione europea. Il Fondo sanitario arriva a 146,3 miliardi di euro, 3,4 miliardi in più rispetto al 2026. Ogni misura deve avere la sua copertura: i soldi per pagarla devono essere già previsti. Ma è solo una proposta: decide il Parlamento. Attenzione: approvato dal governo non vuol dire già legge.")
 f.para("E il caro bollette? La presidente del Consiglio Giorgia Meloni ha annunciato ad Atreju un nuovo intervento da 2,5 miliardi di euro contro il caro energia. Ma la tredicesima detassata, a lungo promessa, non è rientrata nella manovra. E il Natale costa di più: i numeri sono a pagina 2.")
 f.bridge("Hinweis — Bei Drucklegung sind die Abstimmungen noch nicht beendet: Diese Ausgabe beschreibt nur das Verfahren, die Termine und die öffentlichen Zahlen, nicht die Ergebnisse der Abstimmungen.")
