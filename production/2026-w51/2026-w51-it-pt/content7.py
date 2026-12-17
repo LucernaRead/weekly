@@ -115,7 +115,7 @@ quotes = [
     ("«Mercoledì 16 dicembre: due film, un solo giorno!»", "O dia do Dunesday, em Itália.", "Página 1"),
     ("«Caro Natale!»", "Quando tudo custa mais, diz-se assim.", "Página 2"),
     ("«la tregua di Natale»", "De 17–18 de dezembro não há greves nos transportes de passageiros.", "Página 2"),
-    ("«sono indiscrezioni, non l'elenco ufficiale»", "Os nomes dos Big só se conhecem na sexta-feira, 11 de dezembro.", "Página 3"),
+    ("«l'elenco ufficiale è arrivato venerdì 11 dicembre»", "A lista oficial chegou na sexta-feira, 11 de dezembro.", "Página 3"),
     ("«la Lazio resta l'unica squadra imbattuta»", "A líder nunca perdeu: 11 vitórias e 3 empates.", "Página 4"),
     ("«dieci anni di prove, poi il palco»", "Alex Fontana ganha o X Factor após dez anos de ensaios.", "Página 5"),
     ("«il calendario è stretto»", "Poucos dias, muitos votos: o calendário é apertado.", "Página 6"),
