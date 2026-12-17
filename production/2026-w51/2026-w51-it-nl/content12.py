@@ -37,14 +37,14 @@ f = Flow(p, [(COLX[0], CW), (COLX[1], CW), (COLX[2], CW)], hy, 1828, tag="P1-hea
 f.para("Mercoledì 16 dicembre, in Italia, escono lo stesso giorno due film attesissimi: «Dune – Parte Tre», il terzo capitolo di Denis Villeneuve, e «Avengers: Doomsday», il nuovo film Marvel. Negli Stati Uniti i due film arrivano venerdì 18 dicembre: l'Italia li vede due giorni prima.")
 f.para("Online lo scontro è già diventato il «Dunesday»: come «Barbenheimer» nel 2023, quando «Barbie» e «Oppenheimer» uscirono lo stesso giorno, anche stavolta il pubblico deve scegliere — o vedere tutti e due. «Dune» chiude la trilogia sul pianeta Arrakis, un mondo di sabbia; «Avengers» apre una nuova storia dei supereroi Marvel.")
 f.para("E in Italia? Giovedì 17 dicembre arriva anche «Nella gioia e nel dolore», il nuovo film di Ferzan Özpetek: la controproposta italiana d'autore, il giorno dopo il grande duello. E i cinema italiani? La settimana scorsa in testa c'era «Succederà questa notte» di Nanni Moretti: ne parliamo a pagina 3.")
-f.para("E poi? Venerdì 11 dicembre «Sarà Sanremo» svela i 23 Big di Sanremo 2027; sabato 19 dicembre c'è la finale di «Ballando con le Stelle» e Roma–Juventus alle 20.45. Benvenuti in una settimana di cinema, musica e calcio!")
+f.para("E poi? Venerdì 11 dicembre «Sarà Sanremo» ha svelato i 25 Big di Sanremo 2027; sabato 19 dicembre c'è la finale di «Ballando con le Stelle» e Roma–Juventus alle 20.45. Benvenuti in una settimana di cinema, musica e calcio!")
 f.bridge("Opmerking — il Dunesday: de dag waarop Dune en Avengers samen in de bioscoop komen. Il blockbuster: de film met groot succes en een groot budget.")
 f.head("I DUE FILM", 25)
 f.para("«Dune – Parte Tre» chiude la trilogia di Villeneuve, dal romanzo di Frank Herbert. «Avengers: Doomsday» è il nuovo capitolo Marvel: gli eroi tornano al cinema dopo anni. Quale vedrete per primo? La redazione vi racconta tutti e due a pagina 3.", 23.5)
 f.box("LA SETTIMANA IN CIFRE", [
     ("16 — dicembre: il giorno del Dunesday, in Italia", "serif", False, INK, 20.5, 1.35),
     ("18 — dicembre: i due film escono negli Stati Uniti", "serif", False, INK, 20.5, 1.35),
-    ("23 — i Big di Sanremo 2027, svelati venerdì 11 dicembre", "serif", False, INK, 20.5, 1.35),
+    ("25 — i Big di Sanremo 2027, svelati venerdì 11 dicembre", "serif", False, INK, 20.5, 1.35),
     ("20.45 — sabato 19 dicembre: Roma–Juventus, il big match", "serif", False, INK, 20.5, 1.35),
 ], tsize=17.5)
 f.head("ADESSO TU　NU JIJ", 25)
@@ -130,7 +130,7 @@ bx = COLX[3]
 p.rect(bx, 1874, CW, 430, fill=BOX)
 p.text(bx + 22, 1914, "IN BREVE　KORT NIEUWS", 24, "sans", True, OLIVE)
 brefs = [
-    ("SANREMO", "«Sarà Sanremo» è venerdì 11 dicembre: 23 Big e un vincitore. (Pagina 3)"),
+    ("SANREMO", "«Sarà Sanremo» è venerdì 11 dicembre: 25 Big e un vincitore. (Pagina 3)"),
     ("MANOVRA", "La chiusura in commissione è attesa entro il 16 dicembre. (Pagina 6)"),
     ("SERIE A", "Il derby è domenica 13 dicembre; Roma–Juventus sabato 19. (Pagina 4)"),
 ]
