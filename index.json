@@ -6921,13 +6921,13 @@
       "dir": "issues/2026-w51/2026-w51-ru-fr",
       "md": "issues/2026-w51/2026-w51-ru-fr/2026-w51-ru-fr.md",
       "pdf": "issues/2026-w51/2026-w51-ru-fr/2026-w51-ru-fr.pdf",
-      "pdfBytes": 2789235,
-      "pdfSha256": "930cf45329b5bf9dafd40c8677668f62ccdd024caeaa910d29156d52156c8208",
+      "pdfBytes": 781307,
+      "pdfSha256": "ca2dc65181914e60b5b13b3cffe46730ab33d92be321213d53d1a94bb5cd3504",
       "pdfInRepo": true,
       "text": {
         "path": "issues/2026-w51/2026-w51-ru-fr/2026-w51-ru-fr.text.md",
-        "bytes": 65305,
-        "sha256": "9992df6b1295c858933598b29833e22c2a7849d15ef8b2b7ec47c60b93a0e5d1"
+        "bytes": 66038,
+        "sha256": "0f086d05b57db4fae4d09d31e8373e00b7800fe7c1335a78b6f82b341d757964"
       },
       "discordThread": "1562312805938364477",
       "draft": false
@@ -42707,6 +42707,16 @@
       "sha256": "32a14dde7173d1cfa7ca6696981208b16e7708622da16e31ec3528e2ded348bb",
       "frames": 149,
       "durationMs": 12367
+    },
+    {
+      "week": "2026-w52",
+      "lang": "ko",
+      "more": null,
+      "path": "covers/2026-w52/motion/ko.webp",
+      "bytes": 2944030,
+      "sha256": "0c91df8104164f1462e359a14d8e1eb57feb5a915ee70157eab82d66449e024e",
+      "frames": 157,
+      "durationMs": 13031
     },
     {
       "week": "2026-w52",
