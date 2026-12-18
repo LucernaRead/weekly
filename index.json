@@ -6954,13 +6954,13 @@
       "dir": "issues/2026-w51/2026-w51-ru-es",
       "md": "issues/2026-w51/2026-w51-ru-es/2026-w51-ru-es.md",
       "pdf": "issues/2026-w51/2026-w51-ru-es/2026-w51-ru-es.pdf",
-      "pdfBytes": 2470499,
-      "pdfSha256": "1cc12bc05966361206ec3b27891161dcd2027635a8e8b3419d04f14d237f95b5",
+      "pdfBytes": 727049,
+      "pdfSha256": "a9e5bfd5f213b7c1fc4652b5f98d9807b2d22c5336f2e74fc06e993ea11b6174",
       "pdfInRepo": true,
       "text": {
         "path": "issues/2026-w51/2026-w51-ru-es/2026-w51-ru-es.text.md",
-        "bytes": 65814,
-        "sha256": "8bcc01be7566c8e77c3bc27119e888e6a3f18a34a4b8a3d736b255e207ddb03f"
+        "bytes": 66547,
+        "sha256": "84093f320f28a52738b214d7ab210c4079a4b4db657f5ca895d47923a88ec5de"
       },
       "discordThread": "1562312805938364477",
       "draft": false
@@ -42707,6 +42707,16 @@
       "sha256": "32a14dde7173d1cfa7ca6696981208b16e7708622da16e31ec3528e2ded348bb",
       "frames": 149,
       "durationMs": 12367
+    },
+    {
+      "week": "2026-w52",
+      "lang": "zh-cn",
+      "more": null,
+      "path": "covers/2026-w52/motion/zh-cn.webp",
+      "bytes": 3186590,
+      "sha256": "63cee76b2de155a374f2763ad4caf13882b7e8b0c88a0fff5f97de14de51886a",
+      "frames": 167,
+      "durationMs": 13861
     },
     {
       "week": "2026-w50",
