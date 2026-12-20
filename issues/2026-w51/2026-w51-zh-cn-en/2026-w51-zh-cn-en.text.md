@@ -368,9 +368,9 @@ shēnyí 申遗 — to apply for UNESCO heritage listing · fēiyí 非遗 — i
 
 12月20日，星光大赏在海口
 
-12月20日星期日，腾讯视频星光大赏在海口举行。首批名单有140多位艺人：张若昀、刘诗诗、吴磊、田曦薇、张凌赫、刘宇宁、周深，还有时代少年团的成员。刘诗诗是第一次出席星光大赏。
+12月20日星期日，腾讯视频星光大赏在海口举行了。名单有140多位艺人：张若昀、刘诗诗、吴磊、田曦薇、张凌赫、刘宇宁、周深，还有时代少年团的成员。刘诗诗是第一次出席星光大赏。
 
-今年的星光大赏，第一次升级成横跨三地的“星光周”：12月5日到20日，杭州、北京、海口三地接力。红毯、获奖、剧组同台，都是12月20日晚上的实时热点。
+今年的星光大赏，第一次升级成横跨三地的“星光周”：12月5日到20日，杭州、北京、海口三地接力。红毯、获奖、剧组同台，成了12月20日晚上的实时热点，结果见下面的结果框。
 
 跨年晚会也在预热：12月2日，微博热搜出现“曝央视跨年晚会阵容”。阵容是真是假，要等官方公布——爆料名单，别轻信。
 
@@ -388,11 +388,11 @@ Photo: Raysonho — CC0 (Wikimedia Commons)
 
 12月20日 — 星光大赏（海口）
 
-截稿前补填　TO-FILL
+星光大赏结果　Star Awards results
 
-星光大赏12月20日晚举行：获奖名单与红毯看点，截稿前补填，不得预写。
+星光大赏12月20日晚在海口举行：140多位艺人走红毯，第一次按剧组登场，《逐玉》《骄阳似我》剧组同台。周深获年度歌手和Jump勋章，马嘉祺获年度大势歌手。19日的金鹅荣誉上，《兰香如故》获年度剧集，共八项荣誉；《逐玉》获五项荣誉。
 
-TO-FILL: Star Awards results, to be filled before press time. Do not invent.
+Star Awards, Dec 20 in Haikou: over 140 artists walked the red carpet, for the first time by drama crew, with the 《逐玉》 and 《骄阳似我》 casts together. Zhou Shen won Singer of the Year and a Jump medal; Ma Jiaqi won Trending Singer of the Year. At the Golden Goose honours on Dec 19, 《兰香如故》 won Drama of the Year, eight honours in all; 《逐玉》 won five.
 
 说说你自己　And you?
 
@@ -484,7 +484,7 @@ CBA也在打：2026到2027赛季常规赛第二阶段，12月14日到20日每天
 
 12月5日，第一次“京城德比”刚打完，余温还在。这一周，北京队一周打四场：14日对福建，16日去辽宁，18日去天津，20日回主场对辽宁。京粤辽三支强队，一周内多次交手。
 
-电竞总决赛也在这个周末打：12月11日到13日，和平精英全球总决赛（PMGC）和PUBG全球锦标赛（PGC）总决赛，在土耳其伊斯坦布尔同场举行。PMGC总奖池300万美元，成都AG打进了总决赛；PGC总奖池150万美元，17Gaming、Four Angry Men、Divine打进了总决赛。冠军12月13日产生，结果见下面的补填框。
+电竞总决赛也在这个周末打完了：12月11日到13日，和平精英全球总决赛（PMGC）和PUBG全球锦标赛（PGC）总决赛，在土耳其伊斯坦布尔同场举行。PMGC总奖池300万美元，成都AG打进了总决赛；PGC总奖池150万美元，17Gaming、Four Angry Men、Divine打进了总决赛。冠军12月13日产生，结果见下面的结果框。
 
 xuěqiāo 雪橇 — a luge · sàidào 赛道 — the track · dé bǐ 德比 — a derby, a same-city match · zǒng juésài 总决赛 — the grand final.
 
@@ -504,7 +504,7 @@ CBA 赛程　CBA fixtures (Beijing time)
 
 12月20日星期日：北京–辽宁；WCBA：北京首钢女篮主场对浙江
 
-Fixtures: CBA schedule. Esports finals (Dec 11–13) ended Sunday; champions to be filled before press time.
+Fixtures: CBA schedule. Esports finals (Dec 11–13) ended Sunday: PMGC champions Dplus KIA, PGC champions Twisted Minds.
 
 雪橇运动员（资料图，2010年温哥华冬奥会）。躺在小雪橇上，头朝后，脚朝前。
 
@@ -520,11 +520,11 @@ Photo: Wikimedia Commons — CC BY 2.0
 
 12月13日 — 电竞总决赛冠军产生
 
-截稿前补填　TO-FILL
+电竞结果　Esports results
 
-电竞总决赛12月13日结束：PMGC与PGC冠军、中国战队最终名次，截稿前补填，不得预写。
+电竞总决赛12月13日结束：PMGC冠军是Dplus KIA（172分），中国战队All Gamers名列第七（127分）；PGC冠军是Twisted Minds（136分），中国战队Four Angry Men名列第二（121分），JD Gaming名列第八（83分）。
 
-TO-FILL: PMGC/PGC champions, to be filled before press time.
+Results, Dec 13: PMGC champions Dplus KIA (172 points), All Gamers 7th (127); PGC champions Twisted Minds (136), Four Angry Men 2nd (121), JD Gaming 8th (83).
 
 看比赛的中文　Match words
 
@@ -614,17 +614,17 @@ Level B1　The postgraduate exam weekend
 
 Lucerna editors　Reading level B1
 
-2027年全国硕士研究生招生考试，初试在12月19日星期六到20日星期日举行。这一周的周末，347万考生走进考场。
+2027年全国硕士研究生招生考试，初试在12月19日星期六到20日星期日举行了。这一周的周末，347万考生走进了考场。
 
-时间表先记好：19日上午，思想政治理论、管理类综合能力；19日下午，外国语；20日上午，业务课（一）；20日下午，业务课（二）。
+时间表是这样：19日上午，思想政治理论、管理类综合能力；19日下午，外国语；20日上午，业务课（一）；20日下午，业务课（二）。
 
 广东一省，报名人数就有19.05万人。全国347万人报名，比去年多4万——三连降之后，第一次回升。人数怎么读？第6版接着讲。
 
-考前最后一周，三件事先准备好：准考证、身份证、文具。准考证早就开放下载了，没打的，赶紧打。考点在哪里？提前去看一次，别等考试当天才找路。
+考前最后一周，三件事要先准备好：准考证、身份证、文具。准考证早就开放下载，考生提前打好带好。考点在哪里，也提前去看一次，不等当天才找路。
 
 考完试，然后呢？初试结束不是结束：复试在明年春天，成绩以教育部和报考学校的公告为准。考完先好好睡一觉，再想后面的事。
 
-考场外面，还有一件事：每年考研一结束，“出考场第一反应”就上热搜。有人笑，有人哭，有人说“数学太难了”。今年的第一反应，见下面的补填框。
+考场外面，还有一件事：每年考研一结束，“出考场第一反应”就上热搜。有人笑，有人哭，有人说“数学太难了”。今年的第一反应，见下面的结果框。
 
 chūshì 初试 — the first-round (written) exam · bàomíng 报名 — to sign up · zhǔnkǎozhèng 准考证 — the exam admission ticket · fùshì 复试 — the second-round exam (interview).
 
@@ -634,17 +634,17 @@ chūshì 初试 — the first-round (written) exam · bàomíng 报名 — to si
 
 复试 — the interview, next spring.
 
-考前清单　Checklist
+考试清单　Checklist
 
-准考证 — print it out and bring it.
+准考证 — had to be printed and brought.
 
-身份证 — don't forget it.
+身份证 — not to be forgotten.
 
-文具 — get it ready in advance.
+文具 — to get ready in advance.
 
-考点 — visit it once in advance.
+考点 — to visit once in advance.
 
-备考的书桌（资料图）。初试这个周末，先打准考证，再进考场。
+备考的书桌（资料图）。初试这个周末考完了，先打准考证，再进考场。
 
 Photo: Gnarlycraig — Public domain (Wikimedia Commons)
 
@@ -656,13 +656,13 @@ Photo: Gnarlycraig — Public domain (Wikimedia Commons)
 
 19.05万人 — 广东报名人数
 
-12月20日 — 初试最后一天
+12月20日 — 初试结束
 
-截稿前补填　TO-FILL
+考研结果　Exam results
 
-考研初试12月20日结束：考场外第一反应与考后安排，截稿前补填，不得预写。
+考研初试12月20日结束：347万考生考完两天。19日上午政治考完，“考研政治选择题难”上了热搜。官方不公布答案，成绩要在2027年1月底前发布，复试在明年春天。
 
-TO-FILL: Post-exam reactions, to be filled before press time. Do not invent.
+The exam ended on Dec 20: 3.47 million candidates finished two days of tests. After the politics paper on the morning of Dec 19, 'politics multiple-choice questions are hard' trended online. No official answers are published; scores are due by the end of January 2027, and interviews follow next spring.
 
 说说你自己　And you?
 
