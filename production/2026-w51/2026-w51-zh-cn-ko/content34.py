@@ -21,12 +21,12 @@ f.para("这一次申报，涵盖了82个子项：各地菜系、发酵调味品�
 f.para("申遗成功之后，中国人的三餐四季，正在被世界看见。今天，你我都是非遗传承人——你家的餐桌上，就有中餐。")
 f.gloss("shēnyí 申遗 — 유네스코 유산 등재를 신청하다 · fēiyí 非遗 — 무형문화유산 · yílǐ 仪礼 — 의례 · zǔpèi 组配 — 재료를 조합하다.")
 f.head("12月20日，星光大赏在海口", 25)
-f.para("12月20日星期日，腾讯视频星光大赏在海口举行。首批名单有140多位艺人：张若昀、刘诗诗、吴磊、田曦薇、张凌赫、刘宇宁、周深，还有时代少年团的成员。刘诗诗是第一次出席星光大赏。")
-f.para("今年的星光大赏，第一次升级成横跨三地的“星光周”：12月5日到20日，杭州、北京、海口三地接力。红毯、获奖、剧组同台，都是12月20日晚上的实时热点。")
+f.para("12月20日星期日，腾讯视频星光大赏在海口举行了。名单有140多位艺人：张若昀、刘诗诗、吴磊、田曦薇、张凌赫、刘宇宁、周深，还有时代少年团的成员。刘诗诗是第一次出席星光大赏。")
+f.para("今年的星光大赏，第一次升级成横跨三地的“星光周”：12月5日到20日，杭州、北京、海口三地接力。红毯、获奖、剧组同台，成了12月20日晚上的实时热点，结果见下面的结果框。")
 f.para("跨年晚会也在预热：12月2日，微博热搜出现“曝央视跨年晚会阵容”。阵容是真是假，要等官方公布——爆料名单，别轻信。")
 f.end_report()
 
-# col 3: hotpot + facts + TO-FILL + 你呢
+# col 3: hotpot + facts + 星光大赏结果 + 你呢
 ix = COLX[3]
 image(p, "hotpot.jpg", ix, 200, CW, 185)
 cy3 = caption(p, ix, 385, CW, "火锅（资料图）。中餐申遗，报的不是一道菜，而是一整套知识和实践。",
@@ -44,12 +44,12 @@ yy3 += 52
 for t in facts:
     yy3 = p.para(ix + 22, yy3 + 21, seg_prose(t), 21.5, "serif", False, INK, CW - 44, 1.42) + 12
 ay3 = sy3 + sh + 26
-tfbox = ["星光大赏12月20日晚举行：获奖名单与红毯看点，截稿前补填，不得预写。",
-    "TO-FILL: 스타 시상식 결과, 인쇄 전에 채워 넣는다. 지어내지 말 것."]
+tfbox = ["星光大赏12月20日晚在海口举行：140多位艺人走红毯，第一次按剧组登场，《逐玉》《骄阳似我》剧组同台。周深获年度歌手和Jump勋章，马嘉祺获年度大势歌手。19日的金鹅荣誉上，《兰香如故》获年度剧集，共八项荣誉；《逐玉》获五项荣誉。",
+    "12월 20일 하이커우 스타 시상식: 140명 이상의 연예인이 레드카펫을 걸었고, 처음으로 드라마 팀별로 등장했으며 《逐玉》와 《骄阳似我》 팀도 함께했다. 周深은 올해의 가수와 Jump 메달을 받았고, 马嘉祺는 올해의 대세 가수를 받았다. 12월 19일 금거위 명예에서는 《兰香如故》가 올해의 드라마로 선정되어 모두 8개의 명예를 받았고, 《逐玉》는 5개를 받았다."]
 th = 62 + sum(len(wrap(t, "serif", False, 21.5, CW - 44)) * 30.5 + 14 for t in tfbox) + 30
 p.rect(ix, ay3, CW, th, fill=BOX)
 yy3 = ay3 + 16
-p.text(ix + 22, yy3 + 26, seg_title("截稿前补填　TO-FILL"), 24, "sans", True, OLIVE)
+p.text(ix + 22, yy3 + 26, seg_title("星光大赏结果　스타 시상식 결과"), 24, "sans", True, OLIVE)
 yy3 += 52
 for t in tfbox:
     yy3 = p.para(ix + 22, yy3 + 21, seg_prose(t), 21.5, "serif", False, INK, CW - 44, 1.42) + 8
@@ -132,7 +132,7 @@ f.para("“雪游龙”是北京冬奥会的场馆。雪橇的速度很快：运
 f.para("这一周，北京的冰雪赛事很密：短池游泳世锦赛12月1日到6日刚打完，大跳台世界杯、短道速滑世界巡回赛也刚落幕。冰雪运动，正处在一年里最热的时候。")
 f.para("CBA也在打：2026到2027赛季常规赛第二阶段，12月14日到20日每天都有比赛。14日，广州对北控，吉林对广厦，广东主场对四川，北京对福建，辽宁对天津，江苏对浙江稠州；16日，辽宁对北京；18日，天津对北京，江苏对辽宁；19日，广东主场对北控；20日，北京对辽宁。")
 f.para("12月5日，第一次“京城德比”刚打完，余温还在。这一周，北京队一周打四场：14日对福建，16日去辽宁，18日去天津，20日回主场对辽宁。京粤辽三支强队，一周内多次交手。")
-f.para("电竞总决赛也在这个周末打：12月11日到13日，和平精英全球总决赛（PMGC）和PUBG全球锦标赛（PGC）总决赛，在土耳其伊斯坦布尔同场举行。PMGC总奖池300万美元，成都AG打进了总决赛；PGC总奖池150万美元，17Gaming、Four Angry Men、Divine打进了总决赛。冠军12月13日产生，结果见下面的补填框。")
+f.para("电竞总决赛也在这个周末打完了：12月11日到13日，和平精英全球总决赛（PMGC）和PUBG全球锦标赛（PGC）总决赛，在土耳其伊斯坦布尔同场举行。PMGC总奖池300万美元，成都AG打进了总决赛；PGC总奖池150万美元，17Gaming、Four Angry Men、Divine打进了总决赛。冠军12月13日产生，结果见下面的结果框。")
 f.gloss("xuěqiāo 雪橇 — 루지 · sàidào 赛道 — 트랙 · dé bǐ 德比 — 더비, 같은 도시 팀끼리의 경기 · zǒng juésài 总决赛 — 그랜드 파이널.")
 f.end_report()
 
@@ -152,9 +152,9 @@ sched = [
 syy = ly + 72
 for s_ in sched:
     syy = p.para(MX, syy + 22, seg_prose(s_), 22, "serif", False, INK, 1323, 1.4) + 6
-p.para(MX, syy + 14, seg_prose("일정: CBA 일정. e스포츠 결승(12월 11~13일)은 일요일에 끝났다. 우승자는 인쇄 전에 채워 넣는다."), 20.5, "serif", False, GREY, 1323, 1.4)
+p.para(MX, syy + 14, seg_prose("일정: CBA 일정. e스포츠 결승(12월 11~13일)은 일요일에 끝났다. PMGC 우승은 Dplus KIA, PGC 우승은 Twisted Minds."), 20.5, "serif", False, GREY, 1323, 1.4)
 
-# col 3: luge image + facts + TO-FILL + match words + 你呢
+# col 3: luge image + facts + 电竞结果 + match words + 你呢
 ix = COLX[3]
 image(p, "luge.jpg", ix, 200, CW, 160)
 cy3 = caption(p, ix, 385, CW, "雪橇运动员（资料图，2010年温哥华冬奥会）。躺在小雪橇上，头朝后，脚朝前。",
@@ -172,12 +172,12 @@ yy3 += 52
 for t in facts:
     yy3 = p.para(ix + 22, yy3 + 21, seg_prose(t), 21.5, "serif", False, INK, CW - 44, 1.42) + 12
 ay3 = sy3 + sh + 26
-tfbox = ["电竞总决赛12月13日结束：PMGC与PGC冠军、中国战队最终名次，截稿前补填，不得预写。",
-    "TO-FILL: PMGC/PGC 우승자, 인쇄 전에 채워 넣는다."]
+tfbox = ["电竞总决赛12月13日结束：PMGC冠军是Dplus KIA（172分），中国战队All Gamers名列第七（127分）；PGC冠军是Twisted Minds（136分），中国战队Four Angry Men名列第二（121分），JD Gaming名列第八（83分）。",
+    "12월 13일 결과: PMGC 우승은 Dplus KIA(172점), All Gamers 7위(127점). PGC 우승은 Twisted Minds(136점), Four Angry Men 2위(121점), JD Gaming 8위(83점)."]
 th = 62 + sum(len(wrap(t, "serif", False, 21.5, CW - 44)) * 30.5 + 14 for t in tfbox) + 30
 p.rect(ix, ay3, CW, th, fill=BOX)
 yy3 = ay3 + 16
-p.text(ix + 22, yy3 + 26, seg_title("截稿前补填　TO-FILL"), 24, "sans", True, OLIVE)
+p.text(ix + 22, yy3 + 26, seg_title("电竞结果　e스포츠 결과"), 24, "sans", True, OLIVE)
 yy3 += 52
 for t in tfbox:
     yy3 = p.para(ix + 22, yy3 + 21, seg_prose(t), 21.5, "serif", False, INK, CW - 44, 1.42) + 8
