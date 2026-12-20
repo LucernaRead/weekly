@@ -2010,63 +2010,9 @@ ingrédients.
 
 日，星光大赏在海口
 
-12
+12月20日星期日，腾讯视频星光大赏在海口举行了。名单有140多位艺人：张若昀、刘诗诗、吴磊、田曦薇、张凌赫、刘宇宁、周深，还有时代少年团的成员。刘诗诗是第一次出席星光大赏。
 
-月
-
-20
-
-日星期日，腾讯视频星光大赏在
-
-海口举行。首批名单有
-
-140
-
-多位艺人：
-
-张若昀、刘诗诗、吴磊、田曦薇、张凌
-
-赫、刘宇宁、周深，还有时代少年团的
-
-成员。刘诗诗是第一次出席星光大赏。
-
-今年的星光大赏，第一次升级成横跨三
-
-地的
-
-“
-
-星光周
-
-”
-
-：
-
-12
-
-月
-
-5
-
-日到
-
-20
-
-日，杭
-
-州、北京、海口三地接力。红毯、获奖、
-
-剧组同台，都是
-
-12
-
-月
-
-20
-
-日晚上的实时热
-
-点。
+今年的星光大赏，第一次升级成横跨三地的“星光周”：12月5日到20日，杭州、北京、海口三地接力。红毯、获奖、剧组同台，成了12月20日晚上的实时热点，结果见下面的结果框。
 
 跨年晚会也在预热：
 
@@ -2146,27 +2092,11 @@ Dates culturelles
 
 星光大赏（海口）
 
-截稿前补填
+星光大赏结果　Résultats des Star Awards
 
-TO-FILL
+星光大赏12月20日晚在海口举行：140多位艺人走红毯，第一次按剧组登场，《逐玉》《骄阳似我》剧组同台。周深获年度歌手和Jump勋章，马嘉祺获年度大势歌手。19日的金鹅荣誉上，《兰香如故》获年度剧集，共八项荣誉；《逐玉》获五项荣誉。
 
-星光大赏
-
-12
-
-月
-
-20
-
-日晚举行：获奖名单与
-
-红毯看点，截稿前补填，不得预写。
-
-TO-FILL : résultats des Star Awards, à
-
-compléter avant le bouclage. Ne rien
-
-inventer.
+Star Awards, le 20 décembre à Haikou : plus de 140 artistes ont défilé sur le tapis rouge, pour la première fois par équipes de séries, dont 《逐玉》 et 《骄阳似我》. Zhou Shen a été élu Chanteur de l'année et a reçu une médaille Jump ; Ma Jiaqi a été élu Chanteur tendance de l'année. Aux honneurs Golden Goose du 19 décembre, 《兰香如故》 a été la Série de l'année, avec huit honneurs ; 《逐玉》 en a reçu cinq.
 
 说说你自己
 
@@ -2733,81 +2663,7 @@ CBA
 
 队，一周内多次交手。
 
-电竞总决赛也在这个周末打：
-
-12
-
-月
-
-11
-
-日
-
-到
-
-13
-
-日，和平精英全球总决赛
-
-（
-
-PMGC
-
-）和
-
-PUBG
-
-全球锦标赛（
-
-PGC
-
-）总决
-
-赛，在土耳其伊斯坦布尔同场举行。
-
-PMGC
-
-总奖池
-
-300
-
-万美元，成都
-
-AG
-
-打进
-
-了总决赛；
-
-PGC
-
-总奖池
-
-150
-
-万美元，
-
-17Gaming
-
-、
-
-Four Angry Men
-
-、
-
-Divine
-
-打进了总决赛。冠军
-
-12
-
-月
-
-13
-
-日产
-
-生，结果见下面的补填框。
+电竞总决赛也在这个周末打完了：12月11日到13日，和平精英全球总决赛（PMGC）和PUBG全球锦标赛（PGC）总决赛，在土耳其伊斯坦布尔同场举行。PMGC总奖池300万美元，成都AG打进了总决赛；PGC总奖池150万美元，17Gaming、Four Angry Men、Divine打进了总决赛。冠军12月13日产生，结果见下面的结果框。
 
 Notes
 
@@ -2953,7 +2809,7 @@ WCBA
 
 ：北京首钢女篮主场对浙江
 
-Calendrier : programme de la CBA. Finales d'esport (11–13 déc.) terminées dimanche ; champions à compléter avant le bouclage.
+Calendrier : programme de la CBA. Finales d'esport (11–13 déc.) terminées dimanche : champion PMGC, Dplus KIA ; champion PGC, Twisted Minds.
 
 雪橇运动员（资料图，
 
@@ -3005,33 +2861,11 @@ Dates sportives
 
 电竞总决赛冠军产生
 
-截稿前补填
+电竞结果　Résultats esport
 
-TO-FILL
+电竞总决赛12月13日结束：PMGC冠军是Dplus KIA（172分），中国战队All Gamers名列第七（127分）；PGC冠军是Twisted Minds（136分），中国战队Four Angry Men名列第二（121分），JD Gaming名列第八（83分）。
 
-电竞总决赛
-
-12
-
-月
-
-13
-
-日结束：
-
-PMGC
-
-与
-
-PGC
-
-冠军、中国战队最终名次，截稿前
-
-补填，不得预写。
-
-TO-FILL : champions PMGC/PGC, à
-
-compléter avant le bouclage.
+Résultats du 13 décembre : champion PMGC, Dplus KIA (172 points), All Gamers septième (127) ; champion PGC, Twisted Minds (136), Four Angry Men deuxième (121), JD Gaming huitième (83).
 
 看比赛的中文
 
@@ -3462,53 +3296,9 @@ Rédaction Lucerna
 
 Niveau de lecture B1
 
-2027
+2027年全国硕士研究生招生考试，初试在12月19日星期六到20日星期日举行了。这一周的周末，347万考生走进了考场。
 
-年全国硕士研究生招生考试，初试
-
-在
-
-12
-
-月
-
-19
-
-日星期六到
-
-20
-
-日星期日举行。
-
-这一周的周末，
-
-347
-
-万考生走进考场。
-
-时间表先记好：
-
-19
-
-日上午，思想政治理
-
-论、管理类综合能力；
-
-19
-
-日下午，外国
-
-语；
-
-20
-
-日上午，业务课（一）；
-
-20
-
-日下
-
-午，业务课（二）。
+时间表是这样：19日上午，思想政治理论、管理类综合能力；19日下午，外国语；20日上午，业务课（一）；20日下午，业务课（二）。
 
 广东一省，报名人数就有
 
@@ -3538,13 +3328,7 @@ Niveau de lecture B1
 
 版接着讲。
 
-考前最后一周，三件事先准备好：准考
-
-证、身份证、文具。准考证早就开放下
-
-载了，没打的，赶紧打。考点在哪里？
-
-提前去看一次，别等考试当天才找路。
+考前最后一周，三件事要先准备好：准考证、身份证、文具。准考证早就开放下载，考生提前打好带好。考点在哪里，也提前去看一次，不等当天才找路。
 
 考完试，然后呢？初试结束不是结束：
 
@@ -3574,9 +3358,7 @@ Niveau de lecture B1
 
 ”
 
-。今
-
-年的第一反应，见下面的补填框。
+。今年的第一反应，见下面的结果框。
 
 Notes
 
@@ -3632,37 +3414,19 @@ Mots de la semaine
 
 面试，在明年春天。
 
-考前清单
+考试清单
 
 Liste de contrôle
 
-准考证
+准考证 — 要打出来，带好。
 
-—
+身份证 — 不能忘带。
 
-打出来，带好。
+文具 — 要提前准备好。
 
-身份证
+考点 — 要提前去看一次。
 
-—
-
-别忘带。
-
-文具
-
-—
-
-提前准备好。
-
-考点
-
-—
-
-提前去看一次。
-
-备考的书桌（资料图）。初试这个周末，先打准考
-
-证，再进考场。
+备考的书桌（资料图）。初试这个周末考完了，先打准考证，再进考场。
 
 Photo: Gnarlycraig — Public domain (Wikimedia
 
@@ -3700,41 +3464,13 @@ Dates d'examens
 
 广东报名人数
 
-12
+12月20日 — 初试结束
 
-月
+考研结果　Résultats de l'examen
 
-20
+考研初试12月20日结束：347万考生考完两天。19日上午政治考完，“考研政治选择题难”上了热搜。官方不公布答案，成绩要在2027年1月底前发布，复试在明年春天。
 
-日
-
-—
-
-初试最后一天
-
-截稿前补填
-
-TO-FILL
-
-考研初试
-
-12
-
-月
-
-20
-
-日结束：考场外第一反
-
-应与考后安排，截稿前补填，不得预
-
-写。
-
-TO-FILL : réactions après l'examen, à
-
-compléter avant le bouclage. Ne rien
-
-inventer.
+L'examen s'est terminé le 20 décembre : 3,47 millions de candidats ont achevé deux jours d'épreuves. Après l'épreuve de politique du matin du 19 décembre, « les questions à choix multiple de politique sont difficiles » a fait tendance. Aucune réponse officielle n'est publiée ; les notes sont attendues d'ici fin janvier 2027, et les entretiens auront lieu au printemps prochain.
 
 说说你自己
 
