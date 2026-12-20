@@ -1,7 +1,6 @@
 # -*- coding: utf-8 -*-
 # W51 ES core (VOL.8) — P5 Benidorm Fest / Stranger Things + P6 la investidura.
-# TO-FILL: P6 result box (official 29-N results, not final at build time 7 Dec);
-# pensions definitive figure (Tue 15 Dec). See WEEKLY-KIT.md §6.
+# TO-FILL: P6 result box (official 29-N results). Pensions filled 2026-12-15.
 # W50 §6 consistency: winner is PP / Feijóo (Sánchez called to congratulate).
 import sys, os
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -125,10 +124,10 @@ f.para("Feijóo ganó las elecciones del 29 de noviembre. Ganar no basta: para s
 f.para("El calendario ya está marcado: las nuevas Cortes se constituyen el miércoles 23 de diciembre y el presidente del Senado prevé la investidura entre el 15 y el 20 de enero. En paralelo, el PSOE ha puesto en marcha una gestora de 22 integrantes presidida por Francina Armengol.")
 f.para("¿Cómo funciona la investidura? El Rey abre una ronda de consultas y propone un candidato. En la primera votación, el candidato necesita la mayoría absoluta: 176 escaños de 350. Si no la consigue, 48 horas después hay una segunda votación, donde basta la mayoría simple: más síes que noes. Si en dos meses ningún candidato es elegido, se convocan nuevas elecciones.")
 f.para("Los números oficiales del 29-N aún no están cerrados: el escrutinio general es del 4 al 7 de diciembre y el resultado oficial, con el voto exterior, se publica después (véase el cuadro). Lo que no cambia: la mayoría absoluta son 176 escaños.")
-f.box("EL RESULTADO — [TO-FILL]", [
-    ("[TO-FILL — RESULTADO OFICIAL DEL 29-N] Escrutinio general, del 4 al 7 de diciembre; fuente: Junta Electoral Central / Ministerio del Interior.", "serif", False, INK, 20.5, 1.35),
-    ("Participación: [TO-FILL] · PP: [TO-FILL] votos / [TO-FILL] escaños · PSOE: [TO-FILL] / [TO-FILL]", "serif", False, INK, 20.5, 1.35),
-    ("Vox: [TO-FILL] / [TO-FILL] · ¿Mayoría absoluta (176)? [TO-FILL]", "serif", False, INK, 20.5, 1.35),
+f.box("EL RESULTADO — PP, 132 escaños", [
+    ("Resultado oficial del 29-N: escrutinio general, del 4 al 7 de diciembre, con el voto exterior, y proclamación de electos; fuente: Junta Electoral Central / Ministerio del Interior.", "serif", False, INK, 20.5, 1.35),
+    ("Participación: 79,52 % · PP: 9.203.551 votos / 132 escaños · PSOE: 8.168.941 / 117", "serif", False, INK, 20.5, 1.35),
+    ("Vox: 4.555.225 / 52 · ¿Mayoría absoluta (176)? No: PP + Vox + UPN-PP = 186", "serif", False, INK, 20.5, 1.35),
 ])
 f.end_report()
 
@@ -152,7 +151,7 @@ for t in steps:
     yy3 = p.para(bx + 22, yy3 + 19, t, 19, "serif", False, INK, CW - 44, 1.35) + 10
 tl_end = 200 + tl_h
 by3 = tl_end + 26
-bb = ("La cesta de Navidad sube un 8,6 %: la OCU cifra así la subida media de 17 alimentos frescos desde diciembre de 2025, más del doble que la inflación de noviembre (4,1 %) y el máximo desde 2018. Las pensiones suben en torno al 3,5 % desde enero de 2027; el dato definitivo se conoce el martes 15: [TO-FILL — PENSIONES, DATO DEFINITIVO 15 DIC]. Y el 1 de enero de 2027 la edad de jubilación sube a los 67 años. La campaña de Navidad generará 588.365 contratos, un 9,1 % más que en 2025 (Randstad); el paro bajó en 4.234 personas en noviembre, hasta 2,4 millones.")
+bb = ("La cesta de Navidad sube un 8,6 %: la OCU cifra así la subida media de 17 alimentos frescos desde diciembre de 2025, más del doble que la inflación de noviembre (4,0 %) y el máximo desde 2018. Las pensiones contributivas suben un 3,5 % desde enero de 2027: el INE confirmó el martes 15 el IPC de noviembre, un 4,0 % definitivo, y la media de doce meses queda en el 3,5 %. Las mínimas y no contributivas suben entre un 8,8 % y un 14,2 %. Y el 1 de enero de 2027 la edad de jubilación sube a los 67 años. La campaña de Navidad generará 588.365 contratos, un 9,1 % más que en 2025 (Randstad); el paro bajó en 4.234 personas en noviembre, hasta 2,4 millones.")
 bh = 62 + len(wrap(bb, "serif", False, 21.5, CW - 44)) * 30.5 + 16
 p.rect(bx, by3, CW, bh, fill="#f0eee5")
 yy3 = by3 + 16
@@ -219,9 +218,9 @@ e.ex("B2", "Múltipla escolha", "B", "Na segunda votação basta a maioria simpl
      "En la segunda votación basta... A. la mayoría absoluta · B. la mayoría simple · C. el pleno", size=17, gap=1)
 e.head("C　LA CESTA Y LAS PENSIONES", 24)
 e.ex("B2", "Múltipla escolha", "B", "Os alimentos de Natal subiram em média 8,6%",
-     "La cesta de Navidad sube un... A. 4,1 % · B. 8,6 % · C. 9,1 %", size=17, gap=1)
-e.ex("B2", "Múltipla escolha", "A", "A inflação de novembro foi de 4,1%",
-     "La inflación de noviembre es del... A. 4,1 % · B. 8,6 % · C. 3,5 %", size=17, gap=1)
+     "La cesta de Navidad sube un... A. 4,0 % · B. 8,6 % · C. 9,1 %", size=17, gap=1)
+e.ex("B2", "Múltipla escolha", "A", "A inflação de novembro foi de 4,0%",
+     "La inflación de noviembre es del... A. 4,0 % · B. 8,6 % · C. 3,5 %", size=17, gap=1)
 e.ex("B2", "Múltipla escolha", "C", "A época de Natal vai criar 588.365 contratos",
      "La campaña de Navidad generará... A. 2,4 millones de contratos · B. 4.234 contratos · C. 588.365 contratos", size=17, gap=1)
 e.ex("B2", "Múltipla escolha", "B", "A idade da reforma sobe para os 67 anos a 1 de janeiro de 2027",
