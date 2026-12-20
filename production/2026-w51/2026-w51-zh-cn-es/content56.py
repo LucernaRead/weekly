@@ -14,34 +14,34 @@ p.band("青年　Juventud", "Lucerna", "Level B1　考研初试，这个周末�
 f = Flow(p, [(COLX[0], CW), (COLX[1], CW), (COLX[2], CW)], 200, 1560, tag="P5-feature")
 f.title("考研初试，这个周末", 32)
 f.byline("Redacción Lucerna　Nivel de lectura B1")
-f.para("2027年全国硕士研究生招生考试，初试在12月19日星期六到20日星期日举行。这一周的周末，347万考生走进考场。")
-f.para("时间表先记好：19日上午，思想政治理论、管理类综合能力；19日下午，外国语；20日上午，业务课（一）；20日下午，业务课（二）。")
+f.para("2027年全国硕士研究生招生考试，初试在12月19日星期六到20日星期日举行了。这一周的周末，347万考生走进了考场。")
+f.para("时间表是这样：19日上午，思想政治理论、管理类综合能力；19日下午，外国语；20日上午，业务课（一）；20日下午，业务课（二）。")
 f.para("广东一省，报名人数就有19.05万人。全国347万人报名，比去年多4万——三连降之后，第一次回升。人数怎么读？第6版接着讲。")
-f.para("考前最后一周，三件事先准备好：准考证、身份证、文具。准考证早就开放下载了，没打的，赶紧打。考点在哪里？提前去看一次，别等考试当天才找路。")
+f.para("考前最后一周，三件事要先准备好：准考证、身份证、文具。准考证早就开放下载，考生提前打好带好。考点在哪里，也提前去看一次，不等当天才找路。")
 f.para("考完试，然后呢？初试结束不是结束：复试在明年春天，成绩以教育部和报考学校的公告为准。考完先好好睡一觉，再想后面的事。")
-f.para("考场外面，还有一件事：每年考研一结束，“出考场第一反应”就上热搜。有人笑，有人哭，有人说“数学太难了”。今年的第一反应，见下面的补填框。")
+f.para("考场外面，还有一件事：每年考研一结束，“出考场第一反应”就上热搜。有人笑，有人哭，有人说“数学太难了”。今年的第一反应，见下面的结果框。")
 f.gloss("chūshì 初试 — el examen de primera ronda (escrito) · bàomíng 报名 — inscribirse · zhǔnkǎozhèng 准考证 — el resguardo del examen · fùshì 复试 — el examen de segunda ronda (entrevista).")
 f.box("这一周的高频词　Vocabulario", [
     ("初试 — 笔试，先考这一轮。", "serif", False, INK, 20, 1.35),
     ("复试 — 面试，在明年春天。", "serif", False, INK, 20, 1.35),
 ])
-f.box("考前清单　Lista de control", [
-    ("准考证 — 打出来，带好。", "serif", False, INK, 20, 1.35),
-    ("身份证 — 别忘带。", "serif", False, INK, 20, 1.35),
-    ("文具 — 提前准备好。", "serif", False, INK, 20, 1.35),
-    ("考点 — 提前去看一次。", "serif", False, INK, 20, 1.35),
+f.box("考试清单　Lista de control", [
+    ("准考证 — 要打出来，带好。", "serif", False, INK, 20, 1.35),
+    ("身份证 — 不能忘带。", "serif", False, INK, 20, 1.35),
+    ("文具 — 要提前准备好。", "serif", False, INK, 20, 1.35),
+    ("考点 — 要提前去看一次。", "serif", False, INK, 20, 1.35),
 ])
 f.end_report()
 
-# col 3: study + facts + TO-FILL + 你呢
+# col 3: study + facts + 考研结果 + 你呢
 ix = COLX[3]
 image(p, "study.jpg", ix, 200, CW, 220)
-cy3 = caption(p, ix, 420, CW, "备考的书桌（资料图）。初试这个周末，先打准考证，再进考场。",
+cy3 = caption(p, ix, 420, CW, "备考的书桌（资料图）。初试这个周末考完了，先打准考证，再进考场。",
               "Photo: Gnarlycraig — Public domain (Wikimedia Commons)")
 facts = ["12月19–20日 — 考研初试",
          "347万人 — 全国报名人数",
          "19.05万人 — 广东报名人数",
-         "12月20日 — 初试最后一天"]
+         "12月20日 — 初试结束"]
 sy3 = cy3 + 24
 sh = 62 + sum(len(wrap(t, "serif", False, 21.5, CW - 44)) * 30.5 + 33 for t in facts) + 32
 p.rect(ix, sy3, CW, sh, fill=BOX)
@@ -51,12 +51,12 @@ yy3 += 52
 for t in facts:
     yy3 = p.para(ix + 22, yy3 + 21, t, 21.5, "serif", False, INK, CW - 44, 1.42) + 12
 ay3 = sy3 + sh + 26
-tfbox = ["考研初试12月20日结束：考场外第一反应与考后安排，截稿前补填，不得预写。",
-    "TO-FILL: reacciones tras el examen, a completar antes del cierre. No inventar nada."]
+tfbox = ["考研初试12月20日结束：347万考生考完两天。19日上午政治考完，“考研政治选择题难”上了热搜。官方不公布答案，成绩要在2027年1月底前发布，复试在明年春天。",
+    "El examen terminó el 20 de diciembre: 3,47 millones de candidatos completaron dos días de pruebas. Tras el examen de política de la mañana del 19 de diciembre, «las preguntas de opción múltiple de política son difíciles» fue tendencia. No se publican respuestas oficiales; las notas saldrán antes de finales de enero de 2027 y las entrevistas serán la próxima primavera."]
 th = 62 + sum(len(wrap(t, "serif", False, 21.5, CW - 44)) * 30.5 + 14 for t in tfbox) + 30
 p.rect(ix, ay3, CW, th, fill=BOX)
 yy3 = ay3 + 16
-p.text(ix + 22, yy3 + 26, "截稿前补填　TO-FILL", 24, "sans", True, OLIVE)
+p.text(ix + 22, yy3 + 26, "考研结果　Resultados del examen", 24, "sans", True, OLIVE)
 yy3 += 52
 for t in tfbox:
     yy3 = p.para(ix + 22, yy3 + 21, t, 21.5, "serif", False, INK, CW - 44, 1.42) + 8
