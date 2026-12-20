@@ -104,8 +104,8 @@ print("P7 col3 ends", col3_end)
 kb_x, kb_w = MX, COLX[2] + CW - MX
 kb_y, kb_h = 1180, 230
 p.rect(kb_x, kb_y, kb_w, kb_h, fill=BOX)
-p.text(kb_x + 22, kb_y + 42, "「今年の漢字」は、今日12月14日に発表", 26, "sans", True, OLIVE)
-p.para(kb_x + 22, kb_y + 82, "発表は、12月14日（月よう日）、京都の清水寺です。1995年から続く、年末の風物詩です。応募の締切は、12月9日（水よう日）の午後6時でした。今年の漢字は、発表の後に、ここに入れます。自分の今年の漢字を、一字選んでみましょう。（8面の作文）", 21.5, "serif", False, INK, kb_w - 44, 1.42)
+p.text(kb_x + 22, kb_y + 42, "「今年の漢字」は「嵐」——12月14日に発表", 26, "sans", True, OLIVE)
+p.para(kb_x + 22, kb_y + 82, "発表は、12月14日（月よう日）、京都の清水寺でした。今年の漢字は「嵐」です。応募は21万8570票、「嵐」は4万5473票でした。1995年から続く、年末の風物詩です。自分の今年の漢字を、一字選んでみましょう。（8面の作文）", 21.5, "serif", False, INK, kb_w - 44, 1.42)
 print("P7 kanji box ends", kb_y + kb_h)
 
 # ---- phrases of the week (verbatim from this issue) ----
