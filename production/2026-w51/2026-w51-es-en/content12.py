@@ -1,7 +1,6 @@
 # -*- coding: utf-8 -*-
 # W51 ES core (VOL.8) — week 14–20 Dec 2026. Structure/counts mirror W50 (150 ex).
-# TO-FILL: RAE director result (2nd vote Thu 10 Dec); J16 results (11–14 Dec);
-# Champions MD6 results (8–9 Dec). All after build time (7 Dec). See WEEKLY-KIT.md §6.
+# Filled 2026-12-15: RAE director, J16, Champions MD6 (fill_w51_es.py).
 # W50 promises honoured: El Gordo (lead, preview), street Christmas (P2),
 # reader letters (P7, example + disclosure, no real letters arrived),
 # Champions continues (P4, results commentary), year-end cinema (P3).
@@ -144,7 +143,7 @@ bx = COLX[3]
 p.rect(bx, 1874, CW, 432, fill=BOX)
 p.text(bx + 22, 1914, "BREVES　News in brief", 24, "sans", True, OLIVE)
 brefs = [
-    ("LA RAE", "El jueves 10, segunda votación para elegir director. Resultado: [TO-FILL — DIRECTOR DE LA RAE]."),
+    ("LA RAE", "El jueves 10, la RAE eligió directora a Inés Fernández-Ordóñez, la primera mujer en el cargo. Toma posesión el 14 de enero de 2027."),
     ("GRANADA", "Capital Europea de la Cultura 2031: el anuncio llegó el jueves 3. (Página 3)"),
     ("VALENCIA", "La DANA del domingo 6 deja más de 100 litros por metro cuadrado; el Maratón, bajo la lluvia."),
 ]
