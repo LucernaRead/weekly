@@ -1,7 +1,6 @@
 # -*- coding: utf-8 -*-
 # W51 ES core (VOL.8) — P3 cine/Goya/Forqué/Granada + P4 LaLiga J16/J17 + Copa + Champions.
-# TO-FILL: Goya nominations (Tue 15, 11:00); Forqué winners (Sat 19);
-# J16 results (11–14 Dec); Champions MD6 results (8–9 Dec). See WEEKLY-KIT.md §6.
+# Forqué winners filled 2026-12-20. Goya/J16/Champions filled 2026-12-15.
 # W50 promises honoured: year-end cinema (P3), Champions continues (P4), J16 (P4).
 import sys, os
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -18,9 +17,9 @@ p.band("CULTURA　Cultuur", "La Lucerna", "A2 → B1　El cine cierra el año　
 f = Flow(p, [(COLX[0], CW), (COLX[1], CW), (COLX[2], CW)], 200, 1560, tag="P3-main")
 f.title("El cine cierra el año: Goya, Forqué y dos estrenos", 32)
 f.byline("De la redacción de La Lucerna　Nivel de lectura: A2 → B1")
-f.para("El martes 15 de diciembre, a las 11:00, la Academia de Cine anuncia las nominaciones a la 41.ª edición de los Goya. La lectura corre a cargo de Irene Escolar y Ricardo Gómez y se retransmite por el canal de YouTube de la Academia. Compiten 232 largometrajes españoles.")
+f.para("El martes 15 de diciembre, a las 11:00, la Academia de Cine anunció las nominaciones a la 41.ª edición de los Goya. La lectura corre a cargo de Irene Escolar y Ricardo Gómez y se retransmite por el canal de YouTube de la Academia. Compiten 232 largometrajes españoles.")
 f.para("Las favoritas que repite la prensa especializada: «La bola negra», de Javier Calvo y Javier Ambrossi, con 10 nominaciones a los Feroz y candidata española al Óscar; «El ser querido», de Rodrigo Sorogoyen, con Javier Bardem y Victoria Luengo; «Amarga Navidad», de Pedro Almodóvar; «Yo no moriré de amor» y «Tres adioses». La gala será el sábado 6 de febrero de 2027 en el Navarra Arena de Pamplona.")
-f.para("Antes, el sábado 19, la 32.ª edición de los Premios José María Forqué abre la temporada en el Palacio Municipal IFEMA de Madrid, presentada por Gorka Otxoa y Rocío Muñoz. Por mejor largometraje de ficción compiten «El ser querido», «La bola negra», «Tres adioses» y «Yo no moriré de amor»; por mejor serie, «Celeste T2», «El castillo», «Ravalear» y «Se tiene que morir mucha gente». «La bola negra» llega con cinco nominaciones y César Benítez recibe la Medalla de Oro.")
+f.para("Antes, el sábado 19, la 32.ª edición de los Premios José María Forqué abrió la temporada en el Palacio Municipal IFEMA de Madrid, presentada por Gorka Otxoa y Rocío Muñoz. Por mejor largometraje de ficción compitieron «El ser querido», «La bola negra», «Tres adioses» y «Yo no moriré de amor»; por mejor serie, «Celeste T2», «El castillo», «Ravalear» y «Se tiene que morir mucha gente». «La bola negra» ganó el premio principal y César Benítez recibió la Medalla de Oro.")
 f.para("Y en las salas, dos estrenos grandes: «Vengadores: Doomsday», el jueves 17 de diciembre, y «Dune: Parte tres», el viernes 18. Desde el 4 de diciembre siguen en cartelera los reestrenos de «Dune» y «Dune: Parte dos». El 25 de diciembre llega «Puedes verlo todo».")
 f.gloss("la nominación = nominatie · la gala = prijsuitreiking · el largometraje = speelfilm · la cartelera = filmaanbod · el estreno = première.")
 f.head("GRANADA, CAPITAL EN 2031", 24)
@@ -36,8 +35,8 @@ cy3 = caption(p, ix, 500, CW - 8, "La cámara: el cine español cierra el año c
 facts = ["232 largometrajes españoles compiten por los Goya 2027.",
          "«La bola negra» llega a los Forqué con cinco nominaciones.",
          "La gala de los Goya será el sábado 6 de febrero de 2027, en Pamplona.",
-         "Nominaciones a los Goya: [TO-FILL — martes 15, 11:00].",
-         "Ganadores de los Forqué: [TO-FILL — sábado 19]."]
+         "Nominaciones a los Goya (15 dic.): «La bola negra», 20 — iguala el récord histórico —; «El ser querido», 14; «Amarga Navidad», 9.",
+         "Ganadores de los Forqué (19 dic.): «La bola negra», mejor largometraje; «El castillo», mejor serie; Luengo y Bardem, interpretación."]
 sy3 = cy3 + 24
 sh = 48 + sum(len(wrap(t, "serif", False, 21.5, CW - 44)) * 30.53 + 33 for t in facts)
 p.rect(ix, sy3, CW, sh, fill=BOX)
@@ -120,10 +119,10 @@ p.band("DEPORTE　Sport", "La Lucerna", "NIVEL B1　La jornada 16, la Copa y la 
 f = Flow(p, [(COLX[0], CW), (COLX[1], CW), (COLX[2], CW)], 200, 1080, tag="P4-main")
 f.title("La Liga cierra el año y la Copa visita los campos modestos", 32)
 f.byline("De la redacción deportiva de La Lucerna　Nivel de lectura: B1")
-f.para("La jornada 16 se juega del viernes 11 al lunes 14 de diciembre y se cierra el lunes 14, a las 21:00, con el Espanyol–Celta. Los resultados de la jornada, en el cuadro de la derecha: [TO-FILL — JORNADA 16].")
+f.para("La jornada 16 se jugó del viernes 11 al lunes 14 de diciembre y se cerró el lunes 14, a las 21:00, con el Espanyol–Celta (1-1). Seis empates en diez partidos; las goleadas, el Málaga 0-6 Barcelona y el Real Madrid 5-0 Osasuna. Todos los resultados, en el cuadro de la derecha.")
 f.para("La jornada 17, la última antes del parón de Navidad, se juega el fin de semana del 19 y el 20 de diciembre. El sábado 19, a las 21:00, el Barcelona recibe a la Real Sociedad en el Camp Nou. El domingo 20, a las 16:15, el Celta recibe al Atlético; y a las 21:00, el Deportivo recibe al Real Madrid en Riazor. También el sábado: Valencia–Espanyol, Sevilla–Racing y Osasuna–Villarreal. El domingo: Rayo–Málaga, Alavés–Elche y Getafe–Levante. El Athletic–Betis, el lunes 21, queda fuera de la semana.")
 f.para("Y entre medias, la Copa del Rey: los dieciseisavos se juegan a partido único, en el campo del equipo modesto, del martes 15 al jueves 17. Entran los cuatro equipos de la Supercopa: el Barcelona visita al Real Zaragoza el martes 15, a las 21:00; la Real Sociedad visita al Reus el miércoles 16, a las 19:00; el Atlético visita al Arosa el miércoles 16, a las 21:00; y el Real Madrid visita al Real Ávila el jueves 17, a las 21:00. También: Zamora–Betis y Cartagena–Sevilla (martes 15), Sant Andreu–Valencia (miércoles 16) y Granada–Athletic (jueves 17).")
-f.para("Antes, la Champions: la jornada 6 se jugó el martes 8 y el miércoles 9, con cinco equipos españoles en dos noches. El martes, el Villarreal recibió al Sabah a las 18:45 y el Barcelona al Manchester City a las 21:00, en el Camp Nou. El miércoles, el Betis recibió al Como a las 18:45, y a las 21:00, el Arsenal–Real Madrid y el PSV–Atlético. Los resultados, en el cuadro de la derecha: [TO-FILL — CHAMPIONS, JORNADA 6]. Tras la jornada 5, el Real Madrid es el único equipo con pleno de victorias: 15 puntos, primero. El Barcelona va cuarto, con 12 puntos. La jornada 7 no llega hasta el 19 y el 20 de enero de 2027.")
+f.para("Antes, la Champions: la jornada 6 se jugó el martes 8 y el miércoles 9, con cinco equipos españoles en dos noches. El martes, el Villarreal recibió al Sabah a las 18:45 y el Barcelona al Manchester City a las 21:00, en el Camp Nou. El miércoles, el Betis recibió al Como a las 18:45, y a las 21:00, el Arsenal–Real Madrid y el PSV–Atlético. Los resultados, en el cuadro de la derecha. El Real Madrid ganó 2-4 en Londres y sigue con pleno de victorias: 18 puntos. El Barcelona, que ganó 2-1 al City, suma 15 puntos. La jornada 7 no llega hasta el 19 y el 20 de enero de 2027.")
 f.gloss("el parón = winterstop · a partido único = in één wedstrijd beslist · el modesto = de kleinere club · el pleno de victorias = alles gewonnen · la fase liga = competitiefase.")
 f.end_report()
 
@@ -131,10 +130,10 @@ f.end_report()
 bx = COLX[3]
 p.rect(bx, 200, CW, 290, fill=BOX)
 p.text(bx + 22, 240, "LA JORNADA 16: RESULTADOS", 23, "sans", True, OLIVE)
-p.para(bx + 22, 282, "Diez partidos, cuatro días: del viernes 11 al lunes 14 de diciembre. La jornada se cierra el lunes 14, a las 21:00, con el Espanyol–Celta. Los resultados: [TO-FILL — JORNADA 16, fuente oficial de LaLiga].", 21.5, "serif", False, INK, CW - 44, 1.42)
+p.para(bx + 22, 282, "Elche 0-0 Sevilla · Levante 3-3 Alavés · Villarreal 2-0 Rayo · Málaga 0-6 Barça · Betis 1-1 Racing · Atlético 2-2 Valencia · Deportivo 1-1 Athletic · R. Sociedad 2-0 Getafe · R. Madrid 5-0 Osasuna · Espanyol 1-1 Celta.", 21.5, "serif", False, INK, CW - 44, 1.42)
 p.rect(bx, 516, CW, 260, fill=BOX)
 p.text(bx + 22, 556, "LA CHAMPIONS: JORNADA 6", 23, "sans", True, OLIVE)
-p.para(bx + 22, 598, "Cinco equipos españoles, dos noches: Villarreal–Sabah, Barça–City, Betis–Como, Arsenal–Real Madrid y PSV–Atlético. Resultados: [TO-FILL — CHAMPIONS, JORNADA 6, fuente oficial de la UEFA].", 21.5, "serif", False, INK, CW - 44, 1.42)
+p.para(bx + 22, 598, "Villarreal 4-2 Sabah · Barça 2-1 Manchester City · Betis 0-0 Como · Arsenal 2-4 Real Madrid · PSV 1-1 Atlético. El Madrid, pleno de victorias: 18 puntos.", 21.5, "serif", False, INK, CW - 44, 1.42)
 ey3 = 802
 etvous = "¿Y tú? ¿Ves la Copa en el campo del modesto o en la tele? ¿Quién gana la jornada 17? Escribe dos frases en español."
 eh = 62 + len(wrap(etvous, "serif", False, 21.5, CW - 44)) * 30.5 + 12 + len(wrap("Kijk jij de Copa in het stadion van de kleinere club of thuis op tv? Wie wint speelronde 17? Schrijf twee zinnen in het Spaans en stuur ze op.", "sans", False, 20, CW - 44)) * 29 + 20
@@ -165,7 +164,7 @@ for i, (d, m) in enumerate(rows):
     p.text(MX + 18, yy + 29, d, 20.5, "sans", True, OLIVE)
     p.text(MX + 430, yy + 29, m, 21, "serif", False, INK)
     yy += 44
-tnote = "Horarios en hora peninsular; los partidos sin hora se juegan el día indicado. Los cuatro equipos de la Supercopa entran en esta ronda: Real Madrid, Barcelona, Atlético y Real Sociedad. Resultados de la jornada 16 y de la Champions, jornada 6: [TO-FILL]."
+tnote = "Horarios en hora peninsular; los partidos sin hora se juegan el día indicado. Los cuatro equipos de la Supercopa entran en esta ronda: Real Madrid, Barcelona, Atlético y Real Sociedad. Jornada 16: seis empates; Málaga 0-6 Barça y Real Madrid 5-0 Osasuna. Champions, jornada 6: Arsenal 2-4 Real Madrid y Barça 2-1 City."
 p.para(MX, yy + 26, tnote, 20.5, "serif", False, INK, RIGHT - MX, 1.42)
 
 # ---- P4 exercises ----
@@ -208,8 +207,8 @@ e.ex("B1", "Zinnen aanvullen", "mejor", "De vergrotende trap van bueno is mejor"
      "Ganar la jornada sería la ___ (bueno) noticia del otoño.", instr="Vul in", size=20, gap=8)
 e.head("D　EL PRETÉRITO PERFECTO", 25)
 e.bridge("Zet de zinnen in de voltooid tegenwoordige tijd (pretérito perfecto: he/has/ha + -ado/-ido).")
-e.ex("B1", "Zinnen omvormen", "El Barcelona ha sumado 12 puntos en la Champions.", "sumar → ha sumado",
-     "El Barcelona suma 12 puntos en la Champions. → ___", instr="Herschrijf", size=20, gap=8)
+e.ex("B1", "Zinnen omvormen", "El Barcelona ha sumado 15 puntos en la Champions.", "sumar → ha sumado",
+     "El Barcelona suma 15 puntos en la Champions. → ___", instr="Herschrijf", size=20, gap=8)
 e.ex("B1", "Zinnen omvormen", "El Madrid ha ganado cinco partidos.", "ganar → ha ganado",
      "El Madrid gana cinco partidos. → ___", instr="Herschrijf", size=20, gap=8)
 e.ex("B1", "Zinnen omvormen", "La jornada 16 ha empezado el 11 de diciembre.", "empezar → ha empezado",
