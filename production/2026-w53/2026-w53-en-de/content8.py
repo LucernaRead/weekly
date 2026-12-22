@@ -121,7 +121,7 @@ bf.end_report()
 
 wy = 1570
 p.hline(MX, RIGHT, wy - 14, OLIVE, 2)
-reg_ex("B1", "Schreiben", "open question — see the writing box; model text in the box", "nach Inhaltspunkten bewertet")
+reg_ex("B1", "Schreiben", "keine eindeutige Antwort — siehe Schreibkasten; Mustertext darin", "nach Inhaltspunkten bewertet")
 wx, ww = span_x(0, 2)
 p.text(wx, wy + 26, "H　WRITING [B1]", 25, "sans", True, OLIVE)
 p.para(wx, wy + 62, "Write a short text (80 to 100 words): “Is a New Year resolution a good idea?” Tell us: do you make resolutions, what is yours this year, who do you tell — and one sentence about New Year in another country. The best texts will appear in VOL.11 (page 7, “Readers' Corner”).", 21.5, "serif", False, INK, ww, 1.45)
