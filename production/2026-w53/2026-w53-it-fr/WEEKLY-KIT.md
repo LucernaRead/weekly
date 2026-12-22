@@ -113,21 +113,21 @@
   short French notes; 150. ✓ model text (88 words).
 
 ## §5 Files — sizes and SHA-256
-- Print PDF `Lucerna-VOL10-it-fr.pdf`: 456,187 B
-  `8a747a732c6340d66a4d4036ec331d06b8d3ea6d18691bd2a48896c6fda5323c`
-- Web PDF `Lucerna-VOL10-it-fr.web.pdf`: 378,471 B
-  `af0c2976ce78fea640f1a22add75b7835606de2b9eff206f5df1d7ab23935737`
-- Text `2026-w53-it-fr.text.md`: 51,647 B, 1,868 lines
-  `500cf209a964c029f027bc34f750e15f28d6bb66a9adaece2f30a8703c0202ce`
+- Print PDF `Lucerna-VOL10-it-fr.pdf`: 456,200 B
+  `c1a4ee7b7cf2a7951cfcdedbdb6a168993a770b02e9ecfad2dface6f597a13f0`
+- Web PDF `Lucerna-VOL10-it-fr.web.pdf`: 378,472 B
+  `2e42415ba3410a08971fdcd5ebd4fbc116fc69a0631838906ad1b09b2d9e9ae1`
+- Text `2026-w53-it-fr.text.md`: 51,667 B, 1,868 lines
+  `5efe9f3fc4ea58f7bcf7d079c0cf808944aa0a39718e18b6abfd19d0895641c7`
 - `ABSTRACT.txt`: 341 B
   `594b5a3368a2829c75c290fe62b66120ba82daf15e6f5e454698fff6d6f95f86`
 - SVGs: p1 `df20a2dd…13ee` (112,225 B), p2 `e74332df…417d`
   (70,011 B), p3 `bb023ca6…ea43` (59,046 B), p4 `45290f06…d09301`
   (96,403 B), p5 `b155b180…ae3` (57,999 B), p6 `cbfbfbda…ce3`
-  (39,512 B), p7 `3975ab8c…4635` (40,208 B), p8 `241d4251…25c8`
+  (39,512 B), p7 `5caa1ce7…7836` (40,228 B), p8 `241d4251…25c8`
   (101,001 B).
 - Cards (1950×2700 PNG): p1 1,070,094 B, p2 1,034,210 B, p3 918,423 B,
-  p4 962,079 B, p5 957,116 B, p6 898,487 B, p7 689,025 B,
+  p4 962,079 B, p5 957,116 B, p6 898,487 B, p7 689,441 B,
   p8 1,109,280 B.
 
 ## §6 Gates (all passed 2026-12-21)
@@ -152,8 +152,8 @@
 - Spill sweep: **0 SPILL** (29 boxes, 98 candidates, 98 OBSERVE —
   adjudicated: head/band texts near box edges or geometry identical
   to the core).
-- pdftotext print vs web: plain **byte-identical** (52,840 B);
-  `-layout` **byte-identical** (113,793 B). Both 8 pages,
+- pdftotext print vs web: plain **byte-identical** (52,860 B);
+  `-layout` **byte-identical** (113,796 B). Both 8 pages,
   1462.5×2025 pt, embedded text layer (pdffonts: subset embedded
   Newsreader/UnifrakturMaguntia + CJK faces from shared furniture,
   no CJK text printed beyond U+3000 separators).
@@ -201,3 +201,21 @@ cast, score, vote or lyric is pre-written anywhere.
 - Builder self-proofread round 1 in `proofread-round1.md`
   (self-check only, not FINAL).
 - Nothing published: no insert, commit, push or index.json change.
+
+## §9 Correction 2026-12-22 (published-edition fix, awaiting independent re-proof)
+- P7 B1 Note restored both core triggers: before `Note — après
+  «spero che», le subjonctif présent : sia, faccia, vinca.`; after
+  `Note — après «spero che» et «è bello che», le subjonctif
+  présent : sia, faccia, vinca.` (content7.py:33, count-asserted
+  replace; explanation layer only, core untouched, no layout
+  change).
+- Whole edition re-rendered print/web; §5 four SHA above are the
+  corrected values (ABSTRACT unchanged). Gates rerun, logs in
+  `qc/`: TOTAL 150, freeze baseline 8/8 + diff (added CJK 45 all
+  U+3000, added Latin 441), p8 150/150 CLEAN, occlusion 0,
+  boxtitle 0/0/0, spill 0, pdftotext print=web plain 52,860 B /
+  layout 113,796 B, .text.md internal-semantics grep 0 (sole
+  `sans` hit is the French word in answer 103), both triggers in
+  .text.md + pdftotext, P7 card viewed clean. See `FIX-LOG.md`.
+  Not published by this fix; correction commit is the publisher's
+  step.
