@@ -121,7 +121,7 @@ bf.end_report()
 
 wy = 1570
 p.hline(MX, RIGHT, wy - 14, OLIVE, 2)
-reg_ex("B1", "ライティング", "open question — see the writing box; model text in the box", "内容ポイントで採点")
+reg_ex("B1", "ライティング", "自由記述 — ライティングの枠を参照。モデル文は枠の中です", "内容ポイントで採点")
 wx, ww = span_x(0, 2)
 p.text(wx, wy + 26, "H　WRITING [B1]", 25, "sans", True, OLIVE)
 p.para(wx, wy + 62, "短い文を書きましょう（80–100語）：「Is a New Year resolution a good idea?」正解は一つではありません。モデル文は下記。抱負を立てますか、今年の抱負は何ですか、誰に伝えますか——そして他国の新年について1文。優れた作品はVOL.11に掲載されます（7ページ「Readers' Corner」）。", 21.5, "serif", False, INK, ww, 1.45)

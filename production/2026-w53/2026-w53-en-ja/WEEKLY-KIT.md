@@ -37,10 +37,10 @@ The writing prompt uses the W52 *-ja published form
 "no single correct answer".
 
 ## Edition deliverables (measured)
-- `2026-w53-en-ja.text.md` `807e2f72253bc43822eba6a24c009ef2ba3db68c4a9a1d2a934653f3923161cb` 67,647 B
-  first line: `# The Lucerna — 英語週刊 VOL.10 (2026-W53, 2026年12月28日–2027年1月3日)`
-- `The-Lucerna-VOL10-en-ja.pdf` (print) `eab567588af8bbb7a5e0c4267f1accecb78c9123d66bfbb5c67d53bfe7192dcf` 983,824 B
-- `The-Lucerna-VOL10-en-ja.web.pdf` (web) `9ddafa8c6ccd14b43d7dd0f501a627f1cfaca44b8c74ea29d416f8c6c5c6b484` 806,755 B
+- `2026-w53-en-ja.text.md` `0d4bcfffc6405a49423db6e27d0807241b750b0f4137520d8878fd5dd9e7140d` 66,896 B (fix2)
+  first line: `# The Lucerna — 英語週刊 VOL.10 (2026年12月28日–2027年1月3日)`
+- `The-Lucerna-VOL10-en-ja.pdf` (print) `3f95f049833eb1e6258ac662cd67d6a855dea0aaae0d0b1a1acab203fd4d5d23` 984,946 B (fix2)
+- `The-Lucerna-VOL10-en-ja.web.pdf` (web) `f715a3769f78c7da1a6c36b49e4c047abfde8f902ef45dd26b95796d4457fd79` 808,410 B (fix2)
 - `ABSTRACT.txt` `cbe39e17a766c2d3d4ab9f6332faf01519cd0385cec98c0ad4357c5b8f4dbc10` 598 B
   (Japanese, single line, no ASCII quotes; exercise frame
   「今週の話題を素材にした150問の練習」)
@@ -76,9 +76,9 @@ The writing prompt uses the W52 *-ja published form
   by page: explanation/furniture/notes and P8 key rewrap fragments
   only; no core article, headline, stem or key removed.
 - P8 compare CLEAN: core noted 73, edition noted 73, missing=[],
-  extra_count=0, uncertain=[], keydiff=[]. Q150 key kept as frozen
-  English "open question — see the writing box; model text in the
-  box"; its note is Japanese 「内容ポイントで採点」.
+  extra_count=0, uncertain=[], keydiff=[150] since fix2 (Japanese Q150
+  「自由記述 — ライティングの枠を参照。モデル文は枠の中です」;
+  note 「内容ポイントで採点」).
 - Occlusion audit 0 flags; selftest planted classes BOXTITLE / COVER /
   EDGE / FOOTER / LINEX / TEXTX fired, clean controls silent.
 - boxtitle_check: 29 titles, 320 body lines, 0 DEFECT, 0 OBSERVE,
@@ -162,3 +162,96 @@ pdffonts. Scratch:
 Status: builder self-pass complete (proofread-round1.md); NOT FINAL —
 independent proofreading still required. No git, insert, publish or
 index.json change done.
+
+## Correction 2026-12-22 — .text.md build-log / internal-fragment leak
+Published .text.md carried the en-family export leak cluster: the 8
+build-log lines (`P1`–`P7 saved, exercises so far:`, `P8 saved, TOTAL
+exercises:`) plus `MODEL words:` and the associated internal fragments
+(flow tags, font name, hex colours, `P2 col3 ends`, registry fragments
+after the ANSWERS header) — 37 content lines in total,
+each with its blank separator, deleted; nothing else changed
+(deletions-only diff, 2,589 → 2,515 lines,
+67,647 → 67,121 B). New text SHA-256
+1279faa2cfa138cfa1de567941f1a08604c870758f284c261e88bd9bb1641152 (was 807e2f72253bc43822eba6a24c009ef2ba3db68c4a9a1d2a934653f3923161cb). Print/web/ABSTRACT unchanged and
+re-verified against the SHA above; no re-render, no publish, index.json
+untouched. Internal-semantics grep on the corrected file = 0 (saved, /
+exercises so far / TOTAL exercises / MODEL words / standalone
+serif/sans/middle/end/key/note/type / flow tags / font names / hex
+colours / FLOW OVERFLOW / TOO WIDE); TO-FILL 8, TOC p.2–p.8, golden
+attributions P1/P3 ×2 each, numbered answers 150 — all unchanged.
+See FIX-LOG.md. Fixer self-check only, not FINAL; a fresh independent
+proofread round over the changed .text.md is still required (SOP §8.4).
+
+## Correction fix2 2026-12-22 — independent NOT FINAL, 5 groups (coordinator: fix all)
+
+Scope: fix + self-check only. No publish/insert/commit/push, index.json
+untouched. Scratch: `/home/hatch/workspace/goals/lucernaread-social-media-operations/hidden_files/w53/scratch-fix2-en-ja/` (text-before-fix2.md,
+content8.py.before, p8-before.svg, svg-before.sha, run/render/gates
+logs, print-raw/web-raw/print-q80, qc/contact-sheet.png +
+qc/p8-keys-crop.png).
+
+1. Residual flow tags P3-col3/P4-col3/P5-col3/P6-col3/P7-col3 deleted
+   with blank separators (`^P\d+-[a-z0-9-]+$` now 0).
+2. Header/answers internal semantics cleaned (en-pt/en-nl form):
+   title `# The Lucerna — 英語週刊 VOL.10 (2026年12月28日–2027年1月3日)`; reader line `英語のテキスト、日本語の解説。レベル A2–B2。150問。`; exporter
+   preamble (content*.py + registry wording) deleted; answers heading
+   `## 答え（8ページ）`.
+3. Golden-sentence bare page codes P1/P2/P3/P4/P5/P6/P1/P3 expanded to
+   `——本号のNページより。` (N = 1,2,3,4,5,6,1,3, as printed); orphan split
+   fragment `——本号の / ページより。` deleted.
+4. Cloze standalone `. [` deleted; levels restored to `レベル：145–149 [A2]`.
+5. Q150 key in content8.py + .text.md body + answers:
+   `open question — see the writing box; model text in the box` →
+   `自由記述 — ライティングの枠を参照。モデル文は枠の中です` (note `内容ポイントで採点` kept). Rebuilt (run.py TOTAL 150,
+   MODEL 94, P8-keys 2552/2560; P1–P7 SVGs byte-identical, only
+   P8 changed) and whole issue re-rendered print/web serially under
+   the shared render lock (atomic mkdir + owner.txt self-verified, own
+   lock released; 0 waits, available 1,158 MB ≥ 500 MB;
+   render.py + webpdf.py + flate_to_jpeg q80 + font_dedup on print).
+
+Text diff old vs new: exactly the five groups above (2,515 → 2,493
+lines) — no other line changed.
+
+Gates (self-run): freeze baseline 8/8 byte-identical, core integrity
+unchanged; freeze diff reader-layer only (no core article/stem/key
+removed); p8.py compare CLEAN, noted 73/150 = core 73, missing=[],
+extra_count=0, uncertain=[], keydiff=[150] (the adjudicated
+Japanese Q150; all other keys identical); occlusion_audit
+selftest OK, 0 flags; boxtitle 29 titles/320 body lines
+0 DEFECT/0 OBSERVE; spill 45 boxes/221 candidates 0 SPILL;
+style_check rc=0 (8 pages, P8 min 11.25pt, paper #fbfaf6, badges 121
+A2 42/B1 57/B2 22, mismatches none); pdf_edge_scan 0 TOUCH/0 NEAR;
+pdftotext print vs web byte-identical, 53,681 B each, also
+identical to raw print/web; pdfinfo 8 pages 1462.5x2025 pts.
+.text.md internal-semantics grep all 0 (flow tags incl. col3, bare
+P1–P6, saved,/exercises so far/TOTAL/MODEL words, standalone
+serif/sans/middle/end/key/note/type, hex, font names,
+registry/registro/реестра, content*.py/.py, 2026-w53/2026-W53,
+export/manuscript/scratch/proofread/lint/SOP, Edition/Target:,
+open question, `. [` fragment, double-blank runs); golden
+attributions 8, numbered answers 150/150 in order, TO-FILL 8.
+All 8 cards visually checked (contact sheet) + P8 keys crop: no
+overflow/overlap/footer intrusion, Q150 Japanese fits above
+the footer.
+
+Four SHA after fix2:
+- text: 66,896 B
+  0d4bcfffc6405a49423db6e27d0807241b750b0f4137520d8878fd5dd9e7140d
+  (was 67,121 B
+  1279faa2cfa138cfa1de567941f1a08604c870758f284c261e88bd9bb1641152)
+- print: 984,946 B
+  3f95f049833eb1e6258ac662cd67d6a855dea0aaae0d0b1a1acab203fd4d5d23
+  (was 983,824 B
+  eab567588af8bbb7a5e0c4267f1accecb78c9123d66bfbb5c67d53bfe7192dcf)
+- web: 808,410 B
+  f715a3769f78c7da1a6c36b49e4c047abfde8f902ef45dd26b95796d4457fd79
+  (was 806,755 B
+  9ddafa8c6ccd14b43d7dd0f501a627f1cfaca44b8c74ea29d416f8c6c5c6b484)
+- ABSTRACT: 598 B
+  cbe39e17a766c2d3d4ab9f6332faf01519cd0385cec98c0ad4357c5b8f4dbc10
+  (unchanged)
+
+Fixer self-check only, not FINAL; a fresh full independent proofread
+round is still required (SOP §8.4).
+
+WEEKLY-KIT.md measured SHA lines above superseded by this fix2 section where they differ.
