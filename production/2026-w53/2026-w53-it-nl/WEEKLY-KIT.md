@@ -123,18 +123,18 @@
   Dutch notes; 150. ✓ model text (88 words).
 
 ## §5 Files — sizes and SHA-256
-- Print PDF `La-Lucerna-VOL10-it-nl.pdf`: 455,185 B
-  `ae0ba7bd330b3a7e71513b883708ad85e9b5a72e7709085adba4da0b9fb569ec`
+- Print PDF `La-Lucerna-VOL10-it-nl.pdf`: 455,201 B
+  `623789ab01030b3d1688b80e7bd24899e26aa84c420eadb0c150bda806b65c3e`
 - Web PDF `La-Lucerna-VOL10-it-nl.web.pdf`: 377,437 B
-  `c5ef6ceba0bbb7f80c611ce3012dc72170ddee93b7a090a94f53cf92130c7859`
-- Text `2026-w53-it-nl.text.md`: 51,334 B, 1,864 lines
-  `b71c7af60a4ab6fff6fa6503459ed7180bd59a2c551e446b4e14de914d4b4c41`
+  `8307df8f99c5ce90d8ea5f67a5848a5566d293490bf4592b0bb210a7c51aceb8`
+- Text `2026-w53-it-nl.text.md`: 51,354 B, 1,864 lines
+  `52a0f071072ec4e4c8b16bfe2e799c48fd18b71e0fdc5bf496fa38a06b2b9c5c`
 - `ABSTRACT.txt`: 387 B
   `ad0ab2362eb12184d7c6abf669545c47aac0cd408ede946621cdf0a16c5bad20`
 - SVGs: p1 111,981 B, p2 69,768 B, p3 58,899 B, p4 96,094 B,
-  p5 57,943 B, p6 39,255 B, p7 39,703 B, p8 100,751 B.
+  p5 57,943 B, p6 39,255 B, p7 39,723 B, p8 100,751 B.
 - Cards (1950×2700 PNG): p1 1,073,949 B, p2 1,031,898 B, p3 916,998 B,
-  p4 959,565 B, p5 962,912 B, p6 894,534 B, p7 687,843 B,
+  p4 959,565 B, p5 962,912 B, p6 894,534 B, p7 689,728 B,
   p8 1,159,286 B.
 
 ## §6 Gates (all passed 2026-12-21)
@@ -162,8 +162,8 @@
 - Style check rc=0: 8 pages, P8 min font 9.75 pt, badges 141
   (A2 43 / B1 68 / B2 30), badge mismatches none, CJK visible 0.
 - PDF edge scan: **0 TOUCH, 0 NEAR** (8 pages).
-- pdftotext print vs web: plain **byte-identical** (52,526 B);
-  `-layout` **byte-identical** (114,935 B). Both 8 pages,
+- pdftotext print vs web: plain **byte-identical** (52,546 B);
+  `-layout` **byte-identical** (114,938 B). Both 8 pages,
   1462.5×2025 pt, embedded text layer (pdffonts: subset embedded
   Newsreader/UnifrakturMaguntia + CJK faces from shared furniture,
   no CJK text printed beyond U+3000 separators).
@@ -211,3 +211,20 @@ No result, cast, score, vote or lyric is pre-written anywhere.
 - Builder self-proofread round 1 in `proofread-round1.md`
   (self-check only, not FINAL).
 - Nothing published: no insert, commit, push or index.json change.
+
+## §9 Correction 2026-12-22 (published-edition fix, awaiting independent re-proof)
+- P7 B1 Uitleg restored both core triggers: before `Uitleg — na
+  «spero che»: de aanvoegende wijs, sia, faccia, vinca.`; after
+  `Uitleg — na «spero che» en «è bello che»: de aanvoegende wijs,
+  sia, faccia, vinca.` (content7.py:33, count-asserted replace;
+  explanation layer only, core untouched, no layout change).
+- Whole edition re-rendered print/web; §5 four SHA above are the
+  corrected values (ABSTRACT unchanged). Gates rerun, logs in
+  `qc/`: TOTAL 150, freeze baseline 8/8 + diff (added CJK 35 all
+  U+3000, added Latin 439), p8 150/150 CLEAN, occlusion 0,
+  boxtitle 0/0/0 (202 body lines), spill 0, pdftotext print=web
+  plain 52,546 B / layout 114,938 B, .text.md
+  internal-semantics grep 0, both triggers in .text.md +
+  pdftotext, P7 card viewed clean. See `FIX-LOG.md`.
+  Not published by this fix; correction commit is the publisher's
+  step.

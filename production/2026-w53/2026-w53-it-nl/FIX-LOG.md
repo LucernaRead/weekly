@@ -66,3 +66,61 @@ still required.
   `ad0ab2362eb12184d7c6abf669545c47aac0cd408ede946621cdf0a16c5bad20`
 
 WEEKLY-KIT.md §5 updated to these values.
+
+## Correction 2026-12-22 (published-edition fix, P7 Uitleg)
+
+Fixer self-check only, not FINAL; fresh independent re-proof still
+required. Not published by this fix (no insert/commit/push/index.json
+change); correction commit is the publisher's step.
+
+P7 B1 column Uitleg had dropped the second core trigger «è bello
+che» (core-it: `Nota — dopo «spero che», «è bello che» si usa il
+congiuntivo presente: sia, faccia, vinca.`).
+- Before: `Uitleg — na «spero che»: de aanvoegende wijs, sia,
+  faccia, vinca.`
+- After: `Uitleg — na «spero che» en «è bello che»: de aanvoegende
+  wijs, sia, faccia, vinca.`
+- Source: `content7.py:33`, count-asserted replace (old 1 / new 0
+  before; 0 / 1 after). Explanation layer only; Italian frozen text
+  and core untouched; no layout change (B1 flow still ends
+  y=1151.19, Manzoni image + caption retained, no NOSPACE).
+
+Re-render: whole edition, serial — run.py (TOTAL 150, 0 FLOW
+OVERFLOW / HEAD TOO WIDE / NOSPACE) -> dump_reg.py (text 1,864
+lines, 51,354 B) -> checks.py PASS -> render.py under atomic lock
+`/home/hatch/workspace/weekly-git/tools/render.lock.d` (owner.txt
+written/read back, claimed try 1, MemAvailable 859,968 kB >= 500 MB;
+only own lock released) -> flate_to_jpeg q80 both PDFs (7 image
+streams swapped each; pdftotext byte-identical pre/post both).
+Print fat 1,857,574 B -> 455,201 B; web fat 1,392,942 B -> 377,437 B.
+
+Gates rerun (logs in qc/):
+- Freeze baseline: 8/8 core SVGs byte-identical, core unchanged.
+- Freeze diff rc=0: added CJK 35 (all U+3000), added Latin 439.
+- p8.py extract 150/150; compare CLEAN, missing=[], extra_count=0,
+  uncertain=[], keydiff=[].
+- Occlusion audit: selftest OK, 0 flags, NEW vs core 0.
+- Boxtitle: 24 titles, 202 body lines, 0 DEFECT / 0 OBSERVE /
+  0 marginal.
+- Spill sweep: 29 boxes, 99 candidates, 0 SPILL, 99 OBSERVE.
+- pdftotext print = web byte-identical: plain 52,546 B, layout
+  114,938 B; both 8 pages, 1462.5x2025 pt. Both triggers present in
+  pdftotext and .text.md (`spero che` x6, `è bello che` x2).
+- .text.md internal-semantics grep, all classes 0; no adjacent
+  duplicate lines.
+- P7 card + B1 crop viewed: Uitleg shows both triggers, no overflow/
+  overlap/footer intrusion, Manzoni image + caption present. Only
+  P7 SVG/card changed vs previous KIT values.
+
+New four SHA-256:
+- Print PDF `La-Lucerna-VOL10-it-nl.pdf`: 455,201 B
+  `623789ab01030b3d1688b80e7bd24899e26aa84c420eadb0c150bda806b65c3e`
+- Web PDF `La-Lucerna-VOL10-it-nl.web.pdf`: 377,437 B
+  `8307df8f99c5ce90d8ea5f67a5848a5566d293490bf4592b0bb210a7c51aceb8`
+- Text `2026-w53-it-nl.text.md`: 51,354 B
+  `52a0f071072ec4e4c8b16bfe2e799c48fd18b71e0fdc5bf496fa38a06b2b9c5c`
+- `ABSTRACT.txt`: 387 B (unchanged)
+  `ad0ab2362eb12184d7c6abf669545c47aac0cd408ede946621cdf0a16c5bad20`
+
+WEEKLY-KIT.md §5/§6 updated to these values; §9 records the
+correction.
