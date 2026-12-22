@@ -110,17 +110,17 @@ render_driver.sh, logs, gate JSON).
 - style_check rc=0: 8 pages, paper #fbfaf6, badges 141 mismatch 0,
   CJK visible 0; font minima p1/p3/p5/p7 11.62pt, p2/p4/p6 12.75pt,
   p8 10.12pt. pdf_edge_scan: 8 pages, 0 TOUCH, 0 NEAR.
-- pdftotext print vs web byte-identical, 52,241 bytes. Fonts:
+- pdftotext print vs web byte-identical, 52,249 bytes. Fonts:
   Newsreader + UnifrakturMaguntia + Noto Sans/Serif CJK SC subsets
   (U+3000/full-width parens only); web Lucerna* subsets.
-- Print PDF La-Lucerna-VOL10-es-en.pdf: 547,939 B (raw 2,370,988 ->
+- Print PDF La-Lucerna-VOL10-es-en.pdf: 547,943 B (raw 2,370,992 ->
   flate_to_jpeg q80), sha256
-  65214c69fc5725d1a7cbdf1ef72cef5a63146f9602172d4c4dc5e75d8ad88011
-- Web PDF La-Lucerna-VOL10-es-en-web.pdf: 300,191 B (raw 703,586 ->
+  84f116483cf4b0f4027ffad20cfc066b10b4c995f87a137ab2f71aea1f9e0679
+- Web PDF La-Lucerna-VOL10-es-en-web.pdf: 300,185 B (raw 703,580 ->
   flate_to_jpeg q80), sha256
-  b5889300a22e200d5a6a3916a0fa3d012c2cd6cdd86114f9e99bae52feab3476
-- text 2026-w53-es-en.text.md: 51,246 B, sha256
-  6e377c9f55388b37d79e21ea55d169256ce13b511a576df6bee5f88fc22a9c6e
+  f9e51cea0eabdd22c7e44cec9cd898570d9dca95182708c70a2cf41799605d2b
+- text 2026-w53-es-en.text.md: 51,254 B, sha256
+  120e6af73928527dcc2635b1428c2f10150e80ccb0481b5a6de268ec4cc9ebf8
 - ABSTRACT.txt: 307 B English single line, no ASCII double quotes,
   sha256 65064583ea9c252b01c40784bbb5c3547fad92644b206113c5203bef1456ec00
 - Edition SVG sha256: p1 29a8254ddc9ea6ee58b50d34ad2f2f7970a030278a935515c452f610f99fff69;
@@ -130,7 +130,7 @@ render_driver.sh, logs, gate JSON).
   p5 6b68aa18f5ab607c68c0207cff8a3ee111c2d36fbec34c384bcfcd4688a49337;
   p6 4339f0375febf936773d2222062f8856d1da9ac2fc961263faa860ab0453160b;
   p7 485b0997b685c5022138d93d204dd607b6901ae44d018f366feec9681ed00a84;
-  p8 6cfa2849eab4f8da2aa5a2a05489887e0ca87266f11f5b0f1ec7dac60de145d7.
+  p8 6afc4fbc33a8fc1e6ac664fb444123f184a090de39dafcdd4731c9564a63dda6.
 - Render lock: first render claimed 2026-12-21T13:30:01Z (avail
   1,527 MB), rc=0, own lock released. Fix-round re-render: two waits
   lost to contention (30-min timeout; one driver SIGTERMed while
@@ -142,3 +142,23 @@ render_driver.sh, logs, gate JSON).
 Builder self-pass round 1: proofread-round1.md (4 findings, all
 fixed, rebuilt, gates re-run, re-rendered, cards re-checked).
 Not self-certified FINAL; fresh full independent proofread required.
+
+## Correction 2026-12-22 (published-edition fix, P8 note 148)
+
+- Stem: "— ¿Dónde está la ___ del Sol? (A. Puerta · B. Liga)", key A.
+  Note "Where is the square?" -> "Where is the Puerta del Sol?"
+  (wrong noun; correct is Puerta del Sol, cf. correct es-de note).
+  Count-asserted replace (==1) in content8.py and .text.md; core
+  untouched, no other change. See FIX-LOG.md.
+- Rebuilt (TOTAL 150, zero warnings, P8-keys 2411/2560), re-rendered
+  print/web under render lock (avail 1,034 MB, own lock released).
+  Gates: freeze baseline 8/8, diff added CJK 8 all U+3000, added
+  Latin 448; p8 extract 150/150, compare CLEAN keydiff [137, 138];
+  occlusion 0 (NEW vs core 0); boxtitle 48/301 0 DEFECT; spill
+  38 boxes 0 SPILL; checks PASS (TO-FILL 11); style rc=0; edge 0;
+  pdftotext print/web byte-identical 52,249 B; old note grep 0 in
+  content8.py/.text.md/P8 SVG/PDF text; P8 card viewed (full +
+  tail crop), note 148 single line, no overlap.
+- New four SHA in Measurements above (text/print/web updated,
+  ABSTRACT unchanged). Not self-certified FINAL; awaiting
+  independent re-proof. No insert, no index.json change, no publish.

@@ -90,7 +90,7 @@ f.ex("B1", "Cloze choice", "A", "How much does it cost?",
      "— ¿Cuánto ___ el kilo de Aledo? (A. cuesta · B. canta)", size=15.5, gap=1)
 f.ex("B1", "Cloze choice", "A", "Parade on 5 January",
      "— La cabalgata es el martes ___. (A. 5 · B. 6)", size=15.5, gap=1)
-f.ex("B1", "Cloze choice", "A", "Where is the square?",
+f.ex("B1", "Cloze choice", "A", "Where is the Puerta del Sol?",
      "— ¿Dónde está la ___ del Sol? (A. Puerta · B. Liga)", size=15.5, gap=1)
 f.ex("B1", "Cloze choice", "A", "What time does it close?",
      "— ¿A qué hora ___ la tienda el 31? (A. cierra · B. corre)", size=15.5, gap=1)
