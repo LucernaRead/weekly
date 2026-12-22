@@ -90,7 +90,7 @@ f.ex("B1", "Texte à trous (choix)", "A", "Combien ça coûte",
      "— ¿Cuánto ___ el kilo de Aledo? (A. cuesta · B. canta)", size=15.5, gap=1)
 f.ex("B1", "Texte à trous (choix)", "A", "Le défilé le mardi 5",
      "— La cabalgata es el martes ___. (A. 5 · B. 6)", size=15.5, gap=1)
-f.ex("B1", "Texte à trous (choix)", "A", "¿Dónde está la plaza ? Où est la place ?",
+f.ex("B1", "Texte à trous (choix)", "A", "Où est la Puerta del Sol ?",
      "— ¿Dónde está la ___ del Sol? (A. Puerta · B. Liga)", size=15.5, gap=1)
 f.ex("B1", "Texte à trous (choix)", "A", "À quelle heure ça ferme",
      "— ¿A qué hora ___ la tienda el 31? (A. cierra · B. corre)", size=15.5, gap=1)

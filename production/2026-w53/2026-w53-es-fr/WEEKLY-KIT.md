@@ -104,19 +104,19 @@ pdftotext production/2026-w53/2026-w53-es-fr/La-Lucerna-VOL10-es-fr-web.pdf - | 
   12.75pt、P8 10.12pt。pdf_edge_scan：8 页，0 TOUCH 0 NEAR。
 - checks.py PASS：8 SVG、徽章 ×1、页脚 ×8、TO-FILL 11、CJK 汉字 0、
   ABSTRACT 单行无 ASCII 双引号。
-- pdftotext print 与 web 逐字节一致，53,419 字节。
+- pdftotext print 与 web 逐字节一致，53,402 字节。
 - 字体：Newsreader + UnifrakturMaguntia + Noto Sans/Serif CJK SC 子集
   （仅家具字符）；web 版 Lucerna* 子集改名版，pdffonts 全部 emb/sub/uni。
-- print PDF `La-Lucerna-VOL10-es-fr.pdf`：548,836 B，8 页（raw
-  2,371,885 → flate_to_jpeg q80）。
-- web PDF `La-Lucerna-VOL10-es-fr-web.pdf`：301,134 B，8 页（raw
-  704,529 → flate_to_jpeg q80），文字层 53,419 B。
-- text `2026-w53-es-fr.text.md`：52,392 B。
+- print PDF `La-Lucerna-VOL10-es-fr.pdf`：548,827 B，8 页（raw
+  2,371,876 → flate_to_jpeg q80）。
+- web PDF `La-Lucerna-VOL10-es-fr-web.pdf`：301,125 B，8 页（raw
+  704,520 → flate_to_jpeg q80），文字层 53,402 B。
+- text `2026-w53-es-fr.text.md`：52,375 B。
 - ABSTRACT.txt：348 B，法语单行，无 ASCII 双引号。
 - SHA-256：text
-  `4cff3974cd02399c77e829e219e6a5eb1c4253e46960fc802ef0a74c2a63c6ff`；
-  print `8ad3684d4ca980c1cb6336267522dc00c3a68ad2475a0378721cad453f1e9ecb`；
-  web `cfcfb43af68017bc257412d19dcf53db3f19f38ec8dcb31fc10fa446f9de32a5`；
+  `3e14b288b1ec5d75fcaf839734ed2cad84789003b16a8a211f162e85067c5e19`；
+  print `f0b8a40cafe49914f7b460d418161de133bf05e67c9e676ad08e9f5ec9ae4bb3`；
+  web `913916171af1b5e838a07102de6cc662977aae0657c6f3ef92e9c51c259e8535`；
   ABSTRACT `35a7835bdd49f449c57bc3f5a73e911e01fd7a1a3f02a40bde62069639d350af`。
 - SVG SHA-256：p1 c1ad9c47411e6c84236b1e0db0e4cd47c9be8e99c31bbff864086c8c59b88e94；
   p2 c65551ea0adf97049e54bff6220f6c7e9864cc5171b5bf4a6c52253abc8f3aed；
@@ -125,7 +125,7 @@ pdftotext production/2026-w53/2026-w53-es-fr/La-Lucerna-VOL10-es-fr-web.pdf - | 
   p5 e1668d595ad9dc9d42409f7ecf598a0c3108a3fadfa4a1176d17621d79d2ec98；
   p6 6a79055b1490fc8724328e6130cc0a7704ffe7716a87a0dd1deae4ead00687e2；
   p7 af3548ad9caab2cce2b0de8b735b4eeeeec0afad1647246714d0a9715991317a；
-  p8 1dec90f119e624442192f6b7aff35faac2ddc1613a2b1f30537bf8e7861fd6cc。
+  p8 df7858db8825e7cc6c72ec44930c3e6b0e1e1076e06233fd2346e0367aa68cae。
 
 ## 8. Proofread record
 
@@ -137,3 +137,23 @@ pdftotext production/2026-w53/2026-w53-es-fr/La-Lucerna-VOL10-es-fr-web.pdf - | 
 - P7 读者来信披露保留西语原文 + 法语注（与 W52 同法）；Marta 示例信
   西语正文冻结。
 - P1 CINCO CLAVES 绿条为核心原设计，非遮挡。
+
+## 更正 2026-12-22（已发版 fix，P8 note 148）
+
+- 题干 "— ¿Dónde está la ___ del Sol? (A. Puerta · B. Liga)"，答案 A。
+  Note "¿Dónde está la plaza ? Où est la place ?" →
+  "Où est la Puerta del Sol ?"（名词错误，正确为 Puerta del Sol，
+  对照已发正确 es-de 同 note；讲解层法语原生）。content8.py 与
+  .text.md 各 count 断言 replace（==1）；core 不动，无其他改动。
+  见 FIX-LOG.md。
+- 重建（TOTAL 150、零警告、P8-keys 2443/2560），渲染锁下整期重渲
+  print/web（avail 1,064 MB，自有锁已释）。门：freeze baseline
+  8/8、diff 新增 CJK 8 全 U+3000、新增 Latin 445；p8 extract
+  150/150、compare CLEAN keydiff [137, 138]；occlusion 0（NEW vs
+  core 0）；boxtitle 48/305 0 DEFECT；spill 38 boxes 0 SPILL；
+  checks PASS（TO-FILL 11）；style rc=0；edge 0；pdftotext
+  print/web 逐字节一致 53,402 B；旧 note 在 content8.py/.text.md/
+  P8 SVG/PDF 文本 grep 0；P8 卡目检（全页+尾部裁图），note 148
+  单行、无重叠。
+- 新四 SHA 见 §7（text/print/web 已更新，ABSTRACT 不变）。
+  不自认证 FINAL，待独立复校。未 insert、未动 index.json、未发布。
