@@ -124,8 +124,7 @@ chart labels, match right-hand definitions (exercise material), credit
 lines verbatim, arrow/match answer notes (language-neutral).
 - Captions translated into French; French quotes « … » in the P2 YOUR TURN
 box and P4 caption, verified visually on the cards.
-- Q150 key kept in English ("open question — see the writing box; model text
-in the box"); only its note is French ("noté selon les points de contenu").
+- Q150 key in French ("pas de réponse unique — voir l’encadré ; texte modèle dedans"); its note is French ("noté selon les points de contenu").
 - Images: same licence-checked assets as core (skytower, englishbay,
 edinburgh, allypally, sydney, johnson, lucerna-moth; wembley.jpg present
 but unused, as in core).
@@ -178,21 +177,21 @@ P2-ex 2474/2560; P3-main 2269/2560; P3-col3 2127/2560; P4-main 2425/2560;
 P4-col3 1964/2560; P5-main 2456/2560; P5-col3 2066/2560; P6-main
 2555/2560; P6-col3 1950/2560; P7-main 2415/2560; P7-col3 2258/2560;
 P8-battery 1476/1555; P8-keys 2552/2560 (footer rule y=2596).
-- Print PDF: 814,105 B (raw 4,743,197 B → flate_to_jpeg q80),
-sha256 2e52fe6a1ec713f13beb61042febc856d1ad0f9090bb2626007f8de09c5c0e22
-- Web PDF: 364,140 B (raw 1,266,665 B → flate_to_jpeg q80),
-sha256 7516cf2d6e636fc946ff3a05ad1111db161a8f14b8e13e90851bdaa8e004ccd6
+- Print PDF: 814,115 B (raw 4,743,207 B → flate_to_jpeg q80),
+sha256 64ef8af51ab2a9c70ab031e9e37a1dbb45b4c94cc34bba89153106e00c8b1c95
+- Web PDF: 364,157 B (raw 1,266,682 B → flate_to_jpeg q80),
+sha256 ca73cffb80efc4be51c5e85e5be1cc6cb572365cf82a2667c7ae7d425a6e7262
 - Render diff raw vs q80 (PyMuPDF 100 dpi, mean abs diff): print worst
 0.000102, web worst 0.000293 — both ≤ 0.0005 at q80, no q85 needed.
-- pdftotext print vs web: byte-identical, 51,882 B each; also identical to
+- pdftotext print vs web: byte-identical, 51,889 B each; also identical to
 raw print/web text (compression did not touch the text layer).
 - pdfinfo: both PDFs 8 pages, 1462.5 x 2025 pts.
 - pdffonts: all fonts embedded/subset/unicode (Newsreader,
 UnifrakturMaguntia, Noto Serif/Sans CJK SC subsets for U+3000/;
 web = Lucerna* renamed subsets). Latin layers both Newsreader; no CJK
 reader layer in this edition.
-- text.md: 64,945 B, sha256
-9f0710912041589f10e62802d6a9feb1a3f0b085a3c0291b323ff8557f684ef2
+- text.md: 64,234 B, sha256
+b020a4a78225c059c9ce27113f021a84e300385631be3d9a026c9c1f11adc470
 - ABSTRACT.txt: 436 B (French, single line, no ASCII double quotes),
 sha256 7630ff33a65db32513bdb1536e0dc2a20a2cb104774182800e0ab4a4a244aa4b
 - freeze.py baseline: 8/8 byte-identical. freeze.py diff: see above.
@@ -252,3 +251,71 @@ freeze-base/, freeze-baseline.log, freeze-diff.json/log,
 p8-extract.log, p8-compare.log, occlusion.log,
 boxtitle.log, spill.log, print-raw.pdf, web-raw.pdf, print.txt, web.txt,
 print-raw.txt, web-raw.txt)
+
+## Correction 2026-12-22 — .text.md build-log / internal-fragment leak
+Published .text.md carried the en-family export leak cluster: the 8
+build-log lines (`P1`–`P7 saved, exercises so far:`, `P8 saved, TOTAL
+exercises:`) plus `MODEL words:` and the associated internal fragments
+(flow tags, font name, standalone middle/end, `P2 col3 ends`, registry fragments
+after the ANSWERS header) — 45 content lines in total,
+each with its blank separator, deleted; nothing else changed
+(deletions-only diff, 2,605 → 2,515 lines,
+64,945 → 64,377 B). New text SHA-256
+9fb96b401f307c74099ce7ce4c06ee4adb78bae5e0b636cc618475e576c1bacd (was 9f0710912041589f10e62802d6a9feb1a3f0b085a3c0291b323ff8557f684ef2). Print/web/ABSTRACT unchanged and
+re-verified against the SHA above; no re-render, no publish, index.json
+untouched. Internal-semantics grep on the corrected file = 0 (saved, /
+exercises so far / TOTAL exercises / MODEL words / standalone
+serif/sans/middle/end/key/note/type / flow tags / font names / hex
+colours / FLOW OVERFLOW / TOO WIDE); TO-FILL 8, TOC p.2–p.8, golden
+attributions P1/P3 ×2 each, numbered answers 150 — all unchanged.
+See FIX-LOG.md. Fixer self-check only, not FINAL; a fresh independent
+proofread round over the changed .text.md is still required (SOP §8.4).
+
+## Correction fix2 2026-12-22 — residual flow tags / header / fragments / Q150
+
+Independent correction proofread NOT FINAL (3 groups, coordinator: fix
+all). Fixer self-check only, not FINAL; no publish/insert/commit/push,
+index.json untouched. Scratch:
+`/home/hatch/workspace/goals/lucernaread-social-media-operations/hidden_files/w53/scratch-fix2-en-fr/`.
+
+1. Residual flow tags `P3-col3`/`P4-col3`/`P5-col3`/`P6-col3`/`P7-col3`
+   deleted with blank separators (correct pattern `^P\d+-[a-z0-9-]+$`).
+2. Header cleaned to en-pt/en-nl form: title dropped internal week code
+   `(2026-W53, …)`; edition-slug line replaced by `Textes en anglais, explications en français. Niveaux A2–B2. 150 exercices.`;
+   exporter preamble deleted; answers heading
+   `## Answers (Page 8, from the exercise registry)` → `## Réponses (page 8)`.
+3. Fragments: standalone `. [` deleted; levels restored to
+   `Niveaux : 145–149 [A2]` (print PDF verified); golden-sentence tags
+   P1/P2/P3/P4/P5/P6/P1/P3 expanded to `—— De la page N de ce numéro.` and orphan
+   pair `—— De la page / de ce numéro.` deleted; Q150 key
+   `open question — see the writing box; model text in the box` →
+   `pas de réponse unique — voir l’encadré ; texte modèle dedans` in content8.py and .text.md (body + answer 150),
+   whole issue rebuilt and re-rendered (run.py TOTAL 150, MODEL 94,
+   zero FLOW OVERFLOW/TOO WIDE, P8-keys 2552/2560; P1–P7 SVGs
+   byte-identical, only P8 changed; render lock atomic mkdir +
+   owner.txt self-verified, available 1269 MB ≥ 500 MB, own lock
+   released; print/web flate_to_jpeg q80).
+
+Gates (self-run): freeze baseline 8/8, diff added Latin 336 / added CJK 16 (all U+3000);
+p8.py compare CLEAN, noted 73/150 = core 73, missing=[],
+extra_count=0, uncertain=[], keydiff=[150] (adjudicated French
+Q150); occlusion_audit selftest OK, 0 flags; boxtitle 29 titles, 241 body lines,
+0 DEFECT/0 OBSERVE; spill 45 boxes, 203 candidates, 0 SPILL; pdftotext print vs web
+byte-identical 51,889 B each, both 8 pages; .text.md
+internal-semantics grep all 0 (flow tags incl. col3, saved,/exercises
+so far/TOTAL/MODEL words, standalone serif/sans/middle/end/key/note/
+type, hex, font names, registry/export/manuscript/proofread/lint/
+scratch/content*.py/build source/2026-w53/Edition/Target:/SOP, open
+question, `. [`); TO-FILL 8, answers 1–150 complete, golden
+attributions 8, TOC p.2–p.8, legitimate standalone `page` ×1, `Corriger l’erreur` ×4, `Lecture de graphique` ×6;
+all 8 cards visually checked (contact sheet + P8 bottom crop in
+scratch qc/), Q150 French fits above the footer.
+
+New four SHA (Measurements above synced):
+- text: 64,234 B b020a4a78225c059c9ce27113f021a84e300385631be3d9a026c9c1f11adc470
+  (was 64,377 B 9fb96b401f307c74099ce7ce4c06ee4adb78bae5e0b636cc618475e576c1bacd)
+- print: 814,115 B 64ef8af51ab2a9c70ab031e9e37a1dbb45b4c94cc34bba89153106e00c8b1c95
+  (was 814,105 B 2e52fe6a1ec713f13beb61042febc856d1ad0f9090bb2626007f8de09c5c0e22)
+- web: 364,157 B ca73cffb80efc4be51c5e85e5be1cc6cb572365cf82a2667c7ae7d425a6e7262
+  (was 364,140 B 7516cf2d6e636fc946ff3a05ad1111db161a8f14b8e13e90851bdaa8e004ccd6)
+- ABSTRACT: 436 B 7630ff33a65db32513bdb1536e0dc2a20a2cb104774182800e0ab4a4a244aa4b (unchanged)
