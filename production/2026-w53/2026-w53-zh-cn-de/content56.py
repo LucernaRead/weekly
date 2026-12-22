@@ -20,7 +20,7 @@ f.para("游戏陪跨年：《原神》7.3版12月16日上线，活动持续到20
 f.para("年末的年轻人，一边看年度词，一边晒听歌报告，一边打游戏。词是镜子，歌也是镜子。")
 f.para("“数字员工”是AI帮人做事的新说法，“短剧”是手机上看的短电视剧。流行语里有新技术，也有新生活：词变了，生活也变了。")
 f.para("听歌报告的文案也成了话题：有人喜欢，有人说“AI味”太重。报告是机器算的，歌是自己听的；晒不晒，自己决定。")
-f.gloss("cíyuán 词元 — Token (in der KI) · pándiǎn 盘点 — ein Jahresrückblick · ài nǐ lǎo jǐ 爱你老己 — scherzhaft für „liebe dich selbst“ · shàitu 晒图 — ein Bild online teilen.")
+f.gloss("cíyuán 词元 — Token (in der KI) · pándiǎn 盘点 — ein Jahresrückblick · ài nǐ lǎo jǐ 爱你老己 — scherzhaft für „liebe dich selbst“ · shàitú 晒图 — ein Bild online teilen.")
 f.para("学流行语，要学意思，也要学场合：和朋友聊天可以用，考试作文里要小心。年度字“智”只有一个字，却说了一整年。")
 f.para("这一周的青年生活很满：看晚会，听演唱会，晒报告，打游戏。忙完这一年，先好好休息。")
 f.para("你的2026年，用一个字说，是什么？用一个词说，又是什么？第8版写作，就写这个。")

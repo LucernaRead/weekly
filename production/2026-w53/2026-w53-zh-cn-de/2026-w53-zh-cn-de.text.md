@@ -2120,7 +2120,7 @@ o j
 ǐ
 爱你老己
 — scherzhaft für
-„liebe dich selbst“ · shàitu
+„liebe dich selbst“ · shàitú
 晒图
 — ein Bild
 online teilen.
