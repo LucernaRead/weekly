@@ -1,0 +1,376 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light dark" />
+    <title>Le Lucerna · Hebdomadaire</title>
+    <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,600;6..72,700;6..72,800&amp;display=swap" rel="stylesheet" />
+    <style>
+      .lucerna-cover { --lc-bg: #fbfaf6; --lc-ink: #302c28; --lc-body: #3a3631; --lc-muted: #6f675d;
+        --lc-line: #d8d2c4; --lc-olive: #46581f; --lc-plate: #efebe1;
+        background: var(--lc-bg); color: var(--lc-body); padding: 8px 24px 28px;
+        font: 16px/1.55 "Newsreader", Georgia, "Noto Serif SC", "Songti SC", serif; }
+      @media (prefers-color-scheme: dark) {
+        .lucerna-cover { --lc-bg: #16180f; --lc-ink: #ece4cd; --lc-body: #cfc9b6; --lc-muted: #9a957f;
+          --lc-line: #3d3f2c; --lc-olive: #a9bf7d; --lc-plate: #26291a; }
+      }
+      .lucerna-cover * { box-sizing: border-box; }
+      .lucerna-cover .lc-wordmark-block { text-align: center; padding: 18px 0 20px; border-bottom: 2px solid var(--lc-ink); }
+      .lucerna-cover .lc-wordmark { margin: 0; color: var(--lc-ink); font-size: clamp(44px, 7vw, 80px); font-weight: 800; line-height: 1; }
+      .lucerna-cover .lc-wm-small { display: block; margin-top: 10px; font-size: 14px; font-weight: 600;
+        letter-spacing: .34em; text-transform: uppercase; color: var(--lc-olive); }
+      .lucerna-cover .lc-hero { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 28px 32px; padding-top: 24px; }
+      .lucerna-cover .lc-story { min-width: 0; }
+      .lucerna-cover .lc-media { margin: 0 0 12px; }
+      .lucerna-cover .lc-plate { display: flex; align-items: center; justify-content: center; aspect-ratio: 3 / 2;
+        background: var(--lc-plate); border: 1px solid var(--lc-line); }
+      .lucerna-cover .lc-mast { font-style: italic; font-size: 22px; color: var(--lc-ink); }
+      .lucerna-cover figcaption { margin-top: 6px; font-size: 12px; color: var(--lc-muted); }
+      .lucerna-cover h3 { margin: 0 0 8px; color: var(--lc-ink); font-size: 22px; line-height: 1.2; }
+      .lucerna-cover p { margin: 0 0 8px; }
+      .lucerna-cover .lc-teaser { color: var(--lc-muted); font-size: 14.5px; }
+      .lucerna-cover .lc-more { margin: 12px 0 0; padding: 10px 0 0; list-style: none; border-top: 1px solid var(--lc-line); }
+      .lucerna-cover .lc-more li + li { margin-top: 10px; }
+      .lucerna-cover .lc-more h4 { margin: 0 0 2px; color: var(--lc-ink); font-size: 16px; line-height: 1.3; }
+      .lucerna-cover .lc-more p { margin: 0; color: var(--lc-muted); font-size: 14px; }
+      .lucerna-cover .lc-word { margin-top: 12px; padding-top: 8px; border-top: 1px solid var(--lc-line); }
+      .lucerna-cover .lc-term { margin: 0; color: var(--lc-ink); font-size: 20px; font-style: italic; font-weight: 700; }
+      .lucerna-cover .lc-gloss { margin: 0; color: var(--lc-muted); font-size: 14px; }
+      .lucerna-cover .lc-pages { margin: 10px 0 0; padding-left: 1.6em; font-size: 14px; color: var(--lc-muted); }
+    </style>
+  </head>
+  <body data-story-langs="en de fr es it pt nl ru ja ko zh-cn zh-tw">
+    <div class="lucerna-cover">
+      <div class="lc-wordmark-block">
+        <h1 class="lc-wordmark">Le Lucerna<span class="lc-wm-small">Hebdomadaire</span></h1>
+      </div>
+      <div class="lc-hero">
+      <article class="lc-story">
+        <figure class="lc-media" data-image-slot data-alt="Photo ancienne : le château d'Édimbourg sur son rocher, au-dessus de vieilles maisons.">
+          <div class="lc-plate"><span class="lc-mast" lang="en">The Lucerna</span></div>
+          <figcaption>Le château d'Édimbourg, photo ancienne</figcaption>
+        </figure>
+        <h3 lang="en">One Night, Four Midnights</h3>
+        <p class="lc-excerpt" lang="en">On Thursday, December 31, four cities count down to midnight. Auckland goes first: lights on the Sky Tower from 9 p.m., then fireworks at midnight, in summer.</p>
+        <p class="lc-teaser">Jeudi 31 décembre : Auckland, Sydney, Londres et Toronto passent minuit à tour de rôle.</p>
+        <ul class="lc-more">
+          <li data-page="2"><h4 lang="en">A Clean Page for January</h4><p>Vendredi 1er janvier : Dry January et Veganuary commencent, pour 31 jours.</p></li>
+          <li data-page="3"><h4 lang="en">Hogmanay: Four Days of Fire in Edinburgh</h4><p>Édimbourg, du 29 décembre au 1er janvier : torches, fête de rue et First Footin'.</p></li>
+          <li data-page="4"><h4 lang="en">Three Rounds in Six Days</h4><p>Premier League du 29 décembre au 3 janvier ; finale des fléchettes dimanche 3.</p></li>
+          <li data-page="5"><h4 lang="en">Young Players, a Last Dance, a Comeback</h4><p>Les juniors du Canada à Edmonton, dernier festival à Gisborne, tennis à Perth et Sydney.</p></li>
+          <li data-page="6"><h4 lang="en">Honours: Who Gets a Medal, and Why?</h4><p>Fin décembre en Grande-Bretagne : les honneurs du Nouvel An et leurs lettres.</p></li>
+          <li data-page="7"><h4 lang="en">Words of the week</h4><p>Compte à rebours, résolution et service, avec will et le passif, en trois niveaux.</p></li>
+        </ul>
+        <div class="lc-word" data-page="1"><p class="lc-term" lang="en">countdown</p><p class="lc-gloss">les dernières secondes avant minuit : « Dix, neuf, huit… le compte à rebours. »</p></div>
+        <ol class="lc-pages" start="2">
+          <li lang="en">Life</li>
+          <li lang="en">Culture</li>
+          <li lang="en">Sport</li>
+          <li lang="en">Youth</li>
+          <li lang="en">Deep Read</li>
+          <li lang="en">Language in Hand</li>
+          <li lang="en">Exercises</li>
+        </ol>
+      </article>
+      <article class="lc-story">
+        <figure class="lc-media" data-image-slot data-alt="Photo ancienne : des gens dans la neige, sous un tremplin raide, en 1907.">
+          <div class="lc-plate"><span class="lc-mast" lang="de">Die Lucerna</span></div>
+          <figcaption>Un tremplin en 1907, dans la neige</figcaption>
+        </figure>
+        <h3 lang="de">Frauen springen über vier Schanzen</h3>
+        <p class="lc-excerpt" lang="de">Am Montag springen die Frauen in Oberstdorf.</p>
+        <p class="lc-teaser">Dès lundi 28 décembre, les femmes sautent pour la première fois sur les quatre tremplins.</p>
+        <ul class="lc-more">
+          <li data-page="2"><h4 lang="de">Zwischen den Jahren: vier Tage Urlaub, neun Tage frei</h4><p>Quatre jours de congé du 28 au 31 décembre font neuf jours libres en Allemagne.</p></li>
+          <li data-page="3"><h4 lang="de">Kronen in Münster, Klassiker im Fernsehen</h4><p>Mardi 29 décembre à Münster : environ 1 000 chanteurs à l'étoile ouvrent l'action.</p></li>
+          <li data-page="4"><h4 lang="de">Vier Schanzen für die Frauen — und alle Ergebnisse</h4><p>Oberstdorf le 28 décembre, Garmisch le 31 : la tournée, plus foot et fléchettes.</p></li>
+          <li data-page="5"><h4 lang="de">Weniger Stress, weniger Handy: die Vorsätze 2027</h4><p>Sondage auprès de plus de 5 200 adultes : moins de stress d'abord, 55 %.</p></li>
+          <li data-page="6"><h4 lang="de">Ab 1. Januar gilt es: die neuen Regeln 2027</h4><p>Dès le 1er janvier : salaire minimum de 14,60 euros et autres règles en Allemagne.</p></li>
+          <li data-page="7"><h4 lang="de">Sätze der Woche &amp; Fehlerklinik</h4><p>Les mots du Nouvel An, les phrases de la semaine et la clinique, en trois niveaux.</p></li>
+        </ul>
+        <div class="lc-word" data-page="1"><p class="lc-term" lang="de">der Brückentag</p><p class="lc-gloss">un jour de travail entre un férié et le week-end, pris en congé.</p></div>
+        <ol class="lc-pages" start="2">
+          <li lang="de">Leben</li>
+          <li lang="de">Kultur</li>
+          <li lang="de">Sport</li>
+          <li lang="de">Jugend</li>
+          <li lang="de">Vertiefung</li>
+          <li lang="de">Sprache</li>
+          <li lang="de">Übungen</li>
+        </ol>
+      </article>
+      <article class="lc-story">
+        <figure class="lc-media" data-image-slot data-alt="L'Arc de Triomphe à Paris, illuminé sur un ciel de nuit bleu profond.">
+          <div class="lc-plate"><span class="lc-mast" lang="fr">Le Lucerna</span></div>
+          <figcaption>L'Arc de Triomphe la nuit</figcaption>
+        </figure>
+        <h3 lang="fr">Saint-Sylvestre : jeudi, puis repos</h3>
+        <p class="lc-excerpt" lang="fr">Cette année, la Saint-Sylvestre tombe un jeudi. Le lendemain, vendredi 1er janvier, est un jour férié : le week-end dure donc trois jours, jusqu'au dimanche 3 janvier.</p>
+        <p class="lc-teaser">Jeudi 31 décembre à Paris : les Champs-Élysées dès 19 h, feu d'artifice à minuit.</p>
+        <ul class="lc-more">
+          <li data-page="2"><h4 lang="fr">Un mois sans alcool, des routes pleines</h4><p>1er janvier : 46 % des Français envisagent un mois sans alcool.</p></li>
+          <li data-page="3"><h4 lang="fr">La galette arrive avant les rois, le cinéma aussi</h4><p>La galette des rois avant le 6 janvier, et des films le mercredi 30 décembre.</p></li>
+          <li data-page="4"><h4 lang="fr">La Ligue 1 et le Top 14 reviennent le même week-end</h4><p>Samedi 2 et dimanche 3 janvier : Lens–PSG dimanche à 20 h 45.</p></li>
+          <li data-page="5"><h4 lang="fr">Janvier des jeux : deux sorties le 15, trois le 28</h4><p>Des jeux vidéo les 15 et 28 janvier, et le mercato dès le 1er janvier.</p></li>
+          <li data-page="6"><h4 lang="fr">1er janvier : ce qui change, ce qui attend encore</h4><p>1er janvier en France : timbre à 1,67 euro, Smic inchangé à 12,51 euros.</p></li>
+          <li data-page="7"><h4 lang="fr">Les phrases de la semaine</h4><p>Présent du calendrier, futur simple et conditionnel, en trois niveaux.</p></li>
+        </ul>
+        <div class="lc-word" data-page="1"><p class="lc-term" lang="fr">le réveillon</p><p class="lc-gloss">la fête et le repas du soir du 31 décembre, avant minuit.</p></div>
+        <ol class="lc-pages" start="2">
+          <li lang="fr">Vie quotidienne</li>
+          <li lang="fr">Culture</li>
+          <li lang="fr">Sport</li>
+          <li lang="fr">Jeunesse</li>
+          <li lang="fr">Politique</li>
+          <li lang="fr">Langue en main</li>
+          <li lang="fr">Exercices</li>
+        </ol>
+      </article>
+      <article class="lc-story">
+        <figure class="lc-media" data-image-slot data-alt="Tableau de 1773 : foule et voitures à la Puerta del Sol, à Madrid.">
+          <div class="lc-plate"><span class="lc-mast" lang="es">La Lucerna</span></div>
+          <figcaption>La Puerta del Sol en 1773, un tableau</figcaption>
+        </figure>
+        <h3 lang="es">Doce uvas, doce meses: así entra España en 2027</h3>
+        <p class="lc-excerpt" lang="es">El jueves 31 de diciembre, España come doce uvas a medianoche. Una uva por cada campanada, un deseo por cada mes.</p>
+        <p class="lc-teaser">Jeudi 31 décembre à minuit : douze raisins, un par coup de cloche, à la Puerta del Sol.</p>
+        <ul class="lc-more">
+          <li data-page="2"><h4 lang="es">El lunes, bromas; el jueves, uvas</h4><p>Lundi 28 décembre en Espagne : jour des Saints Innocents, blagues, puis raisins jeudi.</p></li>
+          <li data-page="3"><h4 lang="es">Una puerta que se abre solo en Año Santo</h4><p>Jeudi 31 décembre à 11 h 30 à Saint-Jacques : la Porte sainte s'ouvre pour 2027.</p></li>
+          <li data-page="4"><h4 lang="es">Hasta 42.000 personas corren hacia 2027</h4><p>Jeudi 31 décembre à Madrid : la course de la Saint-Sylvestre, jusqu'à 42 000 coureurs.</p></li>
+          <li data-page="5"><h4 lang="es">Bromas en el chat y propósitos para 2027</h4><p>Lundi 28 décembre : les blagues des Innocents entrent dans le groupe familial.</p></li>
+          <li data-page="6"><h4 lang="es">El 1 de enero cambian los números</h4><p>1er janvier en Espagne : salaire minimum 1 286 euros ; retraites +3,5 %, en attente du Congrès.</p></li>
+          <li data-page="7"><h4 lang="es">Tres niveles, tres herramientas</h4><p>Futur simple, campanada et brindar, et cuando avec le subjonctif.</p></li>
+        </ul>
+        <div class="lc-word" data-page="1"><p class="lc-term" lang="es">campanada</p><p class="lc-gloss">un coup de la cloche de l'horloge : douze campanadas, douze raisins.</p></div>
+        <ol class="lc-pages" start="2">
+          <li lang="es">Vida</li>
+          <li lang="es">Cultura</li>
+          <li lang="es">Deporte</li>
+          <li lang="es">Juventud</li>
+          <li lang="es">A fondo</li>
+          <li lang="es">Lengua</li>
+          <li lang="es">Ejercicios</li>
+        </ol>
+      </article>
+      <article class="lc-story">
+        <figure class="lc-media" data-image-slot data-alt="Photo ancienne du Politeama de Palerme, avec des gens sur la place.">
+          <div class="lc-plate"><span class="lc-mast" lang="it">La Lucerna</span></div>
+          <figcaption>Le Politeama de Palerme, photo ancienne</figcaption>
+        </figure>
+        <h3 lang="it">Capodanno in piazza: l'Italia conta alla rovescia</h3>
+        <p class="lc-excerpt" lang="it">Giovedì 31 dicembre l'Italia festeggia il Capodanno in piazza. A Palermo la Rai trasmette in diretta «L'anno che verrà», con Marco Liorni.</p>
+        <p class="lc-teaser">Jeudi 31 décembre : concerts sur les places, de Palerme à Milan, compte à rebours à minuit.</p>
+        <ul class="lc-more">
+          <li data-page="2"><h4 lang="it">Lenticchie per la fortuna, conti a tavola</h4><p>Dîner du jeudi 31 décembre en Italie : lentilles porte-bonheur, menu à 57,78 euros.</p></li>
+          <li data-page="3"><h4 lang="it">Il Capodanno in musica: da Venezia a Orvieto</h4><p>Venise, du 29 décembre au 1er janvier à la Fenice ; jazz à Orvieto jusqu'au 3 janvier.</p></li>
+          <li data-page="4"><h4 lang="it">Prima lo sci, poi la pallavolo, infine il calcio</h4><p>Ski à Bormio les 28 et 29 décembre ; la Serie A revient le samedi 2 janvier.</p></li>
+          <li data-page="5"><h4 lang="it">25 canzoni segrete e i desideri del 2027</h4><p>Sanremo 2027 : 25 chansons restent secrètes jusqu'au festival, du 16 au 20 février à l'Ariston.</p></li>
+          <li data-page="6"><h4 lang="it">L'ultima settimana della manovra</h4><p>Rome, du 28 au 30 décembre : le Sénat examine le budget 2027, échéance le 31.</p></li>
+          <li data-page="7"><h4 lang="it">Tre livelli, tre strumenti</h4><p>Dates et heures, spero che avec le subjonctif et les phrases en si.</p></li>
+        </ul>
+        <div class="lc-word" data-page="7"><p class="lc-term" lang="it">il brindisi</p><p class="lc-gloss">lever les verres ensemble à minuit en se souhaitant bonne année.</p></div>
+        <ol class="lc-pages" start="2">
+          <li lang="it">Vita</li>
+          <li lang="it">Cultura</li>
+          <li lang="it">Sport</li>
+          <li lang="it">Giovani</li>
+          <li lang="it">Approfondimento</li>
+          <li lang="it">Lingua</li>
+          <li lang="it">Valutazione</li>
+        </ol>
+      </article>
+      <article class="lc-story">
+        <figure class="lc-media" data-image-slot data-alt="La promenade en vagues de Copacabana, arbres, immeubles et taxis jaunes à Rio.">
+          <div class="lc-plate"><span class="lc-mast" lang="pt">A Lucerna</span></div>
+          <figcaption>La promenade de Copacabana, Rio</figcaption>
+        </figure>
+        <h3 lang="pt">De branco na areia: o Brasil vira o ano na praia</h3>
+        <p class="lc-excerpt" lang="pt">Na quinta, 31, o Brasil vira o ano de branco, na areia. Em Copacabana, no Rio, são 13 palcos e mais de 70 shows gratuitos pela cidade.</p>
+        <p class="lc-teaser">Jeudi 31 décembre à Copacabana : vêtements blancs, sept vagues et 12 minutes de feu d'artifice.</p>
+        <ul class="lc-more">
+          <li data-page="2"><h4 lang="pt">Três dias de folga — e o país inteiro na estrada</h4><p>Vendredi 1er janvier est férié au Brésil ; jeudi 31 est un jour de travail.</p></li>
+          <li data-page="3"><h4 lang="pt">Cinco noites em Salvador — e Lisboa olha para o rio</h4><p>Salvador fête du 30 décembre au 3 janvier ; Lisbonne regarde le Tage.</p></li>
+          <li data-page="4"><h4 lang="pt">De manhã, a corrida; à noite, a festa</h4><p>Jeudi 31 décembre à São Paulo : la course São Silvestre, 15 km et 55 000 places.</p></li>
+          <li data-page="5"><h4 lang="pt">Cinema no feriado — e janeiro já está na porta</h4><p>Cinéma des fêtes au Brésil, et janvier apporte les résultats de l'ENEM et une émission.</p></li>
+          <li data-page="6"><h4 lang="pt">Salário novo, semana nova — e os números de janeiro</h4><p>Dès le 1er janvier, le salaire minimum du Brésil passe à 1 743 reais.</p></li>
+          <li data-page="7"><h4 lang="pt">Três níveis, três ferramentas</h4><p>A virada et les dates, ir plus infinitif et le subjonctif futur.</p></li>
+        </ul>
+        <div class="lc-word" data-page="1"><p class="lc-term" lang="pt">a virada</p><p class="lc-gloss">le passage de l'année à minuit le 31 décembre, en blanc sur le sable.</p></div>
+        <ol class="lc-pages" start="2">
+          <li lang="pt">Vida</li>
+          <li lang="pt">Cultura</li>
+          <li lang="pt">Esporte</li>
+          <li lang="pt">Jovens</li>
+          <li lang="pt">Aprofundamento</li>
+          <li lang="pt">Língua</li>
+          <li lang="pt">Avaliação</li>
+        </ol>
+      </article>
+      <article class="lc-story">
+        <figure class="lc-media" data-image-slot data-alt="Photo ancienne d'un canal en hiver, péniches et arbres nus.">
+          <div class="lc-plate"><span class="lc-mast" lang="nl">De Lucerna</span></div>
+          <figcaption>Un canal en hiver, photo ancienne</figcaption>
+        </figure>
+        <h3 lang="nl">Het eerste oud en nieuw zonder eigen vuurwerk</h3>
+        <p class="lc-excerpt" lang="nl">Dit jaar steekt Nederland zelf geen vuurwerk af. Donderdag 31 december is oudejaarsavond, de eerste jaarwisseling met het landelijke vuurwerkverbod.</p>
+        <p class="lc-teaser">Jeudi 31 décembre : le premier réveillon néerlandais sans feux d'artifice privés.</p>
+        <ul class="lc-more">
+          <li data-page="2"><h4 lang="nl">In de rij voor oliebollen</h4><p>Jeudi 31 décembre : files pour les oliebollen et tirage de la loterie de fin d'année.</p></li>
+          <li data-page="3"><h4 lang="nl">Twee cabaretiers, één oudejaarsavond</h4><p>Jeudi 31 décembre à la télévision néerlandaise : deux cabarets de la Saint-Sylvestre.</p></li>
+          <li data-page="4"><h4 lang="nl">Maandag finales in Thialf</h4><p>Lundi 28 décembre à Heerenveen : finales néerlandaises de patinage de vitesse.</p></li>
+          <li data-page="5"><h4 lang="nl">Zaterdag begint het raden weer</h4><p>Samedi 2 janvier à 20 h 30 : la saison 27 de Wie is de Mol? commence.</p></li>
+          <li data-page="6"><h4 lang="nl">Wie mag wat, en wie beslist?</h4><p>La loi sur les feux d'artifice : seule la catégorie F1, dès douze ans.</p></li>
+          <li data-page="7"><h4 lang="nl">Drie niveaus, drie gereedschappen</h4><p>Mots du Nouvel An, mogen et moeten, et inversion après le temps.</p></li>
+        </ul>
+        <div class="lc-word" data-page="1"><p class="lc-term" lang="nl">sterretjes</p><p class="lc-gloss">les cierges magiques, feux les plus légers : permis dès douze ans.</p></div>
+        <ol class="lc-pages" start="2">
+          <li lang="nl">Leven</li>
+          <li lang="nl">Cultuur</li>
+          <li lang="nl">Sport</li>
+          <li lang="nl">Jongeren</li>
+          <li lang="nl">Verdieping</li>
+          <li lang="nl">Taal</li>
+          <li lang="nl">Toets</li>
+        </ol>
+      </article>
+      <article class="lc-story">
+        <figure class="lc-media" data-image-slot data-alt="La cathédrale Saint-Basile et ses dômes colorés sous la neige à Moscou.">
+          <div class="lc-plate"><span class="lc-mast" lang="ru">Lucerna</span></div>
+          <figcaption>Saint-Basile sous la neige</figcaption>
+        </figure>
+        <h3 lang="ru">Одиннадцать раз полночь: от Камчатки до Калининграда</h3>
+        <p class="lc-excerpt" lang="ru">В четверг, 31 декабря, Новый год придёт одиннадцать раз. Сначала полночь наступит на Камчатке. Последним Новый год встретит Калининград.</p>
+        <p class="lc-teaser">Jeudi 31 décembre : minuit traverse onze fuseaux, du Kamtchatka à Kaliningrad.</p>
+        <ul class="lc-more">
+          <li data-page="2"><h4 lang="ru">Первые дни года: город просыпается поздно</h4><p>Vacances du 31 décembre au 10 janvier ; les musées de Moscou ouvrent tard le 1er.</p></li>
+          <li data-page="3"><h4 lang="ru">Четыре сказки, телевидение и концерты</h4><p>1er janvier au cinéma : quatre films familiaux, dès six ans.</p></li>
+          <li data-page="4"><h4 lang="ru">Бег в полночь, обещания утром и хоккей</h4><p>Moscou, 31 décembre à 23 h : course en famille, puis cinq kilomètres à minuit.</p></li>
+          <li data-page="5"><h4 lang="ru">Письма Деду Морозу и поезд в Москве</h4><p>Plus de cinq millions de lettres au Père Gel ; son train s'arrête à Moscou les 2 et 3 janvier.</p></li>
+          <li data-page="6"><h4 lang="ru">Новые цифры года и почему сказки выходят 1 января</h4><p>Dès le 1er janvier, le salaire minimum est de 28 935 roubles par mois.</p></li>
+          <li data-page="7"><h4 lang="ru">Три уровня, три темы</h4><p>Minuit et midi, je veux et je promets, fête et jour de congé.</p></li>
+        </ul>
+        <div class="lc-word" data-page="1"><p class="lc-term" lang="ru">полночь</p><p class="lc-gloss">00 h 00, le milieu de la nuit : « À minuit, les cloches sonnent. »</p></div>
+        <ol class="lc-pages" start="2">
+          <li lang="ru">Жизнь</li>
+          <li lang="ru">Культура</li>
+          <li lang="ru">Спорт</li>
+          <li lang="ru">Молодёжь</li>
+          <li lang="ru">Большой разбор</li>
+          <li lang="ru">Язык</li>
+          <li lang="ru">Тест и ответы</li>
+        </ol>
+      </article>
+      <article class="lc-story">
+        <figure class="lc-media" data-image-slot data-alt="La skyline de Tokyo la nuit, avec la tour de Tokyo illuminée parmi les immeubles.">
+          <div class="lc-plate"><span class="lc-mast" lang="ja">Lucerna</span></div>
+          <figcaption>La tour de Tokyo illuminée la nuit</figcaption>
+        </figure>
+        <h3 lang="ja">たすきをつなぐ正月、箱根駅伝</h3>
+        <p class="lc-excerpt" lang="ja">箱根駅伝の往路は、1月2日に行われます。朝8時に東京の大手町を出て、箱根の芦ノ湖まで走ります。次の日、1月3日は復路です。</p>
+        <p class="lc-teaser">Samedi 2 et dimanche 3 janvier : 21 équipes courent le relais Hakone Ekiden.</p>
+        <ul class="lc-more">
+          <li data-page="2"><h4 lang="ja">帰省の列車、初詣の朝</h4><p>Trains vers la famille pour le Nouvel An, puis hatsumode du 1er au 3 janvier.</p></li>
+          <li data-page="3"><h4 lang="ja">紅白、曲目が出そろった</h4><p>Jeudi 31 décembre dès 19 h 20 : Kohaku, 21 artistes rouges et 21 blancs.</p></li>
+          <li data-page="4"><h4 lang="ja">箱根駅伝、21チームの決戦</h4><p>2 et 3 janvier dès 8 h : Hakone, et l'Ekiden du Nouvel An le 1er janvier.</p></li>
+          <li data-page="5"><h4 lang="ja">お年玉、いくらもらう？</h4><p>L'argent du Nouvel An au Japon : combien reçoivent les enfants, par âge.</p></li>
+          <li data-page="6"><h4 lang="ja">年末年始の旅行、人は減り費用は最高</h4><p>Prévision JTB : moins de voyageurs de fin d'année au Japon, dépenses record.</p></li>
+          <li data-page="7"><h4 lang="ja">三つのレベル、三つのテーマ</h4><p>Mots du Nouvel An, mots de l'ekiden, chiffres et dons.</p></li>
+        </ul>
+        <div class="lc-word" data-page="1"><p class="lc-term" lang="ja">たすき</p><p class="lc-gloss">l'écharpe en tissu que les relayeurs passent au coureur suivant.</p></div>
+        <ol class="lc-pages" start="2">
+          <li lang="ja">生活</li>
+          <li lang="ja">文化</li>
+          <li lang="ja">スポーツ</li>
+          <li lang="ja">若者・エンタメ</li>
+          <li lang="ja">深読み</li>
+          <li lang="ja">ことば</li>
+          <li lang="ja">テストと答え</li>
+        </ol>
+      </article>
+      <article class="lc-story">
+        <figure class="lc-media" data-image-slot data-alt="Le soleil se lève sur des vagues douces, lumière orange sur l'eau.">
+          <div class="lc-plate"><span class="lc-mast" lang="ko">Lucerna</span></div>
+          <figcaption>Lever de soleil sur la mer</figcaption>
+        </figure>
+        <h3 lang="ko">목요일 밤 종이 서른세 번 울리고, 금요일 아침 첫 해가 뜬다</h3>
+        <p class="lc-excerpt" lang="ko">12월 31일 목요일 밤, 보신각 종이 울려요. 자정에 서른세 번 울려요. 1월 1일 금요일 아침에는 첫 해가 떠요.</p>
+        <p class="lc-teaser">Jeudi soir 31 décembre : la cloche de Bosingak sonne 33 fois ; vendredi, premier lever de soleil.</p>
+        <ul class="lc-more">
+          <li data-page="2"><h4 lang="ko">종소리에서 첫 해까지, 서울의 자정 지도</h4><p>Séoul à minuit : cloche, feu d'artifice et DDP ; lever de soleil à Ganjeolgot à 7 h 31.</p></li>
+          <li data-page="3"><h4 lang="ko">연말 큰 방송 마지막 밤들 — 사흘에 여섯 개</h4><p>Du 29 au 31 décembre : six grandes émissions de fin d'année en trois nuits en Corée.</p></li>
+          <li data-page="4"><h4 lang="ko">농구영신 — 농구장에서 새해를 맞아요</h4><p>Jeudi 31 décembre à 21 h 30 à Anyang : le basket jusqu'au Nouvel An.</p></li>
+          <li data-page="5"><h4 lang="ko">새해 첫 공연, 그리고 새 다이어리 첫 장</h4><p>Vendredi 1er janvier à Séoul : concert du Nouvel An et première page d'un agenda neuf.</p></li>
+          <li data-page="6"><h4 lang="ko">1월 1일부터 바뀌는 숫자들</h4><p>Dès le 1er janvier, le salaire minimum coréen est de 10 700 wons de l'heure.</p></li>
+          <li data-page="7"><h4 lang="ko">세 가지 레벨, 세 가지 주제</h4><p>Jours avec -e, de-à avec -buteo-kkaji, et compter les coups de cloche.</p></li>
+        </ul>
+        <div class="lc-word" data-page="1"><p class="lc-term" lang="ko">제야</p><p class="lc-gloss">la nuit du 31 décembre : la cloche sonne 33 fois.</p></div>
+        <ol class="lc-pages" start="2">
+          <li lang="ko">생활</li>
+          <li lang="ko">문화</li>
+          <li lang="ko">스포츠</li>
+          <li lang="ko">청년</li>
+          <li lang="ko">깊이 읽기</li>
+          <li lang="ko">말 공부</li>
+          <li lang="ko">시험과 답</li>
+        </ol>
+      </article>
+      <article class="lc-story">
+        <figure class="lc-media" data-image-slot data-alt="Deux bouquets ronds de feu d'artifice, dorés et blancs, sur ciel noir.">
+          <div class="lc-plate"><span class="lc-mast" lang="zh-cn">Lucerna</span></div>
+          <figcaption>Feu d'artifice dans le ciel de nuit</figcaption>
+        </figure>
+        <h3 lang="zh-cn">跨年夜全国在路上，南北两头热</h3>
+        <p class="lc-excerpt" lang="zh-cn">12月31日星期四是跨年夜，全国很多人都在路上。12月17日，这一天的火车票开售，北京到石家庄、温州到杭州、深圳到厦门等线路，部分车次上午就售罄了。</p>
+        <p class="lc-teaser">Jeudi 31 décembre : en Chine, beaucoup voyagent, au nord pour la glace, au sud pour la chaleur.</p>
+        <ul class="lc-more">
+          <li data-page="2"><h4 lang="zh-cn">请四天假，休九天</h4><p>En Chine, quatre jours de congé du 28 au 31 décembre font neuf jours libres.</p></li>
+          <li data-page="3"><h4 lang="zh-cn">跨年夜：晚会、演唱会、电影</h4><p>Jeudi soir 31 décembre : galas, concerts et films dans toute la Chine.</p></li>
+          <li data-page="4"><h4 lang="zh-cn">新年第一天，先爬一座山</h4><p>Vendredi 1er janvier : la montée du Nouvel An en Chine, pour la 32e fois.</p></li>
+          <li data-page="5"><h4 lang="zh-cn">年度字“智”，年度词“词元”</h4><p>Annoncés le 21 décembre à Pékin : caractère de l'année 智, mot de l'année 词元.</p></li>
+          <li data-page="6"><h4 lang="zh-cn">跨年出行：口径先行</h4><p>Réservations de vols pour le 31 décembre : plateforme et base avant le pourcentage.</p></li>
+          <li data-page="7"><h4 lang="zh-cn">语言聚焦　三个级别，三个主题</h4><p>Classificateurs, 先…再…, et les mots 词元 et 爱你老己.</p></li>
+        </ul>
+        <div class="lc-word" data-page="1"><p class="lc-term" lang="zh-cn">拼假</p><p class="lc-gloss">coller des congés à un jour férié pour allonger la pause.</p></div>
+        <ol class="lc-pages" start="2">
+          <li lang="zh-cn">生活</li>
+          <li lang="zh-cn">文化</li>
+          <li lang="zh-cn">体育</li>
+          <li lang="zh-cn">青年</li>
+          <li lang="zh-cn">深读</li>
+          <li lang="zh-cn">词语</li>
+          <li lang="zh-cn">测验与答案</li>
+        </ol>
+      </article>
+      <article class="lc-story">
+        <figure class="lc-media" data-image-slot data-alt="Photo ancienne de Victoria Harbour à Hong Kong, le Peak derrière le front de mer.">
+          <div class="lc-plate"><span class="lc-mast" lang="zh-tw">Lucerna</span></div>
+          <figcaption>Victoria Harbour, photo ancienne</figcaption>
+        </figure>
+        <h3 lang="zh-tw">一個午夜，兩座城市，三天連假</h3>
+        <p class="lc-excerpt" lang="zh-tw">12月31日星期四午夜，台北101放360秒煙火，香港維港放15分鐘。一個午夜，兩座城市用兩種煙火迎接2027年；倒數結束，台灣和香港一起放三天連假。</p>
+        <p class="lc-teaser">Jeudi minuit 31 décembre : Taipei 101 tire 360 secondes, le port de Hong Kong 15 minutes.</p>
+        <ul class="lc-more">
+          <li data-page="2"><h4 lang="zh-tw">請四天假，可以連放十天</h4><p>Quatre jours de congé du 28 au 31 décembre font dix jours libres jusqu'au 3 janvier.</p></li>
+          <li data-page="3"><h4 lang="zh-tw">最長的煙火不在台北</h4><p>E-Da tire 999 secondes, Janfusun 888 ; Taipei 101 seulement 360.</p></li>
+          <li data-page="4"><h4 lang="zh-tw">連假球場不休息，職籃週末開打</h4><p>Basket professionnel le 30 décembre et les 2 et 3 janvier à Taïwan.</p></li>
+          <li data-page="5"><h4 lang="zh-tw">叱咤元旦夜，我最喜愛即場投票</h4><p>Vendredi 1er janvier à 19 h à Hong Kong : les Ultimate Song Chart Awards, complets.</p></li>
+          <li data-page="6"><h4 lang="zh-tw">新年第一天，薪水單先變了</h4><p>Dès le 1er janvier, le salaire minimum de Taïwan passe à 30 900 dollars taïwanais.</p></li>
+          <li data-page="7"><h4 lang="zh-tw">語言聚焦　三個級別　三個主題</h4><p>Mots du Nouvel An, mots de la dispersion et des examens, Taïwan et Hong Kong.</p></li>
+        </ul>
+        <div class="lc-word" data-page="1"><p class="lc-term" lang="zh-tw">倒數</p><p class="lc-gloss">compter à rebours les dernières secondes avant minuit le 31 décembre.</p></div>
+        <ol class="lc-pages" start="2">
+          <li lang="zh-tw">生活</li>
+          <li lang="zh-tw">文化</li>
+          <li lang="zh-tw">體育</li>
+          <li lang="zh-tw">青年</li>
+          <li lang="zh-tw">深讀</li>
+          <li lang="zh-tw">語言</li>
+          <li lang="zh-tw">測驗與答案</li>
+        </ol>
+      </article>
+      </div>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,88 @@
+# W53 cover images — source and licence
+
+All sources are public domain or CC0 assets already licence-checked in the named core KIT/CREDITS (W53 cores, plus W52 cores for fillers). Cropped to slot aspect, resized 1200x800 (square slots 800x800), WebP.
+
+- en.webp (1200x800, 170816 B, q82) <- /home/hatch/workspace/weekly-git/production/2026-w53/core-en/assets/edinburgh.jpg
+- en-0.webp (1200x800, 160880 B, q82) <- /home/hatch/workspace/weekly-git/production/2026-w53/core-en/assets/englishbay.jpg
+- en-1.webp (800x800, 27830 B, q82) <- /home/hatch/workspace/weekly-git/production/2026-w52/core-it/assets/concerto.jpg
+- en-2.webp (800x800, 204874 B, q82) <- /home/hatch/workspace/weekly-git/production/2026-w53/core-en/assets/allypally.jpg
+- en-3.webp (1200x800, 95584 B, q82) <- /home/hatch/workspace/weekly-git/production/2026-w53/core-en/assets/skytower.jpg (fix after visual check)
+- en-4.webp (1200x800, 47380 B, q82) <- /home/hatch/workspace/weekly-git/production/2026-w53/core-en/assets/johnson.jpg
+- en-5.webp (1200x800, 111738 B, q82) <- /home/hatch/workspace/weekly-git/production/2026-w52/core-nl/assets/boeken.jpg
+- de.webp (1200x800, 159558 B, q82) <- /home/hatch/workspace/weekly-git/production/2026-w53/core-de/assets/schanze1907.jpg
+- de-0.webp (1200x800, 52966 B, q82) <- /home/hatch/workspace/weekly-git/production/2026-w53/core-de/assets/berlin-feuerwerk.jpg
+- de-1.webp (800x800, 104956 B, q82) <- /home/hatch/workspace/weekly-git/production/2026-w53/core-de/assets/sternsinger.jpg
+- de-2.webp (800x800, 65704 B, q82) <- /home/hatch/workspace/weekly-git/production/2026-w53/core-de/assets/fussball1905.jpg
+- de-3.webp (1200x800, 32910 B, q82) <- /home/hatch/workspace/weekly-git/production/2026-w53/core-nl/assets/pen.jpg
+- de-4.webp (1200x800, 146010 B, q82) <- /home/hatch/workspace/weekly-git/production/2026-w52/core-de/assets/dresden-stallhof.jpg
+- de-5.webp (1200x800, 179536 B, q82) <- /home/hatch/workspace/weekly-git/production/2026-w53/core-de/assets/lesesaal.jpg
+- fr.webp (1200x800, 167790 B, q82) <- /home/hatch/workspace/weekly-git/production/2026-w53/core-fr/assets/arc-nuit.jpg
+- fr-0.webp (1200x800, 105134 B, q82) <- /home/hatch/workspace/weekly-git/production/2026-w53/core-fr/assets/serre-chevalier.jpg
+- fr-1.webp (800x800, 136342 B, q82) <- /home/hatch/workspace/weekly-git/production/2026-w53/core-fr/assets/galette.jpg
+- fr-2.webp (800x800, 66586 B, q82) <- Wikimedia Commons File:(Stade) Buffalo, 13-1-24 (football) association, match France - Belgique - btv1b531244559.jpg — Agence Rol, Public domain (https://commons.wikimedia.org/wiki/File:(Stade)_Buffalo,_13-1-24_(football)_association,_match_France_-_Belgique_-_btv1b531244559.jpg); licence verified via Commons API extmetadata 2026-12-21, cropped to slot
+- fr-3.webp (1200x800, 40946 B, q82) <- Wikimedia Commons File:Gamepad Joel.jpg — Mzacha, Public domain (https://commons.wikimedia.org/wiki/File:Gamepad_Joel.jpg); licence verified via Commons API extmetadata 2026-12-21, cropped to slot
+- fr-4.webp (1200x800, 174186 B, q82) <- /home/hatch/workspace/weekly-git/production/2026-w52/core-fr/assets/strasbourg-orfevres.jpg
+- fr-5.webp (1200x800, 37200 B, q82) <- Wikimedia Commons File:Aaron Burden 2016-08-13 (Unsplash xG8IQMqMITM).jpg — Aaron Burden aaronburden, CC0 (https://commons.wikimedia.org/wiki/File:Aaron_Burden_2016-08-13_(Unsplash_xG8IQMqMITM).jpg); licence verified via Commons API extmetadata 2026-12-21, cropped to slot
+- es.webp (1200x800, 161100 B, q82) <- /home/hatch/workspace/weekly-git/production/2026-w53/core-es/assets/puerta_sol1773.jpg
+- es-0.webp (1200x800, 65854 B, q82) <- /home/hatch/workspace/weekly-git/production/2026-w53/core-it/assets/spumante.jpg
+- es-1.webp (800x800, 135870 B, q82) <- /home/hatch/workspace/weekly-git/production/2026-w53/core-es/assets/santiago_quintana.jpg
+- es-2.webp (800x800, 141468 B, q82) <- Wikimedia Commons File:Halve marathon Egmond aan Zee overzicht, Bestanddeelnr 932-8271.jpg — Rob Croes for Anefo, CC0 (https://commons.wikimedia.org/wiki/File:Halve_marathon_Egmond_aan_Zee_overzicht,_Bestanddeelnr_932-8271.jpg); licence verified via Commons API extmetadata 2026-12-21, cropped to slot
+- es-3.webp (1200x800, 93366 B, q82) <- Wikimedia Commons File:Checking Her Smartphone (Unsplash).jpg — Daria Nepriakhina epicantus, CC0 (https://commons.wikimedia.org/wiki/File:Checking_Her_Smartphone_(Unsplash).jpg); licence verified via Commons API extmetadata 2026-12-21, cropped to slot
+- es-4.webp (1200x800, 264214 B, q82) <- Wikimedia Commons File:Spanje, Madrid, Puerta del Sol, Bestanddeelnr 918-0107.jpg — Joost Evers / Anefo, CC0 (https://commons.wikimedia.org/wiki/File:Spanje,_Madrid,_Puerta_del_Sol,_Bestanddeelnr_918-0107.jpg); licence verified via Commons API extmetadata 2026-12-21, cropped to slot
+- es-5.webp (1200x800, 105356 B, q82) <- /home/hatch/workspace/weekly-git/production/2026-w53/core-es/assets/book_hours.jpg
+- it.webp (1200x800, 111034 B, q82) <- /home/hatch/workspace/weekly-git/production/2026-w53/core-it/assets/politeama.jpg
+- it-0.webp (1200x800, 64750 B, q82) <- /home/hatch/workspace/weekly-git/production/2026-w52/core-it/assets/panettone.jpg
+- it-1.webp (800x800, 34010 B, q82) <- /home/hatch/workspace/weekly-git/production/2026-w53/core-it/assets/fenice.jpg
+- it-2.webp (800x800, 120952 B, q82) <- /home/hatch/workspace/weekly-git/production/2026-w53/core-it/assets/bormio.jpg
+- it-3.webp (1200x800, 40588 B, q82) <- /home/hatch/workspace/weekly-git/production/2026-w53/core-it/assets/mina1960.jpg
+- it-4.webp (1200x800, 16350 B, q82) <- /home/hatch/workspace/weekly-git/production/2026-w53/core-it/assets/manzoni.jpg
+- it-5.webp (1200x800, 50096 B, q82) <- /home/hatch/workspace/weekly-git/production/2026-w53/core-it/assets/lettera.jpg
+- pt.webp (1200x800, 335922 B, q82) <- /home/hatch/workspace/weekly-git/production/2026-w53/core-pt/assets/copacabana-praia.jpg
+- pt-0.webp (1200x800, 158862 B, q82) <- /home/hatch/workspace/weekly-git/production/2026-w53/core-pt/assets/ipanema.jpg
+- pt-1.webp (800x800, 97980 B, q82) <- /home/hatch/workspace/weekly-git/production/2026-w53/core-pt/assets/terreiro.jpg
+- pt-2.webp (800x800, 200568 B, q82) <- Wikimedia Commons File:Elfde Internationale Marathon Enschede. Het rennersveld, Bestanddeelnr 920-6393.jpg — Ben Merk / Anefo, CC0 (https://commons.wikimedia.org/wiki/File:Elfde_Internationale_Marathon_Enschede._Het_rennersveld,_Bestanddeelnr_920-6393.jpg); licence verified via Commons API extmetadata 2026-12-21, cropped to slot
+- pt-3.webp (1200x800, 126576 B, q82) <- /home/hatch/workspace/weekly-git/production/2026-w53/core-pt/assets/cinema.jpg
+- pt-4.webp (1200x800, 144358 B, q82) <- /home/hatch/workspace/weekly-git/production/2026-w52/core-pt/assets/gramado.jpg
+- pt-5.webp (1200x800, 39684 B, q82) <- /home/hatch/workspace/weekly-git/production/2026-w53/core-zh-cn/assets/writing.jpg
+- nl.webp (1200x800, 203796 B, q82) <- /home/hatch/workspace/weekly-git/production/2026-w52/core-nl/assets/gracht.jpg (fix after visual check)
+- nl-0.webp (1200x800, 107014 B, q82) <- /home/hatch/workspace/weekly-git/production/2026-w53/core-nl/assets/oliebollen.jpg
+- nl-1.webp (800x800, 123170 B, q82) <- /home/hatch/workspace/weekly-git/production/2026-w53/core-nl/assets/cabaret.jpg
+- nl-2.webp (800x800, 100342 B, q82) <- Wikimedia Commons File:Internationale Schaatswedstrijden in ijsstadion Thialf te Heerenveen Ard Schenk , Bestanddeelnr 921-9632.jpg — Eric Koch for Anefo, CC0 (https://commons.wikimedia.org/wiki/File:Internationale_Schaatswedstrijden_in_ijsstadion_Thialf_te_Heerenveen_Ard_Schenk_,_Bestanddeelnr_921-9632.jpg); licence verified via Commons API extmetadata 2026-12-21, cropped to slot
+- nl-3.webp (1200x800, 243722 B, q82) <- /home/hatch/workspace/weekly-git/production/2026-w53/core-nl/assets/londen-sneeuw.jpg
+- nl-4.webp (1200x800, 105870 B, q82) <- /home/hatch/workspace/weekly-git/production/2026-w53/core-nl/assets/binnenhof.jpg
+- nl-5.webp (1200x800, 167992 B, q82) <- /home/hatch/workspace/weekly-git/production/2026-w53/core-nl/assets/poes-oliebollen.jpg
+- ru.webp (1200x800, 200722 B, q82) <- /home/hatch/workspace/weekly-git/production/2026-w53/core-ru/assets/redsquare_snow.jpg
+- ru-0.webp (1200x800, 207102 B, q82) <- /home/hatch/workspace/weekly-git/production/2026-w53/core-ru/assets/rink_bolotnaya.jpg
+- ru-1.webp (800x800, 94174 B, q82) <- /home/hatch/workspace/weekly-git/production/2026-w53/core-ru/assets/morozko.jpg
+- ru-2.webp (800x800, 54048 B, q82) <- /home/hatch/workspace/weekly-git/production/2026-w53/core-ko/assets/rink1893.jpg
+- ru-3.webp (1200x800, 107990 B, q82) <- Wikimedia Commons File:Letter pro.jpg — Jotahin, CC0 (https://commons.wikimedia.org/wiki/File:Letter_pro.jpg); licence verified via Commons API extmetadata 2026-12-21, cropped to slot
+- ru-4.webp (1200x800, 180660 B, q82) <- /home/hatch/workspace/weekly-git/production/2026-w52/core-en/assets/rialto.jpg
+- ru-5.webp (1200x800, 26060 B, q82) <- Wikimedia Commons File:A notebook.jpg — Jan Kahánek, CC0 (https://commons.wikimedia.org/wiki/File:A_notebook.jpg); licence verified via Commons API extmetadata 2026-12-21, cropped to slot
+- ja.webp (1200x800, 166384 B, q82) <- /home/hatch/workspace/weekly-git/production/2026-w53/core-ja/assets/tokyo-tower-illumination.jpg
+- ja-0.webp (1200x800, 71308 B, q82) <- /home/hatch/workspace/weekly-git/production/2026-w53/core-ja/assets/osechi-nishime.jpg
+- ja-1.webp (800x800, 35086 B, q82) <- Wikimedia Commons File:Ben Koorengevel 2017-03-17 (Unsplash).jpg — Ben Koorengevel benkoorengevel, CC0 (https://commons.wikimedia.org/wiki/File:Ben_Koorengevel_2017-03-17_(Unsplash).jpg); licence verified via Commons API extmetadata 2026-12-21, cropped to slot
+- ja-2.webp (800x800, 83910 B, q82) <- /home/hatch/workspace/weekly-git/production/2026-w53/core-zh-cn/assets/mountain.jpg (fix after visual check)
+- ja-3.webp (1200x800, 37788 B, q82) <- /home/hatch/workspace/weekly-git/production/2026-w53/core-zh-tw/assets/notes.jpg
+- ja-4.webp (1200x800, 111102 B, q82) <- /home/hatch/workspace/weekly-git/production/2026-w52/core-nl/assets/strand.jpg
+- ja-5.webp (1200x800, 57458 B, q82) <- /home/hatch/workspace/weekly-git/production/2026-w53/core-zh-tw/assets/books.jpg
+- ko.webp (1200x800, 117636 B, q82) <- /home/hatch/workspace/weekly-git/production/2026-w53/core-ko/assets/sunrise.jpg
+- ko-0.webp (1200x800, 72698 B, q82) <- /home/hatch/workspace/weekly-git/production/2026-w53/core-ko/assets/ddp.jpg
+- ko-1.webp (800x800, 17114 B, q82) <- /home/hatch/workspace/weekly-git/production/2026-w53/core-ko/assets/concert.jpg
+- ko-2.webp (800x800, 38948 B, q82) <- Wikimedia Commons File:Basketbal Holland tegen Belgie, Bestanddeelnr 905-0399.jpg — Nationaal Archief, CC0 (https://commons.wikimedia.org/wiki/File:Basketbal_Holland_tegen_Belgie,_Bestanddeelnr_905-0399.jpg); licence verified via Commons API extmetadata 2026-12-21, cropped to slot
+- ko-3.webp (1200x800, 32690 B, q82) <- /home/hatch/workspace/weekly-git/production/2026-w53/core-zh-tw/assets/notes.jpg (already licence-checked core asset, reused)
+- ko-4.webp (1200x800, 32626 B, q82) <- Wikimedia Commons File:Desktop with laptop and calculator (Unsplash).jpg — AnonymousUnknown author, CC0 (https://commons.wikimedia.org/wiki/File:Desktop_with_laptop_and_calculator_(Unsplash).jpg); licence verified via Commons API extmetadata 2026-12-21, cropped to slot
+- ko-5.webp (1200x800, 81786 B, q82) <- /home/hatch/workspace/weekly-git/production/2026-w53/core-ko/assets/rink1893.jpg
+- zh-cn.webp (1200x800, 92560 B, q82) <- /home/hatch/workspace/weekly-git/production/2026-w53/core-zh-cn/assets/fireworks.jpg
+- zh-cn-0.webp (1200x800, 96162 B, q82) <- /home/hatch/workspace/weekly-git/production/2026-w53/core-zh-cn/assets/shanghai.jpg
+- zh-cn-1.webp (800x800, 40256 B, q82) <- /home/hatch/workspace/weekly-git/production/2026-w53/core-zh-cn/assets/popcorn.jpg
+- zh-cn-2.webp (800x800, 80074 B, q82) <- /home/hatch/workspace/weekly-git/production/2026-w53/core-zh-cn/assets/mountain.jpg
+- zh-cn-3.webp (1200x800, 28522 B, q82) <- Wikimedia Commons File:Qing Writing Brush (9886986944).jpg — Gary Todd from Xinzheng, China, CC0 (https://commons.wikimedia.org/wiki/File:Qing_Writing_Brush_(9886986944).jpg); licence verified via Commons API extmetadata 2026-12-21, cropped to slot
+- zh-cn-4.webp (1200x800, 122566 B, q82) <- /home/hatch/workspace/weekly-git/production/2026-w52/core-zh-cn/assets/harbin.jpg
+- zh-cn-5.webp (1200x800, 48352 B, q82) <- /home/hatch/workspace/weekly-git/production/2026-w53/core-zh-cn/assets/brush.jpg
+- zh-tw.webp (1200x800, 77796 B, q82) <- /home/hatch/workspace/weekly-git/production/2026-w53/core-zh-tw/assets/harbour.jpg (bottom caption band cropped off 2026-12-21)
+- zh-tw-0.webp (1200x800, 124172 B, q82) <- /home/hatch/workspace/weekly-git/production/2026-w53/core-zh-tw/assets/sunrise.jpg
+- zh-tw-1.webp (800x800, 178222 B, q82) <- Wikimedia Commons File:A Firework Bouquet (Unsplash).jpg — Vernon Raineil Cenzon thevernon, CC0 (https://commons.wikimedia.org/wiki/File:A_Firework_Bouquet_(Unsplash).jpg); licence verified via Commons API extmetadata 2026-12-21, cropped to slot
+- zh-tw-2.webp (800x800, 68754 B, q82) <- Wikimedia Commons File:Internationaal basketbaltoernooi in de RAI, moment uit de wedstrijd van DED tege, Bestanddeelnr 910-8009.jpg — Joop van Bilsen / Anefo, CC0 (https://commons.wikimedia.org/wiki/File:Internationaal_basketbaltoernooi_in_de_RAI,_moment_uit_de_wedstrijd_van_DED_tege,_Bestanddeelnr_910-8009.jpg); licence verified via Commons API extmetadata 2026-12-21, cropped to slot
+- zh-tw-3.webp (1200x800, 265680 B, q82) <- /home/hatch/workspace/weekly-git/production/2026-w52/core-es/assets/teatro_real1890.jpg
+- zh-tw-4.webp (1200x800, 50936 B, q82) <- Wikimedia Commons File:Taipei 101 in October 2005 at night.jpg — Syced, CC0 (https://commons.wikimedia.org/wiki/File:Taipei_101_in_October_2005_at_night.jpg); licence verified via Commons API extmetadata 2026-12-21, cropped to slot
+- zh-tw-5.webp (1200x800, 37788 B, q82) <- /home/hatch/workspace/weekly-git/production/2026-w53/core-zh-tw/assets/notes.jpg

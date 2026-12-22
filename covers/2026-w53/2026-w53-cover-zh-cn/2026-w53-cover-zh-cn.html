@@ -1,0 +1,376 @@
+<!doctype html>
+<html lang="zh-cn">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light dark" />
+    <title>Lucerna · 周报</title>
+    <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,600;6..72,700;6..72,800&amp;display=swap" rel="stylesheet" />
+    <style>
+      .lucerna-cover { --lc-bg: #fbfaf6; --lc-ink: #302c28; --lc-body: #3a3631; --lc-muted: #6f675d;
+        --lc-line: #d8d2c4; --lc-olive: #46581f; --lc-plate: #efebe1;
+        background: var(--lc-bg); color: var(--lc-body); padding: 8px 24px 28px;
+        font: 16px/1.55 "Newsreader", Georgia, "Noto Serif SC", "Songti SC", serif; }
+      @media (prefers-color-scheme: dark) {
+        .lucerna-cover { --lc-bg: #16180f; --lc-ink: #ece4cd; --lc-body: #cfc9b6; --lc-muted: #9a957f;
+          --lc-line: #3d3f2c; --lc-olive: #a9bf7d; --lc-plate: #26291a; }
+      }
+      .lucerna-cover * { box-sizing: border-box; }
+      .lucerna-cover .lc-wordmark-block { text-align: center; padding: 18px 0 20px; border-bottom: 2px solid var(--lc-ink); }
+      .lucerna-cover .lc-wordmark { margin: 0; color: var(--lc-ink); font-size: clamp(44px, 7vw, 80px); font-weight: 800; line-height: 1; }
+      .lucerna-cover .lc-wm-small { display: block; margin-top: 10px; font-size: 14px; font-weight: 600;
+        letter-spacing: .34em; text-transform: uppercase; color: var(--lc-olive); }
+      .lucerna-cover .lc-hero { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 28px 32px; padding-top: 24px; }
+      .lucerna-cover .lc-story { min-width: 0; }
+      .lucerna-cover .lc-media { margin: 0 0 12px; }
+      .lucerna-cover .lc-plate { display: flex; align-items: center; justify-content: center; aspect-ratio: 3 / 2;
+        background: var(--lc-plate); border: 1px solid var(--lc-line); }
+      .lucerna-cover .lc-mast { font-style: italic; font-size: 22px; color: var(--lc-ink); }
+      .lucerna-cover figcaption { margin-top: 6px; font-size: 12px; color: var(--lc-muted); }
+      .lucerna-cover h3 { margin: 0 0 8px; color: var(--lc-ink); font-size: 22px; line-height: 1.2; }
+      .lucerna-cover p { margin: 0 0 8px; }
+      .lucerna-cover .lc-teaser { color: var(--lc-muted); font-size: 14.5px; }
+      .lucerna-cover .lc-more { margin: 12px 0 0; padding: 10px 0 0; list-style: none; border-top: 1px solid var(--lc-line); }
+      .lucerna-cover .lc-more li + li { margin-top: 10px; }
+      .lucerna-cover .lc-more h4 { margin: 0 0 2px; color: var(--lc-ink); font-size: 16px; line-height: 1.3; }
+      .lucerna-cover .lc-more p { margin: 0; color: var(--lc-muted); font-size: 14px; }
+      .lucerna-cover .lc-word { margin-top: 12px; padding-top: 8px; border-top: 1px solid var(--lc-line); }
+      .lucerna-cover .lc-term { margin: 0; color: var(--lc-ink); font-size: 20px; font-style: italic; font-weight: 700; }
+      .lucerna-cover .lc-gloss { margin: 0; color: var(--lc-muted); font-size: 14px; }
+      .lucerna-cover .lc-pages { margin: 10px 0 0; padding-left: 1.6em; font-size: 14px; color: var(--lc-muted); }
+    </style>
+  </head>
+  <body data-story-langs="en de fr es it pt nl ru ja ko zh-cn zh-tw">
+    <div class="lucerna-cover">
+      <div class="lc-wordmark-block">
+        <h1 class="lc-wordmark">Lucerna<span class="lc-wm-small">周报</span></h1>
+      </div>
+      <div class="lc-hero">
+      <article class="lc-story">
+        <figure class="lc-media" data-image-slot data-alt="老照片：岩石上的爱丁堡城堡，城堡下是老房子。">
+          <div class="lc-plate"><span class="lc-mast" lang="en">The Lucerna</span></div>
+          <figcaption>爱丁堡城堡，老照片</figcaption>
+        </figure>
+        <h3 lang="en">One Night, Four Midnights</h3>
+        <p class="lc-excerpt" lang="en">On Thursday, December 31, four cities count down to midnight. Auckland goes first: lights on the Sky Tower from 9 p.m., then fireworks at midnight, in summer.</p>
+        <p class="lc-teaser">12月31日星期四，奥克兰、悉尼、伦敦和多伦多先后迎来午夜。</p>
+        <ul class="lc-more">
+          <li data-page="2"><h4 lang="en">A Clean Page for January</h4><p>1月1日星期五，戒酒一月和素食一月开始，都是31天。</p></li>
+          <li data-page="3"><h4 lang="en">Hogmanay: Four Days of Fire in Edinburgh</h4><p>爱丁堡12月29日到1月1日：火把游行、街头派对和新年走访。</p></li>
+          <li data-page="4"><h4 lang="en">Three Rounds in Six Days</h4><p>英超从12月29日踢到1月3日，飞镖决赛在1月3日星期日。</p></li>
+          <li data-page="5"><h4 lang="en">Young Players, a Last Dance, a Comeback</h4><p>加拿大小将在埃德蒙顿，吉斯伯恩最后一届音乐节，珀斯和悉尼打网球。</p></li>
+          <li data-page="6"><h4 lang="en">Honours: Who Gets a Medal, and Why?</h4><p>12月底的英国：新年授勋名单，以及名字后面那些字母的意思。</p></li>
+          <li data-page="7"><h4 lang="en">Words of the week</h4><p>倒数、新年决心和服务，再加上 will 和被动语态，分三个级别讲。</p></li>
+        </ul>
+        <div class="lc-word" data-page="1"><p class="lc-term" lang="en">countdown</p><p class="lc-gloss">午夜前的最后几秒：十、九、八，一直数到零。</p></div>
+        <ol class="lc-pages" start="2">
+          <li lang="en">Life</li>
+          <li lang="en">Culture</li>
+          <li lang="en">Sport</li>
+          <li lang="en">Youth</li>
+          <li lang="en">Deep Read</li>
+          <li lang="en">Language in Hand</li>
+          <li lang="en">Exercises</li>
+        </ol>
+      </article>
+      <article class="lc-story">
+        <figure class="lc-media" data-image-slot data-alt="老照片：1907年，陡峭跳台下雪地里站着的人。">
+          <div class="lc-plate"><span class="lc-mast" lang="de">Die Lucerna</span></div>
+          <figcaption>1907年的跳台，在雪里</figcaption>
+        </figure>
+        <h3 lang="de">Frauen springen über vier Schanzen</h3>
+        <p class="lc-excerpt" lang="de">Am Montag springen die Frauen in Oberstdorf.</p>
+        <p class="lc-teaser">12月28日星期一起，女子选手第一次在四座跳台全部参赛。</p>
+        <ul class="lc-more">
+          <li data-page="2"><h4 lang="de">Zwischen den Jahren: vier Tage Urlaub, neun Tage frei</h4><p>在德国，12月28日到31日请四天假，就能连休九天。</p></li>
+          <li data-page="3"><h4 lang="de">Kronen in Münster, Klassiker im Fernsehen</h4><p>12月29日星期二在明斯特，约一千名星星歌者开启今年的活动。</p></li>
+          <li data-page="4"><h4 lang="de">Vier Schanzen für die Frauen — und alle Ergebnisse</h4><p>12月28日在奥伯斯特多夫，31日在加尔米施；还有足球和飞镖。</p></li>
+          <li data-page="5"><h4 lang="de">Weniger Stress, weniger Handy: die Vorsätze 2027</h4><p>五千二百多名成年人的调查里，新年决心第一名是少点压力，占55%。</p></li>
+          <li data-page="6"><h4 lang="de">Ab 1. Januar gilt es: die neuen Regeln 2027</h4><p>1月1日起，德国最低工资涨到14.60欧元，还有其他新规。</p></li>
+          <li data-page="7"><h4 lang="de">Sätze der Woche &amp; Fehlerklinik</h4><p>跨年词语、本周句子和易错诊所，分三个级别讲。</p></li>
+        </ul>
+        <div class="lc-word" data-page="1"><p class="lc-term" lang="de">der Brückentag</p><p class="lc-gloss">夹在假日和周末之间的工作日，请掉它就能连休更久。</p></div>
+        <ol class="lc-pages" start="2">
+          <li lang="de">Leben</li>
+          <li lang="de">Kultur</li>
+          <li lang="de">Sport</li>
+          <li lang="de">Jugend</li>
+          <li lang="de">Vertiefung</li>
+          <li lang="de">Sprache</li>
+          <li lang="de">Übungen</li>
+        </ol>
+      </article>
+      <article class="lc-story">
+        <figure class="lc-media" data-image-slot data-alt="巴黎凯旋门亮着灯，背景是深蓝色的夜空。">
+          <div class="lc-plate"><span class="lc-mast" lang="fr">Le Lucerna</span></div>
+          <figcaption>夜里的凯旋门</figcaption>
+        </figure>
+        <h3 lang="fr">Saint-Sylvestre : jeudi, puis repos</h3>
+        <p class="lc-excerpt" lang="fr">Cette année, la Saint-Sylvestre tombe un jeudi. Le lendemain, vendredi 1er janvier, est un jour férié : le week-end dure donc trois jours, jusqu'au dimanche 3 janvier.</p>
+        <p class="lc-teaser">12月31日星期四的巴黎：香榭丽舍大街晚上7点开放，午夜放烟花。</p>
+        <ul class="lc-more">
+          <li data-page="2"><h4 lang="fr">Un mois sans alcool, des routes pleines</h4><p>1月1日，46%的法国人考虑过一个月不喝酒。</p></li>
+          <li data-page="3"><h4 lang="fr">La galette arrive avant les rois, le cinéma aussi</h4><p>1月6日前的国王饼，还有12月30日星期三上映的新电影。</p></li>
+          <li data-page="4"><h4 lang="fr">La Ligue 1 et le Top 14 reviennent le même week-end</h4><p>1月2日星期六和3日星期日，朗斯对巴黎圣日耳曼在星期日晚8点45分。</p></li>
+          <li data-page="5"><h4 lang="fr">Janvier des jeux : deux sorties le 15, trois le 28</h4><p>1月15日和28日有新游戏，1月1日起转会窗口开启。</p></li>
+          <li data-page="6"><h4 lang="fr">1er janvier : ce qui change, ce qui attend encore</h4><p>法国1月1日：邮票涨到1.67欧元，最低工资仍是12.51欧元。</p></li>
+          <li data-page="7"><h4 lang="fr">Les phrases de la semaine</h4><p>日历现在时、简单将来时和条件式，分三个级别讲。</p></li>
+        </ul>
+        <div class="lc-word" data-page="1"><p class="lc-term" lang="fr">le réveillon</p><p class="lc-gloss">12月31日晚上的聚会和晚餐，一直热闹到午夜。</p></div>
+        <ol class="lc-pages" start="2">
+          <li lang="fr">Vie quotidienne</li>
+          <li lang="fr">Culture</li>
+          <li lang="fr">Sport</li>
+          <li lang="fr">Jeunesse</li>
+          <li lang="fr">Politique</li>
+          <li lang="fr">Langue en main</li>
+          <li lang="fr">Exercices</li>
+        </ol>
+      </article>
+      <article class="lc-story">
+        <figure class="lc-media" data-image-slot data-alt="1773年的画：马德里太阳门广场上的人群和马车。">
+          <div class="lc-plate"><span class="lc-mast" lang="es">La Lucerna</span></div>
+          <figcaption>1773年的太阳门，一幅画</figcaption>
+        </figure>
+        <h3 lang="es">Doce uvas, doce meses: así entra España en 2027</h3>
+        <p class="lc-excerpt" lang="es">El jueves 31 de diciembre, España come doce uvas a medianoche. Una uva por cada campanada, un deseo por cada mes.</p>
+        <p class="lc-teaser">12月31日星期四午夜，在太阳门广场，钟声响一下吃一颗葡萄，共十二颗。</p>
+        <ul class="lc-more">
+          <li data-page="2"><h4 lang="es">El lunes, bromas; el jueves, uvas</h4><p>12月28日星期一是西班牙的愚人节，先开玩笑，星期四吃葡萄。</p></li>
+          <li data-page="3"><h4 lang="es">Una puerta que se abre solo en Año Santo</h4><p>12月31日星期四上午11点半在圣地亚哥，2027圣年的圣门开启。</p></li>
+          <li data-page="4"><h4 lang="es">Hasta 42.000 personas corren hacia 2027</h4><p>12月31日星期四在马德里，圣西尔维斯特跑最多四万二千人参加。</p></li>
+          <li data-page="5"><h4 lang="es">Bromas en el chat y propósitos para 2027</h4><p>12月28日星期一，愚人节的玩笑搬进了家庭群聊。</p></li>
+          <li data-page="6"><h4 lang="es">El 1 de enero cambian los números</h4><p>西班牙1月1日：最低工资1286欧元，养老金涨3.5%，尚待国会确认。</p></li>
+          <li data-page="7"><h4 lang="es">Tres niveles, tres herramientas</h4><p>简单将来时、钟声和干杯，还有 cuando 加虚拟式。</p></li>
+        </ul>
+        <div class="lc-word" data-page="1"><p class="lc-term" lang="es">campanada</p><p class="lc-gloss">时钟钟声敲一下：敲十二下，吃十二颗葡萄。</p></div>
+        <ol class="lc-pages" start="2">
+          <li lang="es">Vida</li>
+          <li lang="es">Cultura</li>
+          <li lang="es">Deporte</li>
+          <li lang="es">Juventud</li>
+          <li lang="es">A fondo</li>
+          <li lang="es">Lengua</li>
+          <li lang="es">Ejercicios</li>
+        </ol>
+      </article>
+      <article class="lc-story">
+        <figure class="lc-media" data-image-slot data-alt="老照片：巴勒莫波利特阿马剧院，广场上有人。">
+          <div class="lc-plate"><span class="lc-mast" lang="it">La Lucerna</span></div>
+          <figcaption>巴勒莫波利特阿马剧院，老照片</figcaption>
+        </figure>
+        <h3 lang="it">Capodanno in piazza: l'Italia conta alla rovescia</h3>
+        <p class="lc-excerpt" lang="it">Giovedì 31 dicembre l'Italia festeggia il Capodanno in piazza. A Palermo la Rai trasmette in diretta «L'anno che verrà», con Marco Liorni.</p>
+        <p class="lc-teaser">12月31日星期四，从巴勒莫到米兰，广场上开演唱会，午夜倒数。</p>
+        <ul class="lc-more">
+          <li data-page="2"><h4 lang="it">Lenticchie per la fortuna, conti a tavola</h4><p>意大利12月31日星期四的晚餐：吃扁豆求好运，经典套餐57.78欧元。</p></li>
+          <li data-page="3"><h4 lang="it">Il Capodanno in musica: da Venezia a Orvieto</h4><p>威尼斯凤凰剧院12月29日到1月1日有演出，奥尔维耶托爵士节到1月3日。</p></li>
+          <li data-page="4"><h4 lang="it">Prima lo sci, poi la pallavolo, infine il calcio</h4><p>博尔米奥滑雪在12月28日和29日，意甲1月2日星期六回来。</p></li>
+          <li data-page="5"><h4 lang="it">25 canzoni segrete e i desideri del 2027</h4><p>2027年圣雷莫：25首歌保密到2月16日至20日在阿里斯顿剧院唱响。</p></li>
+          <li data-page="6"><h4 lang="it">L'ultima settimana della manovra</h4><p>罗马12月28日至30日，参议院审议2027年预算法案，批准期限是31日。</p></li>
+          <li data-page="7"><h4 lang="it">Tre livelli, tre strumenti</h4><p>日期和时间、spero che 加虚拟式，还有假设句。</p></li>
+        </ul>
+        <div class="lc-word" data-page="7"><p class="lc-term" lang="it">il brindisi</p><p class="lc-gloss">午夜大家一起举杯，互祝新年好。</p></div>
+        <ol class="lc-pages" start="2">
+          <li lang="it">Vita</li>
+          <li lang="it">Cultura</li>
+          <li lang="it">Sport</li>
+          <li lang="it">Giovani</li>
+          <li lang="it">Approfondimento</li>
+          <li lang="it">Lingua</li>
+          <li lang="it">Valutazione</li>
+        </ol>
+      </article>
+      <article class="lc-story">
+        <figure class="lc-media" data-image-slot data-alt="里约科帕卡巴纳的波浪纹步道，路边有树、高楼和黄色出租车。">
+          <div class="lc-plate"><span class="lc-mast" lang="pt">A Lucerna</span></div>
+          <figcaption>里约科帕卡巴纳海滨步道</figcaption>
+        </figure>
+        <h3 lang="pt">De branco na areia: o Brasil vira o ano na praia</h3>
+        <p class="lc-excerpt" lang="pt">Na quinta, 31, o Brasil vira o ano de branco, na areia. Em Copacabana, no Rio, são 13 palcos e mais de 70 shows gratuitos pela cidade.</p>
+        <p class="lc-teaser">12月31日星期四在科帕卡巴纳：穿白衣、跳七道浪，烟花放十二分钟。</p>
+        <ul class="lc-more">
+          <li data-page="2"><h4 lang="pt">Três dias de folga — e o país inteiro na estrada</h4><p>巴西1月1日星期五放假，12月31日星期四还要上班。</p></li>
+          <li data-page="3"><h4 lang="pt">Cinco noites em Salvador — e Lisboa olha para o rio</h4><p>萨尔瓦多从12月30日庆祝到1月3日，里斯本望着特茹河。</p></li>
+          <li data-page="4"><h4 lang="pt">De manhã, a corrida; à noite, a festa</h4><p>12月31日星期四在圣保罗，15公里圣西尔维斯特跑有五万五千个名额。</p></li>
+          <li data-page="5"><h4 lang="pt">Cinema no feriado — e janeiro já está na porta</h4><p>巴西假期看电影，一月还有考试结果和新节目。</p></li>
+          <li data-page="6"><h4 lang="pt">Salário novo, semana nova — e os números de janeiro</h4><p>1月1日起，巴西最低工资涨到1743雷亚尔。</p></li>
+          <li data-page="7"><h4 lang="pt">Três níveis, três ferramentas</h4><p>跨年和日期、ir 加不定式，还有虚拟式将来时。</p></li>
+        </ul>
+        <div class="lc-word" data-page="1"><p class="lc-term" lang="pt">a virada</p><p class="lc-gloss">12月31日午夜跨年，穿着白衣站在沙滩上。</p></div>
+        <ol class="lc-pages" start="2">
+          <li lang="pt">Vida</li>
+          <li lang="pt">Cultura</li>
+          <li lang="pt">Esporte</li>
+          <li lang="pt">Jovens</li>
+          <li lang="pt">Aprofundamento</li>
+          <li lang="pt">Língua</li>
+          <li lang="pt">Avaliação</li>
+        </ol>
+      </article>
+      <article class="lc-story">
+        <figure class="lc-media" data-image-slot data-alt="老照片：冬天的运河，河上有船屋，岸边是光秃秃的树。">
+          <div class="lc-plate"><span class="lc-mast" lang="nl">De Lucerna</span></div>
+          <figcaption>冬天的运河，老照片</figcaption>
+        </figure>
+        <h3 lang="nl">Het eerste oud en nieuw zonder eigen vuurwerk</h3>
+        <p class="lc-excerpt" lang="nl">Dit jaar steekt Nederland zelf geen vuurwerk af. Donderdag 31 december is oudejaarsavond, de eerste jaarwisseling met het landelijke vuurwerkverbod.</p>
+        <p class="lc-teaser">12月31日星期四，荷兰第一次过没有自放烟花的跨年夜。</p>
+        <ul class="lc-more">
+          <li data-page="2"><h4 lang="nl">In de rij voor oliebollen</h4><p>12月31日星期四，排队买油球，还有跨年彩票开奖。</p></li>
+          <li data-page="3"><h4 lang="nl">Twee cabaretiers, één oudejaarsavond</h4><p>12月31日星期四荷兰电视上，有两场跨年喜剧秀。</p></li>
+          <li data-page="4"><h4 lang="nl">Maandag finales in Thialf</h4><p>12月28日星期一在海伦芬，荷兰速度滑冰全能和短距离决赛。</p></li>
+          <li data-page="5"><h4 lang="nl">Zaterdag begint het raden weer</h4><p>1月2日星期六晚8点半，《谁是鼹鼠》第27季开始。</p></li>
+          <li data-page="6"><h4 lang="nl">Wie mag wat, en wie beslist?</h4><p>细看烟花法：只许最轻的F1类，十二岁起才能放。</p></li>
+          <li data-page="7"><h4 lang="nl">Drie niveaus, drie gereedschappen</h4><p>跨年词语、mogen 和 moeten，还有时间词后面的倒装。</p></li>
+        </ul>
+        <div class="lc-word" data-page="1"><p class="lc-term" lang="nl">sterretjes</p><p class="lc-gloss">仙女棒，最轻的烟花，十二岁起全年都可以放。</p></div>
+        <ol class="lc-pages" start="2">
+          <li lang="nl">Leven</li>
+          <li lang="nl">Cultuur</li>
+          <li lang="nl">Sport</li>
+          <li lang="nl">Jongeren</li>
+          <li lang="nl">Verdieping</li>
+          <li lang="nl">Taal</li>
+          <li lang="nl">Toets</li>
+        </ol>
+      </article>
+      <article class="lc-story">
+        <figure class="lc-media" data-image-slot data-alt="莫斯科雪地里的圣瓦西里大教堂，圆顶五颜六色。">
+          <div class="lc-plate"><span class="lc-mast" lang="ru">Lucerna</span></div>
+          <figcaption>雪中的圣瓦西里大教堂</figcaption>
+        </figure>
+        <h3 lang="ru">Одиннадцать раз полночь: от Камчатки до Калининграда</h3>
+        <p class="lc-excerpt" lang="ru">В четверг, 31 декабря, Новый год придёт одиннадцать раз. Сначала полночь наступит на Камчатке. Последним Новый год встретит Калининград.</p>
+        <p class="lc-teaser">12月31日星期四，午夜穿过十一个时区，从堪察加到加里宁格勒。</p>
+        <ul class="lc-more">
+          <li data-page="2"><h4 lang="ru">Первые дни года: город просыпается поздно</h4><p>假期从12月31日到1月10日，莫斯科的美术馆1月1日晚开门。</p></li>
+          <li data-page="3"><h4 lang="ru">Четыре сказки, телевидение и концерты</h4><p>1月1日电影院里，四部家庭电影同日上映，都适合六岁以上观众。</p></li>
+          <li data-page="4"><h4 lang="ru">Бег в полночь, обещания утром и хоккей</h4><p>莫斯科12月31日晚11点家庭跑，午夜再跑五公里。</p></li>
+          <li data-page="5"><h4 lang="ru">Письма Деду Морозу и поезд в Москве</h4><p>写给严寒老人的信超过五百万封，他的列车1月2日和3日停莫斯科。</p></li>
+          <li data-page="6"><h4 lang="ru">Новые цифры года и почему сказки выходят 1 января</h4><p>1月1日起，最低工资是每月28935卢布。</p></li>
+          <li data-page="7"><h4 lang="ru">Три уровня, три темы</h4><p>午夜和正午、想要和承诺、节日和休息日，分开讲清。</p></li>
+        </ul>
+        <div class="lc-word" data-page="1"><p class="lc-term" lang="ru">полночь</p><p class="lc-gloss">零点，夜的正中间：午夜钟声响起。</p></div>
+        <ol class="lc-pages" start="2">
+          <li lang="ru">Жизнь</li>
+          <li lang="ru">Культура</li>
+          <li lang="ru">Спорт</li>
+          <li lang="ru">Молодёжь</li>
+          <li lang="ru">Большой разбор</li>
+          <li lang="ru">Язык</li>
+          <li lang="ru">Тест и ответы</li>
+        </ol>
+      </article>
+      <article class="lc-story">
+        <figure class="lc-media" data-image-slot data-alt="东京夜景，高楼之间亮着灯的东京塔。">
+          <div class="lc-plate"><span class="lc-mast" lang="ja">Lucerna</span></div>
+          <figcaption>夜里亮灯的东京塔</figcaption>
+        </figure>
+        <h3 lang="ja">たすきをつなぐ正月、箱根駅伝</h3>
+        <p class="lc-excerpt" lang="ja">箱根駅伝の往路は、1月2日に行われます。朝8時に東京の大手町を出て、箱根の芦ノ湖まで走ります。次の日、1月3日は復路です。</p>
+        <p class="lc-teaser">1月2日星期六和3日星期日，21支队伍接力跑箱根驿传。</p>
+        <ul class="lc-more">
+          <li data-page="2"><h4 lang="ja">帰省の列車、初詣の朝</h4><p>先坐车回家过年，再在1月1日到3日去新年参拜。</p></li>
+          <li data-page="3"><h4 lang="ja">紅白、曲目が出そろった</h4><p>12月31日星期四晚7点20分起，红组21组、白组21组的红白歌会。</p></li>
+          <li data-page="4"><h4 lang="ja">箱根駅伝、21チームの決戦</h4><p>1月2日和3日早上8点箱根驿传，1月1日还有新年驿传。</p></li>
+          <li data-page="5"><h4 lang="ja">お年玉、いくらもらう？</h4><p>日本的压岁钱，看看不同年龄的孩子能收到多少。</p></li>
+          <li data-page="6"><h4 lang="ja">年末年始の旅行、人は減り費用は最高</h4><p>JTB预测：日本年末年初旅行的人略减，花费预计创下新高。</p></li>
+          <li data-page="7"><h4 lang="ja">三つのレベル、三つのテーマ</h4><p>新年词语、驿传词语，还有数字和捐赠。</p></li>
+        </ul>
+        <div class="lc-word" data-page="1"><p class="lc-term" lang="ja">たすき</p><p class="lc-gloss">驿传选手传给下一棒选手的布带。</p></div>
+        <ol class="lc-pages" start="2">
+          <li lang="ja">生活</li>
+          <li lang="ja">文化</li>
+          <li lang="ja">スポーツ</li>
+          <li lang="ja">若者・エンタメ</li>
+          <li lang="ja">深読み</li>
+          <li lang="ja">ことば</li>
+          <li lang="ja">テストと答え</li>
+        </ol>
+      </article>
+      <article class="lc-story">
+        <figure class="lc-media" data-image-slot data-alt="太阳从平静的海浪上升起，水面泛着橙色的光。">
+          <div class="lc-plate"><span class="lc-mast" lang="ko">Lucerna</span></div>
+          <figcaption>海上的日出</figcaption>
+        </figure>
+        <h3 lang="ko">목요일 밤 종이 서른세 번 울리고, 금요일 아침 첫 해가 뜬다</h3>
+        <p class="lc-excerpt" lang="ko">12월 31일 목요일 밤, 보신각 종이 울려요. 자정에 서른세 번 울려요. 1월 1일 금요일 아침에는 첫 해가 떠요.</p>
+        <p class="lc-teaser">12月31日星期四夜里，普信阁的钟敲三十三下；星期五早上看新年第一轮日出。</p>
+        <ul class="lc-more">
+          <li data-page="2"><h4 lang="ko">종소리에서 첫 해까지, 서울의 자정 지도</h4><p>首尔的午夜有钟声、烟花和东大门设计广场；艮绝岬日出在早上7点31分。</p></li>
+          <li data-page="3"><h4 lang="ko">연말 큰 방송 마지막 밤들 — 사흘에 여섯 개</h4><p>12月29日到31日三天夜里，韩国有六台大型年末节目。</p></li>
+          <li data-page="4"><h4 lang="ko">농구영신 — 농구장에서 새해를 맞아요</h4><p>12月31日星期四晚9点半在安养，用一场篮球赛迎接新年。</p></li>
+          <li data-page="5"><h4 lang="ko">새해 첫 공연, 그리고 새 다이어리 첫 장</h4><p>1月1日星期五在首尔，新年第一场演出，还有新年手账的第一页。</p></li>
+          <li data-page="6"><h4 lang="ko">1월 1일부터 바뀌는 숫자들</h4><p>1月1日起，韩国最低工资是每小时10700韩元。</p></li>
+          <li data-page="7"><h4 lang="ko">세 가지 레벨, 세 가지 주제</h4><p>星期和日期后面的助词、从到结构，还有数钟声的次数。</p></li>
+        </ul>
+        <div class="lc-word" data-page="1"><p class="lc-term" lang="ko">제야</p><p class="lc-gloss">12月31日除夕夜，钟要敲三十三下。</p></div>
+        <ol class="lc-pages" start="2">
+          <li lang="ko">생활</li>
+          <li lang="ko">문화</li>
+          <li lang="ko">스포츠</li>
+          <li lang="ko">청년</li>
+          <li lang="ko">깊이 읽기</li>
+          <li lang="ko">말 공부</li>
+          <li lang="ko">시험과 답</li>
+        </ol>
+      </article>
+      <article class="lc-story">
+        <figure class="lc-media" data-image-slot data-alt="黑夜空里绽开两朵圆烟花，一朵金色，一朵白色。">
+          <div class="lc-plate"><span class="lc-mast" lang="zh-cn">Lucerna</span></div>
+          <figcaption>夜空里的烟花</figcaption>
+        </figure>
+        <h3 lang="zh-cn">跨年夜全国在路上，南北两头热</h3>
+        <p class="lc-excerpt" lang="zh-cn">12月31日星期四是跨年夜，全国很多人都在路上。12月17日，这一天的火车票开售，北京到石家庄、温州到杭州、深圳到厦门等线路，部分车次上午就售罄了。</p>
+        <p class="lc-teaser">12月31日星期四，全国很多人都在路上，往北看冰，往南取暖。</p>
+        <ul class="lc-more">
+          <li data-page="2"><h4 lang="zh-cn">请四天假，休九天</h4><p>请12月28日到31日四天年假，就能连休九天。</p></li>
+          <li data-page="3"><h4 lang="zh-cn">跨年夜：晚会、演唱会、电影</h4><p>12月31日星期四晚上，全国各地有跨年晚会、演唱会和电影。</p></li>
+          <li data-page="4"><h4 lang="zh-cn">新年第一天，先爬一座山</h4><p>1月1日星期五，全国新年登高办到第32届。</p></li>
+          <li data-page="5"><h4 lang="zh-cn">年度字“智”，年度词“词元”</h4><p>12月21日在北京揭晓：年度字是“智”，年度词是“词元”。</p></li>
+          <li data-page="6"><h4 lang="zh-cn">跨年出行：口径先行</h4><p>12月31日的机票预订，先看平台和口径，再看百分比。</p></li>
+          <li data-page="7"><h4 lang="zh-cn">语言聚焦　三个级别，三个主题</h4><p>量词、先…再…，还有“词元”和“爱你老己”两个词。</p></li>
+        </ul>
+        <div class="lc-word" data-page="1"><p class="lc-term" lang="zh-cn">拼假</p><p class="lc-gloss">把年假和假期拼在一起，拼出一个更长的假期。</p></div>
+        <ol class="lc-pages" start="2">
+          <li lang="zh-cn">生活</li>
+          <li lang="zh-cn">文化</li>
+          <li lang="zh-cn">体育</li>
+          <li lang="zh-cn">青年</li>
+          <li lang="zh-cn">深读</li>
+          <li lang="zh-cn">词语</li>
+          <li lang="zh-cn">测验与答案</li>
+        </ol>
+      </article>
+      <article class="lc-story">
+        <figure class="lc-media" data-image-slot data-alt="老照片：香港维多利亚港，海岸后面是山。">
+          <div class="lc-plate"><span class="lc-mast" lang="zh-tw">Lucerna</span></div>
+          <figcaption>维多利亚港，老照片</figcaption>
+        </figure>
+        <h3 lang="zh-tw">一個午夜，兩座城市，三天連假</h3>
+        <p class="lc-excerpt" lang="zh-tw">12月31日星期四午夜，台北101放360秒煙火，香港維港放15分鐘。一個午夜，兩座城市用兩種煙火迎接2027年；倒數結束，台灣和香港一起放三天連假。</p>
+        <p class="lc-teaser">12月31日星期四午夜，台北101放360秒烟火，香港维港放15分钟。</p>
+        <ul class="lc-more">
+          <li data-page="2"><h4 lang="zh-tw">請四天假，可以連放十天</h4><p>请12月28日到31日四天假，可以一路放到1月3日，共十天。</p></li>
+          <li data-page="3"><h4 lang="zh-tw">最長的煙火不在台北</h4><p>义大放999秒，剑湖山888秒，台北101只有360秒。</p></li>
+          <li data-page="4"><h4 lang="zh-tw">連假球場不休息，職籃週末開打</h4><p>台湾职业篮球12月30日和1月2日、3日都有比赛。</p></li>
+          <li data-page="5"><h4 lang="zh-tw">叱咤元旦夜，我最喜愛即場投票</h4><p>1月1日星期五晚7点在香港，叱咤乐坛颁奖典礼门票售罄。</p></li>
+          <li data-page="6"><h4 lang="zh-tw">新年第一天，薪水單先變了</h4><p>1月1日起，台湾最低工资涨到每月30900新台币。</p></li>
+          <li data-page="7"><h4 lang="zh-tw">語言聚焦　三個級別　三個主題</h4><p>跨年的词、散场和考试的词，还有台湾和香港的说法对比。</p></li>
+        </ul>
+        <div class="lc-word" data-page="1"><p class="lc-term" lang="zh-tw">倒數</p><p class="lc-gloss">数着12月31日午夜前的最后几秒，一秒一秒往下数。</p></div>
+        <ol class="lc-pages" start="2">
+          <li lang="zh-tw">生活</li>
+          <li lang="zh-tw">文化</li>
+          <li lang="zh-tw">體育</li>
+          <li lang="zh-tw">青年</li>
+          <li lang="zh-tw">深讀</li>
+          <li lang="zh-tw">語言</li>
+          <li lang="zh-tw">測驗與答案</li>
+        </ol>
+      </article>
+      </div>
+    </div>
+  </body>
+</html>
