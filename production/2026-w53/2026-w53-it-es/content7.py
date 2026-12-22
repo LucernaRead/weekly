@@ -30,7 +30,7 @@ b = Flow(p, [(COLX[1], CW)], 200, 1560, tag="P7-b1")
 b.head("B1　SPERO CHE + CONGIUNTIVO", 24)
 b.para("Dopo «spero che» e «è bello che» usiamo il congiuntivo: sia, faccia, vinca. «Spero che il 2027 sia un anno sereno»: è un desiderio, non una certezza. I buoni propositi cominciano così.", 21.5)
 b.para("Ma con «so che» no: «So che il 1 gennaio è festa». La certezza usa l'indicativo, la speranza usa il congiuntivo.", 21.5)
-b.bridge("Nota — tras «spero che», subjuntivo presente: sia, faccia, vinca.")
+b.bridge("Nota — tras «spero che» y «è bello che», subjuntivo presente: sia, faccia, vinca.")
 b.ex("B1", "Completa la frase", "sia", "spero che + subjuntivo: sia",
      "Spero che il 2027 ___ (essere) un anno sereno.", instr="Completa", size=20.5, gap=10)
 b.ex("B1", "Completa la frase", "faccia", "spero che + subjuntivo: faccia",
