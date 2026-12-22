@@ -37,13 +37,13 @@ f = Flow(p, [(COLX[0], CW), (COLX[1], CW), (COLX[2], CW)], hy, 1828, tag="P1-hea
 f.para("On Sunday, December 6, the Premier League published the full verdict in the Manchester City case: 958 pages, largely unredacted. The Independent Commission found City guilty of 114 of the 115 charges. Over nine seasons, from 2009 to 2018, the club inflated its revenues and disguised its costs by more than £900 million. Guilty on 114 charges — and the verdict is 958 pages long.")
 f.para("The numbers are big. The commission found that £830.69 million of sponsorship income from Abu Dhabi was really money from the club's owner, disguised as sponsorship. Chairman Khaldoon Al Mubarak was found to have sanctioned the scheme — and to have given evidence he knew to be untrue. Chief executive Ferran Soriano and board member Simon Pearce were found to have misled the commission, or lied to it. But the owner, Sheikh Mansour, was found not to have known about the scheme.")
 f.para("What happens now? No punishment has been decided yet. City lodged an appeal on October 1; the hearing is due shortly, and a decision is expected in 2027. Reports talk of a points deduction of 40 to 50 points — but that is only a report, not a decision. City say the ruling contains “clear material errors” and is “unsafe”.")
-f.para("Also this week: the SPOTY shortlist is out — six names: Amy Hunt, Harry Kane, Josh Kerr, Luke Littler, Rory McIlroy and Matt Weston. The winner is announced on Sunday, December 13, live from Salford.")
-f.box("SPOTY — TO BE FILLED IN", [
-("The SPOTY winner is announced on Sunday, December 13. The winner will be filled in here before printing. 【TO-FILL T2】", "serif", False, INK, 20.5, 1.35),
+f.para("Also this week: the SPOTY shortlist had six names — Amy Hunt, Harry Kane, Josh Kerr, Luke Littler, Rory McIlroy and Matt Weston.")
+f.box("SPOTY — THE WINNER", [
+("Harry Kane won BBC Sports Personality of the Year on Sunday, December 13, in Salford. Amy Hunt was second, Matt Weston third.", "serif", False, INK, 20.5, 1.35),
 ], tsize=20.5, gap=8)
-f.para("And tonight, the jungle ends. The final of I'm a Celebrity is on Monday, December 7, at 9 p.m. on ITV1. Wayne Rooney, Chloe Burrows and Leigh Francis are the last three in the camp — and Rooney is the bookmakers' biggest-ever favourite, at 1/10. The winner takes the crown; there is no cash prize.")
-f.box("JUNGLE — TO BE FILLED IN", [
-("The I'm a Celebrity final is on Monday, December 7, at 9 p.m. on ITV1. The winner will be filled in here before printing. 【TO-FILL T1】", "serif", False, INK, 20.5, 1.35),
+f.para("And the jungle has ended. The final of I'm a Celebrity was on Monday, December 7, at 9 p.m. on ITV1. Wayne Rooney, Chloe Burrows and Leigh Francis were the last three in the camp — and Rooney was the bookmakers' biggest-ever favourite, at 1/10.")
+f.box("JUNGLE — THE WINNER", [
+("Wayne Rooney won the final on Monday, December 7, and was crowned King of the Jungle. Chloe Burrows was second, Leigh Francis third.", "serif", False, INK, 20.5, 1.35),
 ], tsize=20.5, gap=8)
 f.bridge("Nota: a verdict = a decisão de um tribunal; guilty = o tribunal diz que foste tu.")
 f.head("TRY IT NOW", 25, gap=8)
@@ -124,7 +124,7 @@ caption(p, ix, iy + 320, iw,
 f2 = Flow(p, [(COLX[2], CW)], 1874, 2300, tag="P1-countries")
 f2.head("THREE FINALS, TWELVE DAYS", 25)
 f2.para("Monday night is the jungle. Saturday night is Strictly. Sunday night is SPOTY. Three finals, twelve days.", 22.5)
-f2.para("And the shortlist? It came out on Monday, December 7 — the day this issue went to press. The winner is announced on Sunday. The name will be filled in before printing.", 22.5)
+f2.para("The shortlist came out on Monday, December 7. Harry Kane won on Sunday, December 13.", 22.5)
 f2.end_report()
 # col 3 IN BRIEF
 bx = COLX[3]

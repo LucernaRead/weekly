@@ -15,11 +15,11 @@ f = Flow(p, [(COLX[0], CW), (COLX[1], CW), (COLX[2], CW)], 200, 2560, tag="P3-ma
 f.title("Two Films, One Final", 32)
 f.byline("By The Lucerna newsroom　Reading level: A2 → B1")
 f.para("Two of the biggest films of the year open two days apart. Avengers: Doomsday opens in cinemas on Wednesday, December 16. Robert Downey Jr. plays Doctor Doom — and the Fantastic Four and the X-Men share a film with the Avengers for the first time. Dune: Part Three opens on Friday, December 18. Denis Villeneuve adapts Dune Messiah, and previews start on Tuesday, December 15. Two films, two days — and one very busy cinema.")
-f.para("On Saturday, December 19, at 6:30 p.m., Strictly Come Dancing has its final, live on BBC One. The Glitterball Trophy is decided by the public vote. The semi-final is on Saturday, December 12 — each couple dances two new routines. The new hosts are Emma Willis, Josh Widdicombe and Johannes Radebe. The Christmas special is on Friday, December 25, at 5:20 p.m.")
-f.box("STRICTLY FINAL — TO BE FILLED IN", [
-("The Strictly final is on Saturday, December 19. The winner will be filled in here before printing. 【TO-FILL T3】", "serif", False, INK, 20.5, 1.35),
+f.para("On Saturday, December 19, at 6:30 p.m., Strictly Come Dancing had its final, live on BBC One. The Glitterball Trophy was decided by the public vote. The semi-final was on Saturday, December 12 — each couple danced two new routines. The new hosts were Emma Willis, Josh Widdicombe and Johannes Radebe. The Christmas special is on Friday, December 25, at 5:20 p.m.")
+f.box("STRICTLY FINAL — THE WINNERS", [
+("Tabby Stoecker, the Winter Olympic skeleton champion, and Mark Karmalita, in his first year on the show, won the final on Saturday, December 19. All three couples tied on 118 points with the judges, so the public vote decided. Delta Goodrem with Kai Widdrington and John Nellis with Katya Jones were runners-up.", "serif", False, INK, 20.5, 1.35),
 ], tsize=20.5)
-f.para("The judges are Shirley Ballas, Craig Revel Horwood, Motsi Mabuse and Anton Du Beke. The final is one of the biggest nights in British television — millions watch, and millions vote. The winner lifts the Glitterball Trophy, and the Christmas special follows six days later, on Friday, December 25.")
+f.para("The judges were Shirley Ballas, Craig Revel Horwood, Motsi Mabuse and Anton Du Beke. The final is one of the biggest nights in British television — millions watch, and millions vote. The winners lifted the Glitterball Trophy, and the Christmas special follows six days later, on Friday, December 25.")
 f.para("And the race is open. The Christmas Number One counting week starts on Friday, December 18. Sales and streams count until Thursday, December 24, at 11:59 p.m. The winner is announced on Christmas Day, Friday, December 25, on BBC Radio 1, from 1 to 3 p.m. — the first Christmas Day reveal since 2020. The race is open — and the songs are already playing.")
 f.para("Who is running? Wham!, with “Last Christmas” — Number One in 2023 and 2024, and the bookmakers' favourite again. Olivia Rodrigo, with “take me home (4 christmas)”. Elton John and CMAT, with “Step Into Christmas”. James Blunt, with “Another Year”. Lana Del Rey, with “Calico Christmas”. And Kylie Minogue — last year's winner. This is the 75th Christmas Number One. Who will win? Nobody knows — and the race is still open.")
 f.para("A film is not only a story — it is also English practice. Listen for three things: the catchphrase (the line everybody repeats), the joke (why does the room laugh?), and the ending (happy, sad, or open?). After the film, try to tell the story in five English sentences.", 23.5)
@@ -27,7 +27,7 @@ f.para("And if you stay at home, the same rule works for a series: one episode, 
 f.box("COMING SOON", [
 ("Dec 16 — Avengers: Doomsday opens in cinemas.", "serif", False, INK, 21.5, 1.4),
 ("Dec 18 — Dune: Part Three opens; the Christmas Number One counting week starts.", "serif", False, INK, 21.5, 1.4),
-("Dec 19 — the Strictly final, live on BBC One at 6:30 p.m.", "serif", False, INK, 21.5, 1.4),
+("Dec 19 — Tabby Stoecker and Mark Karmalita won the Strictly final.", "serif", False, INK, 21.5, 1.4),
 ])
 f.gloss("a blockbuster = um filme muito grande e muito popular; a preview = uma sessão antes da estreia; a race = uma competição para ser o primeiro.")
 f.head("A　COMPREHENSION", 25)
@@ -104,13 +104,13 @@ f.title("England Must Win in Adelaide", 32)
 f.byline("By The Lucerna newsroom　Reading level: B1")
 f.para("The third Test starts on Thursday, December 17, at Adelaide Oval — and it is the biggest Test of the series. Australia lead 2–0 after eight-wicket wins in Perth and Brisbane. A draw in Adelaide is enough for Australia to keep the Ashes. England must win to keep the series alive. It is not the final Test — two more follow, in Melbourne and Sydney. England must win in Adelaide — or the Ashes stay in Australia.")
 f.para("Australia's captain is back. Pat Cummins returns to the side after injury. England have made one change: Josh Tongue comes in for Gus Atkinson. Mark Wood is already out of the rest of the series with a knee injury. The Test runs from Thursday, December 17, to Monday, December 21. Fifty thousand fans are expected at Adelaide Oval — and the whole of England will be watching, late at night.")
-f.box("THE THIRD TEST — TO BE FILLED IN", [
-("The third Test is played on December 17–21, after this issue goes to press. The result will be filled in here before printing. 【TO-FILL T4】", "serif", False, INK, 20.5, 1.35),
+f.box("THE THIRD TEST — ASHES KEPT", [
+("Australia won the third Test by 82 runs and kept the Ashes. England, chasing a record 435, were bowled out for 352 on the final day, Monday, December 21. Alex Carey, who made 106 and 72, was player of the match; Travis Head made 170 in Australia’s second innings. Australia lead the series 3–0, with two Tests still to play.", "serif", False, INK, 20.5, 1.35),
 ], tsize=20.5)
 f.para("There is more good news — from Ireland. On Saturday, December 5, the Republic of Ireland women beat Poland 2–0 — 3–0 on aggregate — to qualify for the 2027 Women's World Cup in Brazil. The players paid tribute to Ciara Mageean, the European champion runner, who died last month, aged 34. On Sunday, December 6, Ireland were drawn in Euro 2028 qualifying Group B — against one of Spain or France, plus North Macedonia and Armenia. And on the same day, Alex Dunne became Ireland's first Formula 2 champion, in Abu Dhabi, after his rival crashed on the first lap.")
-f.para("The league does not stop. Matchweek 16 is Saturday, December 19, to Monday, December 21. Arsenal lead the table with 31 points, ahead of Manchester City on 27 and Liverpool on 25, after 14 games. On Saturday, Liverpool play Tottenham at 5:30 p.m. On Sunday, Arsenal play Manchester United at 4:30 p.m. The results will be filled in before printing.")
-f.box("MATCHWEEK 16 — TO BE FILLED IN", [
-("Matchweek 16 is played on December 19–21, after this issue goes to press. The results will be filled in here before printing. 【TO-FILL T5】", "serif", False, INK, 20.5, 1.35),
+f.para("The league does not stop. Matchweek 16 was played from Saturday, December 19, to Monday, December 21. Arsenal lead the table with 37 points after 16 games, six clear of Manchester City on 31, with Brighton third on 30 and Liverpool fourth on 29. The full results are in the box below.")
+f.box("MATCHWEEK 16 — SIX CLEAR", [
+("Arsenal beat Manchester United 3–2 on Sunday, December 20, and spend Christmas six points clear at the top, on 37 points; United are bottom, on 11. Liverpool beat Tottenham 2–1, Manchester City beat Hull 2–1, and Brighton beat Ipswich 4–0 to go third. On Monday, Aston Villa won 2–0 at Chelsea, with two first-half goals from Alysson, and finished with ten men.", "serif", False, INK, 20.5, 1.35),
 ], tsize=20.5)
 f.para("One more date: the World Darts Championship is under way at Alexandra Palace. Page 5 has the darts — and the 19-year-old who wants to win it for the third time in a row.")
 f.box("WHY ADELAIDE?", [
@@ -170,10 +170,10 @@ cy4 = caption(p, ix, 670, CW, "The Ashes urn in the centre of a 1924 newspaper p
 "Western Mail, December 18, 1924 — public domain, via Wikimedia Commons")
 v4 = Flow(p, [(ix, CW)], int(cy4) + 18, 2560, tag="P4-col3")
 v4.box("MATCHWEEK 16", [
-("Sat Dec 19: Liverpool–Tottenham 17:30.", "serif", False, INK, 21.5, 1.42),
-("Sun Dec 20: Arsenal–Man Utd 16:30.", "serif", False, INK, 21.5, 1.42),
-("Table after 14 games: Arsenal 31, Man City 27, Liverpool 25.", "serif", False, INK, 21.5, 1.42),
-("Results to be filled in.", "serif", False, INK, 21.5, 1.42),
+("Sat Dec 19: Liverpool 2–1 Tottenham.", "serif", False, INK, 21.5, 1.42),
+("Sun Dec 20: Arsenal 3–2 Man Utd.", "serif", False, INK, 21.5, 1.42),
+("Table after 16 games: Arsenal 37, Man City 31, Brighton 30.", "serif", False, INK, 21.5, 1.42),
+("Mon Dec 21: Chelsea 0–2 Aston Villa.", "serif", False, INK, 21.5, 1.42),
 ])
 v4.head("ONE SCREEN, TWO SCREENS", 25)
 v4.para("The modern fan watches one game fully and follows the others on a phone. Try it in English: “The score is 1–0.” “Who scored?” “England are winning!” — short sentences, live English.", 22)
