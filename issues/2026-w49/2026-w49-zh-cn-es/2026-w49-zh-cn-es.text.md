@@ -686,7 +686,7 @@ CBA三天连战：辽宁打广东
 
 Redacción Lucerna　Nivel de lectura B1
 
-2026到2027赛季CBA常规赛，10月16日开打，到2027年6月6日结束。新赛季有一个大变化：时隔20多年，恢复升降级制度。
+2026到2027赛季CBA，10月16日开打，到2027年6月6日结束。新赛季有一个大变化：时隔20多年，恢复升降级制度。
 
 12月4日星期五，第9轮：江苏对四川，吉林对辽宁，宁波对同曦，广厦对山东，广东对深圳，新疆对上海。广东和深圳的比赛，晚上8点开始；新疆和上海的比赛，也是晚上8点。
 
@@ -802,9 +802,9 @@ Completa
 
 完成句子
 
-La temporada regular termina el 6 jun. de 2027.
+La temporada termina el 6 jun. de 2027.
 
-CBA常规赛10月16日开打，到2027年6月___日结束。
+CBA赛季10月16日开打，到2027年6月___日结束。
 
 Completa
 
@@ -1918,7 +1918,7 @@ Todas las notas en español　✓ = la tarea de escritura
 
 53. 德比 — débǐ — un derbi, una rivalidad local.
 
-54. 6 — La temporada regular termina el 6 jun. de 2027.
+54. 6 — La temporada termina el 6 jun. de 2027.
 
 55. 178 — 178 km de pistas en Chongli.
 

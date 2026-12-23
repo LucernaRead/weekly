@@ -17,8 +17,8 @@ nativeLabel: "Español"
 exercises: 150
 pages: 8
 pdf: 2026-w49-zh-cn-es.pdf
-pdfBytes: 1495376
-pdfSha256: 5c77c721577a7cf6cb2d41627544e19efdda1a444d22a0a63e9ac0e058933d56
+pdfBytes: 1494026
+pdfSha256: 02a165ac915184ba4d917c2d35dd8a2c6ce8def945ba50c5965e219a4010cea3
 discordThread: "1562312827774042172"
 draft: false
 ---
