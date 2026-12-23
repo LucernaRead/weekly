@@ -126,7 +126,7 @@ p.band("体育　Sport", "Lucerna", "Level B1　CBA三天连战　滑雪季　CB
 f = Flow(p, [(COLX[0], CW), (COLX[1], CW), (COLX[2], CW)], 200, 1180, tag="P4-feature")
 f.title("CBA三天连战：辽宁打广东", 32)
 f.byline("Rédaction Lucerna　Niveau de lecture B1")
-f.para("2026到2027赛季CBA常规赛，10月16日开打，到2027年6月6日结束。新赛季有一个大变化：时隔20多年，恢复升降级制度。")
+f.para("2026到2027赛季CBA，10月16日开打，到2027年6月6日结束。新赛季有一个大变化：时隔20多年，恢复升降级制度。")
 f.para("12月4日星期五，第9轮：江苏对四川，吉林对辽宁，宁波对同曦，广厦对山东，广东对深圳，新疆对上海。广东和深圳的比赛，晚上8点开始；新疆和上海的比赛，也是晚上8点。")
 f.para("12月5日星期六，第9轮：北控对北京，这是京城德比；福建对山西，青岛对广州，浙江对天津，都是晚上7点35分。")
 f.para("12月6日星期日，第10轮：辽宁对广东，晚上7点35分，辽宁主场，是这一轮的焦点战。同一天还有江苏对宁波，广厦对同曦，山东对吉林。")
@@ -214,8 +214,8 @@ e.ex("B1", "完成句子", "广东", "Liaoning reçoit Guangdong le 6 déc.",
     "12月6日，辽宁对___，晚上7点35分。", instr="Compléter", size=20, gap=6)
 e.ex("B1", "完成句子", "德比", "débǐ — un derby, une rivalité locale.",
     "北控对北京，是京城___。", instr="Compléter", size=20, gap=6)
-e.ex("B1", "完成句子", "6", "La saison régulière se termine le 6 juin 2027.",
-    "CBA常规赛10月16日开打，到2027年6月___日结束。", instr="Compléter", size=20, gap=6)
+e.ex("B1", "完成句子", "6", "La saison se termine le 6 juin 2027.",
+    "CBA赛季10月16日开打，到2027年6月___日结束。", instr="Compléter", size=20, gap=6)
 e.ex("B1", "完成句子", "178", "178 km de pistes à Chongli.",
     "崇礼雪道总长___公里。", instr="Compléter", size=20, gap=6)
 e.ex("B1", "完成句子", "20", "Songhua Lake a ouvert le 20 nov.",

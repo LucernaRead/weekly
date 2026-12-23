@@ -17,8 +17,8 @@ nativeLabel: "Français"
 exercises: 150
 pages: 8
 pdf: 2026-w49-zh-cn-fr.pdf
-pdfBytes: 1493914
-pdfSha256: a602fb6744400eac84451bcc0505f4afc9cb0a1c700030e58b7f2b67316c0307
+pdfBytes: 1492572
+pdfSha256: b113ab7883944a064308d2cc7b30a0128b4f08cecd9add198817f21636065e54
 discordThread: "1562312827774042172"
 draft: false
 ---
