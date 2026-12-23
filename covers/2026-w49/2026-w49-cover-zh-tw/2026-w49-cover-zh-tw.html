@@ -1,0 +1,376 @@
+<!doctype html>
+<html lang="zh-tw">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light dark" />
+    <title>Lucerna · 週報</title>
+    <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,600;6..72,700;6..72,800&amp;display=swap" rel="stylesheet" />
+    <style>
+      .lucerna-cover { --lc-bg: #fbfaf6; --lc-ink: #302c28; --lc-body: #3a3631; --lc-muted: #6f675d;
+        --lc-line: #d8d2c4; --lc-olive: #46581f; --lc-plate: #efebe1;
+        background: var(--lc-bg); color: var(--lc-body); padding: 8px 24px 28px;
+        font: 16px/1.55 "Newsreader", Georgia, "Noto Serif SC", "Songti SC", serif; }
+      @media (prefers-color-scheme: dark) {
+        .lucerna-cover { --lc-bg: #16180f; --lc-ink: #ece4cd; --lc-body: #cfc9b6; --lc-muted: #9a957f;
+          --lc-line: #3d3f2c; --lc-olive: #a9bf7d; --lc-plate: #26291a; }
+      }
+      .lucerna-cover * { box-sizing: border-box; }
+      .lucerna-cover .lc-wordmark-block { text-align: center; padding: 18px 0 20px; border-bottom: 2px solid var(--lc-ink); }
+      .lucerna-cover .lc-wordmark { margin: 0; color: var(--lc-ink); font-size: clamp(44px, 7vw, 80px); font-weight: 800; line-height: 1; }
+      .lucerna-cover .lc-wm-small { display: block; margin-top: 10px; font-size: 14px; font-weight: 600;
+        letter-spacing: .34em; text-transform: uppercase; color: var(--lc-olive); }
+      .lucerna-cover .lc-hero { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 28px 32px; padding-top: 24px; }
+      .lucerna-cover .lc-story { min-width: 0; }
+      .lucerna-cover .lc-media { margin: 0 0 12px; }
+      .lucerna-cover .lc-plate { display: flex; align-items: center; justify-content: center; aspect-ratio: 3 / 2;
+        background: var(--lc-plate); border: 1px solid var(--lc-line); }
+      .lucerna-cover .lc-mast { font-style: italic; font-size: 22px; color: var(--lc-ink); }
+      .lucerna-cover figcaption { margin-top: 6px; font-size: 12px; color: var(--lc-muted); }
+      .lucerna-cover h3 { margin: 0 0 8px; color: var(--lc-ink); font-size: 22px; line-height: 1.2; }
+      .lucerna-cover p { margin: 0 0 8px; }
+      .lucerna-cover .lc-teaser { color: var(--lc-muted); font-size: 14.5px; }
+      .lucerna-cover .lc-more { margin: 12px 0 0; padding: 10px 0 0; list-style: none; border-top: 1px solid var(--lc-line); }
+      .lucerna-cover .lc-more li + li { margin-top: 10px; }
+      .lucerna-cover .lc-more h4 { margin: 0 0 2px; color: var(--lc-ink); font-size: 16px; line-height: 1.3; }
+      .lucerna-cover .lc-more p { margin: 0; color: var(--lc-muted); font-size: 14px; }
+      .lucerna-cover .lc-word { margin-top: 12px; padding-top: 8px; border-top: 1px solid var(--lc-line); }
+      .lucerna-cover .lc-term { margin: 0; color: var(--lc-ink); font-size: 20px; font-style: italic; font-weight: 700; }
+      .lucerna-cover .lc-gloss { margin: 0; color: var(--lc-muted); font-size: 14px; }
+      .lucerna-cover .lc-pages { margin: 10px 0 0; padding-left: 1.6em; font-size: 14px; color: var(--lc-muted); }
+    </style>
+  </head>
+  <body data-story-langs="en de fr es it pt nl ru ja ko zh-cn zh-tw">
+    <div class="lucerna-cover">
+      <div class="lc-wordmark-block">
+        <h1 class="lc-wordmark">Lucerna<span class="lc-wm-small">週報</span></h1>
+      </div>
+      <div class="lc-hero">
+      <article class="lc-story">
+        <figure class="lc-media" data-image-slot data-alt="舊照片：1905年巡迴賽期間訓練中的全黑橄欖球隊。">
+          <div class="lc-plate"><span class="lc-mast" lang="en">The Lucerna</span></div>
+          <figcaption>1905年全黑隊的訓練</figcaption>
+        </figure>
+        <h3 lang="en">A First Final at Twickenham</h3>
+        <p class="lc-excerpt" lang="en">On Sunday, November 29, at 4:40 p.m., France play South Africa in the first final of the Nations Championship — rugby's new tournament.</p>
+        <p class="lc-teaser">11月29日週日，法國在特威克納姆迎戰南非，這是首屆決賽。</p>
+        <ul class="lc-more">
+          <li data-page="2"><h4 lang="en">Christmas Markets Open — and Scotland Has Its Day</h4><p>英國各地聖誕市集開張，蘇格蘭在週一過聖安德魯日。</p></li>
+          <li data-page="3"><h4 lang="en">A Van Gogh Sells for £145 Million</h4><p>一幅梵谷畫作以1.45億英鎊成交，創下拍賣紀錄。</p></li>
+          <li data-page="4"><h4 lang="en">Final Weekend at Twickenham — and Two Derbies</h4><p>決賽週末特威克納姆有六場比賽，還有兩場德比戰。</p></li>
+          <li data-page="5"><h4 lang="en">Musicals Week — and the Jungle Final</h4><p>12月5日週六是音樂劇之週，叢林節目迎來決賽。</p></li>
+          <li data-page="6"><h4 lang="en">The Winter Bills: What the Numbers Say</h4><p>能源帳單、通膨和借債：用圖表看英國的冬季數字。</p></li>
+          <li data-page="7"><h4 lang="en">Phrases of the week</h4><p>決賽、紀錄和被動語態，分A2到B2三個級別講。</p></li>
+        </ul>
+        <div class="lc-word" data-page="1"><p class="lc-term" lang="en">final</p><p class="lc-gloss">一項賽事的最後一場：決賽在週日。</p></div>
+        <ol class="lc-pages" start="2">
+          <li lang="en">Life</li>
+          <li lang="en">Culture</li>
+          <li lang="en">Sport</li>
+          <li lang="en">Youth</li>
+          <li lang="en">Deep Read</li>
+          <li lang="en">Language in Hand</li>
+          <li lang="en">Exercises</li>
+        </ol>
+      </article>
+      <article class="lc-story">
+        <figure class="lc-media" data-image-slot data-alt="伊利亞・列賓1888年的畫：聖尼古拉斯救下三個無辜的人。">
+          <div class="lc-plate"><span class="lc-mast" lang="de">Die Lucerna</span></div>
+          <figcaption>列賓畫的聖尼古拉斯，1888年</figcaption>
+        </figure>
+        <h3 lang="de">Nikolaus und zweiter Advent — ein Sonntag, zwei Feste</h3>
+        <p class="lc-excerpt" lang="de">Am Sonntag, dem 6. Dezember, ist Nikolaustag — und zugleich der zweite Advent. Die zweite Kerze brennt auf dem Adventskranz, und die Kinder finden am Morgen Schokolade in ihren Stiefeln.</p>
+        <p class="lc-teaser">12月6日週日，德國的聖尼古拉斯日和將臨期第二支蠟燭同日。</p>
+        <ul class="lc-more">
+          <li data-page="2"><h4 lang="de">Das erste Türchen: Adventskalender, Barbaratag und kalte Tage</h4><p>12月1日週二，將臨期日曆的第一扇小門打開，市集正熱鬧。</p></li>
+          <li data-page="3"><h4 lang="de">Wer war der Nikolaus? Vom Bischof zum Schoko-Nikolaus</h4><p>聖尼古拉斯是誰？從主教到巧克力人像；週五光明節開始。</p></li>
+          <li data-page="4"><h4 lang="de">Revierderby am Nikolaustag — Schalke gegen Dortmund</h4><p>12月6日週日，沙爾克對多特蒙德的魯爾德比，還有盃賽和手球。</p></li>
+          <li data-page="5"><h4 lang="de">Spotify Wrapped kommt — und die Wichtelzeit beginnt</h4><p>12月2日週三，Spotify年度回顧預計到來，秘密聖誕老人季開始。</p></li>
+          <li data-page="6"><h4 lang="de">Der Haushalt 2027: 560,92 Milliarden — und die Stromsteuer?</h4><p>11月27日週五，聯邦議院表決5609.2億歐元的2027年預算。</p></li>
+          <li data-page="7"><h4 lang="de">Sätze der Woche &amp; Fehlerklinik</h4><p>怎麼說聖尼古拉斯、用weil比較和表達看法，分三個級別。</p></li>
+        </ul>
+        <div class="lc-word" data-page="1"><p class="lc-term" lang="de">der Nikolaus</p><p class="lc-gloss">12月6日送禮物的人，孩子在靴子裡找到巧克力。</p></div>
+        <ol class="lc-pages" start="2">
+          <li lang="de">Leben</li>
+          <li lang="de">Kultur</li>
+          <li lang="de">Sport</li>
+          <li lang="de">Jugend</li>
+          <li lang="de">Vertiefung</li>
+          <li lang="de">Sprache</li>
+          <li lang="de">Übungen</li>
+        </ol>
+      </article>
+      <article class="lc-story">
+        <figure class="lc-media" data-image-slot data-alt="尚-法蘭索瓦・米勒1857年的畫：三個女人在田裡拾穗。">
+          <div class="lc-plate"><span class="lc-mast" lang="fr">Le Lucerna</span></div>
+          <figcaption>米勒《拾穗者》，1857年</figcaption>
+        </figure>
+        <h3 lang="fr">Le Téléthon fête ses 40 ans : toute la France donne</h3>
+        <p class="lc-excerpt" lang="fr">Vendredi 4 décembre, le Téléthon commence : la 40e édition, pour la recherche sur les maladies rares.</p>
+        <p class="lc-teaser">12月4日週五，為罕見疾病研究募款的Téléthon第40屆開始。</p>
+        <ul class="lc-more">
+          <li data-page="2"><h4 lang="fr">Lundi 30 novembre : le Cyber Monday, l'hiver, la neige</h4><p>11月30日週一是網路星期一，隨後冬天和雪一起來。</p></li>
+          <li data-page="3"><h4 lang="fr">Lyon s'illumine : la Fête des Lumières</h4><p>12月5日週六晚間7點，里昂燈光節以27件作品開幕。</p></li>
+          <li data-page="4"><h4 lang="fr">Alcaraz roi de Turin, la Ligue 1 enchaîne</h4><p>11月22日週日在杜林，阿爾卡拉斯決賽6比2、7比6戰勝茲韋列夫。</p></li>
+          <li data-page="5"><h4 lang="fr">Samedi 5 décembre : Star Academy, Astérix, et le Cyber Monday</h4><p>12月5日週六晚間9點10分星學院直播，高盧英雄歷險記上映。</p></li>
+          <li data-page="6"><h4 lang="fr">Après le vote du Sénat : la commission mixte paritaire</h4><p>11月18日週三，參議院以201票對124票通過2027年社保預算。</p></li>
+          <li data-page="7"><h4 lang="fr">Les phrases de la semaine</h4><p>近未來式、複合過去式和虛擬式，分三個級別。</p></li>
+        </ul>
+        <div class="lc-word" data-page="1"><p class="lc-term" lang="fr">la solidarité</p><p class="lc-gloss">互相幫助、捐贈：Téléthon時整個法國都在捐。</p></div>
+        <ol class="lc-pages" start="2">
+          <li lang="fr">Vie quotidienne</li>
+          <li lang="fr">Culture</li>
+          <li lang="fr">Sport</li>
+          <li lang="fr">Jeunesse &amp; Musique</li>
+          <li lang="fr">Politique</li>
+          <li lang="fr">Langue en main</li>
+          <li lang="fr">Exercices</li>
+        </ol>
+      </article>
+      <article class="lc-story">
+        <figure class="lc-media" data-image-slot data-alt="編輯部插圖：一只投票箱和一個投票信封。">
+          <div class="lc-plate"><span class="lc-mast" lang="es">La Lucerna</span></div>
+          <figcaption>投票箱和信封，插圖</figcaption>
+        </figure>
+        <h3 lang="es">España votó el 29-N</h3>
+        <p class="lc-excerpt" lang="es">El domingo 29 de noviembre, España votó en elecciones generales anticipadas, de 9:00 a 20:00 en la Península — en Canarias, los colegios cerraron a las 19:00.</p>
+        <p class="lc-teaser">11月29日週日，西班牙提前大選，人民黨贏得132席。</p>
+        <ul class="lc-more">
+          <li data-page="2"><h4 lang="es">La semana, día a día: del lunes 30 al domingo 6</h4><p>11月30日週一是網路星期一，週二國王盃第二輪開始。</p></li>
+          <li data-page="3"><h4 lang="es">El Teatro Real, otra vez el mejor teatro de ópera del mundo</h4><p>11月21日週六在維也納，馬德里皇家劇院再次當選世界最佳歌劇院。</p></li>
+          <li data-page="4"><h4 lang="es">La jornada 15: San Mamés espera al Real Madrid</h4><p>12月6日週日下午4點15分，畢爾巴鄂競技在聖馬梅斯迎戰皇家馬德里。</p></li>
+          <li data-page="5"><h4 lang="es">En TikTok mandan el #gta6 y un hombro</h4><p>本週西班牙TikTok上，#gta6七天播放7.486億次。</p></li>
+          <li data-page="6"><h4 lang="es">Leer el resultado del 29-N: votos, escaños y pactos</h4><p>29日週日晚間8點投票所關閉，隨後逐省計票。</p></li>
+          <li data-page="7"><h4 lang="es">Tres niveles, tres herramientas</h4><p>現在完成式、兩種過去式和虛擬式，分三個級別。</p></li>
+        </ul>
+        <div class="lc-word" data-page="1"><p class="lc-term" lang="es">el puente</p><p class="lc-gloss">連著放假的日子：12月5日週六到8日週二。</p></div>
+        <ol class="lc-pages" start="2">
+          <li lang="es">Vida</li>
+          <li lang="es">Cultura</li>
+          <li lang="es">Deporte</li>
+          <li lang="es">Juventud</li>
+          <li lang="es">A fondo</li>
+          <li lang="es">Lengua</li>
+          <li lang="es">Ejercicios</li>
+        </ol>
+      </article>
+      <article class="lc-story">
+        <figure class="lc-media" data-image-slot data-alt="從上方看的足球場，球場在正中間。">
+          <div class="lc-plate"><span class="lc-mast" lang="it">La Lucerna</span></div>
+          <figcaption>從上方看一座足球場</figcaption>
+        </figure>
+        <h3 lang="it">Stasera a Belfast: l'Italia conosce le avversarie</h3>
+        <p class="lc-excerpt" lang="it">Domenica 6 dicembre, alle 18, a Belfast, l'Italia scopre le avversarie: è il sorteggio delle qualificazioni a Euro 2028.</p>
+        <p class="lc-teaser">12月6日週日晚間6點在貝爾法斯特，義大利揭曉2028歐洲盃預選賽分組。</p>
+        <ul class="lc-more">
+          <li data-page="2"><h4 lang="it">Il ponte dell'Immacolata: quattro giorni di mercatini</h4><p>12月8日週二是節日，連休四天，聖誕市集已經開張。</p></li>
+          <li data-page="3"><h4 lang="it">BookCity, una settimana dopo: i libri restano</h4><p>11月23到29日在米蘭，書城活動在443個場地辦了1360場。</p></li>
+          <li data-page="4"><h4 lang="it">La 12ª giornata: gol, rimonte e la Lazio in vetta</h4><p>第12輪，拉齊奧32分領跑，亞特蘭大對國際米蘭4比4。</p></li>
+          <li data-page="5"><h4 lang="it">Sanremo Giovani: sei finalisti, un posto tra i Big</h4><p>11月21日週六公布聖雷莫新聲六強，決賽在12月11日。</p></li>
+          <li data-page="6"><h4 lang="it">La manovra: la settimana delle decisioni</h4><p>預算法案約6600條修正案，最終通過期限是12月29日。</p></li>
+          <li data-page="7"><h4 lang="it">Tre livelli, tre strumenti</h4><p>簡單未來式、虛擬式和條件式，分三個級別。</p></li>
+        </ul>
+        <div class="lc-word" data-page="1"><p class="lc-term" lang="it">il sorteggio</p><p class="lc-gloss">抽籤：決定誰和誰比賽。</p></div>
+        <ol class="lc-pages" start="2">
+          <li lang="it">Vita</li>
+          <li lang="it">Cultura</li>
+          <li lang="it">Sport</li>
+          <li lang="it">Giovani</li>
+          <li lang="it">Approfondimento</li>
+          <li lang="it">Lingua</li>
+          <li lang="it">Valutazione</li>
+        </ol>
+      </article>
+      <article class="lc-story">
+        <figure class="lc-media" data-image-slot data-alt="巴西利亞馬內・加林查球場的照片，週日的巴西盃決賽在這裡。">
+          <div class="lc-plate"><span class="lc-mast" lang="pt">A Lucerna</span></div>
+          <figcaption>巴西利亞的馬內・加林查球場</figcaption>
+        </figure>
+        <h3 lang="pt">Flamengo é campeão brasileiro: o décimo título</h3>
+        <p class="lc-excerpt" lang="pt">No sábado, 21 de novembro, o Flamengo empatou com o Palmeiras por 1 a 1, no Nubank Parque, em São Paulo — e é o campeão brasileiro de 2026.</p>
+        <p class="lc-teaser">11月21日週六在聖保羅，弗拉門戈1比1戰平，奪得第十冠。</p>
+        <ul class="lc-more">
+          <li data-page="2"><h4 lang="pt">Segunda, 30 de novembro: Cyber Monday e o 13º</h4><p>11月30日週一是網路星期一，第十三薪首期也入帳。</p></li>
+          <li data-page="3"><h4 lang="pt">Dia Nacional do Samba: 2 de dezembro</h4><p>12月2日週三是全國森巴日，聖保羅有65多場免費演出。</p></li>
+          <li data-page="4"><h4 lang="pt">Boca é campeão da Sul-Americana: 2 a 0 no Atlético-MG</h4><p>21日週六在巴蘭基亞，博卡2比0贏下米內羅競技，奪得南美盃。</p></li>
+          <li data-page="5"><h4 lang="pt">GTA VI chegou — e a Fuvest é no domingo</h4><p>11月19日週四GTA VI發售，12月6日週日是Fuvest第二階段。</p></li>
+          <li data-page="6"><h4 lang="pt">IBGE: 55,1% dos trabalhadores, 30,7% dos gerentes</h4><p>11月18日週三IBGE公布：黑人和混血占工人的55.1%。</p></li>
+          <li data-page="7"><h4 lang="pt">Três níveis, três ferramentas</h4><p>網路星期一的詞、過去式和未來虛擬式，分三個級別。</p></li>
+        </ul>
+        <div class="lc-word" data-page="1"><p class="lc-term" lang="pt">o título</p><p class="lc-gloss">冠軍的頭銜，弗拉門戈這是第十個。</p></div>
+        <ol class="lc-pages" start="2">
+          <li lang="pt">Vida</li>
+          <li lang="pt">Cultura</li>
+          <li lang="pt">Esporte</li>
+          <li lang="pt">Jovens</li>
+          <li lang="pt">Aprofundamento</li>
+          <li lang="pt">Língua</li>
+          <li lang="pt">Avaliação</li>
+        </ol>
+      </article>
+      <article class="lc-story">
+        <figure class="lc-media" data-image-slot data-alt="舊照片：聖尼古拉斯騎馬穿過阿姆斯特丹。">
+          <div class="lc-plate"><span class="lc-mast" lang="nl">De Lucerna</span></div>
+          <figcaption>騎馬的聖尼古拉斯，舊照片</figcaption>
+        </figure>
+        <h3 lang="nl">Zaterdag is het pakjesavond!</h3>
+        <p class="lc-excerpt" lang="nl">Op zaterdag 5 december is het pakjesavond: de avond met de grote cadeaus. Kinderen zetten hun schoen bij de deur, met een wortel voor het paard Ozosnel en een verlanglijstje erin.</p>
+        <p class="lc-teaser">12月5日週六在荷蘭是收禮夜，大禮物都在這一晚送。</p>
+        <ul class="lc-more">
+          <li data-page="2"><h4 lang="nl">Van Sinterklaas naar Kerstmis: de lichten gaan aan</h4><p>12月6日週日聖尼古拉斯離開，聖誕燈光和市集開始。</p></li>
+          <li data-page="3"><h4 lang="nl">Sinterklaasliedjes in de hitlijst</h4><p>第47週的單曲榜單上，聖尼古拉斯歌曲Pepernoot排在第41位，Pietengym新進第57位。</p></li>
+          <li data-page="4"><h4 lang="nl">Speelronde 15 en schaatsen in Thialf</h4><p>12月4到6日第15輪，海倫芬Thialf有速度滑冰世界盃。</p></li>
+          <li data-page="5"><h4 lang="nl">Stemmen voor de Top 2000 — en de laatste surprise</h4><p>11月30日週一，NPO Radio 2的Top 2000投票週開始。</p></li>
+          <li data-page="6"><h4 lang="nl">Kan het kabinet-Jetten blijven?</h4><p>11月12日海牙出現危機，16日信任恢復。</p></li>
+          <li data-page="7"><h4 lang="nl">Drie niveaus, drie gereedschappen</h4><p>收禮夜的詞、完成式和als句，分三個級別。</p></li>
+        </ul>
+        <div class="lc-word" data-page="1"><p class="lc-term" lang="nl">pakjesavond</p><p class="lc-gloss">12月5日晚，大禮物和一首詩一起到。</p></div>
+        <ol class="lc-pages" start="2">
+          <li lang="nl">Leven</li>
+          <li lang="nl">Cultuur</li>
+          <li lang="nl">Sport</li>
+          <li lang="nl">Jongeren</li>
+          <li lang="nl">Verdieping</li>
+          <li lang="nl">Taal</li>
+          <li lang="nl">Toets</li>
+        </ol>
+      </article>
+      <article class="lc-story">
+        <figure class="lc-media" data-image-slot data-alt="莫斯科瓦西里耶夫斯基斜坡上雪中的聖瓦西里大教堂。">
+          <div class="lc-plate"><span class="lc-mast" lang="ru">Lucerna</span></div>
+          <figcaption>雪中的聖瓦西里大教堂</figcaption>
+        </figure>
+        <h3 lang="ru">Первый мороз — минус 5, а катки уже открыты</h3>
+        <p class="lc-excerpt" lang="ru">1 декабря в Москве начинается зима: стартует третий сезон городского проекта «Зима в Москве» — больше 500 площадок: катки, лыжни, горки, павильоны и ярмарки.</p>
+        <p class="lc-teaser">12月1日莫斯科入冬，500多處場地，溜冰場已經開放。</p>
+        <ul class="lc-more">
+          <li data-page="2"><h4 lang="ru">Катки Москвы: куда пойти на коньках</h4><p>11月24日，莫斯科最大的溜冰場在全俄展覽中心開放，2萬多平方公尺。</p></li>
+          <li data-page="3"><h4 lang="ru">GTA VI вышла: 13 лет ожидания</h4><p>11月19日，等了13年的GTA VI發售，只有PS5和Xbox版。</p></li>
+          <li data-page="4"><h4 lang="ru">15-й тур: «Рубин» обыграл «Зенит» 3:1</h4><p>11月20到22日第15輪，喀山紅寶石3比1贏澤尼特，迪納摩領跑。</p></li>
+          <li data-page="5"><h4 lang="ru">GTA VI: первая неделя после релиза</h4><p>GTA VI發售第一週：迷因、找PS5和罪惡都市直播。</p></li>
+          <li data-page="6"><h4 lang="ru">Зима, хоккей и Новый год</h4><p>12月1日是全俄冰球日，12月5日是志工日。</p></li>
+          <li data-page="7"><h4 lang="ru">Три уровня, три темы</h4><p>溜冰場的詞、電影和遊戲的詞，分三個級別。</p></li>
+        </ul>
+        <div class="lc-word" data-page="1"><p class="lc-term" lang="ru">каток</p><p class="lc-gloss">溜冰的冰場：去溜冰場吧！</p></div>
+        <ol class="lc-pages" start="2">
+          <li lang="ru">Жизнь</li>
+          <li lang="ru">Культура</li>
+          <li lang="ru">Спорт</li>
+          <li lang="ru">Молодёжь</li>
+          <li lang="ru">Большой разбор</li>
+          <li lang="ru">Язык</li>
+          <li lang="ru">Тест и ответы</li>
+        </ol>
+      </article>
+      <article class="lc-story">
+        <figure class="lc-media" data-image-slot data-alt="歌川廣重的浮世繪：紅葉樹下的人們。">
+          <div class="lc-plate"><span class="lc-mast" lang="ja">Lucerna</span></div>
+          <figcaption>廣重的浮世繪，紅葉</figcaption>
+        </figure>
+        <h3 lang="ja">大の里、13勝2敗で優勝</h3>
+        <p class="lc-excerpt" lang="ja">大の里は、13勝2敗で優勝しました。11月22日（日よう日）の千秋楽です。結びの一番で、豊昇龍に押し出しで勝ちました。若元春と13勝2敗で並びました。優勝決定戦で、若元春に渡し込みで勝ちました。</p>
+        <p class="lc-teaser">11月22日週日，大之里在九州場所13勝2負奪冠，橫綱首次連霸。</p>
+        <ul class="lc-more">
+          <li data-page="2"><h4 lang="ja">12月は、ボーナスの月</h4><p>冬季獎金12月發放，國家公務員是12月10日週四。</p></li>
+          <li data-page="3"><h4 lang="ja">歌の祭典、12月2日</h4><p>12月2日週三，第55屆FNS歌謠祭晚間6點半直播。</p></li>
+          <li data-page="4"><h4 lang="ja">大の里、横綱で初連覇</h4><p>11月22日週日在福岡，大之里13勝2負奪冠。</p></li>
+          <li data-page="5"><h4 lang="ja">M-1、準決勝は3日</h4><p>12月3日週四，M-1準決賽在東京舉行，全國98家影院直播。</p></li>
+          <li data-page="6"><h4 lang="ja">Jリーグ、カレンダーの革命</h4><p>2026至27賽季起，J聯賽改為秋天開始、春天結束。</p></li>
+          <li data-page="7"><h4 lang="ja">三つのレベル、三つのテーマ</h4><p>獎金和流行語的說法，分三個級別。</p></li>
+        </ul>
+        <div class="lc-word" data-page="1"><p class="lc-term" lang="ja">連覇</p><p class="lc-gloss">連續兩次奪冠，大之里以橫綱身分首次連霸。</p></div>
+        <ol class="lc-pages" start="2">
+          <li lang="ja">生活</li>
+          <li lang="ja">文化</li>
+          <li lang="ja">スポーツ</li>
+          <li lang="ja">若者・エンタメ</li>
+          <li lang="ja">深読み</li>
+          <li lang="ja">ことば</li>
+          <li lang="ja">テストと答え</li>
+        </ol>
+      </article>
+      <article class="lc-story">
+        <figure class="lc-media" data-image-slot data-alt="2013年3月拍的龍平度假村滑雪場照片。">
+          <div class="lc-plate"><span class="lc-mast" lang="ko">Lucerna</span></div>
+          <figcaption>龍平滑雪場，2013年</figcaption>
+        </figure>
+        <h3 lang="ko">K리그 최종전 — 12월 5일과 6일, 순위가 정해져요</h3>
+        <p class="lc-excerpt" lang="ko">11월 30일 월요일부터 12월 6일 일요일까지, 이번 주는 12월 첫 주예요. 월요일 11월 30일은 서울 김장 적기예요. 화요일 12월 1일 오후 5시에는 수능 정답이 확정돼요. 토요일과 일요일에는 K리그 최종전이 열려요. 바쁜 한 주예요.</p>
+        <p class="lc-teaser">12月5日和6日K聯賽決賽定排名，首爾泡菜最佳時機是30日。</p>
+        <ul class="lc-more">
+          <li data-page="2"><h4 lang="ko">김장철 실전 — 날짜와 가격, 할인을 확인해요</h4><p>首爾泡菜最佳時機11月30日，白菜比去年便宜23.5%。</p></li>
+          <li data-page="3"><h4 lang="ko">12월의 서울 — 백화점 크리스마스와 언폴드엑스</h4><p>12月的首爾：百貨店聖誕燈光，11月26日起還有Unfold X。</p></li>
+          <li data-page="4"><h4 lang="ko">K리그 최종전 — 12월 5일과 6일, 순위가 정해져요</h4><p>5日週六Final B，6日週日Final A，每天14點三場同時開球。</p></li>
+          <li data-page="5"><h4 lang="ko">12월 5일과 6일 — AAA가 열려요, 가오슝에서</h4><p>12月5日和6日在高雄辦AAA，約10萬座位售罄。</p></li>
+          <li data-page="6"><h4 lang="ko">김장 적기는 왜 늦어져요? — 따뜻해지는 겨울</h4><p>首爾泡菜最佳時機一百年裡晚了五天，到11月30日。</p></li>
+          <li data-page="7"><h4 lang="ko">세 가지 레벨, 세 가지 주제</h4><p>聖誕詞語、倒數天數和考試結果的說法，分三個級別。</p></li>
+        </ul>
+        <div class="lc-word" data-page="1"><p class="lc-term" lang="ko">최종전</p><p class="lc-gloss">聯賽的最後一場：12月6日有決賽。</p></div>
+        <ol class="lc-pages" start="2">
+          <li lang="ko">생활</li>
+          <li lang="ko">문화</li>
+          <li lang="ko">스포츠</li>
+          <li lang="ko">청년</li>
+          <li lang="ko">깊이 읽기</li>
+          <li lang="ko">말 공부</li>
+          <li lang="ko">시험과 답</li>
+        </ol>
+      </article>
+      <article class="lc-story">
+        <figure class="lc-media" data-image-slot data-alt="雅各布・凡・雷斯達爾的畫：雪後的樹林。">
+          <div class="lc-plate"><span class="lc-mast" lang="zh-cn">Lucerna</span></div>
+          <figcaption>雪後的樹林，雷斯達爾畫作</figcaption>
+        </figure>
+        <h3 lang="zh-cn">冬天冷不冷？冷空气一股接一股</h3>
+        <p class="lc-excerpt" lang="zh-cn">冬天到底冷不冷？这是上期留下的问题。气象部门说：2026年到2027年的冬天，全国气温总体偏高，可是寒潮来得比往年多一点，冷一阵、暖一阵，变化很大。</p>
+        <p class="lc-teaser">這個冬天整體偏暖，可是寒潮偏多，冷一陣暖一陣。</p>
+        <ul class="lc-more">
+          <li data-page="2"><h4 lang="zh-cn">流感季来了，怎么防？</h4><p>流感季從11月到3月，甲流裡H3N2占67.2%。</p></li>
+          <li data-page="3"><h4 lang="zh-cn">大圣回来了：真假美猴王来了</h4><p>12月5日週六，動畫電影真假美猴王全國上映。</p></li>
+          <li data-page="4"><h4 lang="zh-cn">CBA三天连战：辽宁打广东</h4><p>12月6日週日晚間7點35分，CBA遼寧主場打廣東。</p></li>
+          <li data-page="5"><h4 lang="zh-cn">12月12日考四六级，准考证先打出来</h4><p>12月12日週六上午考四級，下午考六級。</p></li>
+          <li data-page="6"><h4 lang="zh-cn">总体偏暖，寒潮略偏多：怎么同时成立？</h4><p>整體偏暖、寒潮略偏多，是平均數和極端事件的區別。</p></li>
+          <li data-page="7"><h4 lang="zh-cn">三个级别，三个主题</h4><p>冬天詞語、量詞和讀預報，分三個級別。</p></li>
+        </ul>
+        <div class="lc-word" data-page="1"><p class="lc-term" lang="zh-cn">寒潮</p><p class="lc-gloss">寒潮來了，氣溫一下子降下來。</p></div>
+        <ol class="lc-pages" start="2">
+          <li lang="zh-cn">生活</li>
+          <li lang="zh-cn">文化</li>
+          <li lang="zh-cn">体育</li>
+          <li lang="zh-cn">青年</li>
+          <li lang="zh-cn">深读</li>
+          <li lang="zh-cn">词语</li>
+          <li lang="zh-cn">测验与答案</li>
+        </ol>
+      </article>
+      <article class="lc-story">
+        <figure class="lc-media" data-image-slot data-alt="台北流行音樂中心的金馬獎頒獎之夜。">
+          <div class="lc-plate"><span class="lc-mast" lang="zh-tw">Lucerna</span></div>
+          <figcaption>台北金馬獎之夜</figcaption>
+        </figure>
+        <h3 lang="zh-tw">金馬獎得獎名單出爐！</h3>
+        <p class="lc-excerpt" lang="zh-tw">第63屆金馬獎頒獎典禮在11月22日（週日）晚上舉行，地點在台北流行音樂中心，主題是「再見江湖」，主持人是香港演員柯煒林。</p>
+        <p class="lc-teaser">11月22日週日在台北，金馬獎最佳劇情片是《善男信女》。</p>
+        <ul class="lc-more">
+          <li data-page="2"><h4 lang="zh-tw">冬天真的來了</h4><p>11月22日週日清晨，新竹縣關西鎮平地最低6.6度。</p></li>
+          <li data-page="3"><h4 lang="zh-tw">金馬得獎片進戲院</h4><p>頒獎後得獎片進戲院，最佳劇情片11月20日已上映。</p></li>
+          <li data-page="4"><h4 lang="zh-tw">TPBL本週四場，國王主場雙戰</h4><p>本週TPBL四場，新北國王週三和週五主場。</p></li>
+          <li data-page="5"><h4 lang="zh-tw">12月4日開幕</h4><p>12月4到6日在香港，Clockenflap音樂節連開三天。</p></li>
+          <li data-page="6"><h4 lang="zh-tw">12月5日星期六，一天八件大事</h4><p>12月5日週六，台北和香港一天八件大事。</p></li>
+          <li data-page="7"><h4 lang="zh-tw">語言聚焦　三個級別　三個主題</h4><p>聖誕市集的詞，分三個級別。</p></li>
+        </ul>
+        <div class="lc-word" data-page="1"><p class="lc-term" lang="zh-tw">首封</p><p class="lc-gloss">第一次拿下最高獎：首封影帝、首封影后。</p></div>
+        <ol class="lc-pages" start="2">
+          <li lang="zh-tw">生活</li>
+          <li lang="zh-tw">文化</li>
+          <li lang="zh-tw">體育</li>
+          <li lang="zh-tw">青年</li>
+          <li lang="zh-tw">深讀</li>
+          <li lang="zh-tw">語言</li>
+          <li lang="zh-tw">測驗與答案</li>
+        </ol>
+      </article>
+      </div>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,376 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light dark" />
+    <title>The Lucerna · Weekly</title>
+    <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,600;6..72,700;6..72,800&amp;display=swap" rel="stylesheet" />
+    <style>
+      .lucerna-cover { --lc-bg: #fbfaf6; --lc-ink: #302c28; --lc-body: #3a3631; --lc-muted: #6f675d;
+        --lc-line: #d8d2c4; --lc-olive: #46581f; --lc-plate: #efebe1;
+        background: var(--lc-bg); color: var(--lc-body); padding: 8px 24px 28px;
+        font: 16px/1.55 "Newsreader", Georgia, "Noto Serif SC", "Songti SC", serif; }
+      @media (prefers-color-scheme: dark) {
+        .lucerna-cover { --lc-bg: #16180f; --lc-ink: #ece4cd; --lc-body: #cfc9b6; --lc-muted: #9a957f;
+          --lc-line: #3d3f2c; --lc-olive: #a9bf7d; --lc-plate: #26291a; }
+      }
+      .lucerna-cover * { box-sizing: border-box; }
+      .lucerna-cover .lc-wordmark-block { text-align: center; padding: 18px 0 20px; border-bottom: 2px solid var(--lc-ink); }
+      .lucerna-cover .lc-wordmark { margin: 0; color: var(--lc-ink); font-size: clamp(44px, 7vw, 80px); font-weight: 800; line-height: 1; }
+      .lucerna-cover .lc-wm-small { display: block; margin-top: 10px; font-size: 14px; font-weight: 600;
+        letter-spacing: .34em; text-transform: uppercase; color: var(--lc-olive); }
+      .lucerna-cover .lc-hero { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 28px 32px; padding-top: 24px; }
+      .lucerna-cover .lc-story { min-width: 0; }
+      .lucerna-cover .lc-media { margin: 0 0 12px; }
+      .lucerna-cover .lc-plate { display: flex; align-items: center; justify-content: center; aspect-ratio: 3 / 2;
+        background: var(--lc-plate); border: 1px solid var(--lc-line); }
+      .lucerna-cover .lc-mast { font-style: italic; font-size: 22px; color: var(--lc-ink); }
+      .lucerna-cover figcaption { margin-top: 6px; font-size: 12px; color: var(--lc-muted); }
+      .lucerna-cover h3 { margin: 0 0 8px; color: var(--lc-ink); font-size: 22px; line-height: 1.2; }
+      .lucerna-cover p { margin: 0 0 8px; }
+      .lucerna-cover .lc-teaser { color: var(--lc-muted); font-size: 14.5px; }
+      .lucerna-cover .lc-more { margin: 12px 0 0; padding: 10px 0 0; list-style: none; border-top: 1px solid var(--lc-line); }
+      .lucerna-cover .lc-more li + li { margin-top: 10px; }
+      .lucerna-cover .lc-more h4 { margin: 0 0 2px; color: var(--lc-ink); font-size: 16px; line-height: 1.3; }
+      .lucerna-cover .lc-more p { margin: 0; color: var(--lc-muted); font-size: 14px; }
+      .lucerna-cover .lc-word { margin-top: 12px; padding-top: 8px; border-top: 1px solid var(--lc-line); }
+      .lucerna-cover .lc-term { margin: 0; color: var(--lc-ink); font-size: 20px; font-style: italic; font-weight: 700; }
+      .lucerna-cover .lc-gloss { margin: 0; color: var(--lc-muted); font-size: 14px; }
+      .lucerna-cover .lc-pages { margin: 10px 0 0; padding-left: 1.6em; font-size: 14px; color: var(--lc-muted); }
+    </style>
+  </head>
+  <body data-story-langs="en de fr es it pt nl ru ja ko zh-cn zh-tw">
+    <div class="lucerna-cover">
+      <div class="lc-wordmark-block">
+        <h1 class="lc-wordmark">The Lucerna<span class="lc-wm-small">Weekly</span></h1>
+      </div>
+      <div class="lc-hero">
+      <article class="lc-story">
+        <figure class="lc-media" data-image-slot data-alt="Old photograph of the All Blacks rugby team training on their 1905 tour.">
+          <div class="lc-plate"><span class="lc-mast" lang="en">The Lucerna</span></div>
+          <figcaption>All Blacks training, 1905</figcaption>
+        </figure>
+        <h3 lang="en">A First Final at Twickenham</h3>
+        <p class="lc-excerpt" lang="en">On Sunday, November 29, at 4:40 p.m., France play South Africa in the first final of the Nations Championship — rugby's new tournament.</p>
+        <p class="lc-teaser">Sunday 29 November, Twickenham: France v South Africa, first Nations final.</p>
+        <ul class="lc-more">
+          <li data-page="2"><h4 lang="en">Christmas Markets Open — and Scotland Has Its Day</h4><p>Christmas markets open across Britain; Scotland marks St Andrew's Day on Monday 30th.</p></li>
+          <li data-page="3"><h4 lang="en">A Van Gogh Sells for £145 Million</h4><p>A Van Gogh painting sells for £145 million, a record price at auction.</p></li>
+          <li data-page="4"><h4 lang="en">Final Weekend at Twickenham — and Two Derbies</h4><p>Six games at Twickenham over the final weekend, plus two derbies.</p></li>
+          <li data-page="5"><h4 lang="en">Musicals Week — and the Jungle Final</h4><p>Strictly's Musicals Week on Saturday 5th; the jungle camp reaches its final.</p></li>
+          <li data-page="6"><h4 lang="en">The Winter Bills: What the Numbers Say</h4><p>Energy bills, inflation and borrowing: Britain's winter numbers in a chart.</p></li>
+          <li data-page="7"><h4 lang="en">Phrases of the week</h4><p>Final, record and the passive, in three levels from A2 to B2.</p></li>
+        </ul>
+        <div class="lc-word" data-page="1"><p class="lc-term" lang="en">final</p><p class="lc-gloss">the last game of a competition: “The final is on Sunday.”</p></div>
+        <ol class="lc-pages" start="2">
+          <li lang="en">Life</li>
+          <li lang="en">Culture</li>
+          <li lang="en">Sport</li>
+          <li lang="en">Youth</li>
+          <li lang="en">Deep Read</li>
+          <li lang="en">Language in Hand</li>
+          <li lang="en">Exercises</li>
+        </ol>
+      </article>
+      <article class="lc-story">
+        <figure class="lc-media" data-image-slot data-alt="Ilya Repin's 1888 painting of St Nicholas saving three innocent men.">
+          <div class="lc-plate"><span class="lc-mast" lang="de">Die Lucerna</span></div>
+          <figcaption>St Nicholas, Repin, 1888</figcaption>
+        </figure>
+        <h3 lang="de">Nikolaus und zweiter Advent — ein Sonntag, zwei Feste</h3>
+        <p class="lc-excerpt" lang="de">Am Sonntag, dem 6. Dezember, ist Nikolaustag — und zugleich der zweite Advent. Die zweite Kerze brennt auf dem Adventskranz, und die Kinder finden am Morgen Schokolade in ihren Stiefeln.</p>
+        <p class="lc-teaser">Sunday 6 December in Germany: St Nicholas' Day and the second Advent candle together.</p>
+        <ul class="lc-more">
+          <li data-page="2"><h4 lang="de">Das erste Türchen: Adventskalender, Barbaratag und kalte Tage</h4><p>Tuesday 1 December: the first Advent calendar door opens; markets in full swing.</p></li>
+          <li data-page="3"><h4 lang="de">Wer war der Nikolaus? Vom Bischof zum Schoko-Nikolaus</h4><p>Who was St Nicholas? From bishop to chocolate figure; Hanukkah begins Friday.</p></li>
+          <li data-page="4"><h4 lang="de">Revierderby am Nikolaustag — Schalke gegen Dortmund</h4><p>Sunday 6 December: Schalke against Dortmund in the Ruhr derby; cup and handball too.</p></li>
+          <li data-page="5"><h4 lang="de">Spotify Wrapped kommt — und die Wichtelzeit beginnt</h4><p>Wednesday 2 December: Spotify Wrapped is expected; Secret Santa season begins.</p></li>
+          <li data-page="6"><h4 lang="de">Der Haushalt 2027: 560,92 Milliarden — und die Stromsteuer?</h4><p>Friday 27 November: the Bundestag votes on the 2027 budget, €560.92 billion.</p></li>
+          <li data-page="7"><h4 lang="de">Sätze der Woche &amp; Fehlerklinik</h4><p>Saying Nikolaus, comparisons with weil, and opinions, in three levels.</p></li>
+        </ul>
+        <div class="lc-word" data-page="1"><p class="lc-term" lang="de">der Nikolaus</p><p class="lc-gloss">the gift-bringer of 6 December; children find chocolate in their boots.</p></div>
+        <ol class="lc-pages" start="2">
+          <li lang="de">Leben</li>
+          <li lang="de">Kultur</li>
+          <li lang="de">Sport</li>
+          <li lang="de">Jugend</li>
+          <li lang="de">Vertiefung</li>
+          <li lang="de">Sprache</li>
+          <li lang="de">Übungen</li>
+        </ol>
+      </article>
+      <article class="lc-story">
+        <figure class="lc-media" data-image-slot data-alt="Jean-François Millet's 1857 painting of three women gleaning in a field.">
+          <div class="lc-plate"><span class="lc-mast" lang="fr">Le Lucerna</span></div>
+          <figcaption>Millet, The Gleaners, 1857</figcaption>
+        </figure>
+        <h3 lang="fr">Le Téléthon fête ses 40 ans : toute la France donne</h3>
+        <p class="lc-excerpt" lang="fr">Vendredi 4 décembre, le Téléthon commence : la 40e édition, pour la recherche sur les maladies rares.</p>
+        <p class="lc-teaser">Friday 4 December: the Téléthon begins, its 40th edition for rare-disease research.</p>
+        <ul class="lc-more">
+          <li data-page="2"><h4 lang="fr">Lundi 30 novembre : le Cyber Monday, l'hiver, la neige</h4><p>Monday 30 November: Cyber Monday online, then winter and snow arrive.</p></li>
+          <li data-page="3"><h4 lang="fr">Lyon s'illumine : la Fête des Lumières</h4><p>Saturday 5 December at 7 p.m.: Lyon's Festival of Lights opens with 27 works.</p></li>
+          <li data-page="4"><h4 lang="fr">Alcaraz roi de Turin, la Ligue 1 enchaîne</h4><p>Sunday 22 November in Turin: Alcaraz beats Zverev 6-2, 7-6 in the final.</p></li>
+          <li data-page="5"><h4 lang="fr">Samedi 5 décembre : Star Academy, Astérix, et le Cyber Monday</h4><p>Saturday 5 December at 9:10 p.m.: Star Academy live; Astérix in cinemas.</p></li>
+          <li data-page="6"><h4 lang="fr">Après le vote du Sénat : la commission mixte paritaire</h4><p>Wednesday 18 November: the Senate adopts the 2027 social security budget, 201 to 124.</p></li>
+          <li data-page="7"><h4 lang="fr">Les phrases de la semaine</h4><p>Near future, past tense and the subjunctive, in three levels.</p></li>
+        </ul>
+        <div class="lc-word" data-page="1"><p class="lc-term" lang="fr">la solidarité</p><p class="lc-gloss">helping each other, giving: at the Téléthon, all France gives.</p></div>
+        <ol class="lc-pages" start="2">
+          <li lang="fr">Vie quotidienne</li>
+          <li lang="fr">Culture</li>
+          <li lang="fr">Sport</li>
+          <li lang="fr">Jeunesse &amp; Musique</li>
+          <li lang="fr">Politique</li>
+          <li lang="fr">Langue en main</li>
+          <li lang="fr">Exercices</li>
+        </ol>
+      </article>
+      <article class="lc-story">
+        <figure class="lc-media" data-image-slot data-alt="Editorial illustration of a ballot box and an envelope for voting.">
+          <div class="lc-plate"><span class="lc-mast" lang="es">La Lucerna</span></div>
+          <figcaption>Ballot box and envelope</figcaption>
+        </figure>
+        <h3 lang="es">España votó el 29-N</h3>
+        <p class="lc-excerpt" lang="es">El domingo 29 de noviembre, España votó en elecciones generales anticipadas, de 9:00 a 20:00 en la Península — en Canarias, los colegios cerraron a las 19:00.</p>
+        <p class="lc-teaser">Sunday 29 November: Spain voted in early general elections; the PP won 132 seats.</p>
+        <ul class="lc-more">
+          <li data-page="2"><h4 lang="es">La semana, día a día: del lunes 30 al domingo 6</h4><p>Monday 30 November is Cyber Monday; Tuesday the King's Cup second round begins.</p></li>
+          <li data-page="3"><h4 lang="es">El Teatro Real, otra vez el mejor teatro de ópera del mundo</h4><p>Saturday 21 November in Vienna: Madrid's Teatro Real is again the world's best opera house.</p></li>
+          <li data-page="4"><h4 lang="es">La jornada 15: San Mamés espera al Real Madrid</h4><p>Sunday 6 December at 4:15 p.m.: Athletic host Real Madrid at San Mamés.</p></li>
+          <li data-page="5"><h4 lang="es">En TikTok mandan el #gta6 y un hombro</h4><p>On Spanish TikTok this week: #gta6, with 748.6 million views in seven days.</p></li>
+          <li data-page="6"><h4 lang="es">Leer el resultado del 29-N: votos, escaños y pactos</h4><p>Sunday 29 at 8 p.m. polls closed; then the count, province by province.</p></li>
+          <li data-page="7"><h4 lang="es">Tres niveles, tres herramientas</h4><p>Present perfect, two past tenses and the subjunctive, in three levels.</p></li>
+        </ul>
+        <div class="lc-word" data-page="1"><p class="lc-term" lang="es">el puente</p><p class="lc-gloss">days of holiday in a row: from Saturday 5 to Tuesday 8 December.</p></div>
+        <ol class="lc-pages" start="2">
+          <li lang="es">Vida</li>
+          <li lang="es">Cultura</li>
+          <li lang="es">Deporte</li>
+          <li lang="es">Juventud</li>
+          <li lang="es">A fondo</li>
+          <li lang="es">Lengua</li>
+          <li lang="es">Ejercicios</li>
+        </ol>
+      </article>
+      <article class="lc-story">
+        <figure class="lc-media" data-image-slot data-alt="A football stadium seen from above, with the pitch in the middle.">
+          <div class="lc-plate"><span class="lc-mast" lang="it">La Lucerna</span></div>
+          <figcaption>A football stadium from above</figcaption>
+        </figure>
+        <h3 lang="it">Stasera a Belfast: l'Italia conosce le avversarie</h3>
+        <p class="lc-excerpt" lang="it">Domenica 6 dicembre, alle 18, a Belfast, l'Italia scopre le avversarie: è il sorteggio delle qualificazioni a Euro 2028.</p>
+        <p class="lc-teaser">Sunday 6 December at 6 p.m. in Belfast: Italy learn their Euro 2028 qualifying group.</p>
+        <ul class="lc-more">
+          <li data-page="2"><h4 lang="it">Il ponte dell'Immacolata: quattro giorni di mercatini</h4><p>Tuesday 8 December is a holiday: a four-day break, markets already open.</p></li>
+          <li data-page="3"><h4 lang="it">BookCity, una settimana dopo: i libri restano</h4><p>23 to 29 November in Milan: BookCity, 1,360 events in 443 venues.</p></li>
+          <li data-page="4"><h4 lang="it">La 12ª giornata: gol, rimonte e la Lazio in vetta</h4><p>Matchday 12: Lazio top with 32 points; Atalanta–Inter finishes 4–4.</p></li>
+          <li data-page="5"><h4 lang="it">Sanremo Giovani: sei finalisti, un posto tra i Big</h4><p>Saturday 21 November: six Sanremo Giovani finalists named; final on 11 December.</p></li>
+          <li data-page="6"><h4 lang="it">La manovra: la settimana delle decisioni</h4><p>The budget bill: about 6,600 amendments; final approval due by 29 December.</p></li>
+          <li data-page="7"><h4 lang="it">Tre livelli, tre strumenti</h4><p>Simple future, subjunctive and conditionals, in three levels.</p></li>
+        </ul>
+        <div class="lc-word" data-page="1"><p class="lc-term" lang="it">il sorteggio</p><p class="lc-gloss">the draw: when it is decided who plays against whom.</p></div>
+        <ol class="lc-pages" start="2">
+          <li lang="it">Vita</li>
+          <li lang="it">Cultura</li>
+          <li lang="it">Sport</li>
+          <li lang="it">Giovani</li>
+          <li lang="it">Approfondimento</li>
+          <li lang="it">Lingua</li>
+          <li lang="it">Valutazione</li>
+        </ol>
+      </article>
+      <article class="lc-story">
+        <figure class="lc-media" data-image-slot data-alt="Photograph of the Mané Garrincha stadium in Brasília, home of Sunday's cup final.">
+          <div class="lc-plate"><span class="lc-mast" lang="pt">A Lucerna</span></div>
+          <figcaption>Mané Garrincha stadium, Brasília</figcaption>
+        </figure>
+        <h3 lang="pt">Flamengo é campeão brasileiro: o décimo título</h3>
+        <p class="lc-excerpt" lang="pt">No sábado, 21 de novembro, o Flamengo empatou com o Palmeiras por 1 a 1, no Nubank Parque, em São Paulo — e é o campeão brasileiro de 2026.</p>
+        <p class="lc-teaser">Saturday 21 November in São Paulo: Flamengo draw 1–1 and take their tenth title.</p>
+        <ul class="lc-more">
+          <li data-page="2"><h4 lang="pt">Segunda, 30 de novembro: Cyber Monday e o 13º</h4><p>Monday 30 November: Cyber Monday offers and the first half of the 13th salary.</p></li>
+          <li data-page="3"><h4 lang="pt">Dia Nacional do Samba: 2 de dezembro</h4><p>Wednesday 2 December is National Samba Day; over 65 free shows in São Paulo.</p></li>
+          <li data-page="4"><h4 lang="pt">Boca é campeão da Sul-Americana: 2 a 0 no Atlético-MG</h4><p>Saturday 21 in Barranquilla: Boca beat Atlético-MG 2–0 and win the Sudamericana.</p></li>
+          <li data-page="5"><h4 lang="pt">GTA VI chegou — e a Fuvest é no domingo</h4><p>Thursday 19 November: GTA VI arrives; Sunday 6th is Fuvest's second phase.</p></li>
+          <li data-page="6"><h4 lang="pt">IBGE: 55,1% dos trabalhadores, 30,7% dos gerentes</h4><p>Wednesday 18 November, IBGE: Black and mixed-race Brazilians are 55.1% of workers.</p></li>
+          <li data-page="7"><h4 lang="pt">Três níveis, três ferramentas</h4><p>Cyber Monday words, past tense and future subjunctive, in three levels.</p></li>
+        </ul>
+        <div class="lc-word" data-page="1"><p class="lc-term" lang="pt">o título</p><p class="lc-gloss">the prize of whoever wins the championship; Flamengo's is the tenth.</p></div>
+        <ol class="lc-pages" start="2">
+          <li lang="pt">Vida</li>
+          <li lang="pt">Cultura</li>
+          <li lang="pt">Esporte</li>
+          <li lang="pt">Jovens</li>
+          <li lang="pt">Aprofundamento</li>
+          <li lang="pt">Língua</li>
+          <li lang="pt">Avaliação</li>
+        </ol>
+      </article>
+      <article class="lc-story">
+        <figure class="lc-media" data-image-slot data-alt="Old photograph of Sinterklaas riding a horse through Amsterdam.">
+          <div class="lc-plate"><span class="lc-mast" lang="nl">De Lucerna</span></div>
+          <figcaption>Sinterklaas on horseback, old photo</figcaption>
+        </figure>
+        <h3 lang="nl">Zaterdag is het pakjesavond!</h3>
+        <p class="lc-excerpt" lang="nl">Op zaterdag 5 december is het pakjesavond: de avond met de grote cadeaus. Kinderen zetten hun schoen bij de deur, met een wortel voor het paard Ozosnel en een verlanglijstje erin.</p>
+        <p class="lc-teaser">Saturday 5 December in the Netherlands: pakjesavond, the evening of big presents.</p>
+        <ul class="lc-more">
+          <li data-page="2"><h4 lang="nl">Van Sinterklaas naar Kerstmis: de lichten gaan aan</h4><p>Sunday 6 December Sinterklaas leaves; Christmas lights and markets begin.</p></li>
+          <li data-page="3"><h4 lang="nl">Sinterklaasliedjes in de hitlijst</h4><p>Week 47 chart: Pepernoot at number 41, Pietengym new at 57.</p></li>
+          <li data-page="4"><h4 lang="nl">Speelronde 15 en schaatsen in Thialf</h4><p>Round 15 from 4 to 6 December; skating World Cup in Thialf, Heerenveen.</p></li>
+          <li data-page="5"><h4 lang="nl">Stemmen voor de Top 2000 — en de laatste surprise</h4><p>Monday 30 November: Top 2000 voting week begins on NPO Radio 2.</p></li>
+          <li data-page="6"><h4 lang="nl">Kan het kabinet-Jetten blijven?</h4><p>12 November crisis in The Hague; on 16 November trust was restored.</p></li>
+          <li data-page="7"><h4 lang="nl">Drie niveaus, drie gereedschappen</h4><p>Pakjesavond words, the perfect tense and als-sentences, in three levels.</p></li>
+        </ul>
+        <div class="lc-word" data-page="1"><p class="lc-term" lang="nl">pakjesavond</p><p class="lc-gloss">the evening of 5 December with the big presents, and a poem.</p></div>
+        <ol class="lc-pages" start="2">
+          <li lang="nl">Leven</li>
+          <li lang="nl">Cultuur</li>
+          <li lang="nl">Sport</li>
+          <li lang="nl">Jongeren</li>
+          <li lang="nl">Verdieping</li>
+          <li lang="nl">Taal</li>
+          <li lang="nl">Toets</li>
+        </ol>
+      </article>
+      <article class="lc-story">
+        <figure class="lc-media" data-image-slot data-alt="St Basil's Cathedral in the snow on Vasilyevsky Descent in Moscow.">
+          <div class="lc-plate"><span class="lc-mast" lang="ru">Lucerna</span></div>
+          <figcaption>St Basil's Cathedral in snow</figcaption>
+        </figure>
+        <h3 lang="ru">Первый мороз — минус 5, а катки уже открыты</h3>
+        <p class="lc-excerpt" lang="ru">1 декабря в Москве начинается зима: стартует третий сезон городского проекта «Зима в Москве» — больше 500 площадок: катки, лыжни, горки, павильоны и ярмарки.</p>
+        <p class="lc-teaser">1 December in Moscow: winter begins, over 500 venues, skating rinks already open.</p>
+        <ul class="lc-more">
+          <li data-page="2"><h4 lang="ru">Катки Москвы: куда пойти на коньках</h4><p>24 November: Moscow's biggest rink opens at VDNKh, over 20,000 square metres.</p></li>
+          <li data-page="3"><h4 lang="ru">GTA VI вышла: 13 лет ожидания</h4><p>19 November: GTA VI is out after 13 years, only on PS5 and Xbox.</p></li>
+          <li data-page="4"><h4 lang="ru">15-й тур: «Рубин» обыграл «Зенит» 3:1</h4><p>Round 15, 20–22 November: Rubin beat Zenit 3–1; Dynamo lead with 32 points.</p></li>
+          <li data-page="5"><h4 lang="ru">GTA VI: первая неделя после релиза</h4><p>First week of GTA VI: memes, PS5 hunts and streams from Vice City.</p></li>
+          <li data-page="6"><h4 lang="ru">Зима, хоккей и Новый год</h4><p>1 December is All-Russian Hockey Day; 5 December is Volunteers' Day.</p></li>
+          <li data-page="7"><h4 lang="ru">Три уровня, три темы</h4><p>Rink words, cinema and game words, in three levels.</p></li>
+        </ul>
+        <div class="lc-word" data-page="1"><p class="lc-term" lang="ru">каток</p><p class="lc-gloss">an ice rink, where people skate: “Let's go to the rink!”</p></div>
+        <ol class="lc-pages" start="2">
+          <li lang="ru">Жизнь</li>
+          <li lang="ru">Культура</li>
+          <li lang="ru">Спорт</li>
+          <li lang="ru">Молодёжь</li>
+          <li lang="ru">Большой разбор</li>
+          <li lang="ru">Язык</li>
+          <li lang="ru">Тест и ответы</li>
+        </ol>
+      </article>
+      <article class="lc-story">
+        <figure class="lc-media" data-image-slot data-alt="Hiroshige woodblock print of people under red maple trees.">
+          <div class="lc-plate"><span class="lc-mast" lang="ja">Lucerna</span></div>
+          <figcaption>Hiroshige print, maple trees</figcaption>
+        </figure>
+        <h3 lang="ja">大の里、13勝2敗で優勝</h3>
+        <p class="lc-excerpt" lang="ja">大の里は、13勝2敗で優勝しました。11月22日（日よう日）の千秋楽です。結びの一番で、豊昇龍に押し出しで勝ちました。若元春と13勝2敗で並びました。優勝決定戦で、若元春に渡し込みで勝ちました。</p>
+        <p class="lc-teaser">Sunday 22 November: Onosato wins the Kyushu tournament 13–2, his first yokozuna repeat.</p>
+        <ul class="lc-more">
+          <li data-page="2"><h4 lang="ja">12月は、ボーナスの月</h4><p>Winter bonuses are paid in December; civil servants on Thursday 10th.</p></li>
+          <li data-page="3"><h4 lang="ja">歌の祭典、12月2日</h4><p>Wednesday 2 December: the 55th FNS Music Festival, live from 6:30 p.m.</p></li>
+          <li data-page="4"><h4 lang="ja">大の里、横綱で初連覇</h4><p>Sunday 22 November in Fukuoka: Onosato champion, 13 wins and 2 losses.</p></li>
+          <li data-page="5"><h4 lang="ja">M-1、準決勝は3日</h4><p>Thursday 3 December: M-1 semi-final in Tokyo, live in 98 cinemas.</p></li>
+          <li data-page="6"><h4 lang="ja">Jリーグ、カレンダーの革命</h4><p>From 2026–27 the J.League runs autumn to spring, like Europe.</p></li>
+          <li data-page="7"><h4 lang="ja">三つのレベル、三つのテーマ</h4><p>Bonus and buzzword language, in three levels.</p></li>
+        </ul>
+        <div class="lc-word" data-page="1"><p class="lc-term" lang="ja">連覇</p><p class="lc-gloss">winning a title twice in a row; Onosato did it as yokozuna.</p></div>
+        <ol class="lc-pages" start="2">
+          <li lang="ja">生活</li>
+          <li lang="ja">文化</li>
+          <li lang="ja">スポーツ</li>
+          <li lang="ja">若者・エンタメ</li>
+          <li lang="ja">深読み</li>
+          <li lang="ja">ことば</li>
+          <li lang="ja">テストと答え</li>
+        </ol>
+      </article>
+      <article class="lc-story">
+        <figure class="lc-media" data-image-slot data-alt="Photograph of the ski slope at Yongpyong Resort, taken in March 2013.">
+          <div class="lc-plate"><span class="lc-mast" lang="ko">Lucerna</span></div>
+          <figcaption>Yongpyong ski slope, 2013</figcaption>
+        </figure>
+        <h3 lang="ko">K리그 최종전 — 12월 5일과 6일, 순위가 정해져요</h3>
+        <p class="lc-excerpt" lang="ko">11월 30일 월요일부터 12월 6일 일요일까지, 이번 주는 12월 첫 주예요. 월요일 11월 30일은 서울 김장 적기예요. 화요일 12월 1일 오후 5시에는 수능 정답이 확정돼요. 토요일과 일요일에는 K리그 최종전이 열려요. 바쁜 한 주예요.</p>
+        <p class="lc-teaser">5 and 6 December: K League final rounds decide the rankings; Seoul kimjang day is 30th.</p>
+        <ul class="lc-more">
+          <li data-page="2"><h4 lang="ko">김장철 실전 — 날짜와 가격, 할인을 확인해요</h4><p>Seoul kimjang day is 30 November; cabbage prices down 23.5% on last year.</p></li>
+          <li data-page="3"><h4 lang="ko">12월의 서울 — 백화점 크리스마스와 언폴드엑스</h4><p>December Seoul: department-store Christmas lights and Unfold X from 26 November.</p></li>
+          <li data-page="4"><h4 lang="ko">K리그 최종전 — 12월 5일과 6일, 순위가 정해져요</h4><p>Saturday 5th Final B, Sunday 6th Final A: three games at 2 p.m. each day.</p></li>
+          <li data-page="5"><h4 lang="ko">12월 5일과 6일 — AAA가 열려요, 가오슝에서</h4><p>5 and 6 December in Kaohsiung: the AAA awards, about 100,000 seats sold out.</p></li>
+          <li data-page="6"><h4 lang="ko">김장 적기는 왜 늦어져요? — 따뜻해지는 겨울</h4><p>Seoul's kimjang day moved five days later in a century, to 30 November.</p></li>
+          <li data-page="7"><h4 lang="ko">세 가지 레벨, 세 가지 주제</h4><p>Christmas words, D-day counting and exam-result words, in three levels.</p></li>
+        </ul>
+        <div class="lc-word" data-page="1"><p class="lc-term" lang="ko">최종전</p><p class="lc-gloss">the league's last match: “The final match is on 6 December.”</p></div>
+        <ol class="lc-pages" start="2">
+          <li lang="ko">생활</li>
+          <li lang="ko">문화</li>
+          <li lang="ko">스포츠</li>
+          <li lang="ko">청년</li>
+          <li lang="ko">깊이 읽기</li>
+          <li lang="ko">말 공부</li>
+          <li lang="ko">시험과 답</li>
+        </ol>
+      </article>
+      <article class="lc-story">
+        <figure class="lc-media" data-image-slot data-alt="Painting by Jacob van Ruisdael of woods after snow.">
+          <div class="lc-plate"><span class="lc-mast" lang="zh-cn">Lucerna</span></div>
+          <figcaption>Snowy woods, Ruisdael painting</figcaption>
+        </figure>
+        <h3 lang="zh-cn">冬天冷不冷？冷空气一股接一股</h3>
+        <p class="lc-excerpt" lang="zh-cn">冬天到底冷不冷？这是上期留下的问题。气象部门说：2026年到2027年的冬天，全国气温总体偏高，可是寒潮来得比往年多一点，冷一阵、暖一阵，变化很大。</p>
+        <p class="lc-teaser">China's winter: warmer overall, but cold waves come more often, cold then warm.</p>
+        <ul class="lc-more">
+          <li data-page="2"><h4 lang="zh-cn">流感季来了，怎么防？</h4><p>Flu season runs November to March; H3N2 is 67.2% of influenza A samples.</p></li>
+          <li data-page="3"><h4 lang="zh-cn">大圣回来了：真假美猴王来了</h4><p>Saturday 5 December: the animated Monkey King film opens across China.</p></li>
+          <li data-page="4"><h4 lang="zh-cn">CBA三天连战：辽宁打广东</h4><p>Sunday 6 December at 7:35 p.m.: Liaoning host Guangdong in the CBA.</p></li>
+          <li data-page="5"><h4 lang="zh-cn">12月12日考四六级，准考证先打出来</h4><p>Saturday 12 December: CET-4 in the morning, CET-6 in the afternoon.</p></li>
+          <li data-page="6"><h4 lang="zh-cn">总体偏暖，寒潮略偏多：怎么同时成立？</h4><p>Warmer on average, slightly more cold waves: averages versus extremes.</p></li>
+          <li data-page="7"><h4 lang="zh-cn">三个级别，三个主题</h4><p>Winter words, measure words and reading forecasts, in three levels.</p></li>
+        </ul>
+        <div class="lc-word" data-page="1"><p class="lc-term" lang="zh-cn">寒潮</p><p class="lc-gloss">a cold snap: the cold wave comes and temperature drops at once.</p></div>
+        <ol class="lc-pages" start="2">
+          <li lang="zh-cn">生活</li>
+          <li lang="zh-cn">文化</li>
+          <li lang="zh-cn">体育</li>
+          <li lang="zh-cn">青年</li>
+          <li lang="zh-cn">深读</li>
+          <li lang="zh-cn">词语</li>
+          <li lang="zh-cn">测验与答案</li>
+        </ol>
+      </article>
+      <article class="lc-story">
+        <figure class="lc-media" data-image-slot data-alt="The Golden Horse awards night at the Taipei Music Center.">
+          <div class="lc-plate"><span class="lc-mast" lang="zh-tw">Lucerna</span></div>
+          <figcaption>Golden Horse awards night, Taipei</figcaption>
+        </figure>
+        <h3 lang="zh-tw">金馬獎得獎名單出爐！</h3>
+        <p class="lc-excerpt" lang="zh-tw">第63屆金馬獎頒獎典禮在11月22日（週日）晚上舉行，地點在台北流行音樂中心，主題是「再見江湖」，主持人是香港演員柯煒林。</p>
+        <p class="lc-teaser">Sunday 22 November in Taipei: Golden Horse Best Feature goes to We Are Born Good.</p>
+        <ul class="lc-more">
+          <li data-page="2"><h4 lang="zh-tw">冬天真的來了</h4><p>Sunday 22 November morning: lowland low 6.6°C at Guanxi, Hsinchu.</p></li>
+          <li data-page="3"><h4 lang="zh-tw">金馬得獎片進戲院</h4><p>After the ceremony, winning films reach cinemas; Best Feature opened 20 November.</p></li>
+          <li data-page="4"><h4 lang="zh-tw">TPBL本週四場，國王主場雙戰</h4><p>Four TPBL games this week; New Taipei Kings at home Wednesday and Friday.</p></li>
+          <li data-page="5"><h4 lang="zh-tw">12月4日開幕</h4><p>4 to 6 December in Hong Kong: Clockenflap festival, three days of music.</p></li>
+          <li data-page="6"><h4 lang="zh-tw">12月5日星期六，一天八件大事</h4><p>Saturday 5 December: eight big events in Taipei and Hong Kong on one day.</p></li>
+          <li data-page="7"><h4 lang="zh-tw">語言聚焦　三個級別　三個主題</h4><p>Christmas market words, in three levels.</p></li>
+        </ul>
+        <div class="lc-word" data-page="1"><p class="lc-term" lang="zh-tw">首封</p><p class="lc-gloss">winning a top award for the first time: first Best Actor, first Best Actress.</p></div>
+        <ol class="lc-pages" start="2">
+          <li lang="zh-tw">生活</li>
+          <li lang="zh-tw">文化</li>
+          <li lang="zh-tw">體育</li>
+          <li lang="zh-tw">青年</li>
+          <li lang="zh-tw">深讀</li>
+          <li lang="zh-tw">語言</li>
+          <li lang="zh-tw">測驗與答案</li>
+        </ol>
+      </article>
+      </div>
+    </div>
+  </body>
+</html>
