@@ -18,7 +18,7 @@ f.para("Che cosa hanno cercato gli italiani su Google nel 2026? La classifica «
 f.para("Attenzione, però: la classifica di Google non dice che cosa cerchiamo di più in assoluto, ma che cosa è cresciuto di più rispetto all'anno scorso. Tra gli sportivi, il nome più cercato è Jannik Sinner, e cinque dei primi dieci sono tennisti: il tennis è lo sport dei giovani italiani. Tra i cantanti, primo è Sal Da Vinci: l'effetto Sanremo si vede anche nelle ricerche.")
 f.para("E i libri sotto l'albero? Nelle librerie, a metà dicembre, in testa alla classifica ci sono «La mia storia» di Valentino Rossi, «Vieni, torniamo a casa» di Fabio Volo e «La casa dei respiri» di Donato Carrisi. Un libro è ancora il regalo di Natale più facile: non serve la taglia giusta!")
 f.para("E la musica? Venerdì 11 dicembre Primogenito e Santamarea hanno vinto tra i Giovani di Sanremo e a febbraio saliranno sul palco dell'Ariston con i Big. Per due giovani artisti, il regalo di Natale è arrivato in anticipo: il palco più famoso d'Italia.")
-f.para("E in televisione? Sabato 19 dicembre c'è la finale di «Ballando con le Stelle» su Rai 1: il vincitore sarà inserito prima della stampa (TO-FILL). E Alex Fontana, vincitore di X Factor il 3 dicembre, prepara il suo primo disco: per i giovani cantanti italiani, dicembre è il mese dei sogni che si realizzano.", 23.5)
+f.para("E in televisione? Sabato 19 dicembre, nella finale di «Ballando con le Stelle» su Rai 1, hanno vinto Noemi Bocchi e Giovanni Pernice, con il 52% dei voti contro il 48% di Aurora Ramazzotti e Nikita Perotti. E Alex Fontana, vincitore di X Factor il 3 dicembre, prepara il suo primo disco: per i giovani cantanti italiani, dicembre è il mese dei sogni che si realizzano.", 23.5)
 f.para("La lezione per chi studia l'italiano? Le parole nuove nascono sui social e arrivano in televisione in poche settimane. «Six seven» oggi, domani chissà: la lingua dei giovani corre veloce, e il giornale corre con lei.", 23.5)
 f.box("IL PIANO DELLA SETTIMANA", [
     ("1. Lunedì: lo slalom in notturna in Alta Badia", "serif", False, INK, 21, 1.36),
@@ -122,14 +122,14 @@ f = Flow(p, [(COLX[0], CW), (COLX[1], CW), (COLX[2], CW)], 200, 1520, tag="P6-ma
 f.title("Perché il Parlamento lavora a Natale", 37)
 f.byline("Dalla redazione de La Lucerna　Livello: B2　La legge di bilancio e i numeri")
 f.para("Mentre l'Italia prepara il pranzo di Natale, a Roma il Parlamento lavora: la manovra, la legge di bilancio 2027, deve essere approvata entro il 31 dicembre. Se non arriva in tempo, scatta l'esercizio provvisorio: lo Stato può spendere solo un dodicesimo del bilancio ogni mese. Per questo deputati e senatori restano a Roma anche tra Natale e Capodanno.")
-f.para("Il percorso è stretto: la commissione Bilancio della Camera chiude i lavori entro mercoledì 16 dicembre, il testo arriva in Aula venerdì 18 e la Camera vota prima di Natale, anche con sedute notturne. Poi il testo passa al Senato per la seconda lettura, negli ultimi giorni dell'anno: i risultati dei voti in commissione e in Aula saranno inseriti prima della stampa (TO-FILL).")
+f.para("Il percorso è stato stretto: la commissione Bilancio della Camera ha chiuso i lavori all'alba di sabato 19 dicembre, il testo è arrivato in Aula domenica 20 e lunedì 21 la Camera ha votato la fiducia (216 sì, 134 no, 4 astenuti); martedì 22 il voto finale: 210 sì e 139 no. Ora il testo è al Senato per la seconda lettura: commissione fino al 27, Aula dal 28 e fiducia e voto finale martedì 29 dicembre, entro la scadenza del 31.")
 f.para("I numeri di partenza li conosciamo: la manovra vale circa 26 miliardi di euro, con 157 articoli e circa 6.558 emendamenti presentati, di cui circa 700 «segnalati». Il secondo scaglione Irpef si allarga: l'aliquota del 33% arriva fino a 55.000 euro. Il Fondo sanitario sale a 146,3 miliardi, 3,4 miliardi in più rispetto al 2026. Ogni misura deve avere la sua copertura.")
 f.para("E le famiglie? A pagina 2 abbiamo visto i numeri del Natale: spesa media di 181,60 euro a persona, prezzi tipici in salita del 4,1% secondo Federconsumatori, e più di un terzo di chi fa regali pronto a pagare a rate con il «compra ora, paga dopo». La manovra parla anche di loro: ma approvato dal governo non vuol dire già legge.")
 f.para("Capodanno, giovedì 31 dicembre, è l'ultima scadenza: entro quel giorno la legge deve essere approvata e pubblicata. Il brindisi di mezzanotte, per il Parlamento, arriva solo dopo l'ultimo voto.")
 f.para("Sul tavolo ci sono anche le pensioni, la sanità e gli aiuti alle famiglie: ogni capitolo ha i suoi emendamenti, le sue coperture e le sue trattative. Il maxi-emendamento del governo, che raccoglie le modifiche approvate in commissione, è il testo su cui la Camera pone, di solito, la questione di fiducia: un solo voto, prendere o lasciare.", 23.5)
 f.para("Perché tanta fretta? Perché la legge di bilancio è la legge più importante dell'anno: decide tasse, pensioni, sanità e investimenti per dodici mesi. Se il Parlamento non la approva in tempo, l'esercizio provvisorio blocca le nuove spese e l'Italia comincia l'anno con le mani legate.", 23.5)
 f.para("Per chi legge i numeri, la regola è semplice: una cifra senza fonte e senza data non è un'informazione, è una voce. La manovra vera si conosce solo alla fine dell'iter, quando il testo è pubblicato in Gazzetta Ufficiale.", 23.5)
-f.bridge("Примечание — на момент печати итоговые голосования ещё не завершены: в этом номере — процедура, даты и публичные цифры, а не результаты.")
+f.bridge("Примечание — Палата депутатов одобрила манёвру 22 декабря (210 против 139); итоговое голосование в Сенате намечено на 29 декабря, до крайнего срока 31 декабря.")
 f.gloss("l'esercizio provvisorio · la seduta notturna · la seconda lettura · la copertura · a rate.")
 f.end_report()
 
@@ -137,10 +137,10 @@ bx = COLX[3]
 p.rect(bx, 200, CW, 640, fill=BOX)
 p.text(bx + 22, 240, "LA STRADA DELLA MANOVRA", 22, "sans", True, OLIVE)
 steps = [
-    ("16 DIC.", "Chiusura in commissione Bilancio."),
-    ("18 DIC.", "Il testo arriva in Aula alla Camera."),
-    ("23 DIC.", "Voto della Camera previsto prima di Natale."),
-    ("27–30 DIC.", "Seconda lettura al Senato (date previste)."),
+    ("19 DIC.", "Chiusura in commissione Bilancio."),
+    ("20 DIC.", "Il testo arriva in Aula alla Camera."),
+    ("22 DIC.", "La Camera approva: 210 sì, 139 no."),
+    ("29 DIC.", "Fiducia e voto finale al Senato."),
     ("31 DIC.", "Scadenza: approvazione entro Capodanno."),
 ]
 sy3 = 282
