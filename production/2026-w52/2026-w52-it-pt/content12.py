@@ -29,14 +29,14 @@ hy = p.para(MX, hy + 92, "La Supercoppa torna a casa", 44, "serif", True, INK, 1
 p.text(MX, hy + 28, "Dalla redazione de La Lucerna　Livello: A2", 20, "sans", False, GREY)
 hy += 48
 f = Flow(p, [(COLX[0], CW), (COLX[1], CW), (COLX[2], CW)], hy, 1828, tag="P1-headline")
-f.para("Martedì 22 dicembre, alle 21, Inter e Lazio si sfidano a San Siro. La Supercoppa torna in Italia dopo quattro edizioni a Riad: una sola partita decide il trofeo, davanti al pubblico di Milano.")
+f.para("Martedì 22 dicembre, alle 21, Inter e Lazio si sono sfidate a San Siro. La Supercoppa è tornata in Italia dopo quattro edizioni a Riad: una sola partita ha deciso il trofeo, davanti al pubblico di Milano.")
 f.para("Perché proprio Inter e Lazio? L'Inter ha vinto il campionato e la Coppa Italia della stagione scorsa: in finale di Coppa, a maggio, ha battuto la Lazio 2–0. La Lazio, finalista di Coppa, è quindi l'altra squadra della finale. Se dopo 90 minuti il risultato è pari, si giocano due tempi supplementari da 15 minuti; poi, se serve, i rigori.")
 f.para("E la Serie A? Il campionato si ferma per Natale dopo la 16ª giornata, dal 18 al 20 dicembre, e riprende il 2 gennaio. In Italia non c'è una giornata di Santo Stefano come in Inghilterra: il 26 dicembre si gioca a pallavolo e a basket, non a calcio. Ne parliamo a pagina 4.")
 f.para("E poi? Venerdì 25 dicembre è Natale, sabato 26 è Santo Stefano: due giorni di festa, pranzi in famiglia e tre film nuovi al cinema. Buona settimana e buon Natale da La Lucerna!")
 f.bridge("Nota — la finale secca: um só jogo, quem ganha fica com o troféu. La sosta natalizia: a pausa do campeonato no Natal.")
-f.head("CHI VINCE?", 25)
-f.para("La Lazio è prima in campionato con 39 punti e non ha mai perso; l'Inter è seconda con 34 punti. Ma una finale è una partita speciale: il risultato e i marcatori saranno inseriti prima della stampa (TO-FILL).", 23.5)
-f.para("Per i tifosi della Lazio è una trasferta speciale: la squadra più in forma d'Italia gioca la finale in casa dell'Inter. Per i tifosi dell'Inter, invece, è la sera per chiudere un anno perfetto: campionato, Coppa e Supercoppa. Chi solleverà il trofeo sotto le luci di San Siro, due giorni prima della Vigilia?", 23.5)
+f.head("CHI HA VINTO?", 25)
+f.para("La Lazio è arrivata alla finale prima in campionato, con 42 punti e ancora imbattuta; l'Inter era seconda con 37 punti. E la finale ha confermato i valori: ha vinto la Lazio 2–1, con una doppietta di Isaksen (29' e 56'); per l'Inter ha segnato Spence al 76'.", 23.5)
+f.para("Per i tifosi della Lazio è stata una trasferta speciale: la squadra più in forma d'Italia ha giocato la finale in casa dell'Inter. Per i tifosi dell'Inter, invece, era la sera per chiudere un anno perfetto: campionato, Coppa e Supercoppa. Alla fine il trofeo lo ha sollevato la Lazio, sotto le luci di San Siro, due giorni prima della Vigilia.", 23.5)
 f.box("LA SETTIMANA IN CIFRE", [
     ("22 — dicembre, ore 21.00: Inter–Lazio a San Siro", "serif", False, INK, 20.5, 1.35),
     ("39 — i punti della Lazio, prima in Serie A", "serif", False, INK, 20.5, 1.35),
@@ -113,7 +113,7 @@ caption(p, ix, iy + 320, iw,
         "Foto: autor desconhecido — Wikimedia Commons, domínio público")
 f2 = Flow(p, [(COLX[2], CW)], 1874, 2290, tag="P1-cinema25")
 f2.head("IL CINEMA DI NATALE", 25)
-f2.para("Venerdì 25 dicembre escono tre film nuovi: due commedie italiane, «Bentornati al Sud» e «Salute!», e «Jumanji: Open World». Il bilancio del Dunesday è a pagina 3 (TO-FILL).", 22.5)
+f2.para("Venerdì 25 dicembre escono tre film nuovi: due commedie italiane, «Bentornati al Sud» e «Salute!», e «Jumanji: Open World». Il bilancio del Dunesday, vinto da «Avengers: Doomsday», è a pagina 3.", 22.5)
 f2.para("Il consiglio: il 22 la finale, il 25 il cinema!", 22.5)
 f2.end_report()
 bx = COLX[3]
@@ -121,8 +121,8 @@ p.rect(bx, 1874, CW, 430, fill=BOX)
 p.text(bx + 22, 1914, "IN BREVE　EM RESUMO", 24, "sans", True, OLIVE)
 brefs = [
     ("SANREMO", "Primogenito e Santamarea ganham entre os Giovani: os Campioni são 25. (Página 3)"),
-    ("MANOVRA", "A Câmara vota antes do Natal, o Senado no fim do ano. (Página 6)"),
-    ("SCI", "Dois slaloms noturnos: Alta Badia na segunda, Campiglio na quarta. (Página 4)"),
+    ("MANOVRA", "A Câmara aprovou em 22 de dezembro; votação final no Senado a 29. (Página 6)"),
+    ("SCI", "Dois slaloms noturnos: Meillard em Alta Badia, Rassat em Campiglio. (Página 4)"),
 ]
 byy = 1944
 for h, b in brefs:
