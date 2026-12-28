@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 # W52 ES core (VOL.9) — week 21-27 Dec 2026. P1 El Gordo / P2 Navidad en casa.
-# TO-FILL: El Gordo result (Tue 22, SELAE); OCU third price check (before Nochebuena);
-# king speech theme (Thu 24, 21:00, Casa Real). See WEEKLY-KIT.md.
+# FILLED 2026-12-24: El Gordo result; OCU third price check.
+# FILLED 2026-12-25: king speech theme (Thu 24, 21:00, Casa Real official text). See WEEKLY-KIT.md.
 # W51 promises: El Gordo result slot (P1), Navidad en casa (P2), Cortes (P1/P6),
 # year-end series (P5), reader letters (P7 example + disclosure).
 import sys, os
@@ -38,7 +38,7 @@ f.para("El martes 22 de diciembre, España escucha a los niños de San Ildefonso
 f.para("El Gordo deja 400.000 euros por décimo. El décimo cuesta 20 euros y se comparte: con la familia, con los compañeros del trabajo, con los amigos del bar. Este año se reparten 2.870 millones de euros en premios, 98 millones más que en 2025, con 205 series. El segundo premio son 125.000 euros por décimo y el tercero, 50.000.")
 f.para("Hay novedades: todas las bolas son nuevas, las 100.000 de los números y las 1.807 de los premios. Los niños cantan el sorteo desde 1771 y desde 2012 la cita es en el Teatro Real.")
 f.para("El anuncio se llama «Corazonada» y cuenta, como ficción, la historia de Edu, que compra un décimo y lo comparte. Un décimo compartido vale más que uno solo, toque o no toque.")
-f.para("El resultado se rellena aquí tras el sorteo del martes 22: [TO-FILL — EL GORDO: número premiado y lugar de venta, fuente oficial de Loterías]. Hasta entonces, lo seguro es la cita: el martes, a las 9:00, todo el país escucha.")
+f.para("Y el resultado: El Gordo del martes 22 fue el 11076, vendido sobre todo en Aranda de Duero (Burgos) y también en Cádiz, Málaga y Plasencia, según Loterías. El martes, a las 9:00, todo el país escuchó.")
 f.bridge("해설 — compartir 나누다, 함께 사다 · el décimo 복권 한 장(10분의 1 몫) · la corazonada 예감 · tocar 당첨되다(nos toca = 우리 차례예요).")
 f.box("LOS PREMIOS　상금", [
     ("400.000 — euros, El Gordo (1등, 10분의 1 몫 한 장에 40만 유로)", "serif", False, INK, 20.5, 1.35),
@@ -164,12 +164,12 @@ CURPAGE[0] = 2
 p = BSPage4()
 p.band("VIDA　생활", "La Lucerna", "NIVEL A2　Navidad en casa　집에서 보내는 크리스마스")
 
-f = Flow(p, [(COLX[0], CW), (COLX[1], CW), (COLX[2], CW)], 200, 1540, tag="P2-feature")
+f = Flow(p, [(COLX[0], CW), (COLX[1], CW), (COLX[2], CW)], 200, 1620, tag="P2-feature")
 f.title("Navidad en casa: la mesa, el colegio y los Reyes", 32)
 f.byline("De la redacción de La Lucerna　Nivel de lectura: A2")
-f.para("El jueves 24 es Nochebuena: no es fiesta oficial, pero es la noche de la cena en familia. A las 21:00, muchas casas encienden la tele para escuchar el mensaje de Navidad del rey Felipe VI. El tema de este año se rellena tras la emisión: [TO-FILL — MENSAJE DEL REY, jueves 24, 21:00, texto oficial de la Casa Real].")
+f.para("El jueves 24 es Nochebuena: no es fiesta oficial, pero es la noche de la cena en familia. A las 21:00, muchas casas encienden la tele para escuchar el mensaje de Navidad del rey Felipe VI. Este año el tema fue «el abrazo» de la convivencia: el Rey pidió superar las divisiones con respeto, escucha y diálogo, y dijo a los jóvenes que no merecen heredar «un país enfadado y dividido». También habló de la crisis de la vivienda y de la inmigración.")
 f.para("El viernes 25, Navidad, es fiesta en toda España. El sábado 26, San Esteban, es fiesta solo en Cataluña y en las Illes Balears. Y el colegio cierra: en la mayoría de las comunidades, el último día de clase es el martes 22; en Cataluña, Galicia y la Comunitat Valenciana, el lunes 21. La vuelta, entre el 7, el 8 y el 11 de enero, según la comunidad.")
-f.para("La mesa de Navidad cuesta más. La OCU midió a finales de noviembre 17 alimentos frescos en siete ciudades: suben un 8,6 % en un año, la subida mayor desde 2018. Quince de los diecisiete suben. La pularda sube un 72 % y las almejas, un 27 %. Solo bajan el besugo y las ostras. La OCU hará una tercera medición antes de Nochebuena: [TO-FILL — OCU, tercera medición, con su fecha]. Su consejo: comprar antes, congelar lo que se pueda y comparar precios.")
+f.para("La mesa de Navidad cuesta más. La OCU midió a finales de noviembre 17 alimentos frescos en siete ciudades: suben un 8,6 % en un año, la subida mayor desde 2018. Quince de los diecisiete suben. La pularda sube un 72 % y las almejas, un 27 %. Solo bajan el besugo y las ostras. La tercera medición de la OCU, publicada el 23 de diciembre, deja la cesta un 8,9 % más cara que a finales de noviembre y casi un 7 % más que en 2025. Su consejo: comprar antes, congelar lo que se pueda y comparar precios.")
 f.para("Y ya se escribe a los Reyes. Los niños preparan su carta y se la dan a un paje o al cartero real. La cabalgata es el martes 5 de enero por la tarde, y el miércoles 6, fiesta en toda España, se abren los regalos y se come roscón. En el roscón hay una figurita y una haba: quien encuentra la haba, paga el roscón.")
 f.box("LA MESA　식탁 숫자", [
     ("+8,6 % — subida media de 17 alimentos frescos (신선식품 17종 평균 8.6% 상승)", "serif", False, INK, 21, 1.36),
@@ -214,7 +214,7 @@ yy3 = p.para(ix + 22, yy3 + 21, etvous, 21.5, "serif", False, INK, CW - 44, 1.42
 p.para(ix + 22, yy3 + 20, "크리스마스이브에 무엇을 먹어요? 동방박사에게 편지를 써요, 산타에게 써요? 스페인어로 두 문장을 써서 편집부에 보내세요. 가장 좋은 글은 7면 «독자 편지»에 실려요.", 20, "sans", False, GREY, CW - 44, 1.42)
 print("P2 col3 ends", ey3 + eh)
 
-dy = 1566
+dy = 1650
 p.hline(MX, RIGHT, dy - 12, OLIVE, 2)
 p.text(MX, dy + 28, "LOS DÍAS DE LA SEMANA　날짜 말하기", 28, "sans", True, OLIVE)
 p.text(RIGHT, dy + 28, "lunes 21 – domingo 27 de diciembre　12월 21일 월요일부터 27일 일요일", 20, "sans", False, GREY, anchor="end")
@@ -228,7 +228,7 @@ for d, t in [
 ]:
     p.text(lx, ly + 24, d, 24, "serif", True, OLIVE)
     p.text(lx + 240, ly + 24, t, 21, "sans", False, GREY)
-    ly += 36
+    ly += 31
 ly = dy + 58
 rx = MX + 910
 for d, t in [
@@ -238,10 +238,10 @@ for d, t in [
 ]:
     p.text(rx, ly + 24, d, 24, "serif", True, OLIVE)
     p.text(rx + 240, ly + 24, t, 21, "sans", False, GREY)
-    ly += 36
-p.para(lx, dy + 226, "Ojo: los días de la semana y los meses van en minúscula — «el lunes 21», «el martes 22 de diciembre» — y la fecha lleva artículo: «el 22 de diciembre», no «diciembre 22».", 20.5, "serif", False, INK, RIGHT - lx, 1.42)
+    ly += 31
+p.para(lx, dy + 196, "Ojo: los días de la semana y los meses van en minúscula — «el lunes 21», «el martes 22 de diciembre» — y la fecha lleva artículo: «el 22 de diciembre», no «diciembre 22».", 20.5, "serif", False, INK, RIGHT - lx, 1.42)
 
-ey = dy + 282
+ey = dy + 228
 p.hline(MX, RIGHT, ey - 12, OLIVE, 2)
 p.text(MX, ey + 28, "EJERCICIOS　2면 연습", 28, "sans", True, OLIVE)
 p.text(RIGHT, ey + 28, "정답은 8면　수준이 섞여 있으니 번호로 찾으세요", 20, "sans", False, GREY, anchor="end")
