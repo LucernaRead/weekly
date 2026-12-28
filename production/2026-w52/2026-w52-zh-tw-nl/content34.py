@@ -138,7 +138,7 @@ print("P3 saved, exercises so far:", len(REG))
 CURPAGE[0] = 4
 p = BSPage4()
 p.band("體育　Sport", "Lucerna", "第4版　臺北馬拉松　HBL後續　WTT賽果　Marathon, HBL en tafeltennis")
-f = Flow(p, [(COLX[i], CW) for i in range(3)], 208, 1020, tag="P4-main")
+f = Flow(p, [(COLX[i], CW) for i in range(3)], 208, 1200, tag="P4-main")
 f.title("臺北馬拉松風雨中跑完，女子破紀錄", 32)
 f.byline("本報訊　資料來源：臺北馬拉松賽事簡章，2026年")
 f.para("12月20日（週日）全馬已於6點30分自臺北市政府前市民廣場出發，終點臺北田徑場；半馬已於7點出發，終點南京東路四段。全馬名額9,000人、半馬19,000人，合計約2.8萬人，是世界田徑總會金標籤賽事。")
@@ -155,7 +155,7 @@ f.gloss("WTT Finals Hongkong, 13 dec.: Sun Yingsha versloeg Wang Yidi met 4-3 en
 f.end_report()
 
 # ---- chart: Dec 20-27 sport timeline ----
-chy = 1070
+chy = 1250
 p.hline(MX, COLX[0] + 3 * CW + 2 * GUT, chy - 18, OLIVE, 2)
 p.text(MX, chy + 28, "12月20日到27日賽程　Eén sportweek, van marathon tot HBL-slot", 27, "sans", True, OLIVE)
 X0, X1 = MX + 100, COLX[0] + 3 * CW + 2 * GUT - 40
@@ -237,7 +237,7 @@ for t in [
 "冠軍：男Kipkorir、女Gashaw",
 ]:
     yy = p.para(rx + 22, yy + 24, t, 22.5, "serif", False, INK, CW - 44, 1.32) + 8
-p.rect(rx, by + 558, CW, 932, fill=BOX)
+p.rect(rx, by + 558, CW, 1000, fill=BOX)
 yy = by + 558 + 18
 p.text(rx + 22, yy + 26, "賽果小檔　Uitslagen", 25, "sans", True, OLIVE); yy += 56
 for t in [
@@ -253,8 +253,8 @@ for t in [
 ]:
     yy = p.para(rx + 22, yy + 24, t, 22.5, "serif", False, INK, CW - 44, 1.32) + 8
 yy = p.para(rx + 22, yy + 21, "WTT: Sun en Calderano wonnen in zeven games. Marathonkampioenen Kipkorir en Gashaw; acht HBL-jongensteams bekend. Acht meisjesteams beslist op 27 dec.; Christmasland sloot op 27 dec. (4,8 miljoen bezoeken tot 4 dec.).", 20, "sans", False, GREY, CW - 44, 1.3)
-p.rect(rx, by + 558 + 950, CW, 250, fill=BOX)
-yy = by + 558 + 950 + 18
+p.rect(rx, by + 558 + 1020, CW, 250, fill=BOX)
+yy = by + 558 + 1020 + 18
 p.text(rx + 22, yy + 26, "你呢？　En jij?", 25, "sans", True, OLIVE); yy += 54
 yy = p.para(rx + 22, yy + 24, "馬拉松你跑全馬還是半馬？HBL和WTT，你先看哪一個？", 22.5, "serif", False, INK, CW - 44, 1.36) + 4
 p.para(rx + 22, yy + 21, "Hele of halve marathon? Eerst HBL of tafeltennis?", 20, "sans", False, GREY, CW - 44, 1.3)
