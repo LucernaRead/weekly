@@ -1359,45 +1359,11 @@ Y tú, ¿qué opinas?
 
 días libres: ¿viajar o casa?
 
-本週天氣
+本週天氣　先暖後冷
 
-[TO-FILL 2026-12-21]
+氣象署預報臺北市：21日13–16度、22日16–21度、23日17–24度、24日19–24度、25日14–20度、26日13–14度、27日13–16度；25日起轉冷，北部有短暫雨。
 
-氣象署冬季展望：
-
-12
-
-月到明年
-
-2
-
-月平
-
-均偏暖、雨量正常到偏多，但仍可能
-
-有寒流。
-
-12
-
-月
-
-21
-
-日到
-
-27
-
-日逐日氣溫
-
-與連假是否降雨，待一週預報公布後
-
-補上。
-
-Perspectiva invernal: más cálido de lo
-
-normal. Temperaturas diarias 21-27 dic.:
-
-[TO-FILL 2026-12-21].
+Previsión Taipéi 21-27 dic.: 13-16, 16-21, 17-24, 19-24, 14-20, 13-14, 13-16 °C; más frío desde el 25, lluvia breve en el norte.
 
 繁體中文週報
 
@@ -2230,23 +2196,7 @@ Ficha de las luces
 
 23:00
 
-人次：到
-
-12
-
-月
-
-4
-
-日
-
-480
-
-萬
-
-[TO-FILL
-
-2026-12-27]
+人次：到12月4日480萬，12月27日收官
 
 冬日小鎮：中環、尖沙咀、銅鑼灣
 
@@ -2369,9 +2319,7 @@ WTT
 
 Maratón, HBL y tenis de mesa
 
-臺北馬拉松星期日早上六點半
-
-起跑
+臺北馬拉松風雨中跑完，女子破紀錄
 
 本報訊　資料來源：臺北馬拉松賽事簡章，
 
@@ -2379,31 +2327,7 @@ Maratón, HBL y tenis de mesa
 
 年
 
-12
-
-月
-
-20
-
-日（週日）全馬
-
-6
-
-點
-
-30
-
-分自臺
-
-北市政府前市民廣場出發，終點臺北田
-
-徑場；半馬
-
-7
-
-點出發，終點南京東路四
-
-段。全馬名額
+12月20日（週日）全馬已於6點30分自臺北市政府前市民廣場出發，終點臺北田徑場；半馬已於7點出發，終點南京東路四段。全馬名額
 
 9,000
 
@@ -2419,51 +2343,13 @@ Maratón, HBL y tenis de mesa
 
 標籤賽事。
 
-全馬限時
-
-5
-
-小時
-
-30
-
-分，半馬限時
-
-3
-
-小
-
-時。預報說
-
-12
-
-月
-
-20
-
-日北部偏冷，跑者可
-
-能在濕冷中起跑。男女冠軍和完賽人
-
-數，賽後補上
-
-[TO-FILL 2026-12-20]
-
-。
+全馬限時5小時30分，半馬3小時。約2.8萬名跑者在濕冷風雨中起跑；男子冠軍肯亞Kipkorir（2:12:46），女子冠軍巴林Gashaw（2:22:43，破場地紀錄）。
 
 Notas
 
 ｜
 
-El maratón de Taipéi sale el domingo
-
-20 dic. a las 6:30 desde la plaza del
-
-Ayuntamiento: 9.000 en maratón y 19.000 en
-
-medio maratón. Campeón, campeona y
-
-cuántos terminan: [TO-FILL 2026-12-20].
+El maratón de Taipéi se corrió el domingo 20 dic. desde las 6:30 en la plaza del Ayuntamiento, con unos 28.000 corredores en la salida. Campeones: Kipkorir 2:12:46, Gashaw 2:22:43 (récord del circuito).
 
 HBL
 
@@ -2477,87 +2363,15 @@ HBL
 
 日
 
-上期預告的
+上期預告的HBL複賽有後續：男子組12強複賽12月14日到20日在新竹縣立體育館，首日能仁家商上半場落後19分，下半場逆轉，以69比66擊敗衛冕軍松山高中。男子組八強為松山、彰縣成功、光復、東泰、南山、北市成功、能仁家商與三重商工。
 
-HBL
-
-複賽有後續：男子組
-
-12
-
-強複賽
-
-12
-
-月
-
-14
-
-日到
-
-20
-
-日在新竹縣
-
-立體育館，首日能仁家商上半場落後
-
-19
-
-分，下半場逆轉，以
-
-69
-
-比
-
-66
-
-擊敗衛冕
-
-軍松山高中。男子組八強名單賽後補上
-
-[TO-FILL 2026-12-20]
-
-。
-
-女子組預賽第二階段
-
-12
-
-月
-
-19
-
-日到
-
-27
-
-日
-
-同樣在新竹，連假最後一天還有比賽，
-
-女子組進度賽後補上
-
-[TO-FILL
-
-2026-12-27]
-
-。
+女子組預賽第二階段12月19日到27日同樣在新竹，12月27日外卡戰最終日，金甌女中以67比60擊敗南湖高中，搭上八強末班車。女子組八強為永仁、北一女、陽明、苗栗高商、南山、永平、新竹高商與金甌；新竹高商隊史首闖八強，淡水商工連續33年晉級八強的紀錄就此中斷。
 
 Notas
 
 ｜
 
-Los chicos HBL juegan del 14 al 20
-
-dic. en Hsinchu; Nengren remontó 19 puntos
-
-y venció 69-66 al campeón Songshan. Las
-
-chicas juegan del 19 al 27 dic. Los ocho
-
-clasificados: [TO-FILL 2026-12-20]. Avance
-
-de chicas: [TO-FILL 2026-12-27].
+Los chicos HBL jugaron del 14 al 20 dic. en Hsinchu; Nengren remontó 19 puntos y venció 69-66 al campeón Songshan. Las chicas juegan del 19 al 27 dic. Los ocho clasificados: Songshan, Changhua Chenggong, Guangfu, Dongtai, Nanshan, Taipei Chenggong, Nengren, Sanchong. Ocho equipos femeninos: Yongren, Taipei First Girls, Yangming, Miaoli Commercial, Nanshan, Yongping, Hsinchu Commercial (primera vez) y Jin'ou, que venció 67-60 a Nanhu.
 
 WTT
 
@@ -3125,11 +2939,7 @@ Ficha del maratón
 
 人
 
-冠軍與完賽人數：
-
-[TO-FILL
-
-2026-12-20]
+冠軍：男Kipkorir、女Gashaw
 
 賽果小檔
 
@@ -3177,13 +2987,7 @@ HBL
 
 松山（首日）
 
-HBL
-
-男八強：
-
-[TO-FILL
-
-2026-12-20]
+HBL男八強：松山、彰縣成功、光復、東泰、南山、北市成功、能仁、三重
 
 HBL
 
@@ -3201,31 +3005,13 @@ HBL
 
 日新竹
 
-HBL
+HBL女八強：永仁、北一女、陽明、苗商、南山、永平、新竹高商、金甌
 
-女進度：
+馬拉松冠軍：Kipkorir、Gashaw
 
-[TO-FILL
+耶誕城：12月27日收官，到12月4日480萬人次
 
-2026-12-27]
-
-馬拉松冠軍：
-
-[TO-FILL 2026-12-20]
-
-耶誕城收官人次：
-
-[TO-FILL
-
-2026-12-27]
-
-WTT: Sun y Calderano ganaron en siete
-
-juegos. Resultados del maratón y HBL:
-
-[TO-FILL 2026-12-20] y [TO-FILL
-
-2026-12-27].
+WTT: Sun y Calderano ganaron en siete juegos. Campeones del maratón: Kipkorir y Gashaw; ocho clasificados HBL definidos. Ocho femeninos decididos el 27 dic.; Ciudad de Navidad cerró el 27 dic. (4,8 millones de visitas hasta el 4 dic.).
 
 你呢？
 
@@ -3400,11 +3186,7 @@ Mr.Children
 
 元，台北是這次巡演的海外最終
 
-站。首場歌單重點，演出後補上
-
-[TO-FILL 2026-12-26]
-
-。同週末還有
+站。26日晚間首場，雙蛋同晚開唱，米津玄師大巨蛋兩場完售。同週末還有
 
 甜約翰十週年演唱會，歲末演出密度極
 
@@ -3420,9 +3202,7 @@ Dome, agotado, y Mr.Children en la Taipei
 
 Arena, última parada extranjera de la gira.
 
-Repertorios de la primera noche: [TO-FILL
-
-2026-12-26].
+Primera noche, 26 dic.: ambas cúpulas tocaron la misma noche; Yonezu agotó sus dos fechas.
 
 動畫展連假開展，片名台港不
 
@@ -4090,9 +3870,7 @@ Mr.Children
 
 元，海外最終站
 
-首場歌單：
-
-[TO-FILL 2026-12-26]
+首場：12月26日晚間雙蛋同晚開唱
 
 Yonezu agotó la Cúpula; Mr.Children
 
@@ -5316,7 +5094,7 @@ Tangyuan aquí, cena de reencuentro allí. (p. 3)
 
 Christmasland termina el 27 dic. (p. 1)
 
-「臺北馬拉松星期日早上六點半起跑」
+「臺北馬拉松風雨中跑完，女子破紀錄」
 
 El maratón sale el domingo 6:30. (p. 4)
 

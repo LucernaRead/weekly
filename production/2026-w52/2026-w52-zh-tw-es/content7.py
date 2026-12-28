@@ -113,7 +113,7 @@ quotes = [
     ("「平安夜有八年來最大滿月」", "La mayor luna llena en ocho años.", "p. 2"),
     ("「冬至吃湯圓，香港做冬吃團年飯」", "Tangyuan aquí, cena de reencuentro allí.", "p. 3"),
     ("「耶誕城最後一天是12月27日」", "Christmasland termina el 27 dic.", "p. 1"),
-    ("「臺北馬拉松星期日早上六點半起跑」", "El maratón sale el domingo 6:30.", "p. 4"),
+    ("「臺北馬拉松風雨中跑完，女子破紀錄」", "El maratón sale el domingo 6:30.", "p. 4"),
     ("「期末考還沒考完，連假就來了」", "Los exámenes enlazan con el festivo.", "p. 5"),
     ("「先訂票，再排連假的行程」", "Reserva primero, planifica el descanso después.", "p. 6"),
 ]
