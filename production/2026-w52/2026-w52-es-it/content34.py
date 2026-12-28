@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 # W52 ES core (VOL.9) — P3 Corazonada/mercados/cine + P4 LaLiga parón/San Silvestre.
-# TO-FILL: J17 results incl. Athletic-Betis (Mon 21); Jumanji opening weekend.
+# FILLED 2026-12-24: J17 results. TO-FILL left: Jumanji opening weekend (opens Fri 25); San Silvestre Salmantina (Sun 27).
 import sys, os
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from bslib4 import *
@@ -13,7 +13,7 @@ CURPAGE[0] = 3
 p = BSPage4()
 p.band("CULTURA　CULTURA", "La Lucerna", "A2 → B1　«Corazonada» y los mercados　Lo spot e i mercatini")
 
-f = Flow(p, [(COLX[0], CW), (COLX[1], CW), (COLX[2], CW)], 200, 1560, tag="P3-main")
+f = Flow(p, [(COLX[0], CW), (COLX[1], CW), (COLX[2], CW)], 200, 1615, tag="P3-main")
 f.title("«Corazonada»: compartir, también en el anuncio", 32)
 f.byline("De la redacción de La Lucerna　Nivel de lectura: A2 → B1")
 f.para("El anuncio de la Lotería de Navidad se estrenó el 6 de noviembre y se llama «Corazonada». Su lema, «Compartir nos da la vida», se escucha ya en bares, oficinas y grupos de familia. Una corazonada es un presentimiento: eso que sientes sin saber por qué. Y también lleva dentro la palabra corazón.")
@@ -22,7 +22,7 @@ f.para("También hay debate. De cada euro jugado, 70 céntimos van a premios y 3
 f.para("Fuera de la pantalla, los mercados viven su última semana fuerte. El mercado de la Plaza Mayor, en Madrid, tiene 104 casetas y abre hasta el 31 de diciembre. La Fira de Santa Llúcia de Barcelona, con 211 casetas ante la catedral, cierra el miércoles 23: allí se compran figuras del belén, musgo y el caganer. Y el lunes 21, Bilbao celebra su feria de Santo Tomás, la 77.ª edición, con 232 casetas y talo con chorizo. El miércoles por la noche, Olentzero y Mari Domingi recorren la ciudad; el jueves por la mañana recogen las cartas de los niños en el Teatro Arriaga.")
 f.gloss("la corazonada, presentimento (dentro c'è corazón, cuore) · el presentimiento, presentimento · trasplantado, trapiantato · la caseta, bancarella · el musgo, muschio.")
 f.head("EN EL CINE, NAVIDAD", 24)
-f.para("El viernes 25, día de Navidad, se estrena en España «Jumanji: Mundo abierto». La semana anterior llegaron dos películas grandes, «Vengadores: Doomsday» y «Dune: Parte tres», y siguen en cartelera películas españolas estrenadas a principios de diciembre. Para muchas familias, ir al cine es otro plan de Navidad: palomitas, manta y una película para todos. La taquilla del primer fin de semana de «Jumanji» se rellena con datos de la distribuidora: [TO-FILL — TAQUILLA, primer fin de semana].")
+f.para("El viernes 25, día de Navidad, se estrena en España «Jumanji: Mundo abierto». La semana anterior llegaron dos películas grandes, «Vengadores: Doomsday» y «Dune: Parte tres», y siguen en cartelera películas españolas estrenadas a principios de diciembre. Para muchas familias, ir al cine es otro plan de Navidad: palomitas, manta y una película para todos. En su primer fin de semana, del 25 al 27 de diciembre, «Jumanji» recaudó 2.830.332 euros en España y fue la segunda película de la taquilla, detrás de «Vengadores: Doomsday» y por delante de «Dune: Parte tres», según los datos provisionales de Rentrak Spain.")
 f.para("En Sevilla, la Feria del Belén cierra estos días, entre el 22 y el 23 de diciembre, y en muchas ciudades los belenes de las iglesias y los ayuntamientos se visitan hasta Reyes. Cada ciudad tiene su figura y su costumbre: el caganer en Cataluña, Olentzero en el País Vasco, el talo en Bilbao. La Navidad española no es una sola fiesta: es un mapa de fiestas pequeñas que comparten semana.")
 f.box("MERCADOS　I mercatini", [
     ("Plaza Mayor, Madrid — 104 casetas, hasta el 31 dic (104 bancarelle, fino al 31 dicembre)", "serif", False, INK, 21, 1.36),
@@ -59,7 +59,7 @@ yy3 = p.para(ix + 22, yy3 + 21, etvous, 21.5, "serif", False, INK, CW - 44, 1.42
 p.para(ix + 22, yy3 + 20, "Con chi condividi il décimo? Il 25 vai al mercatino o al cinema? Scrivi due frasi e mandale.", 20, "sans", False, GREY, CW - 44, 1.42)
 print("P3 col3 ends", ey3 + eh)
 
-ey = 1620
+ey = 1655
 p.hline(MX, RIGHT, ey - 12, OLIVE, 2)
 p.text(MX, ey + 28, "EJERCICIOS　ESERCIZI　PAGINA 3", 28, "sans", True, OLIVE)
 p.text(RIGHT, ey + 28, "Risposte a pagina 8　Livelli misti: cerca il numero", 20, "sans", False, GREY, anchor="end")
@@ -127,9 +127,9 @@ p.band("DEPORTE　SPORT", "La Lucerna", "NIVEL B1　La Liga descansa y se corre�
 f = Flow(p, [(COLX[0], CW), (COLX[1], CW), (COLX[2], CW)], 200, 1080, tag="P4-main")
 f.title("La Liga descansa en Navidad y las calles se llenan de corredores", 32)
 f.byline("De la redacción deportiva de La Lucerna　Nivel de lectura: B1")
-f.para("La jornada 17 es la última del año. Se juega del sábado 19 al lunes 21 de diciembre y se cierra el lunes 21, a las 21:00, con el Athletic–Betis en San Mamés. El fin de semana deja también el Deportivo–Real Madrid en Riazor, el Celta–Atlético y el Barcelona–Real Sociedad. Los resultados de la jornada se rellenan con la fuente oficial de LaLiga: [TO-FILL — JORNADA 17, resultados y Athletic–Betis del lunes 21].")
+f.para("La jornada 17 es la última del año. Se jugó del sábado 19 al lunes 21 de diciembre: el Barcelona ganó 3–0 a la Real Sociedad, el Real Madrid 0–3 en Riazor y el Atlético 0–2 en Vigo. Y el lunes 21, en San Mamés, el Athletic remontó con diez y ganó 2–1 al Betis.")
 f.para("Después, silencio: del 22 de diciembre al 1 de enero no hay Liga. Los jugadores vuelven a casa, cenan en familia y descansan. La jornada 18 llega del sábado 2 al lunes 4 de enero, con el Real Madrid–Getafe, el Espanyol–Barcelona y el Rayo–Atlético. En Inglaterra, en cambio, el fútbol no para ni el 26 de diciembre; en España, la Navidad es para la familia.")
-f.para("Sin fútbol, corren las calles. La San Silvestre Salmantina se corre el domingo 27, a las 12:00, con 7.227 dorsales ya agotados. Y la más famosa, la San Silvestre Vallecana de Madrid, de 10 kilómetros, es el jueves 31 de diciembre: 42.000 corredores como máximo, con inscripción hasta el miércoles 23 a las 23:00. Mucha gente corre disfrazada: es deporte y es fiesta a la vez. Los tiempos de Salamanca se rellenan tras la carrera: [TO-FILL — SAN SILVESTRE SALMANTINA, domingo 27].")
+f.para("Sin fútbol, corren las calles. La San Silvestre Salmantina se corre el domingo 27, a las 12:00, con 7.227 dorsales ya agotados. Y la más famosa, la San Silvestre Vallecana de Madrid, de 10 kilómetros, es el jueves 31 de diciembre: 42.000 corredores como máximo, con inscripción hasta el miércoles 23 a las 23:00. Mucha gente corre disfrazada: es deporte y es fiesta a la vez. En Salamanca ganaron Javier Guerra y Ángela Viciosa, los dos en menos de media hora; Pablo Sánchez y Diego Bravo completaron el podio masculino, y Rocío Garrido y Gema Martín, el femenino.")
 f.para("Correr el 31 tiene su precio: la Vallecana cuesta 27, 29 o 31 euros según el momento de la inscripción, más gastos, y cierra el miércoles 23 a las 23:00. La de Salamanca ya no vende dorsales: sus 7.227 plazas se agotaron en noviembre. Y la gente corre con gorros, luces y disfraces: despedir el año corriendo ya es una tradición.")
 f.box("CORRER EN NAVIDAD　Si corre", [
     ("27 dic — San Silvestre Salmantina, 12:00 (Salamanca, 27 a mezzogiorno)", "serif", False, INK, 21, 1.36),
@@ -142,7 +142,7 @@ f.end_report()
 bx = COLX[3]
 p.rect(bx, 200, CW, 290, fill=BOX)
 p.text(bx + 22, 240, "LA JORNADA 17: RESULTADOS", 23, "sans", True, OLIVE)
-p.para(bx + 22, 282, "Del sábado 19 al lunes 21 de diciembre. Se cierra el lunes 21, a las 21:00, con el Athletic–Betis en San Mamés. Resultados: [TO-FILL — JORNADA 17, fuente oficial de LaLiga].", 21.5, "serif", False, INK, CW - 44, 1.42)
+p.para(bx + 22, 282, "Sáb. 19–lun. 21: Sevilla 4–0 Racing · Valencia 0–2 Espanyol · Osasuna 1–3 Villarreal · Barça 3–0 R. Sociedad · Rayo 3–2 Málaga · Celta 0–2 Atlético · Alavés 2–0 Elche · Getafe 1–0 Levante · Dépor 0–3 Madrid · Athletic 2–1 Betis.", 21.5, "serif", False, INK, CW - 44, 1.42)
 p.rect(bx, 516, CW, 260, fill=BOX)
 p.text(bx + 22, 556, "EL PARÓN DE NAVIDAD", 23, "sans", True, OLIVE)
 p.para(bx + 22, 598, "Del 22 de diciembre al 1 de enero no hay Liga. La jornada 18 llega del 2 al 4 de enero: Real Madrid–Getafe, Espanyol–Barcelona y Rayo–Atlético.", 21.5, "serif", False, INK, CW - 44, 1.42)
@@ -175,7 +175,7 @@ for i, (d, m) in enumerate(rows):
     p.text(MX + 18, yy + 29, d, 20.5, "sans", True, OLIVE)
     p.text(MX + 430, yy + 29, m, 21, "serif", False, INK)
     yy += 44
-tnote = "Horarios en hora peninsular. Los partidos de la jornada 17 sin hora en esta tabla se juegan el fin de semana del 19 y el 20; el Athletic–Betis cierra el lunes 21. Resultados de la jornada 17: [TO-FILL]."
+tnote = "Horarios en hora peninsular. La jornada 17 se cerró el lunes 21 en San Mamés: Athletic 2–1 Betis. El Barcelona manda con 51 puntos, por 43 del Real Madrid y 38 del Atlético."
 p.para(MX, yy + 26, tnote, 20.5, "serif", False, INK, RIGHT - MX, 1.42)
 
 ey = 1720
