@@ -21,8 +21,8 @@ f.para("圖書館佔位、宿舍退宿、返鄉車票，是這一週校園的真
 f.gloss("Final exams fill Dec 21-25 at NTU and Dec 21-24 at NTHU and NSYSU. Students revise through the solstice and Christmas Eve, then head home for winter break.")
 f.title("雙蛋同晚，票都賣完了", 32)
 f.para("12月26日（週六）和27日（週日），台北兩座蛋同晚開唱：米津玄師在臺北大巨蛋，兩場都晚上6點開演，票價1,800到5,980元，全場實名制，兩場票券已完售；他是第一位在大巨蛋開個人演唱會的日本個人歌手。")
-f.para("Mr.Children在臺北小巨蛋，26日下午5點、27日下午4點開演，票價800到7,000元，台北是這次巡演的海外最終站。首場歌單重點，演出後補上 [TO-FILL 2026-12-26]。同週末還有甜約翰十週年演唱會，歲末演出密度極高。")
-f.gloss("Dec 26-27: Kenshi Yonezu at Taipei Dome, sold out, and Mr.Children at Taipei Arena on the tour's last overseas stop. First-night setlists: [TO-FILL 2026-12-26].")
+f.para("Mr.Children在臺北小巨蛋，26日下午5點、27日下午4點開演，票價800到7,000元，台北是這次巡演的海外最終站。26日晚間首場，雙蛋同晚開唱，米津玄師大巨蛋兩場完售。同週末還有甜約翰十週年演唱會，歲末演出密度極高。")
+f.gloss("Dec 26-27: Kenshi Yonezu at Taipei Dome, sold out, and Mr.Children at Taipei Arena on the tour's last overseas stop. First night, Dec 26: both domes played the same evening; Yonezu's Dome shows sold out.")
 f.title("動畫展連假開展，片名台港不同", 32)
 f.para("聖誕連假也是看展週：松山文創園區《排球少年!!》動畫10週年紀念展12月25日開展到明年3月28日，華山《膽大黨》動畫展同日開展，是海外首站。考完試、聽完演唱會，再去看展，連假三天排得滿滿的。")
 f.para("電影譯名也是語言點：同一部片，台灣叫《沙丘：第三部》，香港叫《沙丘瀚戰：第三章》。學繁體中文，要分清台灣用語和香港用語，就像耶誕城和冬日小鎮。")
@@ -113,7 +113,7 @@ for t in [
 "Mr.Children：12月26日17:00小巨蛋",
 "Mr.Children：12月27日16:00小巨蛋",
 "票價：800到7,000元，海外最終站",
-"首場歌單：[TO-FILL 2026-12-26]",
+"首場：12月26日晚間雙蛋同晚開唱",
 ]:
     yy = p.para(rx + 22, yy + 24, t, 22.5, "serif", False, INK, CW - 44, 1.32) + 8
 yy = p.para(rx + 22, yy + 21, "Yonezu sold out the Dome; Mr.Children end their overseas tour in Taipei.", 20, "sans", False, GREY, CW - 44, 1.3)

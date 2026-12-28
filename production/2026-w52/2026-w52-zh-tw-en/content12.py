@@ -205,9 +205,9 @@ p.para(rx + 22, yy + 21, "What gift do you dread drawing? Ten days off: travel o
 by3 = by + 558 + 250 + 18
 p.rect(rx, by3, CW, 480, fill=BOX)
 yy = by3 + 18
-p.text(rx + 22, yy + 26, "本週天氣　[TO-FILL 2026-12-21]", 23, "sans", True, OLIVE); yy += 56
-yy = p.para(rx + 22, yy + 24, "氣象署冬季展望：12月到明年2月平均偏暖、雨量正常到偏多，但仍可能有寒流。12月21日到27日逐日氣溫與連假是否降雨，待一週預報公布後補上。", 22.5, "serif", False, INK, CW - 44, 1.36) + 4
-p.para(rx + 22, yy + 21, "Winter outlook: warmer than average. Daily temperatures Dec 21-27: [TO-FILL 2026-12-21].", 20, "sans", False, GREY, CW - 44, 1.3)
+p.text(rx + 22, yy + 26, "本週天氣　先暖後冷", 23, "sans", True, OLIVE); yy += 56
+yy = p.para(rx + 22, yy + 24, "氣象署預報臺北市：21日13–16度、22日16–21度、23日17–24度、24日19–24度、25日14–20度、26日13–14度、27日13–16度；25日起轉冷，北部有短暫雨。", 22.5, "serif", False, INK, CW - 44, 1.36) + 4
+p.para(rx + 22, yy + 21, "Taipei forecast Dec 21-27: 13-16, 16-21, 17-24, 19-24, 14-20, 13-14, 13-16 °C; colder from Dec 25, brief rain in the north.", 20, "sans", False, GREY, CW - 44, 1.3)
 p.foot(2)
 p.save(f"{OUT}/p2-life.svg")
 print("P2 saved, exercises so far:", len(REG))
