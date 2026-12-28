@@ -138,7 +138,7 @@ print("P3 saved, exercises so far:", len(REG))
 CURPAGE[0] = 4
 p = BSPage4()
 p.band("體育　スポーツ", "Lucerna", "第4版　臺北馬拉松　HBL後續　WTT賽果　マラソン、HBL、卓球")
-f = Flow(p, [(COLX[i], CW) for i in range(3)], 208, 1020, tag="P4-main")
+f = Flow(p, [(COLX[i], CW) for i in range(3)], 208, 1200, tag="P4-main")
 f.title("臺北馬拉松風雨中跑完，女子破紀錄", 32)
 f.byline("本報訊　資料來源：臺北馬拉松賽事簡章，2026年")
 f.para("12月20日（週日）全馬已於6點30分自臺北市政府前市民廣場出發，終點臺北田徑場；半馬已於7點出發，終點南京東路四段。全馬名額9,000人、半馬19,000人，合計約2.8萬人，是世界田徑總會金標籤賽事。")
@@ -155,7 +155,7 @@ f.gloss("WTT香港ファイナルズは12月13日決勝。孫穎莎が王藝迪�
 f.end_report()
 
 # ---- chart: Dec 20-27 sport timeline ----
-chy = 1070
+chy = 1250
 p.hline(MX, COLX[0] + 3 * CW + 2 * GUT, chy - 18, OLIVE, 2)
 p.text(MX, chy + 28, seg_title("12月20日到27日賽程　マラソンからHBL最終日までの1週間"), 27, "sans", True, OLIVE)
 X0, X1 = MX + 100, COLX[0] + 3 * CW + 2 * GUT - 40
