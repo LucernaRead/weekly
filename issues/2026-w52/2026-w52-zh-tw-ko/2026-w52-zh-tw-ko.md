@@ -17,8 +17,8 @@ nativeLabel: "한국어"
 exercises: 150
 pages: 8
 pdf: 2026-w52-zh-tw-ko.pdf
-pdfBytes: 1838438
-pdfSha256: 36c928692b52fdbbe8948b18fd1c61bdefb072c8ce01fc0dca63ad715d93586b
+pdfBytes: 1838440
+pdfSha256: 6cb06b1899521f9473ea9a754ce8cb38892c3990534d44e9ec3221166d4a318d
 discordThread: "1562312921759875144"
 draft: false
 ---
