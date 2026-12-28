@@ -113,7 +113,7 @@ p.text(rx + 22, yy + 26, "聖誕燈小檔　Lichtjesfiche", 25, "sans", True, OL
 for t in [
 "耶誕城：11月13日到12月27日，45天",
 "亮燈：每日17:30到23:00",
-"人次：到12月4日480萬 [TO-FILL 2026-12-27]",
+"人次：到12月4日480萬，12月27日收官",
 "冬日小鎮：中環、尖沙咀、銅鑼灣",
 "光影秀：每晚18:00到23:00，每30分鐘",
 ]:
@@ -139,15 +139,15 @@ CURPAGE[0] = 4
 p = BSPage4()
 p.band("體育　Sport", "Lucerna", "第4版　臺北馬拉松　HBL後續　WTT賽果　Marathon, HBL en tafeltennis")
 f = Flow(p, [(COLX[i], CW) for i in range(3)], 208, 1020, tag="P4-main")
-f.title("臺北馬拉松星期日早上六點半起跑", 32)
+f.title("臺北馬拉松風雨中跑完，女子破紀錄", 32)
 f.byline("本報訊　資料來源：臺北馬拉松賽事簡章，2026年")
-f.para("12月20日（週日）全馬6點30分自臺北市政府前市民廣場出發，終點臺北田徑場；半馬7點出發，終點南京東路四段。全馬名額9,000人、半馬19,000人，合計約2.8萬人，是世界田徑總會金標籤賽事。")
-f.para("全馬限時5小時30分，半馬限時3小時。預報說12月20日北部偏冷，跑者可能在濕冷中起跑。男女冠軍和完賽人數，賽後補上 [TO-FILL 2026-12-20]。")
-f.gloss("Marathon Taipei: hele marathon zondag 20 dec. 6.30 uur, stadhuisplein, max. 9.000 lopers; halve marathon 7.00 uur, 19.000. Kampioenen en aantal finishers: [TO-FILL 2026-12-20].")
+f.para("12月20日（週日）全馬已於6點30分自臺北市政府前市民廣場出發，終點臺北田徑場；半馬已於7點出發，終點南京東路四段。全馬名額9,000人、半馬19,000人，合計約2.8萬人，是世界田徑總會金標籤賽事。")
+f.para("全馬限時5小時30分，半馬3小時。約2.8萬名跑者在濕冷風雨中起跑；男子冠軍肯亞Kipkorir（2:12:46），女子冠軍巴林Gashaw（2:22:43，破場地紀錄）。")
+f.gloss("Marathon Taipei: hele marathon zondag 20 dec. 6.30 uur, stadhuisplein; circa 28.000 lopers aan de start. Kampioenen: Kipkorir 2:12:46, Gashaw 2:22:43 (parcoursrecord).")
 f.title("HBL後續：女生組打到12月27日", 32)
-f.para("上期預告的HBL複賽有後續：男子組12強複賽12月14日到20日在新竹縣立體育館，首日能仁家商上半場落後19分，下半場逆轉，以69比66擊敗衛冕軍松山高中。男子組八強名單賽後補上 [TO-FILL 2026-12-20]。")
-f.para("女子組預賽第二階段12月19日到27日同樣在新竹，連假最後一天還有比賽，女子組進度賽後補上 [TO-FILL 2026-12-27]。")
-f.gloss("HBL-jongens 14–20 dec. in Hsinchu; Nengren kwam terug van 19 achter en versloeg titelverdediger Songshan 69-66. Meisjes 19–27 dec. Acht jongensteams door: [TO-FILL 2026-12-20]. Voortgang meisjes: [TO-FILL 2026-12-27].")
+f.para("上期預告的HBL複賽有後續：男子組12強複賽12月14日到20日在新竹縣立體育館，首日能仁家商上半場落後19分，下半場逆轉，以69比66擊敗衛冕軍松山高中。男子組八強為松山、彰縣成功、光復、東泰、南山、北市成功、能仁家商與三重商工。")
+f.para("女子組預賽第二階段12月19日到27日同樣在新竹，12月27日外卡戰最終日，金甌女中以67比60擊敗南湖高中，搭上八強末班車。女子組八強為永仁、北一女、陽明、苗栗高商、南山、永平、新竹高商與金甌；新竹高商隊史首闖八強，淡水商工連續33年晉級八強的紀錄就此中斷。")
+f.gloss("HBL-jongens 14–20 dec. in Hsinchu; Nengren kwam terug van 19 achter en versloeg titelverdediger Songshan 69-66. Meisjes 19–27 dec. Acht jongensteams door: Songshan, Changhua Chenggong, Guangfu, Dongtai, Nanshan, Taipei Chenggong, Nengren, Sanchong. Acht meisjesteams: Yongren, Taipei First Girls, Yangming, Miaoli Commercial, Nanshan, Yongping, Hsinchu Commercial (eerste keer) en Jin'ou, dat Nanhu met 67-60 versloeg.")
 f.title("WTT香港總決賽，賽果來了", 32)
 f.para("上期說「賽果請見下期」，現在補上：WTT香港總決賽12月9日到13日在啟德體藝館，12月13日（週日）決賽日，兩場單打決賽都打滿七局。女單孫穎莎4比3擊敗王藝迪，第四次奪冠；男單巴西的卡爾德拉諾4比3擊敗日本的戶上隼輔，第一次奪冠。")
 f.para("混雙決賽，林昀儒和鄭怡靜1比3不敵王楚欽和孫穎莎，拿下亞軍。")
@@ -234,7 +234,7 @@ for t in [
 "起點：臺北市政府前市民廣場",
 "終點：全馬臺北田徑場",
 "人數：全馬9,000、半馬19,000人",
-"冠軍與完賽人數：[TO-FILL 2026-12-20]",
+"冠軍：男Kipkorir、女Gashaw",
 ]:
     yy = p.para(rx + 22, yy + 24, t, 22.5, "serif", False, INK, CW - 44, 1.32) + 8
 p.rect(rx, by + 558, CW, 932, fill=BOX)
@@ -245,14 +245,14 @@ for t in [
 "WTT男單：卡爾德拉諾4比3戶上隼輔",
 "WTT混雙：林昀儒、鄭怡靜亞軍",
 "HBL男：能仁69比66松山（首日）",
-"HBL男八強：[TO-FILL 2026-12-20]",
+"HBL男八強：松山、彰縣成功、光復、東泰、南山、北市成功、能仁、三重",
 "HBL女：12月19到27日新竹",
-"HBL女進度：[TO-FILL 2026-12-27]",
-"馬拉松冠軍：[TO-FILL 2026-12-20]",
-"耶誕城收官人次：[TO-FILL 2026-12-27]",
+"HBL女八強：永仁、北一女、陽明、苗商、南山、永平、新竹高商、金甌",
+"馬拉松冠軍：Kipkorir、Gashaw",
+"耶誕城：12月27日收官，到12月4日480萬人次",
 ]:
     yy = p.para(rx + 22, yy + 24, t, 22.5, "serif", False, INK, CW - 44, 1.32) + 8
-yy = p.para(rx + 22, yy + 21, "WTT: Sun en Calderano wonnen in zeven games. Uitslagen marathon en HBL: [TO-FILL 2026-12-20] en [TO-FILL 2026-12-27].", 20, "sans", False, GREY, CW - 44, 1.3)
+yy = p.para(rx + 22, yy + 21, "WTT: Sun en Calderano wonnen in zeven games. Marathonkampioenen Kipkorir en Gashaw; acht HBL-jongensteams bekend. Acht meisjesteams beslist op 27 dec.; Christmasland sloot op 27 dec. (4,8 miljoen bezoeken tot 4 dec.).", 20, "sans", False, GREY, CW - 44, 1.3)
 p.rect(rx, by + 558 + 950, CW, 250, fill=BOX)
 yy = by + 558 + 950 + 18
 p.text(rx + 22, yy + 26, "你呢？　En jij?", 25, "sans", True, OLIVE); yy += 54
