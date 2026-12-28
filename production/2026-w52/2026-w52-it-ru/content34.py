@@ -162,7 +162,7 @@ yy3 += 52
 yy3 = p.para(bx + 22, yy3 + 21, etvous, 21.5, "serif", False, INK, CW - 44, 1.42) + 10
 print("P4 col3 ends", ey3 + eh)
 
-ty = 1140
+ty = max(1140, f.y + 36)  # below P4 gloss box (clamped at bottom=1080)
 p.text(MX, ty, "IL PROGRAMMA DELLA SETTIMANA DI NATALE　РАСПИСАНИЕ РОЖДЕСТВЕНСКОЙ НЕДЕЛИ", 26, "sans", True, OLIVE)
 rows = [
     ("LUN 21.12", "Sci, Alta Badia: slalom in notturna 17.45 / 21.00", ""),
@@ -174,15 +174,15 @@ rows = [
 ]
 yy = ty + 16
 for i, (d, m1, m2) in enumerate(rows):
-    p.rect(MX, yy, RIGHT - MX, 58, fill=BOX if i % 2 == 0 else PAPER)
-    p.text(MX + 18, yy + 27, d, 20, "sans", True, OLIVE)
-    p.text(MX + 185, yy + 38, m1, 21, "serif", True, INK)
+    p.rect(MX, yy, RIGHT - MX, 50, fill=BOX if i % 2 == 0 else PAPER)
+    p.text(MX + 18, yy + 25, d, 20, "sans", True, OLIVE)
+    p.text(MX + 185, yy + 34, m1, 21, "serif", True, INK)
     if m2:
-        p.text(MX + 1050, yy + 38, m2, 21, "serif", False, INK)
-    yy += 58
+        p.text(MX + 1050, yy + 34, m2, 21, "serif", False, INK)
+    yy += 50
 p.para(MX, yy + 26, "Niente calcio a Santo Stefano: il campionato riprende sabato 2 gennaio, dopo la sosta natalizia.", 20.5, "serif", False, INK, RIGHT - MX, 1.42)
 
-ey = 1580
+ey = max(1580, yy + 72)  # exercises follow the table's actual end
 p.hline(MX, RIGHT, ey - 12, OLIVE, 2)
 p.text(MX, ey + 28, "ESERCIZI　УПРАЖНЕНИЯ СТР. 4", 28, "sans", True, OLIVE)
 p.text(RIGHT, ey + 28, "Ответы на странице 8 · Ищите упражнение по номеру", 20, "sans", False, GREY, anchor="end")
