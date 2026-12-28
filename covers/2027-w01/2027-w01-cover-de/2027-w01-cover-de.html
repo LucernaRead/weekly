@@ -1,0 +1,376 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light dark" />
+    <title>Die Lucerna · Wochenzeitung</title>
+    <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,600;6..72,700;6..72,800&amp;display=swap" rel="stylesheet" />
+    <style>
+      .lucerna-cover { --lc-bg: #fbfaf6; --lc-ink: #302c28; --lc-body: #3a3631; --lc-muted: #6f675d;
+        --lc-line: #d8d2c4; --lc-olive: #46581f; --lc-plate: #efebe1;
+        background: var(--lc-bg); color: var(--lc-body); padding: 8px 24px 28px;
+        font: 16px/1.55 "Newsreader", Georgia, "Noto Serif SC", "Songti SC", serif; }
+      @media (prefers-color-scheme: dark) {
+        .lucerna-cover { --lc-bg: #16180f; --lc-ink: #ece4cd; --lc-body: #cfc9b6; --lc-muted: #9a957f;
+          --lc-line: #3d3f2c; --lc-olive: #a9bf7d; --lc-plate: #26291a; }
+      }
+      .lucerna-cover * { box-sizing: border-box; }
+      .lucerna-cover .lc-wordmark-block { text-align: center; padding: 18px 0 20px; border-bottom: 2px solid var(--lc-ink); }
+      .lucerna-cover .lc-wordmark { margin: 0; color: var(--lc-ink); font-size: clamp(44px, 7vw, 80px); font-weight: 800; line-height: 1; }
+      .lucerna-cover .lc-wm-small { display: block; margin-top: 10px; font-size: 14px; font-weight: 600;
+        letter-spacing: .34em; text-transform: uppercase; color: var(--lc-olive); }
+      .lucerna-cover .lc-hero { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 28px 32px; padding-top: 24px; }
+      .lucerna-cover .lc-story { min-width: 0; }
+      .lucerna-cover .lc-media { margin: 0 0 12px; }
+      .lucerna-cover .lc-plate { display: flex; align-items: center; justify-content: center; aspect-ratio: 3 / 2;
+        background: var(--lc-plate); border: 1px solid var(--lc-line); }
+      .lucerna-cover .lc-mast { font-style: italic; font-size: 22px; color: var(--lc-ink); }
+      .lucerna-cover figcaption { margin-top: 6px; font-size: 12px; color: var(--lc-muted); }
+      .lucerna-cover h3 { margin: 0 0 8px; color: var(--lc-ink); font-size: 22px; line-height: 1.2; }
+      .lucerna-cover p { margin: 0 0 8px; }
+      .lucerna-cover .lc-teaser { color: var(--lc-muted); font-size: 14.5px; }
+      .lucerna-cover .lc-more { margin: 12px 0 0; padding: 10px 0 0; list-style: none; border-top: 1px solid var(--lc-line); }
+      .lucerna-cover .lc-more li + li { margin-top: 10px; }
+      .lucerna-cover .lc-more h4 { margin: 0 0 2px; color: var(--lc-ink); font-size: 16px; line-height: 1.3; }
+      .lucerna-cover .lc-more p { margin: 0; color: var(--lc-muted); font-size: 14px; }
+      .lucerna-cover .lc-word { margin-top: 12px; padding-top: 8px; border-top: 1px solid var(--lc-line); }
+      .lucerna-cover .lc-term { margin: 0; color: var(--lc-ink); font-size: 20px; font-style: italic; font-weight: 700; }
+      .lucerna-cover .lc-gloss { margin: 0; color: var(--lc-muted); font-size: 14px; }
+      .lucerna-cover .lc-pages { margin: 10px 0 0; padding-left: 1.6em; font-size: 14px; color: var(--lc-muted); }
+    </style>
+  </head>
+  <body data-story-langs="en de fr es it pt nl ru ja ko zh-cn zh-tw">
+    <div class="lucerna-cover">
+      <div class="lc-wordmark-block">
+        <h1 class="lc-wordmark">Die Lucerna<span class="lc-wm-small">Wochenzeitung</span></h1>
+      </div>
+      <div class="lc-hero">
+      <article class="lc-story">
+        <figure class="lc-media" data-image-slot data-alt="Der Stahlbogen der Sydney Harbour Bridge spannt sich unten unter hellem, bewölktem Himmel.">
+          <div class="lc-plate"><span class="lc-mast" lang="en">The Lucerna</span></div>
+          <figcaption>Bogen der Sydney Harbour Bridge.</figcaption>
+        </figure>
+        <h3 lang="en">The First Monday</h3>
+        <p class="lc-excerpt" lang="en">On Monday, January 4, the year gets serious. In most of England and Wales, schools open for the spring term, and offices fill again after the holidays. Back to school, back to work.</p>
+        <p class="lc-teaser">Montag, 4. Januar: Schule und Arbeit beginnen in England und Wales, Schottland ruht noch.</p>
+        <ul class="lc-more">
+          <li data-page="2"><h4 lang="en">Back to School, Tree Down</h4><p>Am 4. Januar beginnt die Schule in England und Wales; am 5. Januar kommt der Baum weg.</p></li>
+          <li data-page="3"><h4 lang="en">Sydney Festival: Summer Is a Stage</h4><p>Das Sydney Festival öffnet am Donnerstag, dem 7. Januar, mit über neunzig Veranstaltungen bis 25. Januar.</p></li>
+          <li data-page="4"><h4 lang="en">League Nights, Then the Cup</h4><p>Zehn Spiele der Premier League laufen vom 5. bis 7. Januar, dann beginnt am Freitag, dem 8., der FA Cup.</p></li>
+          <li data-page="5"><h4 lang="en">Gold on Tuesday, Tennis on Sunday</h4><p>Das Junioren-Hockeygold fällt am Dienstag, dem 5. Januar, in Edmonton; Sonntag ist Tennisfinale in Sydney.</p></li>
+          <li data-page="6"><h4 lang="en">Pink: How a Colour Raises Money</h4><p>In Sydney läuft der Pink Test vom 4. bis 8. Januar; am Mittwoch, dem 6., trägt die Menge Rosa.</p></li>
+          <li data-page="7"><h4 lang="en">Words of the week</h4><p>Drei Wörter der Woche: term, tie und service, dazu will und das Passiv.</p></li>
+        </ul>
+        <div class="lc-word" data-page="7"><p class="lc-term" lang="en">term</p><p class="lc-gloss">Die Schulzeit zwischen den Ferien: the spring term beginnt am Montag.</p></div>
+        <ol class="lc-pages" start="2">
+          <li lang="en">Life</li>
+          <li lang="en">Culture</li>
+          <li lang="en">Sport</li>
+          <li lang="en">Youth</li>
+          <li lang="en">Deep Read</li>
+          <li lang="en">Language in Hand</li>
+          <li lang="en">Exercises</li>
+        </ol>
+      </article>
+      <article class="lc-story">
+        <figure class="lc-media" data-image-slot data-alt="Vier Sternsinger in bunten Gewändern und Kronen stehen drinnen, einer hält einen goldenen Stern.">
+          <div class="lc-plate"><span class="lc-mast" lang="de">Die Lucerna</span></div>
+          <figcaption>Sternsinger mit Kronen und Stern.</figcaption>
+        </figure>
+        <h3 lang="de">Drei Länder haben frei, dreizehn arbeiten</h3>
+        <p class="lc-excerpt" lang="de">Am Mittwoch ist in drei Ländern Feiertag. In dreizehn Ländern ist ein normaler Arbeitstag.</p>
+        <p class="lc-teaser">Am Mittwoch, dem 6. Januar, haben nur drei Länder frei, dreizehn arbeiten normal.</p>
+        <ul class="lc-more">
+          <li data-page="2"><h4 lang="de">Zurück in die Schule — aber nicht überall gleich</h4><p>Die Schule beginnt am 4. Januar in acht Ländern, später in anderen; Hessen wartet bis 12. Januar.</p></li>
+          <li data-page="3"><h4 lang="de">Kronen an der Tür, neue Filme im Kino</h4><p>Sternsinger schreiben 20*C+M+B+27 mit Kreide; am Donnerstag, dem 7. Januar, starten neue Filme.</p></li>
+          <li data-page="4"><h4 lang="de">Finale-Woche: vier Schanzen, ein Neun-Darter</h4><p>Am Dienstag, dem 5. Januar, springen die Frauen in Bischofshofen, am Mittwoch die Männer.</p></li>
+          <li data-page="5"><h4 lang="de">Woche eins: Halten die Vorsätze noch?</h4><p>Eine Woche nach Neujahr fragt die Zeitung, ob Vorsätze, Dry January und Veganuary noch halten.</p></li>
+          <li data-page="6"><h4 lang="de">Warum drei Länder frei haben und dreizehn nicht</h4><p>Feiertage sind Ländersache, darum unterscheiden sich Dreikönig und Schulstart in Deutschland.</p></li>
+          <li data-page="7"><h4 lang="de">Sätze der Woche &amp; Fehlerklinik</h4><p>Trennbare Verben, obwohl und trotzdem und Wünsche im Konjunktiv II, mit Sätzen der Woche.</p></li>
+        </ul>
+        <div class="lc-word" data-page="1"><p class="lc-term" lang="de">der Feiertag</p><p class="lc-gloss">Ein Tag, an dem fast alle frei haben, aber nicht in jedem Land gleich.</p></div>
+        <ol class="lc-pages" start="2">
+          <li lang="de">Leben</li>
+          <li lang="de">Kultur</li>
+          <li lang="de">Sport</li>
+          <li lang="de">Jugend</li>
+          <li lang="de">Vertiefung</li>
+          <li lang="de">Sprache</li>
+          <li lang="de">Übungen</li>
+        </ol>
+      </article>
+      <article class="lc-story">
+        <figure class="lc-media" data-image-slot data-alt="Blick nach oben in eine verzierte Glaskuppel mit goldenen Bögen in einem Kaufhaus.">
+          <div class="lc-plate"><span class="lc-mast" lang="fr">Le Lucerna</span></div>
+          <figcaption>Die Glaskuppel der Galeries Lafayette.</figcaption>
+        </figure>
+        <h3 lang="fr">Rentrée lundi, soldes mercredi</h3>
+        <p class="lc-excerpt" lang="fr">Lundi 4 janvier, les cours reprennent partout en France. Mercredi 6 janvier, les soldes d'hiver ouvrent à 8 heures.</p>
+        <p class="lc-teaser">Montag, 4. Januar: Schule beginnt in Frankreich, Mittwoch um 8 Uhr starten die Soldes.</p>
+        <ul class="lc-more">
+          <li data-page="2"><h4 lang="fr">Soldes cinq semaines, rentrée le lundi</h4><p>Die Winterschlussverkäufe laufen fünf Wochen bis 9. Februar; Lothringen begann schon am 2. Januar.</p></li>
+          <li data-page="3"><h4 lang="fr">Galette mercredi, cinéma mercredi, livres jeudi</h4><p>Am Mittwoch, dem 6. Januar, Galette und neue Filme, am Donnerstag, dem 7., neue Bücher.</p></li>
+          <li data-page="4"><h4 lang="fr">Coupe de France : les petits reçoivent les grands</h4><p>Die Coupe de France spielt vom 8. bis 10. Januar, Concarneau empfängt Paris Saint-Germain.</p></li>
+          <li data-page="5"><h4 lang="fr">Jeux de janvier : Armatus jeudi, le 15 ensuite</h4><p>Armatus startet am Donnerstag, dem 7. Januar; zwei Spiele folgen am 15., drei am 28. Januar.</p></li>
+          <li data-page="6"><h4 lang="fr">Budget en attente, soldes prolongés : lire les dates</h4><p>Briefmarke und Navigo sind veröffentlicht, die Budgetentscheidung kommt bis 21. Januar.</p></li>
+          <li data-page="7"><h4 lang="fr">Les phrases de la semaine</h4><p>Kalenderpräsens, Futur simple und Passé composé, mit Sätzen aus dieser Ausgabe.</p></li>
+        </ul>
+        <div class="lc-word" data-page="1"><p class="lc-term" lang="fr">la rentrée</p><p class="lc-gloss">Die Rückkehr zur Schule nach den Ferien: la rentrée ist am Montag, dem 4. Januar.</p></div>
+        <ol class="lc-pages" start="2">
+          <li lang="fr">Vie quotidienne</li>
+          <li lang="fr">Culture</li>
+          <li lang="fr">Sport</li>
+          <li lang="fr">Jeunesse</li>
+          <li lang="fr">Politique</li>
+          <li lang="fr">Langue en main</li>
+          <li lang="fr">Exercices</li>
+        </ol>
+      </article>
+      <article class="lc-story">
+        <figure class="lc-media" data-image-slot data-alt="Ein Barockgemälde: Die Könige knien vor Maria und dem Jesuskind.">
+          <div class="lc-plate"><span class="lc-mast" lang="es">La Lucerna</span></div>
+          <figcaption>Velázquez malt die Anbetung der Könige.</figcaption>
+        </figure>
+        <h3 lang="es">El martes llegan los Reyes: carrozas y caramelos</h3>
+        <p class="lc-excerpt" lang="es">El martes 5 de enero, los Reyes Magos llegan a Madrid.</p>
+        <p class="lc-teaser">Am Dienstag, dem 5. Januar, ziehen die Heiligen Drei Könige ab 18 Uhr durch Madrid.</p>
+        <ul class="lc-more">
+          <li data-page="2"><h4 lang="es">El miércoles, roscón; el jueves, a clase o a rebajas</h4><p>Am Mittwoch, dem 6. Januar, ist Dreikönig mit Roscón; die Schule beginnt ab Donnerstag, dem 7.</p></li>
+          <li data-page="3"><h4 lang="es">Alcoy: la cabalgata más antigua de España</h4><p>Alcoys Dreikönigszug, erstmals 1866 belegt, läuft am Dienstag, dem 5. Januar, ab 18 Uhr.</p></li>
+          <li data-page="4"><h4 lang="es">La Copa se juega en Reyes: ocho cruces, tres días</h4><p>Die Copa del Rey spielt vom 5. bis 7. Januar, je ein Spiel beim kleineren Verein.</p></li>
+          <li data-page="5"><h4 lang="es">La carta a los Reyes y el arte de cambiar</h4><p>Ein Brief an die Könige bittet höflich mit me gustaría; danach kommt der Umtausch mit Bon.</p></li>
+          <li data-page="6"><h4 lang="es">El Niño y las rebajas: leer los números de enero</h4><p>Die El-Niño-Lotterie wird am Mittwoch, dem 6. Januar, mittags gezogen; Preise brauchen den Tiefstpreis.</p></li>
+          <li data-page="7"><h4 lang="es">Tres niveles, tres herramientas</h4><p>Ir a mit Infinitiv für Pläne und aunque, para que und sin que mit Subjunktiv.</p></li>
+        </ul>
+        <div class="lc-word" data-page="1"><p class="lc-term" lang="es">la carroza</p><p class="lc-gloss">Ein geschmückter Festwagen: Die Könige kommen auf carrozas mit Süßigkeiten für Kinder.</p></div>
+        <ol class="lc-pages" start="2">
+          <li lang="es">Vida</li>
+          <li lang="es">Cultura</li>
+          <li lang="es">Deporte</li>
+          <li lang="es">Juventud</li>
+          <li lang="es">A fondo</li>
+          <li lang="es">Lengua</li>
+          <li lang="es">Ejercicios</li>
+        </ol>
+      </article>
+      <article class="lc-story">
+        <figure class="lc-media" data-image-slot data-alt="Sepiafarbenes altes Foto des Mailänder Domplatzes mit Menschen vor dem Dom.">
+          <div class="lc-plate"><span class="lc-mast" lang="it">La Lucerna</span></div>
+          <figcaption>Altes Foto der Piazza del Duomo, Mailand.</figcaption>
+        </figure>
+        <h3 lang="it">La Befana chiude le feste: calze, saldi e Lotteria</h3>
+        <p class="lc-excerpt" lang="it">Mercoledì 6 gennaio è l'Epifania, la festa della Befana. Nella notte tra il 5 e il 6 gennaio la Befana lascia dolci nelle calze dei bambini buoni e carbone di zucchero a chi ha fatto i capricci.</p>
+        <p class="lc-teaser">Mittwoch, 6. Januar: Die Befana schließt die Feste, Strümpfe, Verkauf und Lotterie.</p>
+        <ul class="lc-more">
+          <li data-page="2"><h4 lang="it">Saldi dal 5 gennaio: sconti veri, regole chiare</h4><p>Der Winterschlussverkauf beginnt am Dienstag, dem 5. Januar; der Tiefstpreis von 30 Tagen gilt.</p></li>
+          <li data-page="3"><h4 lang="it">Il cinema della Befana: tre film per l'ultima festa</h4><p>Neue Filme starten am Dienstag, dem 5., und Mittwoch, dem 6. Januar, zum letzten Fest.</p></li>
+          <li data-page="4"><h4 lang="it">Il calcio della Befana e lo sci in Val di Fassa</h4><p>Die Serie A spielt vom 5. bis 7. Januar, dann Rom–Mailand Samstag und Inter–Juventus Sonntag.</p></li>
+          <li data-page="5"><h4 lang="it">Gennaio degli studenti: esami, poi Sanremo</h4><p>Universitätsprüfungen beginnen im Januar, Sanremo läuft vom 16. bis 20. Februar mit 25 Liedern.</p></li>
+          <li data-page="6"><h4 lang="it">La manovra 2027: che cosa cambia a gennaio</h4><p>Der Haushalt 2027 dehnt den IRPEF-Satz von 33 Prozent auf Einkommen bis 55.000 Euro aus.</p></li>
+          <li data-page="7"><h4 lang="it">Tre livelli, tre strumenti</h4><p>Preise und Prozente, Futuro semplice und Konditional für Ratschläge, mit Sätzen der Woche.</p></li>
+        </ul>
+        <div class="lc-word" data-page="7"><p class="lc-term" lang="it">la calza</p><p class="lc-gloss">Der große Strumpf, den die Befana mit Süßigkeiten oder Zuckerkohle füllt.</p></div>
+        <ol class="lc-pages" start="2">
+          <li lang="it">Vita</li>
+          <li lang="it">Cultura</li>
+          <li lang="it">Sport</li>
+          <li lang="it">Giovani</li>
+          <li lang="it">Approfondimento</li>
+          <li lang="it">Lingua</li>
+          <li lang="it">Valutazione</li>
+        </ol>
+      </article>
+      <article class="lc-story">
+        <figure class="lc-media" data-image-slot data-alt="Altes Gemälde eines Lissabonner Palastplatzes mit Menge, Reitern und Kutschen am Fluss.">
+          <div class="lc-plate"><span class="lc-mast" lang="pt">A Lucerna</span></div>
+          <figcaption>Lissabons Terreiro do Paço im Jahr 1662.</figcaption>
+        </figure>
+        <h3 lang="pt">Segunda de recomeço: aulas e mercado abrem juntos</h3>
+        <p class="lc-excerpt" lang="pt">Na segunda, 4, Portugal volta às aulas e o mercado abre. Os alunos das escolas públicas do continente começam o segundo período, até 19 de março; na Madeira, o regresso é no mesmo dia.</p>
+        <p class="lc-teaser">Am Montag, dem 4. Januar, beginnt in Portugal die Schule und das Transferfenster öffnet.</p>
+        <ul class="lc-more">
+          <li data-page="2"><h4 lang="pt">A rotina volta — e as lojas baixam os preços</h4><p>Die Schule beginnt am 4. Januar in Portugal, der Schlussverkauf hat kein einheitliches Datum.</p></li>
+          <li data-page="3"><h4 lang="pt">Quarta, 6: o bolo-rei, a fava e a Folia de Reis</h4><p>Dreikönig ist am Mittwoch, dem 6. Januar: Bolo-rei in Portugal, Folia de Reis in Brasilien.</p></li>
+          <li data-page="4"><h4 lang="pt">Leiria decide a Taça — e o mercado abre</h4><p>Liga-Pokal-Halbfinals in Leiria am 5. und 6. Januar, Finale am Samstag, dem 9. Januar.</p></li>
+          <li data-page="5"><h4 lang="pt">Sexta, 8: as Casas de Vidro abrem — e o BBB vem aí</h4><p>Fünf Glashäuser des BBB 27 öffnen von Freitag, dem 8., bis Sonntag, dem 10. Januar, in Brasilien.</p></li>
+          <li data-page="6"><h4 lang="pt">A posse mudou de dia — e os números de janeiro</h4><p>Brasiliens Präsident tritt am Dienstag, dem 5. Januar, an, die Gouverneure am Mittwoch, dem 6.</p></li>
+          <li data-page="7"><h4 lang="pt">Três níveis, três ferramentas</h4><p>Daten mit em und na, Pretérito perfeito, Futuro do subjuntivo und Crase, mit Sätzen der Woche.</p></li>
+        </ul>
+        <div class="lc-word" data-page="7"><p class="lc-term" lang="pt">o recomeço</p><p class="lc-gloss">Ein Neustart: Schule in Portugal und Amtseinführung in Brasilien an einem Montag.</p></div>
+        <ol class="lc-pages" start="2">
+          <li lang="pt">Vida</li>
+          <li lang="pt">Cultura</li>
+          <li lang="pt">Esporte</li>
+          <li lang="pt">Jovens</li>
+          <li lang="pt">Aprofundamento</li>
+          <li lang="pt">Língua</li>
+          <li lang="pt">Avaliação</li>
+        </ol>
+      </article>
+      <article class="lc-story">
+        <figure class="lc-media" data-image-slot data-alt="Schwarz-Weiß-Foto einer eisigen Amsterdamer Gracht mit Booten, Bäumen und Menschen am Ufer.">
+          <div class="lc-plate"><span class="lc-mast" lang="nl">De Lucerna</span></div>
+          <figcaption>Gefrorene Amsterdamer Gracht im Winter.</figcaption>
+        </figure>
+        <h3 lang="nl">Weer naar school, weer aan het werk</h3>
+        <p class="lc-excerpt" lang="nl">Maandag 4 januari begint de school weer. Ook het werk begint weer, na twee weken kerstvakantie en feestdagen. En in het weekend wacht sport: schaatsen en voetbal.</p>
+        <p class="lc-teaser">Montag, 4. Januar: Schule und Arbeit beginnen in den Niederlanden wieder.</p>
+        <ul class="lc-more">
+          <li data-page="2"><h4 lang="nl">Maandag gaat de wekker weer vroeg</h4><p>Am Montag, dem 4. Januar, klingelt der Wecker wieder früh; kleine Vorsätze schlagen große.</p></li>
+          <li data-page="3"><h4 lang="nl">Woensdag zingen de koningen</h4><p>Am Mittwoch, dem 6. Januar, Dreikönigssingen in Brabant und Limburg, Lichtkunst in Amsterdam.</p></li>
+          <li data-page="4"><h4 lang="nl">Vrijdag begint het sportweekend</h4><p>Europameisterschaft im Eisschnelllauf in Thialf und Eredivisie beginnen am Freitag, dem 8. Januar.</p></li>
+          <li data-page="5"><h4 lang="nl">Zaterdag gaat het raden door</h4><p>Wie is de Mol?, Folge zwei, läuft am Samstag, dem 9. Januar, um 20.30 Uhr auf NPO 1.</p></li>
+          <li data-page="6"><h4 lang="nl">Wat verandert er in je portemonnee?</h4><p>Der Mindestlohn steigt am 1. Januar auf 15,29 Euro, die Selbstbeteiligung von 385 auf 400 Euro.</p></li>
+          <li data-page="7"><h4 lang="nl">Drie niveaus, drie gereedschappen</h4><p>Januarwörter, gaan und van plan zijn für Pläne und Inversion nach Zeit und Ort.</p></li>
+        </ul>
+        <div class="lc-word" data-page="1"><p class="lc-term" lang="nl">het voornemen</p><p class="lc-gloss">Ein Plan für dich selbst: jeden Tag zehn Minuten laufen, klein und konkret.</p></div>
+        <ol class="lc-pages" start="2">
+          <li lang="nl">Leven</li>
+          <li lang="nl">Cultuur</li>
+          <li lang="nl">Sport</li>
+          <li lang="nl">Jongeren</li>
+          <li lang="nl">Verdieping</li>
+          <li lang="nl">Taal</li>
+          <li lang="nl">Toets</li>
+        </ol>
+      </article>
+      <article class="lc-story">
+        <figure class="lc-media" data-image-slot data-alt="Bunte Zwiebeltürme der Basilius-Kathedrale in Moskau, Schnee auf dem Boden.">
+          <div class="lc-plate"><span class="lc-mast" lang="ru">Lucerna</span></div>
+          <figcaption>Die Basilius-Kathedrale im Schnee.</figcaption>
+        </figure>
+        <h3 lang="ru">Рождество в четверг: тихая неделя каникул</h3>
+        <p class="lc-excerpt" lang="ru">7 января — Рождество. В четверг страна встречает тихий праздник: без курантов в полночь, но с ёлкой, гостями и горячим чаем. Неделя с 4 по 10 января — вторая половина каникул.</p>
+        <p class="lc-teaser">Weihnachten fällt am Donnerstag, dem 7. Januar, in die ruhige zweite Ferienhälfte.</p>
+        <ul class="lc-more">
+          <li data-page="2"><h4 lang="ru">Вторая половина каникул: праздники в двух городах</h4><p>Wologda feiert bis Samstag, dem 9. Januar, Moskaus Weihnachtsfest bis 10. Januar.</p></li>
+          <li data-page="3"><h4 lang="ru">Сказки в кино, колядки и концерты</h4><p>Vier Familienfilme vom 1. Januar laufen noch, dazu Lieder und Schwanensee am 10. Januar.</p></li>
+          <li data-page="4"><h4 lang="ru">Хоккей почти каждый день и катки</h4><p>KHL-Hockey spielt am 4., 5., 8. und 10. Januar, Dynamo gegen ZSKA am Sonntag, dem 10.</p></li>
+          <li data-page="5"><h4 lang="ru">Школьные каникулы, игры и «Алиса»</h4><p>Schulferien laufen bis 10. Januar, der Unterricht beginnt am Montag, dem 11. Januar, wieder.</p></li>
+          <li data-page="6"><h4 lang="ru">Январь в цифрах: работа, отдых и деньги</h4><p>Januar hat 15 Arbeitstage und 16 freie Tage; Mindestlohn ab 1. Januar 28.935 Rubel.</p></li>
+          <li data-page="7"><h4 lang="ru">Три уровня, три темы</h4><p>Wörter zum Heiligen Abend, Wollen und Versprechen und Altneujahr mit dreizehn Tagen Abstand.</p></li>
+        </ul>
+        <div class="lc-word" data-page="1"><p class="lc-term" lang="ru">сочельник</p><p class="lc-gloss">Heiliger Abend, 6. Januar, der ruhige Abend vor Weihnachten am 7. Januar.</p></div>
+        <ol class="lc-pages" start="2">
+          <li lang="ru">Жизнь</li>
+          <li lang="ru">Культура</li>
+          <li lang="ru">Спорт</li>
+          <li lang="ru">Молодёжь</li>
+          <li lang="ru">Большой разбор</li>
+          <li lang="ru">Язык</li>
+          <li lang="ru">Тест и ответы</li>
+        </ol>
+      </article>
+      <article class="lc-story">
+        <figure class="lc-media" data-image-slot data-alt="Nächtliche Skyline von Tokio mit beleuchteten Türmen und orange leuchtendem Tokyo Tower.">
+          <div class="lc-plate"><span class="lc-mast" lang="ja">Lucerna</span></div>
+          <figcaption>Der beleuchtete Tokyo Tower bei Nacht.</figcaption>
+        </figure>
+        <h3 lang="ja">仕事始めの月曜、街が動き出す</h3>
+        <p class="lc-excerpt" lang="ja">1月4日（月よう日）は、仕事始めです。官公庁と銀行の窓口が開き、多くの会社もこの日から始まります。証券取引所では、大発会があります。東京会場の式典は、朝8時40分から9時までです。</p>
+        <p class="lc-teaser">Am Montag, dem 4. Januar, öffnen in Japan Ämter, Banken und viele Firmen wieder.</p>
+        <ul class="lc-more">
+          <li data-page="2"><h4 lang="ja">仕事始めと七草がゆの週</h4><p>Erster Markt am 5. Januar, Feuerwehrparade am 6. Januar und Siebenkräuterbrei am 7. Januar.</p></li>
+          <li data-page="3"><h4 lang="ja">二十歳のつどい、週末に</h4><p>Feiern für Zwanzigjährige laufen am 10. und 11. Januar, je nach Stadt.</p></li>
+          <li data-page="4"><h4 lang="ja">高校スポーツ、決勝の週</h4><p>Schulvolleyball läuft vom 4. bis 10. Januar in Tokio, Rugbyfinale am 7. Januar.</p></li>
+          <li data-page="5"><h4 lang="ja">二十歳と受験生の1月</h4><p>Zwanzigjährige bereiten Feiern vor, Prüflinge den gemeinsamen Test am 16. und 17. Januar.</p></li>
+          <li data-page="6"><h4 lang="ja">十八歳で大人、二十歳で祝う</h4><p>Das Erwachsenenalter sank 2022 auf achtzehn, doch Feiern gelten weiter den Zwanzigjährigen.</p></li>
+          <li data-page="7"><h4 lang="ja">三つのレベル、三つのテーマ</h4><p>Arbeitswörter, Wörter zu zwanzig Jahren und Erwachsenenalter, mit Sätzen der Woche.</p></li>
+        </ul>
+        <div class="lc-word" data-page="1"><p class="lc-term" lang="ja">仕事始め</p><p class="lc-gloss">Der erste Arbeitstag des neuen Jahres: 4. Januar, wenn Ämter und Banken öffnen.</p></div>
+        <ol class="lc-pages" start="2">
+          <li lang="ja">生活</li>
+          <li lang="ja">文化</li>
+          <li lang="ja">スポーツ</li>
+          <li lang="ja">若者・エンタメ</li>
+          <li lang="ja">深読み</li>
+          <li lang="ja">ことば</li>
+          <li lang="ja">テストと答え</li>
+        </ol>
+      </article>
+      <article class="lc-story">
+        <figure class="lc-media" data-image-slot data-alt="Satellitenbild der koreanischen Halbinsel mit braunem Land und grünem Meer.">
+          <div class="lc-plate"><span class="lc-mast" lang="ko">Lucerna</span></div>
+          <figcaption>Korea von einem Satelliten im Winter.</figcaption>
+        </figure>
+        <h3 lang="ko">강이 얼어야 열리는 축제, 금요일부터 세 곳이 문을 연다</h3>
+        <p class="lc-excerpt" lang="ko">1월 8일 금요일, 홍천과 평창의 얼음축제가 열려요. 1월 9일 토요일에는 화천도 열려요. 강이 얼어야 열리는 축제예요. 홍천강 꽁꽁축제는 1월 24일까지예요. 평창송어축제는 2월 9일까지, 화천 산천어축제는 1월 31일까지예요.</p>
+        <p class="lc-teaser">Eisfeste öffnen am Freitag, dem 8. Januar, in Hongcheon und Pyeongchang, Samstag in Hwacheon.</p>
+        <ul class="lc-more">
+          <li data-page="2"><h4 lang="ko">연휴 뒤 첫 한 주, 겨울은 이제부터예요</h4><p>Kleine Kälte kommt spät am 5. Januar, Lichtfeste in Seoul und Busan enden am 10. Januar.</p></li>
+          <li data-page="3"><h4 lang="ko">골든디스크, 올해는 하노이에서 두 밤</h4><p>Die Golden Disc Awards laufen am 9. und 10. Januar in Hanoi mit zweiundzwanzig Auftritten.</p></li>
+          <li data-page="4"><h4 lang="ko">실내 코트의 한 주 — 농구와 배구가 매일 열려요</h4><p>KBL-Basketball und V-League-Volleyball laufen die Woche, am Wochenende drei Spiele pro Tag.</p></li>
+          <li data-page="5"><h4 lang="ko">정시 원서는 월요일부터, 새 기술은 화요일부터</h4><p>Uni-Bewerbungen laufen vom 4. bis 7. Januar; Samsung und LG zeigen Technik am 5. und 6. Januar.</p></li>
+          <li data-page="6"><h4 lang="ko">1월의 돈 일정 — 미리 내면 얼마를 아껴요?</h4><p>Autosteuer im Januar früh zu zahlen spart etwa 4,58 Prozent des Jahresbetrags.</p></li>
+          <li data-page="7"><h4 lang="ko">세 가지 레벨, 세 가지 주제</h4><p>Daten mit -에, Zeiträume mit -부터-까지 und Zählwörter, mit Sätzen der Woche.</p></li>
+        </ul>
+        <div class="lc-word" data-page="1"><p class="lc-term" lang="ko">얼음낚시</p><p class="lc-gloss">Eisfischen: ein Loch ins gefrorene Fluss-Eis bohren und Fische fangen.</p></div>
+        <ol class="lc-pages" start="2">
+          <li lang="ko">생활</li>
+          <li lang="ko">문화</li>
+          <li lang="ko">스포츠</li>
+          <li lang="ko">청년</li>
+          <li lang="ko">깊이 읽기</li>
+          <li lang="ko">말 공부</li>
+          <li lang="ko">시험과 답</li>
+        </ol>
+      </article>
+      <article class="lc-story">
+        <figure class="lc-media" data-image-slot data-alt="Eine mehrstöckige Eispagode leuchtet nachts rosa und violett in Harbin, daneben kleinere Eisgebäude und Besucher als Silhouetten.">
+          <div class="lc-plate"><span class="lc-mast" lang="zh-cn">Lucerna</span></div>
+          <figcaption>Erleuchtete Eispagode in Harbin.</figcaption>
+        </figure>
+        <h3 lang="zh-cn">小寒遇上冰雪节，哈尔滨开门迎客</h3>
+        <p class="lc-excerpt" lang="zh-cn">1月5日星期二是小寒。这一天，第43届哈尔滨国际冰雪节开幕，主会场在冰雪大世界。冰雪大世界第28届12月16日已经开园，冰雪节开幕，冬天最热闹的一周开始了。</p>
+        <p class="lc-teaser">Am Dienstag, dem 5. Januar, ist Kleine Kälte und Harbins 43. Eis- und Schneefest öffnet.</p>
+        <ul class="lc-more">
+          <li data-page="2"><h4 lang="zh-cn">返岗第一周，先把日子排好</h4><p>Arbeit beginnt wieder am Montag, dem 4. Januar; Neujahrswaren listen und Zugtickets beachten.</p></li>
+          <li data-page="3"><h4 lang="zh-cn">1月8日新片到，春节档在路上</h4><p>Neue Filme kommen am Freitag, dem 8. Januar, die Frühlingsfest-Saison wartet im Februar.</p></li>
+          <li data-page="4"><h4 lang="zh-cn">CBA一周多场，冰雪正热</h4><p>Fünf CBA-Spiele beginnen am Montag, dem 4. Januar, um 19.35 Uhr, Harbins Eis ist voll.</p></li>
+          <li data-page="5"><h4 lang="zh-cn">祈愿1月5日截止，报告晒了吗</h4><p>Ein Spiel-Wunschbanner endet am Dienstag, dem 5. Januar, Hörberichte werden geteilt.</p></li>
+          <li data-page="6"><h4 lang="zh-cn">年货节：满减不是直降</h4><p>Neujahrsverkäufe laufen bis Ende Januar; Rückzahlung ist nicht dasselbe wie weniger zahlen.</p></li>
+          <li data-page="7"><h4 lang="zh-cn">语言聚焦　三个级别，三个主题</h4><p>Zählwörter, zuerst-dann-Muster und Rabattsprache, mit Sätzen der Woche.</p></li>
+        </ul>
+        <div class="lc-word" data-page="1"><p class="lc-term" lang="zh-cn">年货</p><p class="lc-gloss">Waren fürs Neujahr: früh auflisten und vor dem Fest kaufen.</p></div>
+        <ol class="lc-pages" start="2">
+          <li lang="zh-cn">生活</li>
+          <li lang="zh-cn">文化</li>
+          <li lang="zh-cn">体育</li>
+          <li lang="zh-cn">青年</li>
+          <li lang="zh-cn">深读</li>
+          <li lang="zh-cn">词语</li>
+          <li lang="zh-cn">测验与答案</li>
+        </ol>
+      </article>
+      <article class="lc-story">
+        <figure class="lc-media" data-image-slot data-alt="Ruhige Bahnhofshalle mit Säulen, Fliesenboden und Reisendem mit rotem Koffer.">
+          <div class="lc-plate"><span class="lc-mast" lang="zh-tw">Lucerna</span></div>
+          <figcaption>Ein Reisender mit rotem Koffer im Bahnhof.</figcaption>
+        </figure>
+        <h3 lang="zh-tw">午夜搶票，春節先到行事曆</h3>
+        <p class="lc-excerpt" lang="zh-tw">1月4日零時，台鐵東部幹線春節車票先開賣。</p>
+        <p class="lc-teaser">Frühlingsfest-Zugtickets öffnen am 4. Januar um Mitternacht zuerst für Taiwans Ostlinie.</p>
+        <ul class="lc-more">
+          <li data-page="2"><h4 lang="zh-tw">東部先搶一天，西部同日開賣</h4><p>Osttickets öffnen am 4. Januar, West und Hochgeschwindigkeit am 5. Januar; fristgerecht zahlen.</p></li>
+          <li data-page="3"><h4 lang="zh-tw">冬日小鎮最後一夜，燈海到1月5日</h4><p>Hongkongs WinterFest endet am Dienstag, dem 5. Januar, in Central und Tsim Sha Tsui.</p></li>
+          <li data-page="4"><h4 lang="zh-tw">維園開打，香港網球公開賽決賽週日</h4><p>Hongkong Tennis Open läuft vom 3. bis 10. Januar im Victoria Park, Finale am Sonntag, dem 10.</p></li>
+          <li data-page="5"><h4 lang="zh-tw">大巨蛋兩夜，實名票先取好</h4><p>YOASOBI spielt am 9. und 10. Januar im Taipei Dome, Tickets mit echtem Namen vorher abholen.</p></li>
+          <li data-page="6"><h4 lang="zh-tw">假期七天，疏運十天，東部十一天</h4><p>Der Urlaub dauert sieben Tage, Hochgeschwindigkeitsverkehr zehn, Ostbuchung elf Tage.</p></li>
+          <li data-page="7"><h4 lang="zh-tw">語言聚焦　三個級別　三個主題</h4><p>Ticketwörter, Prüfungswörter und Taiwan-Hongkong-Vergleiche, mit Sätzen der Woche.</p></li>
+        </ul>
+        <div class="lc-word" data-page="1"><p class="lc-term" lang="zh-tw">搶票</p><p class="lc-gloss">Tickets kaufen, sobald der Verkauf um Mitternacht öffnet, bevor sie ausverkauft sind.</p></div>
+        <ol class="lc-pages" start="2">
+          <li lang="zh-tw">生活</li>
+          <li lang="zh-tw">文化</li>
+          <li lang="zh-tw">體育</li>
+          <li lang="zh-tw">青年</li>
+          <li lang="zh-tw">深讀</li>
+          <li lang="zh-tw">語言</li>
+          <li lang="zh-tw">測驗與答案</li>
+        </ol>
+      </article>
+      </div>
+    </div>
+  </body>
+</html>
