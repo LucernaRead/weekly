@@ -17,8 +17,8 @@ nativeLabel: "English"
 exercises: 150
 pages: 8
 pdf: 2026-w52-zh-tw-en.pdf
-pdfBytes: 1648076
-pdfSha256: e8fac26e5214424cceba41c4ef07e8e333cd2a467840f652e6aa70088aaec85d
+pdfBytes: 1648068
+pdfSha256: 2534a0abef48411219a86e2fa2ae27169dfacf717d80de639df488c0c65985fc
 discordThread: "1562312921759875144"
 draft: false
 ---
