@@ -104,7 +104,7 @@ f.byline("Par la rédaction　Niveau de lecture : B2")
 f.para("Le premier tour de l'élection présidentielle est prévu le dimanche 18 avril 2027, le second le dimanche 2 mai. À quatre mois du vote, les sondages de décembre racontent une histoire simple : Marine Le Pen est en tête au premier tour, et la bataille pour la deuxième place est ouverte.", 21.5)
 f.para("L'Ifop, pour LCI et Sud Radio, a interrogé 1 884 personnes inscrites sur les listes électorales, du 7 au 9 décembre. Dans l'hypothèse la plus large, Marine Le Pen obtient 31 %, Jean-Luc Mélenchon 18 %, David Lisnard 17 %, Raphaël Glucksmann 10 % et Édouard Philippe 7 %. Un sondage n'est qu'une photo, avec une marge d'erreur de 0,6 à 2,6 points selon les scores.", 21.5)
 f.para("D'autres instituts, début décembre, donnent des ordres de grandeur voisins : Le Pen autour de 30 à 34 %, Mélenchon autour de 17 à 18 %, Lisnard autour de 14 à 17 %. Les hypothèses changent — qui est candidat, qui ne l'est pas — et les chiffres bougent avec elles. C'est pour cela qu'on lit toujours trois choses : l'institut, les dates, et la taille de l'échantillon.", 21.5)
-f.para("Et le budget de Noël ? La moyenne est de 581 euros, la médiane de 400 : la moitié des Français prévoit moins de 400 euros. Si les cadeaux étaient moins nombreux, ils pourraient coûter plus cher chacun — c'est exactement ce que dit le baromètre Cofidis et CSA Research : sept cadeaux en moyenne, contre neuf l'an dernier, pour 340 euros. La décision sur le budget de l'État, attendue le 17 décembre, sera complétée ici [TO-FILL 2026-12-17].", 21.5)
+f.para("Et le budget de Noël ? La moyenne est de 581 euros, la médiane de 400 : la moitié des Français prévoit moins de 400 euros. Si les cadeaux étaient moins nombreux, ils pourraient coûter plus cher chacun — c'est exactement ce que dit le baromètre Cofidis et CSA Research : sept cadeaux en moyenne, contre neuf l'an dernier, pour 340 euros. Le budget de l'État pour 2027 a été considéré comme adopté le vendredi 18 décembre, après le rejet des motions de censure à l'Assemblée nationale.", 21.5)
 f.para("Il est prévu que les soldes commenceront le mercredi 6 janvier. Un sondage, avec son échantillon et sa marge d'erreur, est moins simple qu'un calendrier. Si un sondage était une prévision, on connaîtrait déjà le résultat — mais ce n'est qu'une photo, prise en décembre.", 21.5)
 f.gloss(E["g6"])
 f.end_report()
@@ -122,7 +122,7 @@ chart_rows = [
     ("1er janv.", "Jour de l'An, jour férié", OLIVE),
     ("18 avr. 2027", "Premier tour de la présidentielle", OLIVE),
 ]
-chart_h = 90 + len(chart_rows) * 44 + 50
+chart_h = 90 + len(chart_rows) * 36 + 120
 p.rect(chx, chy, chw, chart_h, fill=BOX)
 p.text(chx + 22, chy + 40, E["head_chart"], 24, "sans", True, OLIVE)
 p.text(chx + 22, chy + 74, E["chart_sub"], 19, "sans", False, GREY)
@@ -130,9 +130,9 @@ byy = chy + 90
 for d, t, col in chart_rows:
     p.text(chx + 22, byy + 22, d, 21, "sans", True, OLIVE)
     p.text(chx + 200, byy + 22, t, 21.5, "serif", False, INK)
-    byy += 44
+    byy += 36
 p.text(chx + 22, byy + 14, "Sources : calendrier officiel ; presse française.", 18.5, "sans", False, GREY)
-p.text(chx + 22, byy + 40, E["chart_note"], 19, "sans", False, GREY)
+p.para(chx + 22, byy + 40, E["chart_note"], 19, "sans", False, GREY, chw - 44, 1.35)
 
 e6 = Flow(p, [(COLX[0], CW), (COLX[1], CW)], chy + chart_h + 24, 2560, tag="P6-ex")
 e6.head(E["head_lire"], 25)
