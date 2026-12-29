@@ -76,9 +76,9 @@ for t in tb:
     yy3 = p.para(ix + 22, yy3 + 20.5, t, 20.5, "serif", False, INK, CW - 44, 1.42) + 6
 ry = CTOP + tbh + 16
 label = "Ein Beispiel der Redaktion!"
-defer = "마감까지 실제 독자 편지가 도착하지 않았어요 [TO-FILL 10 · fällig vor VOL.10] — VOL.10에 실을게요."
+defer = "마감까지 실제 독자 편지가 도착하지 않았어요 — 다음 호들에 실을게요."
 reader = "„Liebe Lucerna, am Mittwoch singe ich im Stadion mit. An Heiligabend schließen die Geschäfte um 14 Uhr — dann feiern wir zu Hause. Viele Grüße — die Redaktion“"
-invite = "Schreiben Sie uns Ihre Sätze und Ihre Texte von Seite 8! Die besten echten Briefe drucken wir in VOL.10."
+invite = "Schreiben Sie uns Ihre Sätze und Ihre Texte von Seite 8! Die besten echten Briefe drucken wir in einer kommenden Ausgabe."
 rh = 62 + 30 + len(wrap(label, "sans", True, 20, CW - 44)) * 29 \
     + len(wrap(defer, "serif", False, 20.5, CW - 44)) * 29.5 + 8 \
     + len(wrap(reader, "serif", False, 21, CW - 44)) * 30 + 8 \
