@@ -78,7 +78,7 @@ cloze_defs = [
 ]
 cnums = [reg_ex(lv, "完形填空", k, nt) for lv, k, nt in cloze_defs]
 bf.head("A　TEXTE À TROUS", 24)
-bf.para(f"Léa a dix-sept ans. Le ({cnums[0]})___ 24 décembre, elle se lève tôt : demain, c'est Noël, jour férié. Avec sa classe, elle va à ({cnums[1]})___ pour voir le marché. « Les ({cnums[2]})___ du rugby seront dans ce numéro [TO-FILL 2026-12-27] », dit son professeur. Le soir, Léa raconte : « Au marché, on a ({cnums[3]})___ le vin chaud, un régal ! » Le cinéma ({cnums[4]})___ deux films pour les familles mercredi. Léa a ({cnums[5]})___ les bandes-annonces. Sept matches ({cnums[6]})___ dimanche, et elle ({cnums[7]})___ les horaires dans son cahier.", 20.5)
+bf.para(f"Léa a dix-sept ans. Le ({cnums[0]})___ 24 décembre, elle se lève tôt : demain, c'est Noël, jour férié. Avec sa classe, elle va à ({cnums[1]})___ pour voir le marché. « Les ({cnums[2]})___ du rugby sont dans ce numéro, avec les sept scores du dimanche », dit son professeur. Le soir, Léa raconte : « Au marché, on a ({cnums[3]})___ le vin chaud, un régal ! » Le cinéma ({cnums[4]})___ deux films pour les familles mercredi. Léa a ({cnums[5]})___ les bandes-annonces. Sept matches ({cnums[6]})___ dimanche, et elle ({cnums[7]})___ les horaires dans son cahier.", 20.5)
 bf.bridge(E["p8_options"])
 for n, (lv, _k, _nt), opts in zip(cnums, cloze_defs, [
     "A. lundi　B. jeudi　C. dimanche",
