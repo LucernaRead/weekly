@@ -76,9 +76,9 @@ for t in tb:
     yy3 = p.para(ix + 22, yy3 + 20.5, t, 20.5, "serif", False, INK, CW - 44, 1.42) + 6
 ry = CTOP + tbh + 16
 label = "Ein Beispiel der Redaktion!"
-defer = "Настоящих писем к сроку сдачи номера не поступило [TO-FILL 10 · fällig vor VOL.10] — они появятся в VOL.10."
+defer = "Настоящих писем к сроку сдачи номера не поступило — они появятся в одном из следующих номеров."
 reader = "„Liebe Lucerna, am Mittwoch singe ich im Stadion mit. An Heiligabend schließen die Geschäfte um 14 Uhr — dann feiern wir zu Hause. Viele Grüße — die Redaktion“"
-invite = "Schreiben Sie uns Ihre Sätze und Ihre Texte von Seite 8! Die besten echten Briefe drucken wir in VOL.10."
+invite = "Schreiben Sie uns Ihre Sätze und Ihre Texte von Seite 8! Die besten echten Briefe drucken wir in einer kommenden Ausgabe."
 rh = 62 + 30 + len(wrap(label, "sans", True, 20, CW - 44)) * 29 \
     + len(wrap(defer, "serif", False, 20.5, CW - 44)) * 29.5 + 8 \
     + len(wrap(reader, "serif", False, 21, CW - 44)) * 30 + 8 \
@@ -98,7 +98,7 @@ p.text(ix + 22, wy3 + 40, "NOCH EIN WORT", 22, "sans", True, OLIVE)
 p.para(ix + 22, wy3 + 78, "«das Weihnachtssingen» (с. 1): тысячи поют вместе на стадионе — со свечами и песнями.", 20.5, "serif", False, INK, CW - 44, 1.42)
 print("P7 col3 ends", wy3 + 150)
 
-py = 1560
+py = 1600
 p.hline(MX, RIGHT, py - 12, OLIVE, 2)
 p.text(MX, py + 28, "SÄTZE DER WOCHE", 28, "sans", True, OLIVE)
 p.text(RIGHT, py + 28, "Дословно из статей этого выпуска — номер страницы указан рядом", 20, "sans", False, GREY, anchor="end")
@@ -122,7 +122,7 @@ for i, (q, zh, tag) in enumerate(phrases):
     p.para(cx, t_y, zh, 19, "sans", False, GREY, CW, 1.35)
     p.text(cx, t_y + (tlines - 1) * 25.6 + 30, tag, 18, "sans", True, OLIVE)
 
-ey = 2020
+ey = 2060
 p.hline(MX, RIGHT, ey - 12, OLIVE, 2)
 p.text(MX, ey + 28, "FEHLERKLINIK", 28, "sans", True, OLIVE)
 p.text(RIGHT, ey + 28, "Четыре ошибки, которые часто делают учащиеся, — сначала исправьте сами, потом сравните", 20, "sans", False, GREY, anchor="end")
