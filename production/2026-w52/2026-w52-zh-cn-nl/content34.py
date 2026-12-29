@@ -22,8 +22,8 @@ f.para("贺岁档也是国产片的舞台：动画讲西游记的故事，爱情
 f.para("看电影学中文：买票、选座、爆米花、散场。电影散场以后，和朋友聊一聊：你最喜欢哪一个人？为什么？")
 f.para("贺岁档的票房数字，天天都在变。截至12月10日破5亿元；到12月27日多少，要等新的公布。看数字，先看日期。")
 f.head("跨年晚会：先看官宣", 25)
-f.para("12月31日晚上，跨年晚会一场接一场。据定档信息，浙江卫视跨年演唱会12月31日19:30在衢州市体育中心体育场举行。嘉宾名单要等电视台官宣，网传名单别轻信（TO-FILL-8，到期2026-12-31）。")
-f.para("上期预告的腾讯视频星光大赏，12月20日星期日晚在海口举行。获奖名单和红毯看点，见下面的补填框——截稿前以官方发布为准。")
+f.para("12月31日晚上，跨年晚会一场接一场。据定档信息，浙江卫视跨年演唱会12月31日19:30在衢州市体育中心体育场举行。嘉宾名单已经官宣：张韶涵、张信哲、动力火车、范丞丞、宋雨琦、白鹿、关晓彤、李晨、郑恺、沙溢等四十多组艺人，12月31日晚一起跨年。网传名单别轻信，只看官宣。")
+f.para("上期预告的腾讯视频星光大赏，12月20日星期日晚在海口举行了。获奖名单和红毯看点，见下面的结果框——140多位艺人到场，热闹了一整晚。")
 f.para("跨年晚会看什么？看歌，看舞，也看倒计时。12月31日23:59，全场一起数：十、九、八……新年快乐！这句中文，全世界都听得懂。")
 f.end_report()
 ix = COLX[3]
@@ -39,14 +39,14 @@ yy3 += 52
 for t in facts:
     yy3 = p.para(ix + 22, yy3 + 21, t, 21.5, "serif", False, INK, CW - 44, 1.42) + 12
 ay3 = sy3 + sh + 26
-tfbox = ["TO-FILL-3（到期2026-12-21）：星光大赏12月20日晚获奖名单与红毯看点。", "TO-FILL-4（到期2026-12-28）：贺岁档截至12月27日票房与观影人次。不得预写。"]
-th = 62 + sum(len(wrap(t, "serif", False, 21.5, CW - 44)) * 30.5 + 14 for t in tfbox) + 30
+tfbox = ["星光大赏12月20日晚在海口举行：140多位艺人走红毯，第一次按剧组登场。张凌赫获年度荣耀演员，田曦薇获年度星光演员，周深获年度歌手，马嘉祺获年度大势歌手；年度VIP之星有11人。", "Star Awards, 20 december in Haikou: ruim 140 artiesten op de rode loper, voor het eerst per serieteam. Zhang Linghe, Tian Xiwei, Zhou Shen en Ma Jiaqi wonnen jaarprijzen; er waren 11 VIP-sterren.", "贺岁档票房：据灯塔专业版，截至12月26日总票房（含预售）破16亿元，《复仇者联盟5》暂列第一。12月27日的总数和观影人次，还没有公布。"]
+th = 54 + sum(len(wrap(t, "serif", False, 19, CW - 44)) * 25.5 + 8 for t in tfbox) + 20
 p.rect(ix, ay3, CW, th, fill=BOX)
 yy3 = ay3 + 16
 p.text(ix + 22, yy3 + 26, "截稿前补填　Nog in te vullen", 24, "sans", True, OLIVE)
 yy3 += 52
 for t in tfbox:
-    yy3 = p.para(ix + 22, yy3 + 21, t, 21.5, "serif", False, INK, CW - 44, 1.42) + 8
+    yy3 = p.para(ix + 22, yy3 + 19, t, 19, "serif", False, INK, CW - 44, 1.34) + 5
 ey3 = ay3 + th + 26
 etvous = "你呢？跨年夜你看电影还是看晚会？你最想看哪一部？写两句中文寄来。"
 eh = 62 + len(wrap(etvous, "serif", False, 21.5, CW - 44)) * 30.5 + 12 + len(wrap("En jij? Een film of een gala op oudejaarsavond? Welke film wil je het liefst zien? Schrijf twee zinnen in het Chinees.", "sans", False, 20, CW - 44)) * 29 + 20
@@ -57,7 +57,7 @@ yy3 += 52
 yy3 = p.para(ix + 22, yy3 + 21, etvous, 21.5, "serif", False, INK, CW - 44, 1.42) + 10
 p.para(ix + 22, yy3 + 20, "En jij? Een film of een gala op oudejaarsavond? Welke film wil je het liefst zien? Schrijf twee zinnen in het Chinees.", 20, "sans", False, GREY, CW - 44, 1.42)
 print("P3 col3 ends", ey3 + eh)
-ey = 1620
+ey = 1840
 p.hline(MX, RIGHT, ey - 12, OLIVE, 2)
 p.text(MX, ey + 28, "练习　Oefeningen", 28, "sans", True, OLIVE)
 p.text(RIGHT, ey + 28, "Antwoorden op pagina 8　答案见第8版", 20, "sans", False, GREY, anchor="end")
@@ -102,7 +102,7 @@ f.byline("Lucerna-redactie　Leesniveau B1")
 f.para("滑雪季早就开始了：10月20日，可可托海开板；10月31日，崇礼九大雪场联动开板，一共219条雪道；11月28日，吉林的雪场集中开板。")
 f.para("松花湖有一条2.8公里的“日落大道”：傍晚滑下来，一边是雪道，一边是落日。南方游客“奔赴冬天”，先看雪道，再看天气，最后看自己的水平——新手先上初级道。")
 f.para("CBA也在打：12月23日星期三，天津先行者主场对深圳马可波罗。12月25日到27日的对阵和赛果，要等官方赛程和赛后战报，见补填框。")
-f.para("电竞总决赛上周在伊斯坦布尔结束：和平精英全球总决赛（PMGC）和PUBG全球锦标赛（PGC）的冠军，见补填框。结果出来之前，不猜、不编。")
+f.para("电竞总决赛上周在伊斯坦布尔结束了：和平精英全球总决赛（PMGC）和PUBG全球锦标赛（PGC）的冠军都出来了，见下面的结果框。中国战队一支拿亚军，一支拿第七。")
 f.para("滑雪之前，先学三件事：怎么停，怎么摔，怎么坐缆车。头盔要戴，雪镜要戴；不会滑，就请教练。安全第一，照片第二。")
 f.para("看CBA学中文：主场、客场、篮板、三分球。12月23日天津主场，天津球迷的声音一定很大。")
 f.gloss("kāibǎn 开板 — een skigebied opent voor het seizoen · xuědào 雪道 — een skipiste · zhǔchǎng 主场 — thuiswedstrijd · zhànbào 战报 — een wedstrijdverslag.")
@@ -129,42 +129,42 @@ image(p, "ski.jpg", ix, 200, 180, 240)
 cy3 = max(440, caption(p, ix + 194, 200, CW - 194, "滑雪运动员（资料图）。新手先上初级道，安全第一。", "Foto: Kasper2006 — Publiek domein (Wikimedia Commons)"))
 facts = ["219条 — 崇礼九大雪场雪道", "2.8公里 — 松花湖“日落大道”", "12月23日 — CBA天津对深圳", "10月20日 — 可可托海开板"]
 sy3 = cy3 + 24
-sh = 62 + sum(len(wrap(t, "serif", False, 21.5, CW - 44)) * 30.5 + 33 for t in facts) + 32
+sh = 52 + sum(len(wrap(t, "serif", False, 20, CW - 44)) * 28 + 20 for t in facts) + 20
 p.rect(ix, sy3, CW, sh, fill=BOX)
 yy3 = sy3 + 16
 p.text(ix + 22, yy3 + 26, "体育小日历　Sportdata", 24, "sans", True, OLIVE)
 yy3 += 52
 for t in facts:
-    yy3 = p.para(ix + 22, yy3 + 21, t, 21.5, "serif", False, INK, CW - 44, 1.42) + 12
-ay3 = sy3 + sh + 26
-tfbox = ["TO-FILL-5（到期2026-12-28）：CBA12月23日赛果、12月25—27日对阵与赛果。", "TO-FILL-6（到期2026-12-21）：PMGC/PGC冠军与中国战队名次。不得预写。"]
-th = 62 + sum(len(wrap(t, "serif", False, 21.5, CW - 44)) * 30.5 + 14 for t in tfbox) + 30
+    yy3 = p.para(ix + 22, yy3 + 20, t, 20, "serif", False, INK, CW - 44, 1.4) + 6
+ay3 = sy3 + sh + 14
+tfbox = ["CBA赛果：12月23日，天津94比101负于深圳。12月25日：辽宁109比103天津、深圳69比70广厦、上海92比96山东、新疆74比81福建、宁波104比98江苏、四川97比82广州、同曦66比83浙江。12月26日：北京128比104广东、山西105比95青岛、吉林67比89北控。12月27日：上海98比97新疆、深圳97比85同曦、浙江98比79宁波、江苏81比84广州。", "电竞结果：PMGC冠军是韩国Dplus KIA（172分），中国队All Gamers第七（127分）；PGC冠军是Twisted Minds（136分），中国队Four Angry Men第二（121分）。两项总决赛12月13日在伊斯坦布尔结束。", "Esport: PMGC-kampioen Dplus KIA (172 punten), All Gamers uit China zevende (127); PGC-kampioen Twisted Minds (136), Four Angry Men uit China tweede (121). Beide finales eindigden op 13 december in Istanbul."]
+th = 54 + sum(len(wrap(t, "serif", False, 19, CW - 44)) * 25.5 + 8 for t in tfbox) + 20
 p.rect(ix, ay3, CW, th, fill=BOX)
 yy3 = ay3 + 16
 p.text(ix + 22, yy3 + 26, "截稿前补填　Nog in te vullen", 24, "sans", True, OLIVE)
 yy3 += 52
 for t in tfbox:
-    yy3 = p.para(ix + 22, yy3 + 21, t, 21.5, "serif", False, INK, CW - 44, 1.42) + 8
-my3 = ay3 + th + 26
+    yy3 = p.para(ix + 22, yy3 + 19, t, 19, "serif", False, INK, CW - 44, 1.34) + 5
+my3 = ay3 + th + 14
 mwords = [("开板", "kāibǎn — een skigebied opent voor het seizoen."), ("雪道", "xuědào — een skipiste."), ("主场", "zhǔchǎng — thuiswedstrijd, eigen veld.")]
-mh = 62 + sum(len(wrap(m[0] + " " + m[1], "serif", False, 21.5, CW - 44)) * 30.5 + 14 for m in mwords) + 30
+mh = 52 + sum(len(wrap(m[0] + " " + m[1], "serif", False, 20, CW - 44)) * 28 + 10 for m in mwords) + 20
 p.rect(ix, my3, CW, mh, fill=BOX)
 yy3 = my3 + 16
 p.text(ix + 22, yy3 + 26, "看比赛的中文　Sport-Chinees", 24, "sans", True, OLIVE)
 yy3 += 52
 for w_, d_ in mwords:
-    yy3 = p.para(ix + 22, yy3 + 21, w_ + " " + d_, 21.5, "serif", False, INK, CW - 44, 1.42) + 8
-ey3 = my3 + mh + 26
+    yy3 = p.para(ix + 22, yy3 + 20, w_ + " " + d_, 20, "serif", False, INK, CW - 44, 1.4) + 6
+ey3 = my3 + mh + 14
 etvous = "你呢？你滑过雪吗？你看CBA吗？写两句中文寄来。"
-eh = 62 + len(wrap(etvous, "serif", False, 21.5, CW - 44)) * 30.5 + 12 + len(wrap("En jij? Heb je ooit geskied? Kijk je naar de CBA? Schrijf twee zinnen in het Chinees.", "sans", False, 20, CW - 44)) * 29 + 20
+eh = 52 + len(wrap(etvous, "serif", False, 20, CW - 44)) * 28 + 8 + len(wrap("En jij? Heb je ooit geskied? Kijk je naar de CBA? Schrijf twee zinnen in het Chinees.", "sans", False, 20, CW - 44)) * 29 + 20
 p.rect(ix, ey3, CW, eh, fill=BOX)
 yy3 = ey3 + 16
 p.text(ix + 22, yy3 + 26, "说说你自己　En jij?", 24, "sans", True, OLIVE)
 yy3 += 52
-yy3 = p.para(ix + 22, yy3 + 21, etvous, 21.5, "serif", False, INK, CW - 44, 1.42) + 10
+yy3 = p.para(ix + 22, yy3 + 20, etvous, 20, "serif", False, INK, CW - 44, 1.4) + 6
 p.para(ix + 22, yy3 + 20, "En jij? Heb je ooit geskied? Kijk je naar de CBA? Schrijf twee zinnen in het Chinees.", 20, "sans", False, GREY, CW - 44, 1.42)
 print("P4 col3 ends", ey3 + eh)
-ey = 1780
+ey = 1915
 p.hline(MX, RIGHT, ey - 12, OLIVE, 2)
 p.text(MX, ey + 28, "练习　Oefeningen", 28, "sans", True, OLIVE)
 p.text(RIGHT, ey + 28, "Antwoorden op pagina 8　答案见第8版", 20, "sans", False, GREY, anchor="end")
