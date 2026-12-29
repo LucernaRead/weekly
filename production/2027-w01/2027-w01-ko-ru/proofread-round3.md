@@ -1,0 +1,15 @@
+FINAL — zero findings. Independent proofread round 3 (post-fix full re-proof), 2027-w01-ko-ru VOL.11.
+# 2027-w01-ko-ru independent proofread round 3 (VOL.11, 2027-01-04–2027-01-10)
+- Scope: SOP+brief+round2+FIX-LOG read; full text P1–P8, 150 answers, facts/dates, 8 cards, mechanical gates, CJK fonts, TO-FILL, SHA. TO-FILL 11/10 by design non-blocking; Q140 RU→KO legitimate per dispatch.
+- SHA recomputed, all match dispatch/KIT: text a1d098ad18d30a2161543278d38a969b06ef7e20571b536de086b28c321f587e/43,414B; print ad4142a9c50eef8d264cba84f93d0f0e29369e0d97baa64cd6f3ed0d52223b5a/838,254B; web 87a6813a9388de6139c7f0ef4f1002834a4e6c8dc8c973b1d6be64598940a452/1,382,018B; ABSTRACT c151c73d521067ab447c600b4829d3fb553e349fb93413a22f50c3aad8360313/802B. Core text 18286ecc5904a2b7f6edbe825c0f2ff114c18d8870d73f722b91c210ac00362b verified in core-ko.
+- Round2 finding fixed: P7 Фразы недели all 8 refs now `(1 면)`…`(7 면)` with clear digit–면 gap on card; no overlap/touching. Same-class scan: P1 hot-list/contents refs Korean-serif, clear.
+## Verified clean
+- Full text read (text.md 1,143 lines + P8 answers on card/PDF): Korean core unchanged; Russian explanation layer only, no Han/FFFD/TODO/VOL.10/SOP leakage, decimal commas in Russian notes (4,58% etc.), gloss headwords occur on-page (check_core orphan 0, check_gloss fails 0, P7 quotes verbatim 8/8).
+- 150 answers rechecked vs stems/text/chart (p8 extract 150/150): all correct incl. matching 25–28 b/d/c/a, 43–46 c/d/b/a, 61–64 b/d/c/a, 141–144 b/c/d/a; past tense 57–60; translation 137–139 KO→RU, 140 RU→KO legitimate; numbering 1–150 continuous, contents/levels/cross-refs correct; model 154 non-space chars (150–200).
+- Dates/weekdays date -d Asia/Seoul: 1/3 Sun, 1/4 Mon–1/10 Sun, 1/15 Fri, 1/16 Sat, 1/20 Wed, 1/24/31 Sun, 2/1 Mon, 2/5 Fri, 2/6 Sat, 2/7 Sun, 2/9 Tue — all match print.
+- Math: tax 5%×334/365=4.58%, 275/365=3.77%, Jun 2.50%, Sep 1.25%, Jan−Mar=0.81pt; 519,740−495,950=23,790; weather 40+40+20=100; 22=11+11.
+- Facts fresh-checked vs trend-ko + web search: Golden Disc 41st 1/9–10 Hanoi VEC 20:00 KST=18:00 Hanoi, hosts Sung Si-kyung/Moon Ga-young, 22 acts 11/night; ice festivals/prices per trend sources. No international politics; reader-letter promise disclosed as editorial example, carried to VOL.12 (P3/P7).
+- Gates rerun by me: occlusion_audit selftest OK, 0 flags, NEW vs core 0; boxtitle 97 titles/1,086 body, 0 DEFECT/0 OBSERVE; spill 53 boxes 0 SPILL (426 OBSERVE); p8 compare CLEAN 150/150 keydiff=[137,138,139]; freeze diff added CJK=5 (날/에/기/팀/전 quoted P7, sanctioned).
+- PDFs 8pp 1462.5×2025pt; pdftotext print=web byte-identical 59,817B; pdffonts print+web KR faces only (Noto Serif/Sans CJK KR + Noto Sans/Serif Cyrillic), no SC face, no tofu; ABSTRACT Russian single line, no ASCII quotes, facts match.
+- Visual 8/8 cards: no overflow/overlap/footer intrusion; images/captions/credits match (MODIS 2017, DDP, concert 2015, Siena 2004, rink 1893, ski 2013; PD/CC0 per CREDITS.md); pairing badge + Russian page line every page.
+- TO-FILL 11 markers/10 items match KIT list/dates, non-blocking by design; no answer depends on them.
