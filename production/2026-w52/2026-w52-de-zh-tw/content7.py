@@ -76,9 +76,9 @@ for t in tb:
     yy3 = p.para(ix + 22, yy3 + 20.5, t, 20.5, "serif", False, INK, CW - 44, 1.42) + 6
 ry = CTOP + tbh + 16
 label = "編輯部的範例！"
-defer = "截稿前還沒有收到真正的來信 [TO-FILL 10 · fällig vor VOL.10]——來信將刊登在 VOL.10。"
+defer = "截稿前還沒有收到真正的來信——來信將刊登在今後某一期。"
 reader = "„Liebe Lucerna, am Mittwoch singe ich im Stadion mit. An Heiligabend schließen die Geschäfte um 14 Uhr — dann feiern wir zu Hause. Viele Grüße — die Redaktion“"
-invite = "把你的句子和第8版的作文寄給我們！最好的真實來信將刊登在 VOL.10。"
+invite = "把你的句子和第8版的作文寄給我們！最好的真實來信將刊登在今後某一期。"
 rh = 62 + 30 + len(wrap(label, "sans", True, 20, CW - 44)) * 29 \
     + len(wrap(defer, "serif", False, 20.5, CW - 44)) * 29.5 + 8 \
     + len(wrap(reader, "serif", False, 21, CW - 44)) * 30 + 8 \
