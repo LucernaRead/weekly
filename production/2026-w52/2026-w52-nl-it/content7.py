@@ -23,7 +23,7 @@ a.ex("A2", "Completare le frasi", "kerststol", "kerststol = pane natalizio con f
 a.ex("A2", "Scelta unica", "B", "sterretjes sono fuochi F1",
      "Sterretjes zijn... A. verboden vuurwerk · B. F1-vuurwerk dat nog mag · C. een soort koekje", size=20.5, gap=6)
 a.head("HET WOORD VAN HET JAAR", 24)
-a.para("Elk jaar kiest Van Dale een Woord van het Jaar. Dit jaar kiest de redactie zelf — er is geen stemming door het publiek. Het woord wordt bekend op dinsdag 15 december. 【TO-FILL T3 — Van Dale Woord van het Jaar 2026, 15 december】", 21.5)
+a.para("Elk jaar kiest Van Dale een Woord van het Jaar. Dit jaar kiest de redactie zelf — er is geen stemming door het publiek. Het woord werd op dinsdag 15 december bekend: «koeltekaart», een kaart met koele plekken voor hete dagen.", 21.5)
 a.ex("A2", "Scelta unica", "C", "Parola Van Dale annunciata il 15 dicembre",
      "Het Woord van het Jaar wordt bekend op... A. 7 december · B. 14 december · C. 15 december", size=20.5, gap=6)
 a.end_report()
