@@ -21,7 +21,7 @@ moth(p, 975, 420)
 
 p.rect(MX, 470, RIGHT - MX, 118, fill=CLOTH)
 p.text(MX + 30, 524, "DEUTSCHLAND SINGT!", 46, "sans", True, ONCLOTH)
-p.text(MX + 30, 568, "Mittwoch, 23. Dezember: über 40.000 Stimmen in Düsseldorf erwartet — fünf Stadien live dabei", 25, "serif", False, "#cac8ba")
+p.text(MX + 30, 568, "Mittwoch, 23. Dezember: sechs Stadien sangen live — 28.500 Menschen allein bei Union Berlin", 25, "serif", False, "#cac8ba")
 p.text(RIGHT - 30, 524, "EIN LAND, EIN LIED", 27, "sans", True, GOOSE, anchor="end")
 p.text(RIGHT - 30, 568, "More on page 7", 18, "sans", False, GOOSE, anchor="end")
 
@@ -31,15 +31,15 @@ hy = p.para(MX, hy + 92, "Deutschland singt im Stadion", 53, "serif", True, INK,
 p.text(MX, hy + 28, "Von der Lucerna-Redaktion　Leseniveau: A2", 17, "sans", False, GREY)
 hy += 48
 f = Flow(p, [(COLX[0], CW), (COLX[1], CW), (COLX[2], CW)], hy, 1828, tag="P1-headline")
-f.para("Am Mittwoch, dem 23. Dezember, singt Deutschland im Stadion. In Düsseldorf werden mehr als 40.000 Menschen in der Merkur Spiel-Arena erwartet. Die ARD zeigt das große Weihnachtssingen ab 20.15 Uhr im Ersten — mit Sarah Connor und Jonas Kaufmann.")
-f.para("Fünf andere Stadien sind live dabei: Berlin, Köln, Magdeburg, Nürnberg und Rostock. In Deutschland gibt es mehr als 30 Stadien mit Weihnachtssingen — über eine Million Menschen haben mitgesungen. (Seite 7)")
-f.para("Das Original kommt aus Berlin: Bei Union Berlin singen die Fans seit 2003. Damals waren es nur 89 Menschen. 2025 waren es 28.500. Am 23. Dezember um 19 Uhr ist es wieder so weit — aber nur für Mitglieder. (Seite 4)")
+f.para("Am Mittwoch, dem 23. Dezember, sang Deutschland im Stadion. In der Merkur Spiel-Arena in Düsseldorf sang ein riesiger Chor. Die ARD zeigte das große Weihnachtssingen ab 20.15 Uhr im Ersten — mit Sarah Connor und Jonas Kaufmann.")
+f.para("Fünf andere Stadien waren live dabei: Berlin, Köln, Magdeburg, Nürnberg und Rostock. In Deutschland gibt es mehr als 30 Stadien mit Weihnachtssingen — über eine Million Menschen haben mitgesungen. (Seite 7)")
+f.para("Das Original kommt aus Berlin: Bei Union Berlin singen die Fans seit 2003. Damals waren es nur 89 Menschen. 2025 waren es 28.500 — 2026 wieder 28.500, nur für Mitglieder. (Seite 4)")
 f.para("Zu Hause wird es festlich: Am Montag, dem 21. Dezember, um 21.50 Uhr ist die Wintersonnenwende — die längste Nacht des Jahres. Am Donnerstag, dem 24. Dezember, ist Heiligabend: Die Geschäfte schließen um 14 Uhr. (Seite 2)")
-f.para("Und die Ergebnisse? In Sachsen-Anhalt wurde Ulrich Siegmund am 8. Dezember gewählt — mit 44 von 83 Stimmen. Bundesliga, Handball und Darts standen bei Redaktionsschluss noch aus (Seite 4).")
+f.para("Und die Ergebnisse? In Sachsen-Anhalt wurde Ulrich Siegmund am 8. Dezember gewählt — mit 44 von 83 Stimmen. Bundesliga, Handball und Darts: die Ergebnisse stehen auf Seite 4.")
 f.para("In Köln heißt es „Loss mer Weihnachtsleeder singe“ — am 22. und 23. Dezember; der zweite Abend ist ausverkauft. Insgesamt gibt es 40 Singabende in 38 Stadien (Stand: 29. November).")
 f.bridge("das Weihnachtssingen: many people sing Christmas carols together · die Arena: a big stadium · das Mitglied: a person in a club · die Wintersonnenwende: the longest night of the year.")
 f.box("DIE WOCHE IN ZAHLEN", [
-    ("Deutschland singt: über 40.000 in Düsseldorf erwartet", "serif", False, INK, 20.5, 1.35),
+    ("Deutschland sang: 28.500 Menschen bei Union Berlin", "serif", False, INK, 20.5, 1.35),
     ("89 Menschen: So begann das Singen bei Union Berlin 2003", "serif", False, INK, 20.5, 1.35),
     ("14 Uhr: Dann schließen die Geschäfte an Heiligabend", "serif", False, INK, 20.5, 1.35),
 ], tsize=21)
@@ -47,7 +47,7 @@ f.head("JETZT ÜBEN", 25)
 f.ex("A2", "Cloze", "23. Dezember", "23. Dezember",
      "Deutschland singt am Mittwoch, dem ___.", size=22, gap=6)
 f.ex("A2", "Cloze", "Düsseldorf", "Düsseldorf",
-     "Über 40.000 Menschen werden in ___ erwartet.", size=22, gap=6)
+     "Die ARD-Show kam aus ___.", size=22, gap=6)
 f.ex("A2", "Cloze", "89", "89 Menschen",
      "Bei Union Berlin begann es 2003 mit ___ Menschen.", size=22, gap=6)
 f.ex("A2", "Cloze", "21. Dezember", "21. Dezember",
@@ -114,7 +114,7 @@ caption(p, ix, iy + 320, iw,
         "Foto: PHILIP János, 2015 — CC0")
 f2 = Flow(p, [(COLX[2], CW)], 1874, 2300, tag="P1-advent")
 f2.head("EIN ABEND, SECHS STADIEN", 22)
-f2.para("Düsseldorf singt, Berlin singt, Köln singt: Am 23. Dezember sind sechs Stadien live verbunden — ein Land, ein Lied, ein Abend. Die genaue Zahl: [TO-FILL 6 · fällig 23. Dezember].", 22.5)
+f2.para("Düsseldorf sang, Berlin sang, Köln sang: Am 23. Dezember waren sechs Stadien live verbunden — ein Land, ein Lied, ein Abend. In Berlin sangen 28.500 Menschen bei Union.", 22.5)
 f2.para("Am nächsten Tag ist Heiligabend: Um 14 Uhr schließen die Geschäfte.", 22.5)
 f2.end_report()
 bx = COLX[3]
@@ -161,7 +161,7 @@ f.para("Wer clever plant, nimmt fünf Tage Urlaub: den 24. und den 28. bis 31. D
 f.para("Und die Reise? Der ADAC sagt: Mittwoch, der 23. Dezember, ist der vollste Tag auf den Autobahnen. Auch die Züge sind am 22., 23. und 27. Dezember am vollsten — besonders Berlin–Köln, Berlin–München und Frankfurt–Köln. Am 24. und 25. Dezember sind die Straßen dagegen fast leer.")
 f.para("Die Schulferien beginnen nicht überall gleich: In fünf Ländern schon am Montag, dem 21. Dezember — Hamburg, Mecklenburg-Vorpommern, Saarland, Sachsen-Anhalt und Schleswig-Holstein. In zehn Ländern am 23. Dezember, in Bayern erst am 24. Dezember.")
 f.para("Und der Baum? Die Nordmanntanne kostet 25 bis 33 Euro je Meter, ein Baum von zwei Metern also 50 bis 66 Euro. Rund 16 Millionen echte Bäume werden jedes Jahr verkauft. Wer erst jetzt kauft, hat einen frischen Baum — zahlt aber den vollen Preis.")
-f.para("Und das Wetter? Weiße Weihnachten oder warm? Die Modelle waren sich nicht einig: Erst hieß es Schnee, dann 8 bis 12 Grad und Regen im Süden. Das Wort dafür: Weihnachtstauwetter. Das Wetter an Heiligabend: [TO-FILL 7 · fällig 24. Dezember].")
+f.para("Und das Wetter? Weiße Weihnachten oder warm? Die Modelle waren sich nicht einig: Erst hieß es Schnee, dann 8 bis 12 Grad und Regen im Süden. Das Wort dafür: Weihnachtstauwetter. Das Wetter an Heiligabend war mild und nass: meist bedeckt mit Regen und 7 bis 12 Grad, im östlichen Bergland um 4 Grad. Nur im Norden und Nordosten blieb es zeitweise trocken. Schnee fiel nur oben in den Bergen und in den Alpen — keine weiße Weihnachten im Flachland.")
 f.para("Und die längste Nacht? Am Montag, dem 21. Dezember, um 21.50 Uhr ist Wintersonnenwende. In Berlin ist es dann nur etwa 7 Stunden und 39 Minuten hell, in München etwa 8 Stunden und 21 Minuten. Danach werden die Tage wieder länger — zuerst nur um wenige Sekunden, aber jeden Tag ein bisschen mehr.")
 f.gloss("der Feiertag: a day when almost everyone is off work · der Brückentag: a workday between a holiday and the weekend · die Autobahn: a big road for cars · je Meter: per metre of length · das Tauwetter: warm weather, the snow melts.")
 f.end_report()

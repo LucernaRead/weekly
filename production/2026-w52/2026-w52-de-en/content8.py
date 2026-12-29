@@ -195,7 +195,7 @@ reg_ex("B1", "Writing", "offene Aufgabe", "frei bewerten")
 wx, ww = span_x(0, 2)
 chip(p, wx, wy, "B1")
 p.text(wx + 72, wy + 26, "H　SCHREIBEN", 25, "sans", True, OLIVE)
-p.para(wx, wy + 62, "Schreiben Sie einen kurzen Text (80 bis 100 Wörter): «Meine Weihnachtswoche». Erzählen Sie: Singen Sie im Stadion mit? Was machen Sie an Heiligabend? Welchen Sport schauen Sie? Mit wem? Schreiben Sie auch einen Satz über das neue Jahr! Die besten Texte drucken wir in VOL.10 (Seite 7, «Leserbriefe»).", 21.5, "serif", False, INK, ww, 1.45)
+p.para(wx, wy + 62, "Schreiben Sie einen kurzen Text (80 bis 100 Wörter): «Meine Weihnachtswoche». Erzählen Sie: Singen Sie im Stadion mit? Was machen Sie an Heiligabend? Welchen Sport schauen Sie? Mit wem? Schreiben Sie auch einen Satz über das neue Jahr! Die besten Texte drucken wir in einer nächsten Ausgabe (Seite 7, «Leserbriefe»).", 21.5, "serif", False, INK, ww, 1.45)
 mx2, mw2 = span_x(2, 2)
 MUSTER_TEXT = ("Am Montag, dem 21. Dezember, ist die längste Nacht des Jahres. Am Mittwoch, dem 23. Dezember, singt Deutschland im Stadion. In Düsseldorf werden mehr als 40.000 Menschen erwartet. Am Donnerstag, dem 24. Dezember, ist Heiligabend. Die Geschäfte schließen um 14 Uhr. Am Freitag und am Samstag sind Feiertage. Wir trinken Glühwein und schauen Aschenbrödel im Fernsehen. Am Sonntag, dem 27. Dezember, beginnt die Vierschanzentournee in Oberstdorf. Die Frauen springen erstmals an allen vier Orten mit. Ich wünsche allen ein frohes Fest und ein gutes neues Jahr mit viel Musik. Und am 29. Dezember kommen die Sternsinger nach Münster in Westfalen.")
 # box height from the measured line count: the fixed 300px box let the last
