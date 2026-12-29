@@ -39,7 +39,7 @@ f.para("Nederland luistert de kerst door. Donderdag 24 december om 20:00 uur slu
 f.para("Eerst de liefdadigheid: van vrijdag 18 tot donderdag 24 december maken de dj\u2019s Barend van Deelen, Wijnand Speelman en Nellie Benner 24 uur per dag radio in het Glazen Huis op de Markt in Arnhem. Het geld gaat naar de Nederlandse Brandwonden Stichting.")
 f.para("Daarna de lijst: de 28e Top 2000 van NPO Radio 2. De top 10 is bekend sinds maandag 7 december en de hele lijst sinds maandag 14 december (pagina 3). Queen staat met «Bohemian Rhapsody» voor de 23e keer op nummer 1. De verrassing is «Jolene» van Dolly Parton: van plek 98 naar plek 10.")
 f.para("Het eerste liedje hoor je om middernacht: nummer 2000 is «Touch Me» van The Doors. Tim Op het Broek trapt af; dertien dj\u2019s presenteren de lijst tot oudejaarsavond.")
-f.para("Eerst een week doneren, daarna een week meezingen. De eindstand hoor je donderdag om 20:00 uur. 【TO-FILL T1 — eindstand Serious Request, 24 december 20:00 uur, NPO 3FM】")
+f.para("Eerst een week doneren, daarna een week meezingen. De eindstand is donderdag om 20:00 uur bekendgemaakt: 18.647.121 euro voor de Nederlandse Brandwonden Stichting — een recordbedrag.")
 f.bridge("ERKLÄRUNG　het Glazen Huis das Glashaus · de eindstand der Spenden-Endstand · doneren spenden · meezingen mitsingen.")
 f.box("DE WEEK IN CIJFERS　Die Woche", [
     ("24 — december 20:00 uur: het Glazen Huis sluit (24. Dez., 20:00 Uhr)", "serif", False, INK, 20, 1.35),
@@ -132,7 +132,7 @@ bx = COLX[3]
 p.rect(bx, 1874, CW, 430, fill=BOX)
 p.text(bx + 22, 1914, "IN HET KORT　Kurz gemeldet", 24, "sans", True, OLIVE)
 brefs = [
-    ("BELASTINGPLAN · P.6", "De Eerste Kamer stemde dinsdag 15 december. 【TO-FILL T2 — uitslag stemming Belastingplan, eerstekamer.nl】"),
+    ("BELASTINGPLAN · P.6", "De Eerste Kamer nam het Belastingplan 2027 op dinsdag 15 december aan."),
     ("VOETBAL · P.4", "Speelronde 16: Groningen – Feyenoord werd 6–5. Alle uitslagen op pagina 4."),
     ("SCHAATSEN · P.4", "NK Allround & Sprint begint zondag 27 december in Thialf."),
 ]
@@ -173,7 +173,7 @@ f.para("De kerstvakantie van de scholen loopt van zaterdag 19 december tot en me
 f.para("Wat staat er op tafel? In Nederland is dat vaak gourmetten: iedereen zit rond een elektrisch gourmetstel en bakt in een klein pannetje zijn eigen stukjes vlees, vis en groente. Het eten duurt uren — dat is juist de bedoeling. Erbij horen kerststol, een brood met vruchten en amandelspijs, en kerstkransjes, koekjes in de vorm van een krans. Cadeaus zijn in Nederland vooral iets van Sinterklaas op 5 december; met Kerstmis draait het om samen eten.")
 f.para("Maandag 21 december is de kortste dag van het jaar. Om 21:50 uur is de winterzonnewende. In Amsterdam komt de zon op om 08:48 uur en gaat hij onder om 16:29 uur: 7 uur en 41 minuten licht. Daarna worden de dagen weer langer — eerst heel langzaam, met minder dan een halve minuut per dag.")
 f.para("Boodschappen doen? Naar verwachting zijn woensdag 23 en donderdag 24 december de drukste dagen in de supermarkt — dat was de afgelopen jaren ook zo. Wie slim is, koopt de kerststol eerder. Op 25 en 26 december zijn de meeste winkels dicht; sommige supermarkten zijn open, dat verschilt per gemeente.")
-f.para("En het woord van het jaar? Van Dale maakt het Woord van het Jaar 2026 bekend op dinsdag 15 december. Dit jaar kiest de redactie zelf; er is geen stemming. 【TO-FILL T3 — Van Dale Woord van het Jaar 2026, 15 december】")
+f.para("En het woord van het jaar? Van Dale koos «koeltekaart»: een kaart met plekken waar je tijdens een hittegolf verkoeling vindt. Dit jaar koos de redactie zelf; er was geen stemming.")
 f.para("Kortom: maandag de kortste dag, donderdag vroeg de winkels dicht, vrijdag en zaterdag aan tafel. En de radio staat de hele week aan (pagina 1).")
 f.para("Wat is gourmetten precies? Het woord komt uit het Frans, maar de gewoonte is typisch Nederlands. Op tafel staat een elektrisch apparaat met kleine pannetjes. Iedereen krijgt een pannetje en bakt daarin kleine stukjes vlees, vis, groente en kaas. Er zijn sausjes, stokbrood en salades. Kinderen mogen zelf koken — de kok zit gewoon aan tafel.")
 f.para("Naast kerststol zijn er kerstkransjes: koekjes in de vorm van een krans, vaak met een lintje in de kerstboom gehangen. En op oudejaarsavond eet Nederland oliebollen — maar dat is volgende week (pagina 6). Eerst kerst: twee dagen, twee tafels, en overal de radio aan.")
