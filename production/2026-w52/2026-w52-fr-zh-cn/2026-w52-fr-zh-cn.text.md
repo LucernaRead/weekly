@@ -268,15 +268,7 @@ heures ; à Marseille, environ neuf
 heures. Après le 21, les jours
 rallongent, d'abord le soir, quelques
 secondes chaque jour.
-Et les colis ? Pour recevoir un cadeau
-avant Noël, il faut envoyer tôt : le
-lundi 21 décembre est le dernier jour
-annoncé pour les colis ordinaires, le
-mardi 22 pour l'express [TO-FILL
-2026-12-20]. Après, c'est trop tard : le
-cadeau arrive après la fête. Vérifiez les
-délais avant d'envoyer, et gardez le
-numéro de suivi.
+Et les colis ? Pour recevoir un cadeau avant Noël, il fallait envoyer tôt : le lundi 21 décembre était le dernier jour pour les colis ordinaires en bureau de poste, le mardi 22 pour l'express, selon La Poste. Après, c'était trop tard : le cadeau arrive après la fête. Vérifiez les délais avant d'envoyer, et gardez le numéro de suivi.
 Et la table du réveillon ? Les prix ne
 bougent pas tous dans le même sens :
 la dinde monte, le foie gras baisse un
@@ -598,9 +590,7 @@ grands films sont arrivés le même jour
 troisième partie ». Et « Astérix : Le
 Royaume de Nubie », sorti le 2
 décembre, est toujours à l'affiche pour
-les vacances. Les entrées du premier
-week-end seront ajoutées ici
-[TO-FILL 2026-12-28].
+les vacances. Au premier week-end, « Avengers : Doomsday » a réuni 2 026 669 spectateurs en cinq jours, « Dune : troisième partie » 926 638, et « Astérix » 459 529 lors du sien, début décembre.
 Strasbourg, Colmar, Paris : trois villes,
 trois fêtes, une seule semaine. Les
 chalets ferment, les lumières restent —
@@ -831,29 +821,8 @@ week-end du samedi 2 et dimanche 3
 janvier 2027. Le samedi 2 janvier, le
 Top 14 joue aussi : le premier
 week-end de l'année sera très sportif.
-Et la Coupe de France ? Les 32es de
-finale se sont joués du vendredi 18 au
-dimanche 20 décembre : c'est la magie
-de la Coupe, les amateurs contre les
-professionnels, avec le PSG à Brest, au
-stade Francis-Le Blé, contre La
-Saint-Pierre de Milizac, et l'OM au
-Stadium de Toulouse, contre
-Castanet. Les résultats seront dans ce
-numéro [TO-FILL 2026-12-20]. Le
-tirage des 16es de finale suit le
-dimanche soir. Le PSG joue aussi la
-finale intercontinentale le 16
-décembre : résultat [TO-FILL
-2026-12-16]. En handball, la finale du
-20 décembre : résultat [TO-FILL
-2026-12-20].
-Et le ski ? Les stations ouvrent pour
-les vacances : les stations d'altitude
-ont beaucoup de neige, les stations
-plus basses attendent encore.
-L'enneigement du 21 décembre sera
-complété ici [TO-FILL 2026-12-21].
+Et la Coupe de France ? Les 32es de finale se sont joués du vendredi 18 au dimanche 20 décembre : le PSG a gagné 6-0 à Brest contre La Saint-Pierre de Milizac, et l'OM 5-0 à Toulouse contre Castanet. Le tirage des 16es, dimanche soir, envoie le PSG à Concarneau et l'OM à Thaon, le week-end du 9 et 10 janvier. Le PSG a aussi gagné la finale intercontinentale le 16 décembre, 2-0 contre Mamelodi Sundowns. En handball, les Bleues sont championnes d'Europe : 28-18 contre l'Allemagne, le 20 décembre à Katowice.
+Et le ski ? Les stations ouvrent pour les vacances : le 21 décembre, on relevait jusqu'à 190 cm en haut des pistes à Tignes et à l'Alpe d'Huez, et la neige tombait aussi sur les Pyrénées. Les massifs plus bas, comme le Jura et les Vosges, restaient peu enneigés.
 Pendant la semaine de Noël, c'est la
 haute saison : les forfaits et les
 logements coûtent plus cher, et les
@@ -865,9 +834,7 @@ stations.
 Sept matches de rugby, pas de Ligue
 1, des pistes pleines : le sport de Noël,
 en France, se regarde en famille, après
-le réveillon. Les résultats du dimanche
-27 décembre seront dans ce numéro
-[TO-FILL 2026-12-27].
+le réveillon. Voici les résultats du dimanche 27 décembre : Pau – Clermont 30-26, Castres – Bordeaux-Bègles 17-45, Montpellier – Bayonne 27-13, Perpignan – Lyon 17-15, Vannes – La Rochelle 32-30, Racing 92 – Stade Français 37-39 et Toulouse – Toulon 31-6.
 译注｜
 le Boxing Day
 圣诞节后第二天（
@@ -1348,9 +1315,7 @@ pourraient coûter plus cher chacun — c'est
 exactement ce que dit le baromètre Cofidis
 et CSA Research : sept cadeaux en
 moyenne, contre neuf l'an dernier, pour
-340 euros. La décision sur le budget de
-l'État, attendue le 17 décembre, sera
-complétée ici [TO-FILL 2026-12-17].
+340 euros. Le budget de l'État pour 2027 a été considéré comme adopté le vendredi 18 décembre, après le rejet des motions de censure à l'Assemblée nationale.
 Il est prévu que les soldes commenceront
 le mercredi 6 janvier. Un sondage, avec
 son échantillon et sa marge d'erreur, est
@@ -1398,11 +1363,7 @@ Jour de l'An, jour férié
 18 avr. 2027
 Premier tour de la présidentielle
 Sources : calendrier officiel ; presse française.
-12
-月
-27
-日橄榄球赛果：
-[TO-FILL 2026-12-27]
+12月27日橄榄球赛果：Pau–Clermont 30-26 ; Castres–Bordeaux-Bègles 17-45 ; Montpellier–Bayonne 27-13 ; Perpignan–Lyon 17-15 ; Vannes–La Rochelle 32-30 ; Racing 92–Stade Français 37-39 ; Toulouse–Toulon 31-6.
 LIRE LE CALENDRIER
 读日程表
 读上面的日程表，选出正确答案。
@@ -1777,9 +1738,7 @@ TEXTE À TROUS
 Léa a dix-sept ans. Le (109)___ 24 décembre,
 elle se lève tôt : demain, c'est Noël, jour férié.
 Avec sa classe, elle va à (110)___ pour voir le
-marché. « Les (111)___ du rugby seront dans
-ce numéro [TO-FILL 2026-12-27] », dit son
-professeur. Le soir, Léa raconte : « Au
+marché. « Les (111)___ du rugby sont dans ce numéro, avec les sept scores du dimanche », dit son professeur. Le soir, Léa raconte : « Au
 marché, on a (112)___ le vin chaud, un régal !
 » Le cinéma (113)___ deux films pour les
 familles mercredi. Léa a (114)___ les
