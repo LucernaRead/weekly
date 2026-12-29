@@ -1,0 +1,10 @@
+# FINAL — 2027-w01-zh-cn-ru 独立校对 round 3（修复后全轮重校，零问题）
+范围：brief+SOP 全文+KIT+round2+FIX-LOG；text.md 全文精读（俄语讲解层 945 行逐行）、150 题逐题对题面/原文/图表、8 张 cards 目检、ABSTRACT。
+四 SHA 自算全对派单/KIT：text 31725ec970b0f01fa02e0c962d5087ed336ae3018f1394222bb688ff23ebf1e8/58,949B；print e3c7c606274fd8944ec26bd1d119ec9790de85d3a7808086b8f8c697b37cec6f/936,025B；web 52ca3e8cf7e537624f15aedc94c7e8905b92703be3d03b7fe1736e1db40324f7/948,191B；ABSTRACT 34b7856de77519d4e6c4f9fb752fde5e7017e3b0c3c328b8bba3db8fe0ff56de/741B。
+核心 zh-cn text 自算 9a90fed8c0285543a4fbc6f9de5bda3ba1739bad9e2662af1bb752fffd509fcc，未参 zh-tw，简繁独立。
+round2 六项修复逐项验讫：1) P2「ещё не самое холодное время」+P7「Малые холода холодны, но это не самое холодное время」；2) 对阵全改 соперники/матч，赛程注「Соперники — по официальному расписанию CBA. Счёт вносится после игр…」，Q51「Дождитесь официального расписания и счёта」，Q63「соперники, d」，无 пара/официальных пар 残留（отчёт 仅听歌报告义）；3) P8 D 节「Прочитайте и ответьте」；4) P1 gloss「niánhuò 年货 — новогодние товары」；5) P7「Для скидки от суммы нужно достичь порога」；6) P6「Считаете скидку от суммы? Напишите два предложения по-китайски」。
+机械门自跑全绿：occlusion selftest OK、0 flags、NEW vs core 0；boxtitle 62 titles/646 lines/0 DEFECT/0 OBSERVE；freeze diff --strict-cjk added CJK=0（8 页）；p8 compare CLEAN 150/150、keydiff=[]；pdftotext print=web 逐字节同 58,009B；pdfinfo 双 8 页 1462.5×2025pt；pdffonts 双 SC 面（Noto Serif/Sans CJK SC）+Noto Sans/Serif+Newsreader+UnifrakturMaguntia，无 TC/JP/KR。
+内容核：编号 1–150 连续无缺重（配对组 25–28/43–46/61–64/79–82/97–100）、目录/页码/徽章/跨版引用对；答案逐题无误、范文 133 字；算账全对（200−30=170、15%、返利 1/1.5/2/3/4%、差 3 个百分点、贺岁档 35 天、京东两段 50 天）；日期星期 date -d Asia/Shanghai 全对（1-4 周一、1-5 周二、1-7 周四、1-8 周五、1-9 周六、1-10 周日、1-14 周四、1-15 周五、1-20 周三、2-5 周五、2-6 周六）；无中国国内/国际政治；讲解层全俄语，残留英文仅专名（Lucerna/CBA/Tmall/JD/Genshin Impact/CCTV/CC0/Wikimedia Commons 及图注人名）；注释词均见于正文。
+TO-FILL 7 项/8 处（TO-FILL-1×2、2、3、4、5、6、7）与 KIT 一致，设计内不阻塞。
+8 版目检：无溢出/重叠/压页脚，图注与图相符、CC0 出处齐（Warren Tobias/Larry Qian/ViajeroExtraviado/Galen Crout/NeONBRAND/Mx. Granger/Tookapic），西里尔间距与断行正常。
+结论：FINAL，整轮零问题。未改任何文件（除本报告）、未发布、未 git。
