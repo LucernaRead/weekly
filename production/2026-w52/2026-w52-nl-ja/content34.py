@@ -20,7 +20,7 @@ f.para("De grootste sprong is van «Jolene»: vorig jaar plek 98, nu plek 10 —
 f.para("De uitzending begint op donderdag 24 december om 23:00 uur met de Openingsshow op NPO 1. Om middernacht start de lijst met nummer 2000, «Touch Me» van The Doors, en hij loopt tot oudejaarsavond. Nieuw dit jaar: op tv is de uitzending voor het eerst de hele week continu te volgen via NPO 3.")
 f.para("Het Top 2000 Café in Beeld & Geluid in Hilversum is al vol: zaterdag 12 december waren de kaarten voor alle 168 uur binnen drie kwartier uitverkocht. Er is plaats voor ongeveer 25.200 bezoekers. Volgens de organisatie kijken en luisteren er elk jaar circa 10 miljoen mensen naar de Top 2000.")
 f.para("En buiten? De kerstmarkten sluiten dit weekend: Magisch Maastricht op het Vrijthof en de Christmas Village op het Museumplein in Amsterdam zijn open tot zondag 27 december. Het Amsterdam Light Festival blijft langer: tot 17 januari hangen er 19 lichtkunstwerken boven de grachten, elke avond van 16:30 tot 23:00 uur.")
-f.para("Nog een getal uit de hele lijst: hoeveel Nederlandstalige liedjes staan erin? Dat tel je in de volledige lijst van 14 december. 【TO-FILL T4 — aantal Nederlandstalige nummers in de hele Top 2000, lijst van 14 december, nporadio2.nl】")
+f.para("Nog een getal uit de hele lijst: er staan 265 Nederlandstalige liedjes in, geteld in de volledige lijst van 14 december. Het hoogste is «Avond» van Boudewijn de Groot, op plek 6.")
 f.head("WAAROM STEEDS QUEEN?", 25)
 f.para("Waarom staat «Bohemian Rhapsody» bijna elk jaar bovenaan? Het lied is lang, iedereen kent de woorden en het past bij december: samen zingen in de keuken. De top 4 is dit jaar precies dezelfde als vorig jaar. Alleen «Jolene» breekt de vaste volgorde — dat maakt de lijst dit jaar bijzonder.")
 f.head("MEER LICHT IN DECEMBER", 25)
@@ -112,16 +112,16 @@ CURPAGE[0] = 4
 p = BSPage4()
 p.band("SPORT　スポーツ", "De Lucerna", "NIVEAU B1　Schaatsen, voetbal en darts　スケート、サッカー、ダーツ")
 
-f = Flow(p, [(COLX[0], CW), (COLX[1], CW), (COLX[2], CW)], 200, 1560, tag="P4-feature")
+f = Flow(p, [(COLX[0], CW), (COLX[1], CW), (COLX[2], CW)], 200, 1630, tag="P4-feature")
 f.title("Winterstop voor voetbal, ijs in Thialf", 32)
 f.byline("Van de redactie van De Lucerna　Leesniveau: B1")
 f.para("Speelronde 16, op zaterdag 12 en zondag 13 december, gaf een uitslag om te onthouden: FC Groningen – Feyenoord werd 6–5. Elf doelpunten in één wedstrijd! PSV won met 4–1 van Telstar en Ajax met 2–1 van SC Cambuur. AZ verloor thuis met 0–1 van NEC.")
 f.para("Alle uitslagen van speelronde 16: FC Utrecht – Fortuna Sittard 1–0, sc Heerenveen – Go Ahead Eagles 3–0, PEC Zwolle – Excelsior 0–2, PSV – Telstar 4–1, FC Groningen – Feyenoord 6–5, Willem II – ADO Den Haag 0–0, AZ – NEC 0–1 en Ajax – SC Cambuur 2–1. FC Twente – Sparta Rotterdam is uitgesteld vanwege het Europese programma van Twente.")
 f.para("De stand na speelronde 16: PSV 38 punten, Ajax 35 en sc Heerenveen 33. FC Twente heeft 30 punten, maar speelde één wedstrijd minder. In acht wedstrijden vielen 26 doelpunten — meer dan drie per wedstrijd.")
-f.para("Speelronde 17, van vrijdag 18 tot zondag 20 december, is de laatste ronde vóór de winterstop. Daarna is er tot vrijdag 8 januari geen Eredivisie. Wie gaat als koploper de winterstop in? 【TO-FILL T5 — stand na speelronde 17, 20 december, eredivisie.nl】 Deze week is het voetbal dus stil — en dat is goed nieuws voor het schaatsen.")
+f.para("Speelronde 17, van vrijdag 18 tot zondag 20 december, was de laatste ronde vóór de winterstop. Daarna is er tot vrijdag 8 januari geen Eredivisie. PSV gaat als koploper de winterstop in, met 41 punten; Ajax heeft er 36 en sc Heerenveen 34. Deze week is het voetbal dus stil — en dat is goed nieuws voor het schaatsen.")
 f.para("Zondag 27 december begint in Thialf in Heerenveen het NK Allround & Sprint. De allrounders rijden zondag de 500 meter, de vrouwen ook de 3.000 meter en de mannen de 5.000 meter. De sprinters rijden hun eerste 500 en 1.000 meter. Maandag 28 december volgen de finales, met onder meer de 1.500 meter en de 10.000 meter voor de mannen.")
-f.para("Er staat meer op het spel dan de Nederlandse titels: in Thialf zijn ook startbewijzen te verdienen voor het EK Allround & Sprint, van 8 tot 10 januari op dezelfde baan. Sprinter Jenning de Boo, die eerder een sleutelbeen brak, richt zich op dit NK. Wie er zondag leidt, lees je hier zodra de eerste dag klaar is. 【TO-FILL T6 — leiders na dag 1 van het NK, 27 december, schaatsen.nl】")
-f.para("En darts: het WK in Alexandra Palace in Londen duurt tot zondag 3 januari. Er doen 18 Nederlanders mee, met Gian van Veen als tweede geplaatste en Michael van Gerwen als zesde. De tweede ronde loopt van zondag 20 tot woensdag 23 december; met Kerstmis is er pauze en zondag 27 december gaat het verder met de derde ronde. 【TO-FILL T7 — Nederlanders door naar ronde 3, 23 december】")
+f.para("Er staat meer op het spel dan de Nederlandse titels: in Thialf zijn ook startbewijzen te verdienen voor het EK Allround & Sprint, van 8 tot 10 januari op dezelfde baan. Sprinter Jenning de Boo, die eerder een sleutelbeen brak, richt zich op dit NK. Na de eerste dag, zondag 27 december, leiden Gioya Lancee en Marcel Bosker het allroundklassement, voor Joy Beune en Chris Huizinga. Bij de sprinters leiden Angel Daleman (74,030 punten) en Jenning de Boo, voor Suzanne Schulting en Joep Wennemars.")
+f.para("En darts: het WK in Alexandra Palace in Londen duurt tot zondag 3 januari. Er doen 18 Nederlanders mee, met Gian van Veen als tweede geplaatste en Michael van Gerwen als zesde. De tweede ronde liep van zondag 20 tot woensdag 23 december; met Kerstmis is er pauze en zondag 27 december gaat het verder met de derde ronde. Zes Nederlanders zijn door naar ronde 3: Gian van Veen, Michael van Gerwen, Kevin Doets, Jermaine Wattimena, Niels Zonneveld en Raymond van Barneveld.")
 f.para("Zo ziet de sportweek eruit: maandag tot woensdag darts, donderdag tot zaterdag kerst aan tafel — en zondag schaatsen in Thialf én darts in Londen. Het voetbal slaapt tot 8 januari.")
 f.para("Waarom is schaatsen zo groot in Nederland? Het land heeft veel water: kanalen en meren. Thialf is de bekendste baan: wereldbeker, NK en EK op dezelfde baan.")
 f.para("Allround of sprint: wat is het verschil? Een allrounder rijdt alle afstanden, van 500 meter tot 10.000 meter, en de punten van alle afstanden tellen samen. Een sprinter rijdt alleen de korte afstanden: twee keer 500 en twee keer 1.000 meter. Snel of lang — in Thialf kan het allebei.")
@@ -150,7 +150,7 @@ for t in facts:
 print("P4 col3 ends", sy3 + sh)
 
 # ---- P4 exercises ----
-ey = 1620
+ey = 1680
 p.hline(MX, RIGHT, ey - 12, OLIVE, 2)
 p.text(MX, ey + 28, "OEFENINGEN　4ページの練習問題", 28, "sans", True, OLIVE)
 p.text(RIGHT, ey + 28, "答えは8ページ　レベル混在。番号で答えを探してください", 20, "sans", False, GREY, anchor="end")

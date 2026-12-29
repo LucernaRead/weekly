@@ -23,7 +23,7 @@ a.ex("A2", "文の完成", "kerststol", "kerststol = クリスマスのフルー
 a.ex("A2", "選択問題", "B", "sterretjes は F1類の小さな花火",
      "Sterretjes zijn... A. verboden vuurwerk · B. F1-vuurwerk dat nog mag · C. een soort koekje", size=20.5, gap=6)
 a.head("HET WOORD VAN HET JAAR", 24)
-a.para("Elk jaar kiest Van Dale een Woord van het Jaar. Dit jaar kiest de redactie zelf — er is geen stemming door het publiek. Het woord wordt bekend op dinsdag 15 december. 【TO-FILL T3 — Van Dale Woord van het Jaar 2026, 15 december】", 21.5)
+a.para("Elk jaar kiest Van Dale een Woord van het Jaar. Dit jaar kiest de redactie zelf — er is geen stemming door het publiek. Het woord werd op dinsdag 15 december bekend: «koeltekaart», een kaart met koele plekken voor hete dagen.", 21.5)
 a.ex("A2", "選択問題", "C", "Van Dale の今年の言葉は12月15日に発表",
      "Het Woord van het Jaar wordt bekend op... A. 7 december · B. 14 december · C. 15 december", size=20.5, gap=6)
 a.end_report()
