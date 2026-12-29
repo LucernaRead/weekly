@@ -1,0 +1,13 @@
+# FINAL — 2027-w01-en-zh-cn round 2 独立校对，零问题（TO-FILL 6处设计内不阻塞）
+- 对象：text e2d4284a5028544954edcf3903398f2835ac84ba3c79b2700f737fd5e0e1eb27（59,327B），核心 en text 22b450cb…ff6e（51,796B）自算一致。
+- 四SHA自算与KIT一致：print a35bcf2d…4ce 871,907B；web 567b7695…900 661,379B；ABSTRACT 06a8d351…d4 491B（简体单行、无ASCII双引号、150道框架句在）。
+- 全文精读：text 2,635行逐行读完（P1–P8正文/讲解/题面/答案表）+ 8张整版图逐版目检；英文核心与核心版行级差分，删行全为讲解层英译中，新增无CJK行0，核心未动。
+- 讲解层：简体中文原生，繁体字抽查0命中（text+ABSTRACT），未见 zh-tw 残留；词条注释64处带释义行均有中文释义（term/tie/festival/hat-trick/foundation/service等无裸列）；注释词均在正文出现；题型/指令/图注/家具/答案简析/读者园地披露全简体，人称一致。
+- 答案：150题逐题复核（选择/填空/改写/配对映射/完形/对话/换说法），编号1–150连续无缺重，分布P1 10/P2 17/P3 18/P4 18/P5 18/P6 18/P7 12/P8 39，级别A2 60/B1 68/B2 22；Q115=wears（完形 crowd wears，注「第三人称单数」）与Q110纠错一致；合计验算346−228=118、5+4+1=10场、32场杯赛、18国、31天、1,157人（2026名单）全对；范文93词在80–100内。
+- 事实/日期：与 trend-en.md 逐项对（学期/粉红测试赛/冰球/艺术节/英超足总杯/联合杯/斯诺克/授勋/Wham三连冠19.8M/Boxing Day比分/飞镖第三轮）；date -d Europe/London 复核2026-12-25周五至2027-01-25周一全部星期与正文一致；练习数据标注在（搜索图「不是真实的搜索次数」）。
+- 承诺：VOL.10授勋名单框（P6，TO-FILL T4）、结果框（P1/P4）、读者园地真实来信披露+示范信标注（P7）、下期预告VOL.12，均兑现/留痕。
+- TO-FILL 6处与KIT一致：T1×2（P1/P4飞镖决赛）、T2（P4足总杯）、T3（P5冰球奖牌）、T4（P6授勋）、T5（P6墨尔本），英文框原文保留，无答案依赖，设计内不阻塞。
+- 机械门自跑：occlusion_audit selftest OK、0 flags（NEW vs core 0）；boxtitle_check 30标题/311行 0 DEFECT 0 OBSERVE；spill_sweep 46盒 0 SPILL；p8 compare CLEAN 76=76、missing/extra/uncertain空、keydiff=[150]（写作键已译）；freeze diff 新增CJK 2,129字、Latin 329串（重排碎片）。
+- PDF：print/web均8页1462.5×2025pt；pdftotext两版逐字节一致48,937B（sha 9fc2c392…）；pdffonts仅Newsreader/UnifrakturMaguntia/Noto Serif+Sans CJK SC、emb=yes，无TC/JP/KR、无豆腐块。
+- 目检：P1徽章「英语正文　简体中文讲解 — 给简体中文读者的版本」可见、每版页脚配对在；无溢出/重叠/压页脚/行首标点；图注与图相符（SCG 1930s/爱丁堡城堡/悉尼港桥缘/Ally Pally/奥克兰天空塔/约翰逊像），出处行齐（public domain/CC0 via Wikimedia Commons）。
+- 未发布、未git、未改任何文件（仅本报告）。结论：FINAL。
