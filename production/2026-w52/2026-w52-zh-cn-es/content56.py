@@ -15,7 +15,7 @@ f.para("12月1日，《咬文嚼字》发布2026年十大流行语：词元、�
 f.para("“手搓”是不用AI一键生成、亲手一点一点打磨。AI越方便，亲手做越显认真——手搓也是一种认真。“一人公司”是一个人借助AI做事；“大结果”是把小快乐、小收获也叫大结果，反着说，很可爱。")
 f.para("游戏也在更新：12月3日，《王者荣耀世界》S2“剑心不灭”上线，新区域姑射山开放，角色李白登场。年末版本更新，是玩家们的节日。")
 f.para("新手机也来了：vivo S70系列12月14日19时发布，主打闪光人像，售价3399元起，12月18日正式开售。")
-f.para("考研初试12月19日到20日刚结束。这一周是考后第一周：先睡觉，再估分，慢慢等成绩。考场外的第一反应，见补填框。")
+f.para("考研初试12月19日到20日刚结束。这一周是考后第一周：先睡觉，再估分，慢慢等成绩。考场外的第一反应，见下面的结果框。")
 f.para("十大流行语里，还有“夯爆了”和“不烧心”：前者是火得不得了，后者是吃了不难受、心里不慌。流行语学一学就好，正式写作里少用。")
 f.para("年末的年轻人，一边用AI，一边手搓；一边说大结果，一边过小日子。这就是2026年的青年生活。")
 f.gloss("shǒucuō 手搓 — hacer a mano, no con IA · yìrén gōngsī 一人公司 — empresa de una persona · dà jiéguǒ 大结果 — un pequeño logro, dicho grande · gūfēn 估分 — estimar la nota.")
@@ -46,14 +46,14 @@ yy3 += 52
 for t in facts:
     yy3 = p.para(ix + 22, yy3 + 21, t, 21.5, "serif", False, INK, CW - 44, 1.42) + 12
 ay3 = sy3 + sh + 26
-tfbox = ["TO-FILL-7（到期2026-12-21）：考研考后第一反应与考后安排。"]
-th = 62 + sum(len(wrap(t, "serif", False, 21.5, CW - 44)) * 30.5 + 14 for t in tfbox) + 30
+tfbox = ["考研考后：347万考生12月20日考完。“考研政治选择题难”“408太难了”上了热搜。官方不公布答案，成绩2027年1月底前发布；先休息、估分，再准备复试或求职。", "Tras el examen: 3,47 millones de candidatos terminaron el 20 de diciembre. «Las preguntas de política son difíciles» y «408 es demasiado difícil» fueron tendencia. Sin respuestas oficiales; notas antes de finales de enero de 2027."]
+th = 56 + sum(len(wrap(t, "serif", False, 19.5, CW - 44)) * 26.5 + 10 for t in tfbox) + 22
 p.rect(ix, ay3, CW, th, fill=BOX)
 yy3 = ay3 + 16
-p.text(ix + 22, yy3 + 26, "截稿前补填　Por completar", 24, "sans", True, OLIVE)
+p.text(ix + 22, yy3 + 26, "考研结果　Resultados del examen", 24, "sans", True, OLIVE)
 yy3 += 52
 for t in tfbox:
-    yy3 = p.para(ix + 22, yy3 + 21, t, 21.5, "serif", False, INK, CW - 44, 1.42) + 8
+    yy3 = p.para(ix + 22, yy3 + 19, t, 19.5, "serif", False, INK, CW - 44, 1.36) + 6
 ey3 = ay3 + th + 26
 etvous = "你呢？你今年的大结果是什么？你手搓过什么？写两句中文寄来。"
 eh = 62 + len(wrap(etvous, "serif", False, 21.5, CW - 44)) * 30.5 + 12 + len(wrap("¿Y tú? ¿Cuál es tu gran resultado este año? ¿Qué has hecho a mano? Escribe dos frases en chino.", "sans", False, 20, CW - 44)) * 29 + 20
@@ -64,7 +64,7 @@ yy3 += 52
 yy3 = p.para(ix + 22, yy3 + 21, etvous, 21.5, "serif", False, INK, CW - 44, 1.42) + 10
 p.para(ix + 22, yy3 + 20, "¿Y tú? ¿Cuál es tu gran resultado este año? ¿Qué has hecho a mano? Escribe dos frases en chino.", 20, "sans", False, GREY, CW - 44, 1.42)
 print("P5 col3 ends", ey3 + eh)
-ey = 1620
+ey = 1740
 p.hline(MX, RIGHT, ey - 12, OLIVE, 2)
 p.text(MX, ey + 28, "练习　Ejercicios", 28, "sans", True, OLIVE)
 p.text(RIGHT, ey + 28, "Respuestas en la página 8　答案见第8版", 20, "sans", False, GREY, anchor="end")
@@ -151,7 +151,7 @@ yy3 = ay3 + 16
 p.text(ix + 22, yy3 + 26, "读新闻三问　Tres preguntas", 24, "sans", True, OLIVE)
 yy3 += 52
 for t in qs:
-    yy3 = p.para(ix + 22, yy3 + 21, t, 21.5, "serif", False, INK, CW - 44, 1.42) + 8
+    yy3 = p.para(ix + 22, yy3 + 19, t, 19.5, "serif", False, INK, CW - 44, 1.36) + 6
 ey3 = ay3 + qh + 26
 etvous = "你呢？你去哈尔滨，预算多少？写两句中文寄来。"
 eh = 62 + len(wrap(etvous, "serif", False, 21.5, CW - 44)) * 30.5 + 12 + len(wrap("¿Y tú? ¿Cuál sería tu presupuesto para Harbin? Escribe dos frases en chino.", "sans", False, 20, CW - 44)) * 29 + 20
