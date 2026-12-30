@@ -16,12 +16,12 @@ f.title("Young Players, Big Ice — and the Darts Come Back", 32)
 f.byline("By The Lucerna newsroom　Reading level: B1")
 f.para("On Boxing Day, Canada's young ice hockey players open their home championship. The World Junior Championship runs from December 26 to January 5 in Edmonton and Red Deer, in Alberta. Canada play Switzerland first, on Saturday, December 26, at 5 p.m. local time. In their group are Czechia, Latvia and Norway. Young players, far from home, play for their country. It is Christmas week.")
 f.para("For Canadian families, this championship is a Christmas tradition on television. Canada named a roster of twenty-two players on December 7, with no long selection camp this year. Before the championship, Canada play a warm-up match against Sweden on Tuesday, December 22. Then the real games begin — on the day after Christmas.")
-f.box("CANADA — IN VOL.10", [
-("The opening match is played on Saturday, December 26, in Edmonton. The score is not known at press time; VOL.10 will report it. 【TO-FILL T5】", "serif", False, INK, 20.5, 1.35),
+f.box("CANADA — THE SCORE", [
+("Canada won the opening match on Saturday, December 26, in Edmonton, beating Switzerland 7–3. Braeden Cootes scored three goals — a hat trick.", "serif", False, INK, 20.5, 1.35),
 ], tsize=20.5)
 f.para("In London, the darts rest — and then come back. The World Darts Championship at Alexandra Palace has 128 players this year, in the Great Hall for the first time. The second round runs until Wednesday, December 23. Then the championship stops for Christmas, from December 24 to December 26, and the third round starts again on Sunday, December 27. Luke Littler, the champion, wants a third title in a row. The final is on Sunday, January 3 — read it in VOL.10.")
-f.box("DARTS — IN VOL.10", [
-("The third round is played from Sunday, December 27. The results are not known at press time; VOL.10 will report them. 【TO-FILL T6】", "serif", False, INK, 20.5, 1.35),
+f.box("DARTS — THIRD ROUND", [
+("The third round was played from Sunday, December 27 to Tuesday, December 29. Sun, Dec 27: Wattimena 4–2 Gawlas; Dekker 4–1 Doets; Cross 4–0 Rydz; Schindler 4–2 Ratajski; Greaves 4–2 Drayton; Littler 4–2 Williams. Mon, Dec 28: Soutar 4–1 Springer; Gilding 4–2 Self; Anderson 4–1 Hood; Ross Smith 4–1 Zonneveld; Humphries 4–0 Edhouse; Gurney 4–3 van Veen. Tue, Dec 29: Crabtree 4–2 Leung; Chisnall 4–2 Hopp; Bunting 4–1 van Barneveld; Joyce 4–2 van Gerwen.", "serif", False, INK, 20.5, 1.35),
 ], tsize=20.5)
 f.para("The cinemas are busy too. Two big films opened last week, and the family films run all through the school holidays, with new ones on December 23 and 24. Book early, go with friends, and tell the story afterwards in five English sentences — page 3 shows you how.", 23.5)
 f.para("The darts crowd is part of the show. Fans wear fancy dress, sing together, and shout “One hundred and eighty!” for a perfect visit. At Alexandra Palace, the championship is a party and a sport at the same time — which is why young fans love it, and why the Christmas break feels so long.")
