@@ -16,8 +16,8 @@ f.title("A Song for Christmas, a Boy Wizard for Breakfast", 32)
 f.byline("By The Lucerna newsroom　Reading level: A2 → B1")
 f.para("Christmas Day, Friday, December 25, begins with a boy wizard. Two episodes of the new Harry Potter series arrive at 8 a.m. in London. The eight-episode first season tells the story of the first book, Harry Potter and the Philosopher's Stone, with Dominic McLaughlin as Harry, Arabella Stanton as Hermione and Alastair Stout as Ron. Two episodes arrive with Christmas morning.")
 f.para("At lunchtime comes the song. The 75th Official Christmas Number One is announced on BBC Radio 1 from 1 to 3 p.m. — on Christmas Day itself, for the first time since 2020. Sales and streams count from Friday, December 18, to 11:59 p.m. on Thursday, December 24. A Christmas song can come back every year.")
-f.box("NUMBER ONE — IN VOL.10", [
-("The winner is announced on Friday, December 25, from 1 to 3 p.m. The song is not known at press time; VOL.10 will report it. 【TO-FILL T1】", "serif", False, INK, 20.5, 1.35),
+f.box("NUMBER ONE — THE WINNER", [
+("The winner was announced on Friday, December 25, from 1 to 3 p.m.: “Last Christmas” by Wham!, Christmas Number One for the third time — after 2023 and 2024, a record for one recording.", "serif", False, INK, 20.5, 1.35),
 ], tsize=20.5)
 f.para("Each contender wants the same prize. Who is running? Wham!, with “Last Christmas” — Christmas Number One in 2023 and 2024, and back at Number One in mid-December. Elton John and CMAT sing “Step Into Christmas”. Mariah Carey sings “All I Want for Christmas Is You” — a song that has never been Christmas Number One. Sam Fender sings the John Lewis advert song. And Kylie Minogue won last year.")
 f.para("At 3 p.m., the King speaks. The King's Speech is on television at three o'clock, and then the family programmes begin: Strictly Come Dancing has its Christmas special at 5:20 p.m., and Call the Midwife is on in the evening, with more episodes on December 26 and 27. The pantomimes are busy too — at the London Palladium, Cinderella runs until January 10.")
@@ -104,12 +104,12 @@ f.title("Seven Matches, One Saturday", 32)
 f.byline("By The Lucerna newsroom　Reading level: B1")
 f.para("Boxing Day football is back in full. On Saturday, December 26, seven Premier League matches are played in England: Aston Villa against Leeds at 12:30, four matches at 3 p.m., Hull against Liverpool at 5:30, and Newcastle against Manchester City at 8 p.m. under the lights. Three more matches follow on Sunday, December 27. Seven matches. One Saturday. A full house.")
 f.para("Why can you not watch the 3 p.m. matches live on television in Britain? Because of the blackout: on Saturday afternoons, live football is not shown on UK television, so that fans go to the stadiums instead. The early match, the evening matches and the Sunday matches are on television. The 3 p.m. matches are for the people in the seats.")
-f.box("SCORES — IN VOL.10", [
-("The seven matches are played on Saturday, December 26. The scores are not known at press time; VOL.10 will report them. 【TO-FILL T2】", "serif", False, INK, 20.5, 1.35),
+f.box("SCORES — BOXING DAY", [
+("The seven matches were played on Saturday, December 26. The scores: Aston Villa 2–0 Leeds; Everton 0–2 Sunderland; Fulham 0–4 Brighton; Ipswich 0–0 Brentford; Tottenham 1–0 Bournemouth; Hull 1–1 Liverpool; Newcastle 1–2 Manchester City.", "serif", False, INK, 20.5, 1.35),
 ], tsize=20.5)
 f.para("In Melbourne, the Boxing Day Test begins at 10:30 in the morning, in summer heat. Australia play New Zealand from December 26 to December 30 at the Melbourne Cricket Ground. There is no Ashes series this year: this is the third of four Tests between Australia and New Zealand, their first four-Test series. Tom Latham, the New Zealand captain, plays his 100th Test. A wicket falls each time a batter is out.")
-f.box("TEST AND RACE — IN VOL.10", [
-("The first two days of the Test and the first day of the Sydney to Hobart race are on December 26–27. The scores and the leading yacht are not known at press time; VOL.10 will report them. 【TO-FILL T3/T4】", "serif", False, INK, 20.5, 1.35),
+f.box("TEST AND RACE — DAY TWO", [
+("After two days of the Test, Australia were all out for 228 and New Zealand were 109 for 3, 119 runs behind. In the Sydney to Hobart race, Tribeca LOYAL led on the water on Sunday afternoon, ahead of InfoTrack.", "serif", False, INK, 20.5, 1.35),
 ], tsize=20.5)
 f.para("At 1 p.m. in Sydney, about a hundred yachts start the 81st Sydney to Hobart race: 628 nautical miles down the coast to Tasmania. The fastest yachts arrive in about two days. In the evening, Australia's Big Bash cricket plays two matches — Boxing Day has sport from breakfast to midnight.")
 f.para("Sunday is full too. On December 27, Coventry play Chelsea at 2 p.m., Manchester United play Nottingham Forest at 4:30 p.m., and Crystal Palace play Arsenal at 7 p.m. Ten Premier League matches in two days — and then more football before the New Year. For players, it is the hardest week of the season. For fans, it is the best.")

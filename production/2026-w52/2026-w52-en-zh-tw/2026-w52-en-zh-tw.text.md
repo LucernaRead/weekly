@@ -32,23 +32,23 @@ Boxing Day: One Day, Four Countries
 
 By The Lucerna newsroom　Reading level: A2
 
-On Saturday, December 26, four countries play four different sports. In England, seven Premier League matches fill Boxing Day, from Aston Villa against Leeds at 12:30 to Newcastle against Manchester City at 8 p.m. Last season: one match. This season, the full day is back. One day, four countries, four sports.
+On Saturday, December 26, four countries play four different sports. In England, seven Premier League matches fill Boxing Day, from Aston Villa against Leeds at 12:30 to Newcastle against Manchester City at 8 p.m. Last season: one match. This season, the full day is back.
 
-In Australia, the day starts in summer. At the Melbourne Cricket Ground, Australia play New Zealand in the Boxing Day Test, from December 26 to December 30. This is not the Ashes — there is no Ashes series this year. It is the third match of a four-Test series, and New Zealand's captain, Tom Latham, plays his 100th Test. New Zealand keeps Boxing Day too, in summer: the four countries are England, Australia, New Zealand and Canada, and Australia has two of the four sports.
+In Australia, the day starts in summer. At the Melbourne Cricket Ground, Australia play New Zealand in the Boxing Day Test, from December 26 to December 30. This is not the Ashes — there is no Ashes series this year. It is the third match of a four-Test series, and New Zealand's captain, Tom Latham, plays his 100th Test. Australia has two of the four sports.
 
-RESULTS — IN VOL.10
+RESULTS — THE SCORES
 
-Seven matches, Saturday, December 26. The scores are not known at press time; VOL.10 will report them. 【TO-FILL T2】
+Seven matches, Saturday, December 26 — the scores: Aston Villa 2–0 Leeds; Everton 0–2 Sunderland; Fulham 0–4 Brighton; Ipswich 0–0 Brentford; Tottenham 1–0 Bournemouth; Hull 1–1 Liverpool; Newcastle 1–2 Manchester City.
 
 At 1 p.m. in Sydney, about a hundred yachts leave the harbour for Hobart, 628 nautical miles away. It is the 81st Sydney to Hobart race. In Edmonton, Canada's young ice hockey players open the World Juniors against Switzerland at 5 p.m. local time. Leftovers for lunch, sport all afternoon.
 
 Also this week: the solstice on Monday, December 21 (page 2), and Christmas Day on Friday, December 25, with songs and Harry Potter (page 3).
 
-NUMBER ONE — IN VOL.10
+NUMBER ONE — THE WINNER
 
-Announced Friday, December 25, from 1 to 3 p.m. The winner is not known at press time; VOL.10 will report it. 【TO-FILL T1】
+Announced Friday, December 25: the winner is “Last Christmas” by Wham! — Christmas Number One for the third time, after 2023 and 2024.
 
-Why is it called Boxing Day? Nobody is sure. One story says servants opened their Christmas boxes — gifts of money and food — on the day after Christmas. Another story is about church boxes for the poor. British teams have played on December 26 for more than a hundred years. Christmas Day is for family; Boxing Day is for fresh air, leftovers and sport.
+Why is it called Boxing Day? Nobody is sure. One story says servants opened their Christmas boxes — gifts of money and food — on the day after Christmas. Another story is about church boxes for the poor. Christmas Day is for family; Boxing Day is for fresh air, leftovers and sport.
 
 提示：fixture = 賽程表上的一場比賽；leftovers = 聖誕大餐剩下的食物。
 
@@ -334,9 +334,9 @@ Christmas Day, Friday, December 25, begins with a boy wizard. Two episodes of th
 
 At lunchtime comes the song. The 75th Official Christmas Number One is announced on BBC Radio 1 from 1 to 3 p.m. — on Christmas Day itself, for the first time since 2020. Sales and streams count from Friday, December 18, to 11:59 p.m. on Thursday, December 24. A Christmas song can come back every year.
 
-NUMBER ONE — IN VOL.10
+NUMBER ONE — THE WINNER
 
-The winner is announced on Friday, December 25, from 1 to 3 p.m. The song is not known at press time; VOL.10 will report it. 【TO-FILL T1】
+The winner was announced on Friday, December 25, from 1 to 3 p.m.: “Last Christmas” by Wham!, Christmas Number One for the third time — after 2023 and 2024, a record for one recording.
 
 Each contender wants the same prize. Who is running? Wham!, with “Last Christmas” — Christmas Number One in 2023 and 2024, and back at Number One in mid-December. Elton John and CMAT sing “Step Into Christmas”. Mariah Carey sings “All I Want for Christmas Is You” — a song that has never been Christmas Number One. Sam Fender sings the John Lewis advert song. And Kylie Minogue won last year.
 
@@ -450,15 +450,15 @@ Boxing Day football is back in full. On Saturday, December 26, seven Premier Lea
 
 Why can you not watch the 3 p.m. matches live on television in Britain? Because of the blackout: on Saturday afternoons, live football is not shown on UK television, so that fans go to the stadiums instead. The early match, the evening matches and the Sunday matches are on television. The 3 p.m. matches are for the people in the seats.
 
-SCORES — IN VOL.10
+SCORES — BOXING DAY
 
-The seven matches are played on Saturday, December 26. The scores are not known at press time; VOL.10 will report them. 【TO-FILL T2】
+The seven matches were played on Saturday, December 26. The scores: Aston Villa 2–0 Leeds; Everton 0–2 Sunderland; Fulham 0–4 Brighton; Ipswich 0–0 Brentford; Tottenham 1–0 Bournemouth; Hull 1–1 Liverpool; Newcastle 1–2 Manchester City.
 
 In Melbourne, the Boxing Day Test begins at 10:30 in the morning, in summer heat. Australia play New Zealand from December 26 to December 30 at the Melbourne Cricket Ground. There is no Ashes series this year: this is the third of four Tests between Australia and New Zealand, their first four-Test series. Tom Latham, the New Zealand captain, plays his 100th Test. A wicket falls each time a batter is out.
 
-TEST AND RACE — IN VOL.10
+TEST AND RACE — DAY TWO
 
-The first two days of the Test and the first day of the Sydney to Hobart race are on December 26–27. The scores and the leading yacht are not known at press time; VOL.10 will report them. 【TO-FILL T3/T4】
+After two days of the Test, Australia were all out for 228 and New Zealand were 109 for 3, 119 runs behind. In the Sydney to Hobart race, Tribeca LOYAL led on the water on Sunday afternoon, ahead of InfoTrack.
 
 At 1 p.m. in Sydney, about a hundred yachts start the 81st Sydney to Hobart race: 628 nautical miles down the coast to Tasmania. The fastest yachts arrive in about two days. In the evening, Australia's Big Bash cricket plays two matches — Boxing Day has sport from breakfast to midnight.
 
@@ -562,15 +562,15 @@ On Boxing Day, Canada's young ice hockey players open their home championship. T
 
 For Canadian families, this championship is a Christmas tradition on television. Canada named a roster of twenty-two players on December 7, with no long selection camp this year. Before the championship, Canada play a warm-up match against Sweden on Tuesday, December 22. Then the real games begin — on the day after Christmas.
 
-CANADA — IN VOL.10
+CANADA — THE SCORE
 
-The opening match is played on Saturday, December 26, in Edmonton. The score is not known at press time; VOL.10 will report it. 【TO-FILL T5】
+Canada won the opening match on Saturday, December 26, in Edmonton, beating Switzerland 7–3. Braeden Cootes scored three goals — a hat trick.
 
 In London, the darts rest — and then come back. The World Darts Championship at Alexandra Palace has 128 players this year, in the Great Hall for the first time. The second round runs until Wednesday, December 23. Then the championship stops for Christmas, from December 24 to December 26, and the third round starts again on Sunday, December 27. Luke Littler, the champion, wants a third title in a row. The final is on Sunday, January 3 — read it in VOL.10.
 
-DARTS — IN VOL.10
+DARTS — THIRD ROUND
 
-The third round is played from Sunday, December 27. The results are not known at press time; VOL.10 will report them. 【TO-FILL T6】
+The third round was played from Sunday, December 27 to Tuesday, December 29. Sun, Dec 27: Wattimena 4–2 Gawlas; Dekker 4–1 Doets; Cross 4–0 Rydz; Schindler 4–2 Ratajski; Greaves 4–2 Drayton; Littler 4–2 Williams. Mon, Dec 28: Soutar 4–1 Springer; Gilding 4–2 Self; Anderson 4–1 Hood; Ross Smith 4–1 Zonneveld; Humphries 4–0 Edhouse; Gurney 4–3 van Veen. Tue, Dec 29: Crabtree 4–2 Leung; Chisnall 4–2 Hopp; Bunting 4–1 van Barneveld; Joyce 4–2 van Gerwen.
 
 The cinemas are busy too. Two big films opened last week, and the family films run all through the school holidays, with new ones on December 23 and 24. Book early, go with friends, and tell the story afterwards in five English sentences — page 3 shows you how.
 

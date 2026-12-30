@@ -31,17 +31,17 @@ hy = p.para(MX, hy + 92, "Boxing Day: One Day, Four Countries", 53, "serif", Tru
 p.text(MX, hy + 28, "By The Lucerna newsroom　Reading level: A2", 17, "sans", False, GREY)
 hy += 48
 f = Flow(p, [(COLX[0], CW), (COLX[1], CW), (COLX[2], CW)], hy, 1828, tag="P1-headline")
-f.para("On Saturday, December 26, four countries play four different sports. In England, seven Premier League matches fill Boxing Day, from Aston Villa against Leeds at 12:30 to Newcastle against Manchester City at 8 p.m. Last season: one match. This season, the full day is back. One day, four countries, four sports.")
-f.para("In Australia, the day starts in summer. At the Melbourne Cricket Ground, Australia play New Zealand in the Boxing Day Test, from December 26 to December 30. This is not the Ashes — there is no Ashes series this year. It is the third match of a four-Test series, and New Zealand's captain, Tom Latham, plays his 100th Test. New Zealand keeps Boxing Day too, in summer: the four countries are England, Australia, New Zealand and Canada, and Australia has two of the four sports.")
-f.box("RESULTS — IN VOL.10", [
-("Seven matches, Saturday, December 26. The scores are not known at press time; VOL.10 will report them. 【TO-FILL T2】", "serif", False, INK, 20.5, 1.35),
+f.para("On Saturday, December 26, four countries play four different sports. In England, seven Premier League matches fill Boxing Day, from Aston Villa against Leeds at 12:30 to Newcastle against Manchester City at 8 p.m. Last season: one match. This season, the full day is back.")
+f.para("In Australia, the day starts in summer. At the Melbourne Cricket Ground, Australia play New Zealand in the Boxing Day Test, from December 26 to December 30. This is not the Ashes — there is no Ashes series this year. It is the third match of a four-Test series, and New Zealand's captain, Tom Latham, plays his 100th Test. Australia has two of the four sports.")
+f.box("RESULTS — THE SCORES", [
+("Seven matches, Saturday, December 26 — the scores: Aston Villa 2–0 Leeds; Everton 0–2 Sunderland; Fulham 0–4 Brighton; Ipswich 0–0 Brentford; Tottenham 1–0 Bournemouth; Hull 1–1 Liverpool; Newcastle 1–2 Manchester City.", "serif", False, INK, 20.5, 1.35),
 ], tsize=20.5, gap=8)
 f.para("At 1 p.m. in Sydney, about a hundred yachts leave the harbour for Hobart, 628 nautical miles away. It is the 81st Sydney to Hobart race. In Edmonton, Canada's young ice hockey players open the World Juniors against Switzerland at 5 p.m. local time. Leftovers for lunch, sport all afternoon.")
 f.para("Also this week: the solstice on Monday, December 21 (page 2), and Christmas Day on Friday, December 25, with songs and Harry Potter (page 3).")
-f.box("NUMBER ONE — IN VOL.10", [
-("Announced Friday, December 25, from 1 to 3 p.m. The winner is not known at press time; VOL.10 will report it. 【TO-FILL T1】", "serif", False, INK, 20.5, 1.35),
+f.box("NUMBER ONE — THE WINNER", [
+("Announced Friday, December 25: the winner is “Last Christmas” by Wham! — Christmas Number One for the third time, after 2023 and 2024.", "serif", False, INK, 20.5, 1.35),
 ], tsize=20.5, gap=8)
-f.para("Why is it called Boxing Day? Nobody is sure. One story says servants opened their Christmas boxes — gifts of money and food — on the day after Christmas. Another story is about church boxes for the poor. British teams have played on December 26 for more than a hundred years. Christmas Day is for family; Boxing Day is for fresh air, leftovers and sport.")
+f.para("Why is it called Boxing Day? Nobody is sure. One story says servants opened their Christmas boxes — gifts of money and food — on the day after Christmas. Another story is about church boxes for the poor. Christmas Day is for family; Boxing Day is for fresh air, leftovers and sport.")
 f.bridge("提示：fixture = 賽程表上的一場比賽；leftovers = 聖誕大餐剩下的食物。", gap=6)
 f.head("TRY IT NOW", 25, gap=6)
 f.ex("A2", "完成句子", "Saturday", "節禮日落在星期六，12月26日",
