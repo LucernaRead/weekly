@@ -36,10 +36,10 @@ p.text(MX, hy + 28, "Van de redactie van De Lucerna　Leesniveau: A2", 17, "sans
 hy += 48
 f = Flow(p, [(COLX[0], CW), (COLX[1], CW), (COLX[2], CW)], hy, 1828, tag="P1-headline")
 f.para("Dit jaar steekt Nederland zelf geen vuurwerk af. Donderdag 31 december is oudejaarsavond, de eerste jaarwisseling met het landelijke vuurwerkverbod. Sinds 1 augustus 2026 mag je als particulier geen F2-, F3- en F4-vuurwerk meer kopen, bezitten of afsteken.")
-f.para("Wat mag nog wel? Alleen het lichtste vuurwerk, categorie F1: sterretjes, knalerwten en kleine fonteintjes. Dat mag het hele jaar door, vanaf 12 jaar. Vuurpijlen en rotjes zijn verboden — ook als je ze nog in de schuur hebt liggen.")
+f.para("Wat mag nog wel? Alleen het lichtste vuurwerk, categorie F1: sterretjes, knalerwten en kleine fonteintjes. Dat mag het hele jaar door, vanaf 12 jaar. Vuurpijlen en rotjes zijn verboden.")
 f.para("Kijken mag nog steeds. In Rotterdam is er bij de Erasmusbrug «Het Nationale Vuurwerk», een professionele show. In Amsterdam is er op het Museumplein «Electric Fireworks»: een gratis licht- en lasershow. Ook Utrecht, Tilburg en Den Haag hebben een show in de stad.")
 f.para("En de volgende ochtend? Vrijdag 1 januari om 12:00 uur is de Nieuwjaarsduik in Scheveningen: duizenden mensen rennen met een oranje muts de koude zee in. Daarna is er erwtensoep.")
-f.para("Hoe de avond echt was — rustig of juist druk — lees je hier zodra de gemeenten het melden. 【TO-FILL T1 — verloop oudejaarsavond en shows, 1 januari, gemeenten/politie】")
+f.para("Hoe de avond echt was: de politie meldde beduidend minder meldingen en incidenten dan vorig jaar, maar wel honderden aanhoudingen — meer dan in eerdere jaren. In Oldenzaal overleed een 40-jarige man door zwaar vuurwerk.")
 f.bridge("講解｜de jaarwisseling 跨年 · het vuurwerkverbod 禁令 · sterretjes 仙女棒 · de Nieuwjaarsduik 冬泳。")
 f.box("DE WEEK IN CIJFERS　數字看本週", [
     ("31 — december: oudejaarsavond, de eerste zonder eigen vuurwerk（12月31日跨年）", "serif", False, INK, 20, 1.35),
@@ -132,7 +132,7 @@ bx = COLX[3]
 p.rect(bx, 1874, CW, 430, fill=BOX)
 p.text(bx + 22, 1914, "IN HET KORT　快訊", 24, "sans", True, OLIVE)
 brefs = [
-    ("SERIOUS REQUEST · P.3", "Het Glazen Huis sloot donderdag 24 december om 20:00 uur. 【TO-FILL T2 — eindstand Serious Request, 24 december 20:00 uur, NPO 3FM】"),
+    ("SERIOUS REQUEST · P.3", "Het Glazen Huis sloot donderdag 24 december om 20:00 uur. De eindstand: 18.647.121 euro voor de Nederlandse Brandwonden Stichting."),
     ("TOP 2000 · P.3", "Het laatste uur: donderdag 23:00–00:00 uur, van nummer 9 naar nummer 1."),
     ("SCHAATSEN · P.4", "Maandag 28 december zijn de finales van het NK in Thialf."),
 ]
@@ -172,7 +172,7 @@ f.para("Donderdag 31 december is oudejaarsdag. Het is geen officiële feestdag, 
 f.para("Wat eet Nederland op oudejaarsdag? Oliebollen! Dat zijn ronde bollen van deeg, gebakken in hete olie, met poedersuiker erop. Er zijn oliebollen zonder vulling en oliebollen met krenten en rozijnen. Ook appelflappen horen erbij: bladerdeeg met appel en kaneel.")
 f.para("Op 30 en 31 december staat er een lange rij bij de oliebollenkraam en bij de bakker. Veel bakkers bakken alleen op die twee dagen oliebollen — bestellen is slim, want in de middag is alles vaak op. Bij één bakkerij kostte een oliebol dit jaar 1,50 euro; tien stuks kosten daar 14 euro. Dat is één bakkerij, geen landelijke prijs.")
 f.para("In het oosten en noorden van het land hoor je op oudejaarsdag een ander geluid: carbidschieten. In een melkbus gaat carbid met water; het gas dat ontstaat, wordt aangestoken en de bal vliegt met een harde knal weg. Carbid is geen vuurwerk, dus het valt niet onder het landelijke vuurwerkverbod. Elke gemeente maakt eigen regels: vaak mag het op 31 december vanaf 10:00 uur, buiten de bebouwde kom, en je moet het vooraf melden.")
-f.para("En dan is er nog het lot: op 31 december is de Oudejaarstrekking van de Staatsloterij. De hoofdprijs is 30 miljoen euro voor een heel lot; een half lot wint de helft. Om middernacht hoor je de uitslag. 【TO-FILL T3 — uitslag Oudejaarstrekking, 31 december om middernacht, nederlandseloterij.nl】 Veel families kopen samen één lot en kijken om middernacht naar de nummers.")
+f.para("En dan is er nog het lot: op 31 december is de Oudejaarstrekking van de Staatsloterij. De hoofdprijs is 30 miljoen euro voor een heel lot; een half lot wint de helft. De uitslag: de hoofdprijs viel op twee halve loten met nummer CD 60869, verkocht in Delft en Utrecht. Beide winnaars krijgen 15 miljoen euro. Veel families kopen samen één lot en kijken om middernacht naar de nummers.")
 f.para("De kerstvakantie van de scholen loopt tot en met zondag 3 januari. Maandag 4 januari begint de school weer, in het hele land tegelijk. Zondag is dus de laatste vakantiedag: oliebollen opeten, de Top 2000 is voorbij, en vroeg naar bed — of toch nog even schaatsen kijken (pagina 4).")
 f.para("Kortom: woensdag en donderdag in de rij voor oliebollen, donderdagmiddag carbid in het oosten, donderdagavond sterretjes en een show in de stad — en vrijdag om 12:00 uur de zee in (pagina 1).")
 f.para("De regels verschillen per gemeente: in Zutphen melden tot en met 28 december, in Hof van Twente op 31 december van 10:00 tot 16:00 uur zonder melding, op Terschelling alleen op twee plekken.")
