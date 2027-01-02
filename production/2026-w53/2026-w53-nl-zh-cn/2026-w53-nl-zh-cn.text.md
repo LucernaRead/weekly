@@ -36,9 +36,7 @@ Wat mag nog wel? Alleen het lichtste
 vuurwerk, categorie F1: sterretjes,
 knalerwten en kleine fonteintjes. Dat
 mag het hele jaar door, vanaf 12 jaar.
-Vuurpijlen en rotjes zijn verboden —
-ook als je ze nog in de schuur hebt
-liggen.
+Vuurpijlen en rotjes zijn verboden.
 Kijken mag nog steeds. In Rotterdam
 is er bij de Erasmusbrug «Het
 Nationale Vuurwerk», een
@@ -54,14 +52,7 @@ Nieuwjaarsduik in Scheveningen:
 duizenden mensen rennen met een
 oranje muts de koude zee in. Daarna
 is er erwtensoep.
-Hoe de avond echt was — rustig of
-juist druk — lees je hier zodra de
-gemeenten het melden.
-【
-TO-FILL T1
-— verloop oudejaarsavond en shows, 1
-januari, gemeenten/politie
-】
+Hoe de avond echt was: de politie meldde beduidend minder meldingen en incidenten dan vorig jaar, maar wel honderden aanhoudingen — meer dan in eerdere jaren. In Oldenzaal overleed een 40-jarige man door zwaar vuurwerk.
 讲解｜
 de jaarwisseling
 跨年
@@ -193,13 +184,7 @@ meedoet.
 IN HET KORT
 快讯
 SERIOUS REQUEST · P.3
-Het Glazen Huis sloot donderdag 24
-december om 20:00 uur.
-【
-TO-FILL T2
-— eindstand Serious Request, 24
-december 20:00 uur, NPO 3FM
-】
+Het Glazen Huis sloot donderdag 24 december om 20:00 uur. De eindstand: 18.647.121 euro voor de Nederlandse Brandwonden Stichting.
 TOP 2000 · P.3
 Het laatste uur: donderdag 23:00–00:00
 uur, van nummer 9 naar nummer 1.
@@ -290,13 +275,7 @@ En dan is er nog het lot: op 31
 december is de Oudejaarstrekking
 van de Staatsloterij. De hoofdprijs is
 30 miljoen euro voor een heel lot; een
-half lot wint de helft. Om
-middernacht hoor je de uitslag.
-【
-TO-FILL T3 — uitslag
-Oudejaarstrekking, 31 december om
-middernacht, nederlandseloterij.nl
-】
+half lot wint de helft. De uitslag: de hoofdprijs viel op twee halve loten met nummer CD 60869, verkocht in Delft en Utrecht. Beide winnaars krijgen 15 miljoen euro.
 Veel families kopen samen één lot en
 kijken om middernacht naar de
 nummers.
@@ -549,13 +528,7 @@ publieke omroep, de andere op de
 commerciële zender. Veel gezinnen
 kijken eerst naar de ene en daarna —
 of de volgende dag — naar de andere.
-De exacte begintijden staan in de
-programmagids.
-【
-TO-FILL T4 —
-begintijden oudejaarsconferences, 31
-december, programmagids
-】
+De exacte begintijden: Guido Weijers begint om 20.30 uur op SBS6 en Claudia de Breij om 22.00 uur op NPO 1.
 En de muziek? De Top 2000 van NPO
 Radio 2 loopt sinds vrijdag 25
 december om middernacht. Op
@@ -578,13 +551,7 @@ week. Het Glazen Huis van Serious
 Request sloot op donderdag 24
 december om 20:00 uur in Arnhem;
 het geld gaat naar de Nederlandse
-Brandwonden Stichting. De
-eindstand:
-【
-TO-FILL T2 — eindstand
-Serious Request, 24 december 20:00
-uur, NPO 3FM
-】
+Brandwonden Stichting. De eindstand: 18.647.121 euro — een recordbedrag, voor een vernieuwd kinderbrandwondencentrum in Beverwijk.
 Welke liedjes hoor je in dat laatste
 uur? Van nummer 9 naar nummer 1:
 «Wish You Were Here», «Stairway to
@@ -593,8 +560,7 @@ Heaven», «Roller Coaster», «Avond»,
 California», «Piano Man» en als
 laatste «Bohemian Rhapsody». Bijna
 elk jaar dezelfde negen — dat is juist
-de traditie. Thuis zingt iedereen mee,
-met een oliebol in de hand.
+de traditie.
 WAAROM EEN CONFERENCE?
 Waarom kijkt Nederland naar één
 persoon met grappen over het jaar?
@@ -800,24 +766,14 @@ verdienen voor het EK Allround &
 Sprint, van vrijdag 8 tot zondag 10
 januari op dezelfde baan. De
 kampioenen:
-【
-TO-FILL T5 —
-kampioenen NK Allround & Sprint,
-28 december, schaatsen.nl
-】
+allround Gioya Lancee (vrouwen) en Marcel Bosker (mannen); sprint Angel Daleman (vrouwen) en Jenning de Boo (mannen).
 En darts: het WK in Alexandra Palace
 in Londen gaat naar de beslissing.
 Vrijdag 1 januari zijn de kwartfinales,
 zaterdag 2 januari de halve finales en
 zondag 3 januari om 21:00 uur de
 finale. Er begonnen 128 spelers,
-onder wie 18 Nederlanders. Wie er in
-de kwartfinales staan:
-【
-TO-FILL T6
-— kwartfinalisten WK darts, 30
-december
-】
+onder wie 18 Nederlanders. Wie er in de kwartfinales staan: Soutar–Joyce, Anderson–Ross Smith, Humphries–Gilding en Littler–Cross. Geen Nederlander haalde de laatste acht; Jermaine Wattimena verloor met 1–4 van Humphries.
 Ook het veldrijden heeft zijn
 kerstperiode: dertien wedstrijden
 tussen 17 december en 3 januari.
@@ -1301,8 +1257,7 @@ van de categorieën F2, F3 en F4
 kopen, bezitten of afsteken. Alleen F1
 mag nog: sterretjes, knalerwten,
 trektouwtjes en kleine fonteintjes, het
-hele jaar door en vanaf 12 jaar. Op de
-verpakking staat de categorie.
+hele jaar door en vanaf 12 jaar.
 Waarom deze wet? Elk jaar vielen er
 rond oud en nieuw gewonden en was
 er schade en overlast voor mensen en
@@ -1374,13 +1329,7 @@ geven juist geen ontheffingen.
 WAT GEBEURT ER NU?
 Deze week: oliebollen, sterretjes, een
 show in de stad — en daarna de eerste
-ervaring met de nieuwe wet. Hoe de
-avond verliep, staat in de volgende
-editie.
-【
-TO-FILL T1 — verloop
-oudejaarsavond, 1 januari
-】
+ervaring met de nieuwe wet. De avond had twee gezichten, zei de politie: minder incidenten dan vorig jaar, maar opnieuw heftige meldingen en honderden aanhoudingen.
 VOOR WIE IS DIT BELANGRIJK?
 Voor iedereen die vroeger vuurwerk
 kocht — en voor honden, katten en
